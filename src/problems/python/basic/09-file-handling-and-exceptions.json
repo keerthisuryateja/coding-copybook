@@ -1,0 +1,86 @@
+[
+  {
+    "id": "python-basic-read-a-text-file",
+    "language": "Python",
+    "category": "Basic",
+    "subcategory": "File handling and exceptions",
+    "title": "Read a text file",
+    "question": "Read a text file.",
+    "input": "notes.txt contains \"Hello Python\"",
+    "output": "Hello Python",
+    "solution": "with open(\"notes.txt\", encoding=\"utf-8\") as file:\n    print(file.read())",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "python-basic-write-and-append-to-a-file",
+    "language": "Python",
+    "category": "Basic",
+    "subcategory": "File handling and exceptions",
+    "title": "Write and append to a file",
+    "question": "Write a greeting to a new file, append a name and read the result back.",
+    "input": "Hello, Python",
+    "output": "Hello Python",
+    "solution": "with open(\"greeting.txt\", \"w\") as file:\n    file.write(\"Hello\")\nwith open(\"greeting.txt\", \"a\") as file:\n    file.write(\" Python\")\nwith open(\"greeting.txt\") as file:\n    print(file.read())",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "python-basic-count-words-and-lines-in-a-file",
+    "language": "Python",
+    "category": "Basic",
+    "subcategory": "File handling and exceptions",
+    "title": "Count words and lines in a file",
+    "question": "Print the word count followed by the line count for words.txt.",
+    "input": "words.txt contains two lines\nHello Python\nKeep practising",
+    "output": "4\n2",
+    "solution": "with open(\"words.txt\", encoding=\"utf-8\") as file:\n    lines = file.readlines()\nprint(sum(len(line.split()) for line in lines))\nprint(len(lines))",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "python-basic-copy-contents-from-one-file-to-another",
+    "language": "Python",
+    "category": "Basic",
+    "subcategory": "File handling and exceptions",
+    "title": "Copy contents from one file to another",
+    "question": "Copy notes.txt to copy.txt and print the copied text.",
+    "input": "notes.txt contains \"Hello Python\"",
+    "output": "Hello Python",
+    "solution": "from pathlib import Path\n\nsource = Path(\"notes.txt\")\ntarget = Path(\"copy.txt\")\ntarget.write_text(source.read_text(encoding=\"utf-8\"), encoding=\"utf-8\")\nprint(target.read_text(encoding=\"utf-8\"))",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "python-basic-handle-division-by-zero",
+    "language": "Python",
+    "category": "Basic",
+    "subcategory": "File handling and exceptions",
+    "title": "Handle division by zero",
+    "question": "Handle division by zero.",
+    "input": "10, 0",
+    "output": "Cannot divide by zero",
+    "solution": "try:\n    print(10 / 0)\nexcept ZeroDivisionError:\n    print(\"Cannot divide by zero\")",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "python-basic-implement-try-except-and-finally",
+    "language": "Python",
+    "category": "Basic",
+    "subcategory": "File handling and exceptions",
+    "title": "Implement try, except and finally",
+    "question": "Try converting text to an integer, handle invalid input and always print a final message.",
+    "input": "abc",
+    "output": "Invalid integer\nFinished",
+    "solution": "try:\n    print(int(\"abc\"))\nexcept ValueError:\n    print(\"Invalid integer\")\nfinally:\n    print(\"Finished\")",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "python-basic-create-a-custom-exception",
+    "language": "Python",
+    "category": "Basic",
+    "subcategory": "File handling and exceptions",
+    "title": "Create a custom exception",
+    "question": "Define and raise a custom exception for a negative number. Catch it and print its message.",
+    "input": "-2",
+    "output": "Expected a nonnegative number",
+    "solution": "class NegativeNumberError(Exception):\n    pass\n\ntry:\n    n = -2\n    if n < 0:\n        raise NegativeNumberError(\"Expected a nonnegative number\")\nexcept NegativeNumberError as error:\n    print(error)",
+    "difficulty": "Easy"
+  }
+]

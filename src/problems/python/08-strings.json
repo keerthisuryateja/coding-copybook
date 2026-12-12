@@ -1,0 +1,123 @@
+[
+  {
+    "id": "python-string-reversal",
+    "language": "Python",
+    "category": "Strings",
+    "subcategory": "Strings",
+    "title": "String Reversal",
+    "question": "Reverse a word.",
+    "input": "code",
+    "output": "edoc",
+    "solution": "word = \"code\"\nprint(word[::-1])",
+    "approach": {
+      "name": "Slicing",
+      "time": "n",
+      "space": "n"
+    },
+    "alternatives": [
+      {
+        "id": "brute-force",
+        "name": "Brute force",
+        "time": "n^2",
+        "space": "n",
+        "solution": "word = \"code\"\nresult = \"\"\nfor c in word:\n    result = c + result\nprint(result)"
+      }
+    ]
+  },
+  {
+    "id": "python-palindrome",
+    "language": "Python",
+    "category": "Strings",
+    "subcategory": "Strings",
+    "title": "Palindrome",
+    "question": "Test whether a word is a palindrome.",
+    "input": "level",
+    "output": "True",
+    "solution": "s = \"level\"\nprint(s == s[::-1])",
+    "approach": {
+      "name": "Reverse string",
+      "time": "n",
+      "space": "n"
+    },
+    "alternatives": [
+      {
+        "id": "space-optimized",
+        "name": "Space optimized",
+        "time": "n",
+        "space": "1",
+        "solution": "s = \"level\"\nleft, right = 0, len(s) - 1\nwhile left < right and s[left] == s[right]:\n    left += 1\n    right -= 1\nprint(left >= right)"
+      }
+    ]
+  },
+  {
+    "id": "python-character-frequency",
+    "language": "Python",
+    "category": "Strings",
+    "subcategory": "Strings",
+    "title": "Character Frequency",
+    "question": "Count each character in a word.",
+    "input": "aba",
+    "output": "{'a': 2, 'b': 1}",
+    "solution": "counts = {}\nfor c in \"aba\":\n    counts[c] = counts.get(c, 0) + 1\nprint(counts)",
+    "approach": {
+      "name": "Hash table (average)",
+      "time": "n",
+      "space": "n"
+    },
+    "alternatives": [
+      {
+        "id": "brute-force",
+        "name": "Brute force",
+        "time": "n^2",
+        "space": "n",
+        "solution": "s = \"aba\"\nprint({c: s.count(c) for c in s})"
+      }
+    ]
+  },
+  {
+    "id": "python-anagrams",
+    "language": "Python",
+    "category": "Strings",
+    "subcategory": "Strings",
+    "title": "Anagrams",
+    "question": "Check if two words are anagrams.",
+    "input": "listen, silent",
+    "output": "True",
+    "solution": "print(sorted(\"listen\") == sorted(\"silent\"))",
+    "approach": {
+      "name": "Sorting",
+      "time": "n log n",
+      "space": "n"
+    },
+    "alternatives": [
+      {
+        "id": "time-optimized-average",
+        "name": "Time optimized (average)",
+        "time": "n",
+        "space": "n",
+        "solution": "from collections import Counter\nprint(Counter(\"listen\") == Counter(\"silent\"))"
+      }
+    ]
+  },
+  {
+    "id": "python-string-operations",
+    "language": "Python",
+    "category": "Strings",
+    "subcategory": "Strings",
+    "title": "String Operations",
+    "question": "Trim spaces and capitalize each word.",
+    "input": "\"  new york  \"",
+    "output": "New York",
+    "solution": "print(\"  new york  \".strip().title())",
+    "approach": {
+      "name": "Title case"
+    },
+    "alternatives": [
+      {
+        "id": "split-and-join",
+        "name": "Split and join",
+        "solution": "s = \"  new york  \"\nprint(\" \".join(w.capitalize() for w in s.split()))"
+      }
+    ]
+  }
+]

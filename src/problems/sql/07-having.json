@@ -1,0 +1,46 @@
+[
+  {
+    "id": "sql-top-regions",
+    "language": "SQL",
+    "category": "HAVING",
+    "subcategory": "HAVING",
+    "title": "Top Regions",
+    "question": "Find regions with sales exceeding 45.",
+    "input": "",
+    "output": "East",
+    "solution": "SELECT region FROM sales\nGROUP BY region\nHAVING SUM(amount) > 45;",
+    "tables": [
+      {
+        "name": "sales",
+        "columns": [
+          "region",
+          "amount"
+        ],
+        "rows": [
+          [
+            "East",
+            20
+          ],
+          [
+            "West",
+            40
+          ],
+          [
+            "East",
+            30
+          ]
+        ]
+      }
+    ],
+    "approach": {
+      "name": "Having"
+    },
+    "alternatives": [
+      {
+        "id": "derived-table",
+        "name": "Derived table",
+        "solution": "SELECT region FROM (\n    SELECT region, SUM(amount) AS total\n    FROM sales GROUP BY region\n) AS totals\nWHERE total > 45;"
+      }
+    ]
+  }
+]

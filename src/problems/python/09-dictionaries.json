@@ -1,0 +1,23 @@
+[
+  {
+    "id": "python-price-lookup",
+    "language": "Python",
+    "category": "Dictionaries",
+    "subcategory": "Dictionaries",
+    "title": "Price Lookup",
+    "question": "Look up the price of tea.",
+    "input": "tea",
+    "output": "4",
+    "solution": "prices = {\"tea\": 4, \"coffee\": 6}\nprint(prices[\"tea\"])",
+    "approach": {
+      "name": "Key indexing"
+    },
+    "alternatives": [
+      {
+        "id": "get-method",
+        "name": "Get method",
+        "solution": "prices = {\"tea\": 4, \"coffee\": 6}\nprint(prices.get(\"tea\"))"
+      }
+    ]
+  }
+]

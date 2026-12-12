@@ -1,0 +1,46 @@
+[
+  {
+    "id": "sql-positive-prices",
+    "language": "SQL",
+    "category": "Constraints",
+    "subcategory": "Constraints",
+    "title": "Positive Prices",
+    "question": "Require new prices to be positive.",
+    "input": "",
+    "output": "Constraint added",
+    "solution": "ALTER TABLE products\nADD CONSTRAINT positive_price\nCHECK (price > 0);",
+    "tables": [
+      {
+        "name": "products",
+        "columns": [
+          "name",
+          "price"
+        ],
+        "rows": [
+          [
+            "Pen",
+            3
+          ],
+          [
+            "Pad",
+            8
+          ],
+          [
+            "Bag",
+            22
+          ]
+        ]
+      }
+    ],
+    "approach": {
+      "name": "Named constraint"
+    },
+    "alternatives": [
+      {
+        "id": "unnamed-constraint",
+        "name": "Unnamed constraint",
+        "solution": "ALTER TABLE products\nADD CHECK (price > 0);"
+      }
+    ]
+  }
+]

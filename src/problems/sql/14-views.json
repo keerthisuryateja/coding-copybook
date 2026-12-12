@@ -1,0 +1,23 @@
+[
+  {
+    "id": "sql-available-books",
+    "language": "SQL",
+    "category": "Views",
+    "subcategory": "Views",
+    "title": "Available Books",
+    "question": "Create a view of available titles.",
+    "input": "books(title, available)",
+    "output": "View created",
+    "solution": "CREATE VIEW available_books AS\nSELECT title FROM books\nWHERE available = TRUE;",
+    "approach": {
+      "name": "Create view"
+    },
+    "alternatives": [
+      {
+        "id": "replaceable-view",
+        "name": "Replaceable view",
+        "solution": "CREATE OR REPLACE VIEW available_books AS\nSELECT title FROM books\nWHERE available;"
+      }
+    ]
+  }
+]

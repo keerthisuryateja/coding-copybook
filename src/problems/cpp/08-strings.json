@@ -1,0 +1,23 @@
+[
+  {
+    "id": "cpp-string-length",
+    "language": "C++",
+    "category": "Strings",
+    "subcategory": "Strings",
+    "title": "String Length",
+    "question": "Print the length of the word.",
+    "input": "code",
+    "output": "4",
+    "solution": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\nint main() {\n    string s = \"code\";\n    cout << s.size() << endl;\n}",
+    "approach": {
+      "name": "Stored length"
+    },
+    "alternatives": [
+      {
+        "id": "count-characters",
+        "name": "Count characters",
+        "solution": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\nint main() {\n    int n = 0;\n    for (char c : string(\"code\")) n++;\n    cout << n << endl;\n}"
+      }
+    ]
+  }
+]

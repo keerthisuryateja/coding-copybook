@@ -1,0 +1,42 @@
+[
+  {
+    "id": "sql-transfer-funds",
+    "language": "SQL",
+    "category": "Transactions",
+    "subcategory": "Transactions",
+    "title": "Transfer Funds",
+    "question": "Transfer 10 units from account 1 to account 2 atomically.",
+    "input": "",
+    "output": "1  90\n2  60",
+    "solution": "BEGIN;\nUPDATE accounts SET balance = balance - 10\nWHERE id = 1;\nUPDATE accounts SET balance = balance + 10\nWHERE id = 2;\nCOMMIT;",
+    "tables": [
+      {
+        "name": "accounts",
+        "columns": [
+          "id",
+          "balance"
+        ],
+        "rows": [
+          [
+            1,
+            100
+          ],
+          [
+            2,
+            50
+          ]
+        ]
+      }
+    ],
+    "approach": {
+      "name": "Transaction"
+    },
+    "alternatives": [
+      {
+        "id": "single-update",
+        "name": "Single update",
+        "solution": "UPDATE accounts\nSET balance = balance + CASE id\n    WHEN 1 THEN -10\n    WHEN 2 THEN 10\nEND\nWHERE id IN (1, 2);"
+      }
+    ]
+  }
+]

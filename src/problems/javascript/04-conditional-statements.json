@@ -1,0 +1,23 @@
+[
+  {
+    "id": "javascript-larger-number",
+    "language": "JavaScript",
+    "category": "Conditional Statements",
+    "subcategory": "Conditional Statements",
+    "title": "Larger Number",
+    "question": "Print the larger of two numbers.",
+    "input": "8, 3",
+    "output": "8",
+    "solution": "let a = 8, b = 3;\nconsole.log((a > b ? a : b));",
+    "approach": {
+      "name": "Ternary operator"
+    },
+    "alternatives": [
+      {
+        "id": "if-else",
+        "name": "If / else",
+        "solution": "let a = 8, b = 3;\nif (a > b) {\n    console.log(a);\n} else {\n    console.log(b);\n}"
+      }
+    ]
+  }
+]

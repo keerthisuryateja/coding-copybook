@@ -1,0 +1,23 @@
+[
+  {
+    "id": "sql-email-index",
+    "language": "SQL",
+    "category": "Indexes",
+    "subcategory": "Indexes",
+    "title": "Email Index",
+    "question": "Index contact email addresses.",
+    "input": "contacts(email)",
+    "output": "Index created",
+    "solution": "CREATE INDEX email_idx\nON contacts (email);",
+    "approach": {
+      "name": "B-tree index"
+    },
+    "alternatives": [
+      {
+        "id": "hash-index",
+        "name": "Hash index",
+        "solution": "CREATE INDEX email_idx ON contacts\nUSING HASH (email);"
+      }
+    ]
+  }
+]

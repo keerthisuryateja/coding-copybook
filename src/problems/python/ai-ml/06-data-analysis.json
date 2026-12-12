@@ -1,0 +1,178 @@
+[
+  {
+    "id": "python-ai-summary-statistics",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Data Analysis",
+    "subcategory": "Exploration",
+    "title": "Summary Statistics",
+    "question": "Print the mean and median sales.",
+    "input": "{\"region\": [\"East\", \"West\", \"East\"], \"sales\": [10, 30, 40]}",
+    "output": "26.67 30.0",
+    "approach": {
+      "name": "Aggregate"
+    },
+    "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"region\": [\"East\", \"West\", \"East\"], \"sales\": [10, 30, 40]})\nstats = df.sales.agg([\"mean\", \"median\"])\nprint(round(stats[\"mean\"], 2), stats[\"median\"])",
+    "alternatives": [
+      {
+        "id": "describe",
+        "name": "Describe",
+        "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"region\": [\"East\", \"West\", \"East\"], \"sales\": [10, 30, 40]})\nstats = df.sales.describe()\nprint(round(stats[\"mean\"], 2), stats[\"50%\"])"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-groupby-totals",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Data Analysis",
+    "subcategory": "Aggregation",
+    "title": "GroupBy Totals",
+    "question": "Total sales by region.",
+    "input": "{\"region\": [\"East\", \"West\", \"East\"], \"sales\": [10, 30, 40]}",
+    "output": "{'East': 50, 'West': 30}",
+    "approach": {
+      "name": "GroupBy"
+    },
+    "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"region\": [\"East\", \"West\", \"East\"], \"sales\": [10, 30, 40]})\nprint(df.groupby(\"region\").sales.sum().to_dict())",
+    "alternatives": [
+      {
+        "id": "pivot-table",
+        "name": "Pivot table",
+        "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"region\": [\"East\", \"West\", \"East\"], \"sales\": [10, 30, 40]})\np = df.pivot_table(index=\"region\", values=\"sales\", aggfunc=\"sum\")\nprint(p.sales.to_dict())"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-category-frequencies",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Data Analysis",
+    "subcategory": "Exploration",
+    "title": "Category Frequencies",
+    "question": "Count records per region.",
+    "input": "{\"region\": [\"East\", \"West\", \"East\"], \"sales\": [10, 30, 40]}",
+    "output": "{'East': 2, 'West': 1}",
+    "approach": {
+      "name": "Value counts"
+    },
+    "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"region\": [\"East\", \"West\", \"East\"], \"sales\": [10, 30, 40]})\nprint(df.region.value_counts().to_dict())",
+    "alternatives": [
+      {
+        "id": "group-sizes",
+        "name": "Group sizes",
+        "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"region\": [\"East\", \"West\", \"East\"], \"sales\": [10, 30, 40]})\nprint(df.groupby(\"region\").size().to_dict())"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-pivot-table",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Data Analysis",
+    "subcategory": "Reshaping",
+    "title": "Pivot Table",
+    "question": "Make one row per store and one column per item. Sum quantities and fill gaps with zero.",
+    "input": "{\"shop\": [\"A\", \"A\", \"B\"], \"item\": [\"x\", \"y\", \"x\"], \"qty\": [2, 4, 5]}",
+    "output": "[[2, 4], [5, 0]]",
+    "approach": {
+      "name": "Pivot table"
+    },
+    "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"shop\": [\"A\", \"A\", \"B\"], \"item\": [\"x\", \"y\", \"x\"], \"qty\": [2, 4, 5]})\np = df.pivot_table(index=\"shop\", columns=\"item\",\n                   values=\"qty\", aggfunc=\"sum\", fill_value=0)\nprint(p.astype(int).values.tolist())",
+    "alternatives": [
+      {
+        "id": "unstack",
+        "name": "Unstack",
+        "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"shop\": [\"A\", \"A\", \"B\"], \"item\": [\"x\", \"y\", \"x\"], \"qty\": [2, 4, 5]})\ng = df.groupby([\"shop\", \"item\"]).qty.sum()\nprint(g.unstack(fill_value=0).values.tolist())"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-merge-dataframes",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Data Analysis",
+    "subcategory": "Joins",
+    "title": "Merge DataFrames",
+    "question": "Attach customer names to orders in order sequence.",
+    "input": "Customers 1: Ana, 2: Kai\nOrders [2, 1]",
+    "output": "['Kai', 'Ana']",
+    "approach": {
+      "name": "Merge"
+    },
+    "solution": "import pandas as pd\n\nusers = pd.DataFrame({\"id\": [1, 2], \"name\": [\"Ana\", \"Kai\"]})\norders = pd.DataFrame({\"id\": [2, 1]})\nprint(orders.merge(users, on=\"id\").name.tolist())",
+    "alternatives": [
+      {
+        "id": "index-join",
+        "name": "Index join",
+        "solution": "import pandas as pd\n\nusers = pd.DataFrame({\"id\": [1, 2], \"name\": [\"Ana\", \"Kai\"]})\norders = pd.DataFrame({\"id\": [2, 1]})\nprint(orders.join(users.set_index(\"id\"), on=\"id\").name.tolist())"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-rolling-average",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Data Analysis",
+    "subcategory": "Time series",
+    "title": "Rolling Average",
+    "question": "Return complete two-day moving averages.",
+    "input": "{\"sales\": [2, 6, 8, 4]}",
+    "output": "[4.0, 7.0, 6.0]",
+    "approach": {
+      "name": "Rolling window"
+    },
+    "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"sales\": [2, 6, 8, 4]})\nprint(df.sales.rolling(2).mean().dropna().tolist())",
+    "alternatives": [
+      {
+        "id": "shift",
+        "name": "Shift",
+        "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"sales\": [2, 6, 8, 4]})\navg = (df.sales + df.sales.shift()) / 2\nprint(avg.dropna().tolist())"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-correlation",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Data Analysis",
+    "subcategory": "Relationships",
+    "title": "Correlation",
+    "question": "Find the Pearson correlation coefficient for x and y. Round to two decimals.",
+    "input": "{\"x\": [1, 2, 3], \"y\": [6, 4, 2]}",
+    "output": "-1.0",
+    "approach": {
+      "name": "Pairwise correlation"
+    },
+    "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"x\": [1, 2, 3], \"y\": [6, 4, 2]})\nprint(round(df.x.corr(df.y), 2))",
+    "alternatives": [
+      {
+        "id": "correlation-matrix",
+        "name": "Correlation matrix",
+        "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"x\": [1, 2, 3], \"y\": [6, 4, 2]})\nprint(round(df.corr().loc[\"x\", \"y\"], 2))"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-monthly-revenue",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Data Analysis",
+    "subcategory": "Time series",
+    "title": "Monthly Revenue",
+    "question": "Total revenue by calendar month in chronological order.",
+    "input": "{\"date\": [\"2026-01-01\", \"2026-01-09\", \"2026-02-02\"], \"sales\": [3, 6, 4]}",
+    "output": "[9, 4]",
+    "approach": {
+      "name": "Resample"
+    },
+    "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"date\": [\"2026-01-01\", \"2026-01-09\", \"2026-02-02\"], \"sales\": [3, 6, 4]})\ndf.date = pd.to_datetime(df.date)\nprint(df.resample(\"MS\", on=\"date\").sales.sum().tolist())",
+    "alternatives": [
+      {
+        "id": "period-grouping",
+        "name": "Period grouping",
+        "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"date\": [\"2026-01-01\", \"2026-01-09\", \"2026-02-02\"], \"sales\": [3, 6, 4]})\nmonth = pd.to_datetime(df.date).dt.to_period(\"M\")\nprint(df.groupby(month).sales.sum().tolist())"
+      }
+    ]
+  }
+]

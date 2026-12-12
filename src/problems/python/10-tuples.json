@@ -1,0 +1,23 @@
+[
+  {
+    "id": "python-unpack-coordinates",
+    "language": "Python",
+    "category": "Tuples",
+    "subcategory": "Tuples",
+    "title": "Unpack Coordinates",
+    "question": "Print the sum of a pair of coordinates.",
+    "input": "(4, 5)",
+    "output": "9",
+    "solution": "point = (4, 5)\nx, y = point\nprint(x + y)",
+    "approach": {
+      "name": "Unpacking"
+    },
+    "alternatives": [
+      {
+        "id": "sum-function",
+        "name": "Sum function",
+        "solution": "point = (4, 5)\nprint(sum(point))"
+      }
+    ]
+  }
+]

@@ -1,0 +1,102 @@
+.trace {
+  flex: 1;
+  min-height: 150px;
+  position: relative;
+  overflow: auto;
+  cursor: text;
+  border: 1px solid var(--edge);
+  border-radius: 11px;
+  font-family: 'JetBrains Mono Variable', monospace;
+  font-variant-ligatures: none;
+  line-height: 1.52;
+  user-select: none;
+  background: var(--editor);
+  font-weight: 450;
+}
+.trace textarea {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  padding: 0;
+  border: 0;
+  resize: none;
+}
+.sheet {
+  min-height: 100%;
+  width: max-content;
+  min-width: 100%;
+  padding: 0.32em 0;
+  position: relative;
+}
+.sheet:before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 2.8em;
+  border-right: 1px solid var(--border);
+}
+.line {
+  display: flex;
+  white-space: pre;
+}
+.line b {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  width: 2.8em;
+  border-right: 1px solid var(--border);
+  box-sizing: content-box;
+  text-align: right;
+  padding-right: 0.85em;
+  width: 1.95em;
+  font-weight: 400;
+  background: var(--editor);
+  color: var(--muted);
+}
+.source {
+  margin-left: 0.78em;
+  flex: 1;
+  padding-right: 1em;
+}
+.cell {
+  display: inline-block;
+  width: 1ch;
+  position: relative;
+  vertical-align: top;
+}
+.ghost {
+  color: var(--ink);
+  opacity: var(--ghost);
+}
+.caret.ghost {
+  opacity: 1;
+  color: color-mix(in srgb, var(--ink) calc(var(--ghost) * 100%), transparent);
+}
+.caret:before {
+  content: '';
+  position: absolute;
+  left: -1px;
+  top: 12%;
+  bottom: 12%;
+  width: 2px;
+  background: var(--ink);
+}
+.wrong {
+  color: var(--red);
+  background: var(--error);
+}
+.keyword {
+  color: var(--purple);
+}
+.number {
+  color: var(--orange);
+}
+.call {
+  color: var(--blue);
+}
+.string {
+  color: var(--green);
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "sql-product-names",
+    "language": "SQL",
+    "category": "SELECT Statements",
+    "subcategory": "SELECT Statements",
+    "title": "Product Names",
+    "question": "List all product names alphabetically.",
+    "input": "",
+    "output": "Bag\nPad\nPen",
+    "solution": "SELECT name FROM products\nORDER BY name;",
+    "tables": [
+      {
+        "name": "products",
+        "columns": [
+          "name",
+          "price"
+        ],
+        "rows": [
+          [
+            "Pen",
+            3
+          ],
+          [
+            "Pad",
+            8
+          ],
+          [
+            "Bag",
+            22
+          ]
+        ]
+      }
+    ],
+    "approach": {
+      "name": "Order by column"
+    },
+    "alternatives": [
+      {
+        "id": "order-by-alias",
+        "name": "Order by alias",
+        "solution": "SELECT name AS product\nFROM products\nORDER BY product ASC;"
+      }
+    ]
+  }
+]

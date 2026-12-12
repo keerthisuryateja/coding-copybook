@@ -1,0 +1,23 @@
+[
+  {
+    "id": "python-star-triangle",
+    "language": "Python",
+    "category": "Pattern Printing",
+    "subcategory": "Pattern Printing",
+    "title": "Star Triangle",
+    "question": "Print a triangle with three rows of stars.",
+    "input": "3",
+    "output": "*\n**\n***",
+    "solution": "for i in range(1, 4):\n    print(\"*\" * i)",
+    "approach": {
+      "name": "String repetition"
+    },
+    "alternatives": [
+      {
+        "id": "nested-loops",
+        "name": "Nested loops",
+        "solution": "for i in range(1, 4):\n    for j in range(i):\n        print(\"*\", end=\"\")\n    print()"
+      }
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "cpp-hello-world",
+    "language": "C++",
+    "category": "Basics & Syntax",
+    "subcategory": "Basics & Syntax",
+    "title": "Hello World",
+    "question": "Print a greeting.",
+    "input": "None",
+    "output": "Hello, world!",
+    "solution": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\nint main() {\n    cout << \"Hello, world!\" << endl;\n}",
+    "approach": {
+      "name": "Direct output"
+    },
+    "alternatives": [
+      {
+        "id": "formatted-output",
+        "name": "Stream chaining",
+        "solution": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\nint main() {\n    cout << \"Hello, \" << \"world!\" << endl;\n}"
+      }
+    ]
+  }
+]

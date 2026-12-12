@@ -1,0 +1,23 @@
+[
+  {
+    "id": "python-intersection",
+    "language": "Python",
+    "category": "Sets",
+    "subcategory": "Sets",
+    "title": "Intersection",
+    "question": "Print the shared elements.",
+    "input": "{1, 2}, {2, 3}",
+    "output": "{2}",
+    "solution": "print({1, 2} & {2, 3})",
+    "approach": {
+      "name": "Set operator"
+    },
+    "alternatives": [
+      {
+        "id": "intersection-method",
+        "name": "Intersection method",
+        "solution": "a, b = {1, 2}, {2, 3}\nprint(a.intersection(b))"
+      }
+    ]
+  }
+]

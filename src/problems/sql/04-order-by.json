@@ -1,0 +1,46 @@
+[
+  {
+    "id": "sql-highest-price",
+    "language": "SQL",
+    "category": "ORDER BY",
+    "subcategory": "ORDER BY",
+    "title": "Highest Price",
+    "question": "Find the most expensive product.",
+    "input": "",
+    "output": "Bag",
+    "solution": "SELECT name FROM products\nORDER BY price DESC\nLIMIT 1;",
+    "tables": [
+      {
+        "name": "products",
+        "columns": [
+          "name",
+          "price"
+        ],
+        "rows": [
+          [
+            "Pen",
+            3
+          ],
+          [
+            "Pad",
+            8
+          ],
+          [
+            "Bag",
+            22
+          ]
+        ]
+      }
+    ],
+    "approach": {
+      "name": "Sort and limit"
+    },
+    "alternatives": [
+      {
+        "id": "max-subquery",
+        "name": "Max subquery",
+        "solution": "SELECT name FROM products\nWHERE price = (SELECT MAX(price) FROM products)\nLIMIT 1;"
+      }
+    ]
+  }
+]

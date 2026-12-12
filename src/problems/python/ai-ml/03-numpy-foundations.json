@@ -1,0 +1,134 @@
+[
+  {
+    "id": "python-ai-array-reshaping",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "NumPy Foundations",
+    "subcategory": "Arrays",
+    "title": "Array Reshaping",
+    "question": "Arrange 1 through 6 into two rows of three.",
+    "input": "1 to 6",
+    "output": "[[1, 2, 3], [4, 5, 6]]",
+    "approach": {
+      "name": "Reshape"
+    },
+    "solution": "import numpy as np\n\na = np.arange(1, 7)\nprint(a.reshape(2, 3).tolist())",
+    "alternatives": [
+      {
+        "id": "stack-rows",
+        "name": "Stack rows",
+        "solution": "import numpy as np\n\na = np.arange(1, 7)\nprint(np.vstack([a[:3], a[3:]]).tolist())"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-column-means",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "NumPy Foundations",
+    "subcategory": "Aggregation",
+    "title": "Column Means",
+    "question": "Compute the mean of each feature column.",
+    "input": "[[1, 4], [3, 8]]",
+    "output": "[2.0, 6.0]",
+    "approach": {
+      "name": "Axis reduction"
+    },
+    "solution": "import numpy as np\n\nX = np.array([[1, 4], [3, 8]])\nprint(X.mean(axis=0).tolist())",
+    "alternatives": [
+      {
+        "id": "sum-and-divide",
+        "name": "Sum and divide",
+        "solution": "import numpy as np\n\nX = np.array([[1, 4], [3, 8]])\nprint((X.sum(axis=0) / len(X)).tolist())"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-boolean-masking",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "NumPy Foundations",
+    "subcategory": "Filtering",
+    "title": "Boolean Masking",
+    "question": "Keep only values above the array mean.",
+    "input": "[2, 4, 8, 10]",
+    "output": "[8, 10]",
+    "approach": {
+      "name": "Mask"
+    },
+    "solution": "import numpy as np\n\na = np.array([2, 4, 8, 10])\nprint(a[a > a.mean()].tolist())",
+    "alternatives": [
+      {
+        "id": "compress",
+        "name": "Compress",
+        "solution": "import numpy as np\n\na = np.array([2, 4, 8, 10])\nprint(np.compress(a > a.mean(), a).tolist())"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-matrix-multiplication",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "NumPy Foundations",
+    "subcategory": "Linear algebra",
+    "title": "Matrix Multiplication",
+    "question": "Multiply the feature matrix by a weight vector.",
+    "input": "X = [[1, 2], [3, 4]], w = [2, 1]",
+    "output": "[4, 10]",
+    "approach": {
+      "name": "Matrix operator"
+    },
+    "solution": "import numpy as np\n\nX = np.array([[1, 2], [3, 4]])\nw = np.array([2, 1])\nprint((X @ w).tolist())",
+    "alternatives": [
+      {
+        "id": "broadcast-and-sum",
+        "name": "Broadcast and sum",
+        "solution": "import numpy as np\n\nX = np.array([[1, 2], [3, 4]])\nw = np.array([2, 1])\nprint((X * w).sum(axis=1).tolist())"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-min-max-scaling",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "NumPy Foundations",
+    "subcategory": "Normalization",
+    "title": "Min-Max Scaling",
+    "question": "Scale the values to the range zero to one.",
+    "input": "[5, 10, 15]",
+    "output": "[0.0, 0.5, 1.0]",
+    "approach": {
+      "name": "Vector arithmetic"
+    },
+    "solution": "import numpy as np\n\na = np.array([5, 10, 15])\nprint(((a - a.min()) / np.ptp(a)).tolist())",
+    "alternatives": [
+      {
+        "id": "interpolation",
+        "name": "Interpolation",
+        "solution": "import numpy as np\n\na = np.array([5, 10, 15])\nprint(np.interp(a, [a.min(), a.max()], [0, 1]).tolist())"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-euclidean-distance",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "NumPy Foundations",
+    "subcategory": "Distances",
+    "title": "Euclidean Distance",
+    "question": "Calculate the distance between two points.",
+    "input": "(1, 2), (4, 6)",
+    "output": "5.0",
+    "approach": {
+      "name": "Norm"
+    },
+    "solution": "import numpy as np\n\na = np.array([1, 2])\nb = np.array([4, 6])\nprint(float(np.linalg.norm(a - b)))",
+    "alternatives": [
+      {
+        "id": "dot-product",
+        "name": "Dot product",
+        "solution": "import numpy as np\n\na = np.array([1, 2])\nb = np.array([4, 6])\nd = a - b\nprint(float(np.sqrt(d @ d)))"
+      }
+    ]
+  }
+]

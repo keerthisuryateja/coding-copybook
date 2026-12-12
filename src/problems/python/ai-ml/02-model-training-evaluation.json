@@ -1,0 +1,156 @@
+[
+  {
+    "id": "python-ai-train-test-split",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Model Training & Evaluation",
+    "subcategory": "Holdout",
+    "title": "Train-Test Split",
+    "question": "Reserve the final quarter of the ordered samples for testing. Print both sets.",
+    "input": "Samples 0 through 7",
+    "output": "[0, 1, 2, 3, 4, 5] [6, 7]",
+    "approach": {
+      "name": "Scikit-learn"
+    },
+    "solution": "a = list(range(8))\nfrom sklearn.model_selection import train_test_split\n\ntrain, test = train_test_split(a, test_size=0.25, shuffle=False)\nprint(train, test)",
+    "alternatives": [
+      {
+        "id": "slicing",
+        "name": "Slicing",
+        "solution": "a = list(range(8))\ncut = len(a) * 3 // 4\nprint(a[:cut], a[cut:])"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-standardization",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Model Training & Evaluation",
+    "subcategory": "Scaling",
+    "title": "Standardization",
+    "question": "Standardize a new value using the training mean and population standard deviation.",
+    "input": "Train = [2, 4, 6], test = 5",
+    "output": "0.612",
+    "approach": {
+      "name": "Scikit-learn"
+    },
+    "solution": "from sklearn.preprocessing import StandardScaler\n\nscaler = StandardScaler().fit([[2], [4], [6]])\nprint(round(float(scaler.transform([[5]])[0, 0]), 3))",
+    "alternatives": [
+      {
+        "id": "statistics",
+        "name": "Statistics",
+        "solution": "from statistics import mean, pstdev\n\na = [2, 4, 6]\nprint(round((5 - mean(a)) / pstdev(a), 3))"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-one-hot-encoding",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Model Training & Evaluation",
+    "subcategory": "Categorical features",
+    "title": "One-Hot Encoding",
+    "question": "Encode colors with columns ordered blue, red.",
+    "input": "red, blue, red",
+    "output": "[[0, 1], [1, 0], [0, 1]]",
+    "approach": {
+      "name": "Scikit-learn"
+    },
+    "solution": "colors = [\"red\", \"blue\", \"red\"]\nfrom sklearn.preprocessing import OneHotEncoder\n\nenc = OneHotEncoder(sparse_output=False, dtype=int)\nprint(enc.fit_transform([[x] for x in colors]).tolist())",
+    "alternatives": [
+      {
+        "id": "pandas",
+        "name": "Pandas",
+        "solution": "colors = [\"red\", \"blue\", \"red\"]\nimport pandas as pd\n\nprint(pd.get_dummies(colors, dtype=int).values.tolist())"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-confusion-matrix",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Model Training & Evaluation",
+    "subcategory": "Classification metrics",
+    "title": "Confusion Matrix",
+    "question": "Count predictions by true label (rows) and predicted label (columns), ordered 0, 1.",
+    "input": "True = [0, 0, 1, 1]\nPredicted = [0, 1, 1, 1]",
+    "output": "[[1, 1], [0, 2]]",
+    "approach": {
+      "name": "Scikit-learn"
+    },
+    "solution": "y = [0, 0, 1, 1]\npred = [0, 1, 1, 1]\nfrom sklearn.metrics import confusion_matrix\n\nprint(confusion_matrix(y, pred).tolist())",
+    "alternatives": [
+      {
+        "id": "counting",
+        "name": "Counting",
+        "solution": "y = [0, 0, 1, 1]\npred = [0, 1, 1, 1]\nm = [[0, 0], [0, 0]]\nfor a, b in zip(y, pred):\n    m[a][b] += 1\nprint(m)"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-precision-recall-and-f1",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Model Training & Evaluation",
+    "subcategory": "Classification metrics",
+    "title": "Precision, Recall and F1",
+    "question": "Print precision, recall and F1 for label 1, rounded to two decimals.",
+    "input": "True = [1, 1, 0, 0]\nPredicted = [1, 0, 0, 0]",
+    "output": "1.0 0.5 0.67",
+    "approach": {
+      "name": "Scikit-learn"
+    },
+    "solution": "y = [1, 1, 0, 0]\np = [1, 0, 0, 0]\nfrom sklearn.metrics import precision_score, recall_score, f1_score\n\nscores = [precision_score, recall_score, f1_score]\nprint(*(round(float(fn(y, p)), 2) for fn in scores))",
+    "alternatives": [
+      {
+        "id": "from-scratch",
+        "name": "From scratch",
+        "solution": "y = [1, 1, 0, 0]\np = [1, 0, 0, 0]\ntp = sum(a == b == 1 for a, b in zip(y, p))\nprecision = tp / sum(p)\nrecall = tp / sum(y)\nf1 = 2 * precision * recall / (precision + recall)\nprint(precision, recall, round(f1, 2))"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-mean-squared-error",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Model Training & Evaluation",
+    "subcategory": "Regression metrics",
+    "title": "Mean Squared Error",
+    "question": "Compute the mean squared prediction error.",
+    "input": "True = [2, 5, 7]\nPredicted = [1, 5, 9]",
+    "output": "1.67",
+    "approach": {
+      "name": "Scikit-learn"
+    },
+    "solution": "y = [2, 5, 7]\np = [1, 5, 9]\nfrom sklearn.metrics import mean_squared_error\nprint(round(mean_squared_error(y, p), 2))",
+    "alternatives": [
+      {
+        "id": "from-scratch",
+        "name": "From scratch",
+        "solution": "y = [2, 5, 7]\np = [1, 5, 9]\nloss = sum((a-b)**2 for a, b in zip(y, p))\nprint(round(loss / len(y), 2))"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-cross-validation-pipeline",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Model Training & Evaluation",
+    "subcategory": "Model selection",
+    "title": "Cross-Validation Pipeline",
+    "question": "Fit a scaler and logistic classifier inside each stratified fold. Print mean accuracy.",
+    "input": "Two folds, two balanced classes",
+    "output": "1.0",
+    "approach": {
+      "name": "Pipeline"
+    },
+    "solution": "import numpy as np\nfrom sklearn.pipeline import make_pipeline\nfrom sklearn.preprocessing import StandardScaler\nfrom sklearn.linear_model import LogisticRegression\n\nX = np.array([[-4], [-3], [-2], [-1], [1], [2], [3], [4]])\ny = np.array([0, 0, 0, 0, 1, 1, 1, 1])\nmodel = make_pipeline(StandardScaler(), LogisticRegression())\nfrom sklearn.model_selection import cross_val_score\n\nscores = cross_val_score(model, X, y, cv=2)\nprint(float(scores.mean()))",
+    "alternatives": [
+      {
+        "id": "explicit-folds",
+        "name": "Explicit folds",
+        "solution": "import numpy as np\nfrom sklearn.pipeline import make_pipeline\nfrom sklearn.preprocessing import StandardScaler\nfrom sklearn.linear_model import LogisticRegression\n\nX = np.array([[-4], [-3], [-2], [-1], [1], [2], [3], [4]])\ny = np.array([0, 0, 0, 0, 1, 1, 1, 1])\nmodel = make_pipeline(StandardScaler(), LogisticRegression())\nfrom sklearn.model_selection import StratifiedKFold\n\nscores = []\nfor train, test in StratifiedKFold(2).split(X, y):\n    model.fit(X[train], y[train])\n    scores.append(model.score(X[test], y[test]))\nprint(float(np.mean(scores)))"
+      }
+    ]
+  }
+]

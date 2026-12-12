@@ -1,0 +1,178 @@
+[
+  {
+    "id": "python-ai-count-missing-values",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Data Cleaning",
+    "subcategory": "Nulls",
+    "title": "Count Missing Values",
+    "question": "Count missing values in each column.",
+    "input": "{\"a\": [1, None], \"b\": [None, None]}",
+    "output": "{'a': 1, 'b': 2}",
+    "approach": {
+      "name": "Null mask"
+    },
+    "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"a\": [1, None], \"b\": [None, None]})\nprint(df.isna().sum().to_dict())",
+    "alternatives": [
+      {
+        "id": "non-null-counts",
+        "name": "Non-null counts",
+        "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"a\": [1, None], \"b\": [None, None]})\nprint((len(df) - df.count()).to_dict())"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-median-imputation",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Data Cleaning",
+    "subcategory": "Nulls",
+    "title": "Median Imputation",
+    "question": "Replace missing prices with the median.",
+    "input": "{\"price\": [2, None, 6]}",
+    "output": "[2.0, 4.0, 6.0]",
+    "approach": {
+      "name": "Fill missing"
+    },
+    "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"price\": [2, None, 6]})\ns = df[\"price\"]\nprint(s.fillna(s.median()).tolist())",
+    "alternatives": [
+      {
+        "id": "mask",
+        "name": "Mask",
+        "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"price\": [2, None, 6]})\ns = df.price\nprint(s.mask(s.isna(), s.median()).tolist())"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-drop-incomplete-rows",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Data Cleaning",
+    "subcategory": "Nulls",
+    "title": "Drop Incomplete Rows",
+    "question": "Keep IDs only when the email is present.",
+    "input": "{\"id\": [1, 2], \"email\": [None, \"a@x.test\"]}",
+    "output": "[2]",
+    "approach": {
+      "name": "Drop missing"
+    },
+    "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"id\": [1, 2], \"email\": [None, \"a@x.test\"]})\nprint(df.dropna(subset=[\"email\"]).id.tolist())",
+    "alternatives": [
+      {
+        "id": "boolean-mask",
+        "name": "Boolean mask",
+        "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"id\": [1, 2], \"email\": [None, \"a@x.test\"]})\nprint(df.loc[df.email.notna(), \"id\"].tolist())"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-remove-duplicate-records",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Data Cleaning",
+    "subcategory": "Duplicates",
+    "title": "Remove Duplicate Records",
+    "question": "Keep the last score for each ID in order of last occurrence.",
+    "input": "{\"id\": [1, 2, 1], \"score\": [3, 4, 9]}",
+    "output": "[4, 9]",
+    "approach": {
+      "name": "Drop duplicates"
+    },
+    "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"id\": [1, 2, 1], \"score\": [3, 4, 9]})\nprint(df.drop_duplicates(\"id\", keep=\"last\").score.tolist())",
+    "alternatives": [
+      {
+        "id": "duplicate-mask",
+        "name": "Duplicate mask",
+        "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"id\": [1, 2, 1], \"score\": [3, 4, 9]})\nkeep = ~df.id.duplicated(keep=\"last\")\nprint(df.loc[keep, \"score\"].tolist())"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-clean-text-columns",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Data Cleaning",
+    "subcategory": "Strings",
+    "title": "Clean Text Columns",
+    "question": "Trim and lowercase every city name.",
+    "input": "{\"city\": [\" Pune \", \"DELHI\"]}",
+    "output": "['pune', 'delhi']",
+    "approach": {
+      "name": "String methods"
+    },
+    "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"city\": [\" Pune \", \"DELHI\"]})\nprint(df.city.str.strip().str.lower().tolist())",
+    "alternatives": [
+      {
+        "id": "map",
+        "name": "Map",
+        "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"city\": [\" Pune \", \"DELHI\"]})\nprint(df.city.map(lambda s: s.strip().lower()).tolist())"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-convert-numeric-strings",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Data Cleaning",
+    "subcategory": "Data types",
+    "title": "Convert Numeric Strings",
+    "question": "Parse integer strings and replace invalid entries with zero.",
+    "input": "{\"qty\": [\"3\", \"bad\", \"8\"]}",
+    "output": "[3, 0, 8]",
+    "approach": {
+      "name": "Numeric coercion"
+    },
+    "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"qty\": [\"3\", \"bad\", \"8\"]})\ns = pd.to_numeric(df.qty, errors=\"coerce\")\nprint(s.fillna(0).astype(int).tolist())",
+    "alternatives": [
+      {
+        "id": "validate-strings",
+        "name": "Validate strings",
+        "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"qty\": [\"3\", \"bad\", \"8\"]})\ns = df.qty.where(df.qty.str.fullmatch(r\"[+-]?\\d+\"), \"0\")\nprint(s.astype(int).tolist())"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-parse-dates",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Data Cleaning",
+    "subcategory": "Data types",
+    "title": "Parse Dates",
+    "question": "Keep valid ISO dates and print their years.",
+    "input": "{\"date\": [\"2025-01-09\", \"bad\", \"2026-02-03\"]}",
+    "output": "[2025, 2026]",
+    "approach": {
+      "name": "Datetime coercion"
+    },
+    "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"date\": [\"2025-01-09\", \"bad\", \"2026-02-03\"]})\ndates = pd.to_datetime(df.date, errors=\"coerce\")\nprint(dates.dropna().dt.year.tolist())",
+    "alternatives": [
+      {
+        "id": "explicit-format",
+        "name": "Explicit format",
+        "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"date\": [\"2025-01-09\", \"bad\", \"2026-02-03\"]})\ndates = pd.to_datetime(df.date, format=\"%Y-%m-%d\", errors=\"coerce\")\nprint([d.year for d in dates if pd.notna(d)])"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-outlier-detection",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Data Cleaning",
+    "subcategory": "Outliers",
+    "title": "Outlier Detection",
+    "question": "Identify prices outside the fences 1.5 interquartile ranges beyond the quartiles.",
+    "input": "{\"price\": [9, 10, 11, 12, 99]}",
+    "output": "[99]",
+    "approach": {
+      "name": "Quantiles"
+    },
+    "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"price\": [9, 10, 11, 12, 99]})\ns = df.price\nq1, q3 = s.quantile([0.25, 0.75])\nd = 1.5 * (q3 - q1)\nprint(s[~s.between(q1-d, q3+d)].tolist())",
+    "alternatives": [
+      {
+        "id": "descriptive-statistics",
+        "name": "Descriptive statistics",
+        "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"price\": [9, 10, 11, 12, 99]})\ns = df.price\nstats = s.describe()\na, b = stats[\"25%\"], stats[\"75%\"]\nd = (b-a) * 1.5\nprint(s[(s < a-d) | (s > b+d)].tolist())"
+      }
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "java-fibonacci-series",
+    "language": "Java",
+    "category": "Number Programs",
+    "subcategory": "Number Programs",
+    "title": "Fibonacci Series",
+    "question": "Print the first ten Fibonacci numbers on separate lines.",
+    "input": "10",
+    "output": "0\n1\n1\n2\n3\n5\n8\n13\n21\n34",
+    "solution": "class Main {\n    public static void main(String[] args) {\n        int a = 0, b = 1;\n        for (int i = 0; i < 10; i++) {\n            System.out.println(a);\n            int next = a + b;\n            a = b;\n            b = next;\n        }\n    }\n}",
+    "approach": {
+      "name": "Space optimized",
+      "time": "n",
+      "space": "1"
+    },
+    "alternatives": [
+      {
+        "id": "brute-force",
+        "name": "Brute force",
+        "time": "2^n",
+        "space": "n",
+        "solution": "class Main {\n    static int fib(int x) {\n        return x < 2 ? x : fib(x - 1) + fib(x - 2);\n    }\n    public static void main(String[] args) {\n        for (int i = 0; i < 10; i++) {\n            System.out.println(fib(i));\n        }\n    }\n}"
+      },
+      {
+        "id": "dynamic-programming",
+        "name": "Dynamic programming",
+        "time": "n",
+        "space": "n",
+        "solution": "class Main {\n    public static void main(String[] args) {\n        int[] f = new int[10];\n        f[0] = 0;\n        f[1] = 1;\n        for (int i = 2; i < 10; i++) {\n            f[i] = f[i - 1] + f[i - 2];\n        }\n        for (int i = 0; i < 10; i++) {\n            System.out.println(f[i]);\n        }\n    }\n}"
+      }
+    ]
+  }
+]

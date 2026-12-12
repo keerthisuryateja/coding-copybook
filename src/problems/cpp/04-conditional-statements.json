@@ -1,0 +1,23 @@
+[
+  {
+    "id": "cpp-larger-number",
+    "language": "C++",
+    "category": "Conditional Statements",
+    "subcategory": "Conditional Statements",
+    "title": "Larger Number",
+    "question": "Print the larger of two numbers.",
+    "input": "8, 3",
+    "output": "8",
+    "solution": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\nint main() {\n    int a = 8, b = 3;\n    cout << (a > b ? a : b) << endl;\n}",
+    "approach": {
+      "name": "Ternary operator"
+    },
+    "alternatives": [
+      {
+        "id": "if-else",
+        "name": "If / else",
+        "solution": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\nint main() {\n    int a = 8, b = 3;\n    if (a > b) {\n        cout << a << endl;\n    } else {\n        cout << b << endl;\n    }\n}"
+      }
+    ]
+  }
+]

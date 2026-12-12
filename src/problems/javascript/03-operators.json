@@ -1,0 +1,23 @@
+[
+  {
+    "id": "javascript-last-digit",
+    "language": "JavaScript",
+    "category": "Operators",
+    "subcategory": "Operators",
+    "title": "Last Digit",
+    "question": "Print the last decimal digit.",
+    "input": "123",
+    "output": "3",
+    "solution": "console.log(123 % 10);",
+    "approach": {
+      "name": "Modulo"
+    },
+    "alternatives": [
+      {
+        "id": "integer-division",
+        "name": "Integer division",
+        "solution": "let n = 123;\nconsole.log(n - Math.trunc(n / 10) * 10);"
+      }
+    ]
+  }
+]

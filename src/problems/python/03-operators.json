@@ -1,0 +1,23 @@
+[
+  {
+    "id": "python-quotient-and-remainder",
+    "language": "Python",
+    "category": "Operators",
+    "subcategory": "Operators",
+    "title": "Quotient and Remainder",
+    "question": "Print the integer quotient and remainder.",
+    "input": "17, 5",
+    "output": "3 2",
+    "solution": "a, b = 17, 5\nprint(a // b, a % b)",
+    "approach": {
+      "name": "Operators"
+    },
+    "alternatives": [
+      {
+        "id": "divmod",
+        "name": "Divmod",
+        "solution": "print(*divmod(17, 5))"
+      }
+    ]
+  }
+]

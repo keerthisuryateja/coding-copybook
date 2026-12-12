@@ -1,0 +1,27 @@
+[
+  {
+    "id": "python-blind75-valid-parentheses",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Stack",
+    "title": "Valid Parentheses",
+    "question": "Check that each bracket closes the most recent unmatched opening bracket of its type.",
+    "input": "\"{[()]}\"",
+    "output": "True",
+    "solution": "def solve(s):\n    stack = []\n    pairs = {\")\": \"(\", \"]\": \"[\", \"}\": \"{\"}\n    for c in s:\n        if c not in pairs:\n            stack.append(c)\n        elif not stack or stack.pop() != pairs[c]:\n            return False\n    return not stack\n\nprint(solve(\"{[()]}\"))",
+    "approach": {
+      "name": "Stack",
+      "time": "n",
+      "space": "n"
+    },
+    "alternatives": [
+      {
+        "id": "repeated-reduction",
+        "solution": "def solve(s):\n    while s:\n        t = s.replace(\"()\", \"\").replace(\"[]\", \"\")\n        t = t.replace(\"{}\", \"\")\n        if s == t:\n            return False\n        s = t\n    return True\n\nprint(solve(\"{[()]}\"))",
+        "name": "Repeated reduction",
+        "time": "n^2",
+        "space": "n"
+      }
+    ]
+  }
+]

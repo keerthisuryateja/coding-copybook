@@ -1,0 +1,23 @@
+[
+  {
+    "id": "sql-insert-author",
+    "language": "SQL",
+    "category": "DML",
+    "subcategory": "DML",
+    "title": "Insert Author",
+    "question": "Insert an author and return the name.",
+    "input": "1, Maya",
+    "output": "Maya",
+    "solution": "INSERT INTO authors (id, name)\nVALUES (1, 'Maya')\nRETURNING name;",
+    "approach": {
+      "name": "Insert values"
+    },
+    "alternatives": [
+      {
+        "id": "insert-select",
+        "name": "Insert select",
+        "solution": "INSERT INTO authors (id, name)\nSELECT 1, 'Maya'\nRETURNING name;"
+      }
+    ]
+  }
+]

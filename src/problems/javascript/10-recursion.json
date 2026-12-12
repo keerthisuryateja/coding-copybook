@@ -1,0 +1,27 @@
+[
+  {
+    "id": "javascript-sum-to-n",
+    "language": "JavaScript",
+    "category": "Recursion",
+    "subcategory": "Recursion",
+    "title": "Sum to N",
+    "question": "Sum the integers from 1 through n.",
+    "input": "3",
+    "output": "6",
+    "solution": "function sum(x) {\n    return x == 0 ? 0 : x + sum(x - 1);\n}\nconsole.log(sum(3));",
+    "approach": {
+      "name": "Recursion",
+      "time": "n",
+      "space": "n"
+    },
+    "alternatives": [
+      {
+        "id": "time-optimized",
+        "name": "Time optimized",
+        "time": "1",
+        "space": "1",
+        "solution": "let n = 3;\nconsole.log(n * (n + 1) / 2);"
+      }
+    ]
+  }
+]

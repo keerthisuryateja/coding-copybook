@@ -1,0 +1,23 @@
+[
+  {
+    "id": "javascript-hello-world",
+    "language": "JavaScript",
+    "category": "Basics & Syntax",
+    "subcategory": "Basics & Syntax",
+    "title": "Hello World",
+    "question": "Print a greeting.",
+    "input": "None",
+    "output": "Hello, world!",
+    "solution": "console.log(\"Hello, world!\");",
+    "approach": {
+      "name": "Direct output"
+    },
+    "alternatives": [
+      {
+        "id": "formatted-output",
+        "name": "Formatted output",
+        "solution": "const name = \"world\";\nconsole.log('Hello, ' + name + '!');"
+      }
+    ]
+  }
+]

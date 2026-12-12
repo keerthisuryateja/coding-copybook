@@ -1,0 +1,23 @@
+[
+  {
+    "id": "javascript-array-traversal",
+    "language": "JavaScript",
+    "category": "Arrays",
+    "subcategory": "Arrays",
+    "title": "Array Traversal",
+    "question": "Print the array in reverse order.",
+    "input": "2, 5, 9",
+    "output": "9\n5\n2",
+    "solution": "const a = [2, 5, 9];\nfor (let i = 2; i >= 0; i--) {\n    console.log(a[i]);\n}",
+    "approach": {
+      "name": "Reverse for loop"
+    },
+    "alternatives": [
+      {
+        "id": "while-loop",
+        "name": "While loop",
+        "solution": "const a = [2, 5, 9];\nlet i = 3;\nwhile (i > 0) {\n    i--;\n    console.log(a[i]);\n}"
+      }
+    ]
+  }
+]

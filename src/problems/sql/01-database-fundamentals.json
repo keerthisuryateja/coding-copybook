@@ -1,0 +1,23 @@
+[
+  {
+    "id": "sql-list-tables",
+    "language": "SQL",
+    "category": "Database Fundamentals",
+    "subcategory": "Database Fundamentals",
+    "title": "List Tables",
+    "question": "List user tables in the public schema of a PostgreSQL database.",
+    "input": "Public tables: books, loans",
+    "output": "books\nloans",
+    "solution": "SELECT table_name\nFROM information_schema.tables\nWHERE table_schema = 'public'\nAND table_type = 'BASE TABLE'\nORDER BY table_name;",
+    "approach": {
+      "name": "Information schema"
+    },
+    "alternatives": [
+      {
+        "id": "postgresql-catalog",
+        "name": "PostgreSQL catalog",
+        "solution": "SELECT tablename\nFROM pg_catalog.pg_tables\nWHERE schemaname = 'public'\nORDER BY tablename;"
+      }
+    ]
+  }
+]

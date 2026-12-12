@@ -1,0 +1,36 @@
+[
+  {
+    "id": "sql-booking-year",
+    "language": "SQL",
+    "category": "Date Functions",
+    "subcategory": "Date Functions",
+    "title": "Booking Year",
+    "question": "Extract the calendar year of each booking.",
+    "input": "",
+    "output": "2026",
+    "solution": "SELECT EXTRACT(YEAR FROM booked_at)\nFROM bookings;",
+    "tables": [
+      {
+        "name": "bookings",
+        "columns": [
+          "booked_at"
+        ],
+        "rows": [
+          [
+            "2026-03-14"
+          ]
+        ]
+      }
+    ],
+    "approach": {
+      "name": "Extract"
+    },
+    "alternatives": [
+      {
+        "id": "date-part",
+        "name": "Date part",
+        "solution": "SELECT DATE_PART('year', booked_at)\nFROM bookings;"
+      }
+    ]
+  }
+]

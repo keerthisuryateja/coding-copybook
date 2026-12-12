@@ -1,0 +1,44 @@
+[
+  {
+    "id": "python-hello-world",
+    "language": "Python",
+    "category": "Basics & Syntax",
+    "subcategory": "Basics & Syntax",
+    "title": "Hello World",
+    "question": "Print a greeting on one line.",
+    "input": "None",
+    "output": "Hello, world!",
+    "solution": "print(\"Hello, world!\")",
+    "approach": {
+      "name": "Literal"
+    },
+    "alternatives": [
+      {
+        "id": "separate-arguments",
+        "name": "Separate arguments",
+        "solution": "print(\"Hello,\", \"world!\")"
+      }
+    ]
+  },
+  {
+    "id": "python-formatted-greeting",
+    "language": "Python",
+    "category": "Basics & Syntax",
+    "subcategory": "Basics & Syntax",
+    "title": "Formatted Greeting",
+    "question": "Read a name and greet the user.",
+    "input": "Ada",
+    "output": "Hello, Ada!",
+    "solution": "name = input()\nprint(f\"Hello, {name}!\")",
+    "approach": {
+      "name": "F-string"
+    },
+    "alternatives": [
+      {
+        "id": "string-formatting",
+        "name": "String formatting",
+        "solution": "name = input()\nprint(\"Hello, {}!\".format(name))"
+      }
+    ]
+  }
+]

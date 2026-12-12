@@ -1,0 +1,36 @@
+[
+  {
+    "id": "sql-normalize-email",
+    "language": "SQL",
+    "category": "String Functions",
+    "subcategory": "String Functions",
+    "title": "Normalize Email",
+    "question": "Remove surrounding spaces and convert an address to lowercase.",
+    "input": "",
+    "output": "ada@example.com",
+    "solution": "SELECT LOWER(TRIM(email))\nFROM contacts;",
+    "tables": [
+      {
+        "name": "contacts",
+        "columns": [
+          "email"
+        ],
+        "rows": [
+          [
+            " Ada@example.com "
+          ]
+        ]
+      }
+    ],
+    "approach": {
+      "name": "Trim"
+    },
+    "alternatives": [
+      {
+        "id": "btrim",
+        "name": "Btrim",
+        "solution": "SELECT LOWER(BTRIM(email))\nFROM contacts;"
+      }
+    ]
+  }
+]

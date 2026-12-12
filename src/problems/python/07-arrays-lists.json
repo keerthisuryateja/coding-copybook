@@ -1,0 +1,136 @@
+[
+  {
+    "id": "python-traversal",
+    "language": "Python",
+    "category": "Arrays / Lists",
+    "subcategory": "Arrays / Lists",
+    "title": "Traversal",
+    "question": "Print each item in order.",
+    "input": "[3, 1, 3, 2]",
+    "output": "3 1 3 2",
+    "solution": "items = [3, 1, 3, 2]\nfor x in items:\n    print(x, end=\" \")",
+    "approach": {
+      "name": "For loop"
+    },
+    "alternatives": [
+      {
+        "id": "unpacking",
+        "name": "Unpacking",
+        "solution": "items = [3, 1, 3, 2]\nprint(*items)"
+      }
+    ]
+  },
+  {
+    "id": "python-insertion",
+    "language": "Python",
+    "category": "Arrays / Lists",
+    "subcategory": "Arrays / Lists",
+    "title": "Insertion",
+    "question": "Insert 9 at index 1.",
+    "input": "[3, 1, 3, 2]",
+    "output": "[3, 9, 1, 3, 2]",
+    "solution": "items = [3, 1, 3, 2]\nitems.insert(1, 9)\nprint(items)",
+    "approach": {
+      "name": "Insert method"
+    },
+    "alternatives": [
+      {
+        "id": "slice-assignment",
+        "name": "Slice assignment",
+        "solution": "items = [3, 1, 3, 2]\nitems[1:1] = [9]\nprint(items)"
+      }
+    ]
+  },
+  {
+    "id": "python-deletion",
+    "language": "Python",
+    "category": "Arrays / Lists",
+    "subcategory": "Arrays / Lists",
+    "title": "Deletion",
+    "question": "Remove the last element.",
+    "input": "[3, 1, 3, 2]",
+    "output": "[3, 1, 3]",
+    "solution": "items = [3, 1, 3, 2]\nitems.pop()\nprint(items)",
+    "approach": {
+      "name": "Pop"
+    },
+    "alternatives": [
+      {
+        "id": "delete-statement",
+        "name": "Delete statement",
+        "solution": "items = [3, 1, 3, 2]\ndel items[-1]\nprint(items)"
+      }
+    ]
+  },
+  {
+    "id": "python-searching",
+    "language": "Python",
+    "category": "Arrays / Lists",
+    "subcategory": "Arrays / Lists",
+    "title": "Searching",
+    "question": "Find the first index of 3.",
+    "input": "[3, 1, 3, 2]",
+    "output": "0",
+    "solution": "items = [3, 1, 3, 2]\nprint(items.index(3))",
+    "approach": {
+      "name": "List index"
+    },
+    "alternatives": [
+      {
+        "id": "linear-scan",
+        "name": "Linear scan",
+        "solution": "items = [3, 1, 3, 2]\nfor i, x in enumerate(items):\n    if x == 3:\n        print(i)\n        break"
+      }
+    ]
+  },
+  {
+    "id": "python-sorting",
+    "language": "Python",
+    "category": "Arrays / Lists",
+    "subcategory": "Arrays / Lists",
+    "title": "Sorting",
+    "question": "Sort the list in ascending order.",
+    "input": "[3, 1, 3, 2]",
+    "output": "[1, 2, 3, 3]",
+    "solution": "items = [3, 1, 3, 2]\nitems.sort()\nprint(items)",
+    "approach": {
+      "name": "Time optimized",
+      "time": "n log n",
+      "space": "n"
+    },
+    "alternatives": [
+      {
+        "id": "brute-force",
+        "name": "Brute force",
+        "time": "n^2",
+        "space": "1",
+        "solution": "items = [3, 1, 3, 2]\nfor i in range(len(items)):\n    for j in range(i + 1, len(items)):\n        if items[i] > items[j]:\n            items[i], items[j] = items[j], items[i]\nprint(items)"
+      }
+    ]
+  },
+  {
+    "id": "python-duplicate-removal",
+    "language": "Python",
+    "category": "Arrays / Lists",
+    "subcategory": "Arrays / Lists",
+    "title": "Duplicate Removal",
+    "question": "Remove duplicates while keeping the original order.",
+    "input": "[3, 1, 3, 2]",
+    "output": "[3, 1, 2]",
+    "solution": "items = [3, 1, 3, 2]\nprint(list(dict.fromkeys(items)))",
+    "approach": {
+      "name": "Hash table (average)",
+      "time": "n",
+      "space": "n"
+    },
+    "alternatives": [
+      {
+        "id": "brute-force",
+        "name": "Brute force",
+        "time": "n^2",
+        "space": "n",
+        "solution": "items = [3, 1, 3, 2]\nunique = []\nfor x in items:\n    if x not in unique:\n        unique.append(x)\nprint(unique)"
+      }
+    ]
+  }
+]

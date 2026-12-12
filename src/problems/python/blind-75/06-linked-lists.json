@@ -1,0 +1,140 @@
+[
+  {
+    "id": "python-blind75-reverse-linked-list",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Linked Lists",
+    "title": "Reverse Linked List",
+    "question": "Reverse the links in a singly linked list.",
+    "input": "[3, 7, 8]",
+    "output": "8 7 3",
+    "solution": "class Node:\n    def __init__(self, val, nxt=None):\n        self.val = val\n        self.next = nxt\n\ndef chain(values):\n    head = None\n    for x in reversed(values):\n        head = Node(x, head)\n    return head\n\ndef solve(head):\n    prev = None\n    while head:\n        nxt = head.next\n        head.next = prev\n        prev, head = head, nxt\n    return prev\n\nhead = solve(chain([3, 7, 8]))\nwhile head:\n    print(head.val, end=\" \")\n    head = head.next",
+    "approach": {
+      "name": "Space optimized",
+      "time": "n",
+      "space": "1"
+    },
+    "alternatives": [
+      {
+        "id": "recursion",
+        "solution": "class Node:\n    def __init__(self, val, nxt=None):\n        self.val = val\n        self.next = nxt\n\ndef chain(values):\n    head = None\n    for x in reversed(values):\n        head = Node(x, head)\n    return head\n\ndef solve(head):\n    if not head or not head.next:\n        return head\n    new = solve(head.next)\n    head.next.next = head\n    head.next = None\n    return new\n\nhead = solve(chain([3, 7, 8]))\nwhile head:\n    print(head.val, end=\" \")\n    head = head.next",
+        "name": "Recursion",
+        "time": "n",
+        "space": "n"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-merge-two-sorted-lists",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Linked Lists",
+    "title": "Merge Two Sorted Lists",
+    "question": "Combine two sorted chains in ascending order.",
+    "input": "[1, 5], [2, 3]",
+    "output": "1 2 3 5",
+    "solution": "class Node:\n    def __init__(self, val, nxt=None):\n        self.val = val\n        self.next = nxt\n\ndef chain(values):\n    head = None\n    for x in reversed(values):\n        head = Node(x, head)\n    return head\n\ndef solve(a, b):\n    tail = dummy = Node(0)\n    while a and b:\n        if a.val <= b.val:\n            tail.next, a = a, a.next\n        else:\n            tail.next, b = b, b.next\n        tail = tail.next\n    tail.next = a or b\n    return dummy.next\n\nhead = solve(chain([1, 5]), chain([2, 3]))\nwhile head:\n    print(head.val, end=\" \")\n    head = head.next",
+    "approach": {
+      "name": "Iterative merge"
+    },
+    "alternatives": [
+      {
+        "id": "recursion",
+        "solution": "class Node:\n    def __init__(self, val, nxt=None):\n        self.val = val\n        self.next = nxt\n\ndef chain(values):\n    head = None\n    for x in reversed(values):\n        head = Node(x, head)\n    return head\n\ndef solve(a, b):\n    if not a or not b:\n        return a or b\n    if a.val > b.val:\n        a, b = b, a\n    a.next = solve(a.next, b)\n    return a\n\nhead = solve(chain([1, 5]), chain([2, 3]))\nwhile head:\n    print(head.val, end=\" \")\n    head = head.next",
+        "name": "Recursion"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-reorder-list",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Linked Lists",
+    "title": "Reorder List",
+    "question": "Relink nodes by taking the first, last, second, second-last and so on.",
+    "input": "[1, 2, 3, 4, 5]",
+    "output": "1 5 2 4 3",
+    "solution": "class Node:\n    def __init__(self, val, nxt=None):\n        self.val = val\n        self.next = nxt\n\ndef chain(values):\n    head = None\n    for x in reversed(values):\n        head = Node(x, head)\n    return head\n\ndef solve(head):\n    if not head:\n        return None\n    slow = fast = head\n    while fast.next and fast.next.next:\n        slow = slow.next\n        fast = fast.next.next\n    cur, slow.next = slow.next, None\n    back = None\n    while cur:\n        cur.next, back, cur = back, cur, cur.next\n    front = head\n    while back:\n        a, b = front.next, back.next\n        front.next, back.next = back, a\n        front, back = a, b\n    return head\n\nhead = solve(chain([1, 2, 3, 4, 5]))\nwhile head:\n    print(head.val, end=\" \")\n    head = head.next",
+    "approach": {
+      "name": "Space optimized",
+      "time": "n",
+      "space": "1"
+    },
+    "alternatives": [
+      {
+        "id": "deque",
+        "solution": "class Node:\n    def __init__(self, val, nxt=None):\n        self.val = val\n        self.next = nxt\n\ndef chain(values):\n    head = None\n    for x in reversed(values):\n        head = Node(x, head)\n    return head\n\ndef solve(head):\n    from collections import deque\n    nodes = deque()\n    while head:\n        nodes.append(head)\n        head = head.next\n    tail = dummy = Node(0)\n    while nodes:\n        tail.next = nodes.popleft()\n        tail = tail.next\n        if nodes:\n            tail.next = nodes.pop()\n            tail = tail.next\n    tail.next = None\n    return dummy.next\n\nhead = solve(chain([1, 2, 3, 4, 5]))\nwhile head:\n    print(head.val, end=\" \")\n    head = head.next",
+        "name": "Deque",
+        "time": "n",
+        "space": "n"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-remove-nth-node-from-end-of-list",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Linked Lists",
+    "title": "Remove Nth Node From End of List",
+    "question": "Delete the nth node counting from the tail, starting at one.",
+    "input": "[4, 8, 2], 2",
+    "output": "4 2",
+    "solution": "class Node:\n    def __init__(self, val, nxt=None):\n        self.val = val\n        self.next = nxt\n\ndef chain(values):\n    head = None\n    for x in reversed(values):\n        head = Node(x, head)\n    return head\n\ndef solve(head, n):\n    slow = fast = dummy = Node(0, head)\n    for _ in range(n):\n        fast = fast.next\n    while fast.next:\n        slow = slow.next\n        fast = fast.next\n    slow.next = slow.next.next\n    return dummy.next\n\nhead = solve(chain([4, 8, 2]), 2)\nwhile head:\n    print(head.val, end=\" \")\n    head = head.next",
+    "approach": {
+      "name": "Two pointers"
+    },
+    "alternatives": [
+      {
+        "id": "two-passes",
+        "solution": "class Node:\n    def __init__(self, val, nxt=None):\n        self.val = val\n        self.next = nxt\n\ndef chain(values):\n    head = None\n    for x in reversed(values):\n        head = Node(x, head)\n    return head\n\ndef solve(head, n):\n    size = 0\n    cur = head\n    while cur:\n        size += 1\n        cur = cur.next\n    cur = dummy = Node(0, head)\n    for _ in range(size - n):\n        cur = cur.next\n    cur.next = cur.next.next\n    return dummy.next\n\nhead = solve(chain([4, 8, 2]), 2)\nwhile head:\n    print(head.val, end=\" \")\n    head = head.next",
+        "name": "Two passes"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-linked-list-cycle",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Linked Lists",
+    "title": "Linked List Cycle",
+    "question": "Determine whether following next pointers ever revisits a node.",
+    "input": "[3, 4, 8], tail points to index 1",
+    "output": "True",
+    "solution": "class Node:\n    def __init__(self, val, nxt=None):\n        self.val = val\n        self.next = nxt\n\ndef chain(values):\n    head = None\n    for x in reversed(values):\n        head = Node(x, head)\n    return head\n\ndef solve(head):\n    slow = fast = head\n    while fast and fast.next:\n        slow = slow.next\n        fast = fast.next.next\n        if slow is fast:\n            return True\n    return False\n\nhead = chain([3, 4, 8])\nhead.next.next.next = head.next\nprint(solve(head))",
+    "approach": {
+      "name": "Fast and slow pointers",
+      "time": "n",
+      "space": "1"
+    },
+    "alternatives": [
+      {
+        "id": "visited-set",
+        "solution": "class Node:\n    def __init__(self, val, nxt=None):\n        self.val = val\n        self.next = nxt\n\ndef chain(values):\n    head = None\n    for x in reversed(values):\n        head = Node(x, head)\n    return head\n\ndef solve(head):\n    seen = set()\n    while head:\n        if head in seen:\n            return True\n        seen.add(head)\n        head = head.next\n    return False\n\nhead = chain([3, 4, 8])\nhead.next.next.next = head.next\nprint(solve(head))",
+        "name": "Visited set",
+        "time": "n",
+        "space": "n"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-merge-k-sorted-lists",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Linked Lists",
+    "title": "Merge K Sorted Lists",
+    "question": "Merge all sorted chains into one sorted chain.",
+    "input": "[[1, 4], [3], [2, 7]]",
+    "output": "1 2 3 4 7",
+    "solution": "class Node:\n    def __init__(self, val, nxt=None):\n        self.val = val\n        self.next = nxt\n\ndef chain(values):\n    head = None\n    for x in reversed(values):\n        head = Node(x, head)\n    return head\n\ndef solve(heads):\n    from heapq import heappush, heappop\n    heap = []\n    for i, h in enumerate(heads):\n        if h:\n            heappush(heap, (h.val, i, h))\n    tail = dummy = Node(0)\n    while heap:\n        _, i, h = heappop(heap)\n        tail.next = tail = h\n        if h.next:\n            h = h.next\n            heappush(heap, (h.val, i, h))\n    return dummy.next\n\nhead = solve([chain(a) for a in [[1, 4], [3], [2, 7]]])\nwhile head:\n    print(head.val, end=\" \")\n    head = head.next",
+    "approach": {
+      "name": "Min heap"
+    },
+    "alternatives": [
+      {
+        "id": "flatten-and-sort",
+        "solution": "class Node:\n    def __init__(self, val, nxt=None):\n        self.val = val\n        self.next = nxt\n\ndef chain(values):\n    head = None\n    for x in reversed(values):\n        head = Node(x, head)\n    return head\n\ndef solve(heads):\n    values = []\n    for h in heads:\n        while h:\n            values.append(h.val)\n            h = h.next\n    return chain(sorted(values))\n\nhead = solve([chain(a) for a in [[1, 4], [3], [2, 7]]])\nwhile head:\n    print(head.val, end=\" \")\n    head = head.next",
+        "name": "Flatten and sort"
+      }
+    ]
+  }
+]

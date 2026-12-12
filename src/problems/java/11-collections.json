@@ -1,0 +1,23 @@
+[
+  {
+    "id": "java-list-size",
+    "language": "Java",
+    "category": "Collections",
+    "subcategory": "Collections",
+    "title": "List Size",
+    "question": "Print the number of list items.",
+    "input": "1, 2",
+    "output": "2",
+    "solution": "class Main {\n    public static void main(String[] args) {\n        var list = java.util.List.of(1, 2);\n        System.out.println(list.size());\n    }\n}",
+    "approach": {
+      "name": "List size"
+    },
+    "alternatives": [
+      {
+        "id": "iterator",
+        "name": "Iterator",
+        "solution": "class Main {\n    public static void main(String[] args) {\n        var list = java.util.List.of(1, 2);\n        int count = 0;\n        for (int item : list) count++;\n        System.out.println(count);\n    }\n}"
+      }
+    ]
+  }
+]

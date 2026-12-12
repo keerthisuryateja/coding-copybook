@@ -1,0 +1,23 @@
+[
+  {
+    "id": "java-larger-number",
+    "language": "Java",
+    "category": "Conditional Statements",
+    "subcategory": "Conditional Statements",
+    "title": "Larger Number",
+    "question": "Print the larger of two numbers.",
+    "input": "8, 3",
+    "output": "8",
+    "solution": "class Main {\n    public static void main(String[] args) {\n        int a = 8, b = 3;\n        System.out.println((a > b ? a : b));\n    }\n}",
+    "approach": {
+      "name": "Ternary operator"
+    },
+    "alternatives": [
+      {
+        "id": "if-else",
+        "name": "If / else",
+        "solution": "class Main {\n    public static void main(String[] args) {\n        int a = 8, b = 3;\n        if (a > b) {\n            System.out.println(a);\n        } else {\n            System.out.println(b);\n        }\n    }\n}"
+      }
+    ]
+  }
+]

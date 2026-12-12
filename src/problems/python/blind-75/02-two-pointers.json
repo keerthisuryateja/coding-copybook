@@ -1,0 +1,73 @@
+[
+  {
+    "id": "python-blind75-valid-palindrome",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Two Pointers",
+    "title": "Valid Palindrome",
+    "question": "Ignore punctuation, spaces and case. Does the text read the same backwards?",
+    "input": "\"Never odd or even!\"",
+    "output": "True",
+    "solution": "def solve(s):\n    i, j = 0, len(s) - 1\n    while i < j:\n        if not s[i].isalnum():\n            i += 1\n        elif not s[j].isalnum():\n            j -= 1\n        elif s[i].lower() != s[j].lower():\n            return False\n        else:\n            i += 1\n            j -= 1\n    return True\n\nprint(solve(\"Never odd or even!\"))",
+    "approach": {
+      "name": "Two pointers",
+      "time": "n",
+      "space": "1"
+    },
+    "alternatives": [
+      {
+        "id": "clean-and-reverse",
+        "solution": "def solve(s):\n    t = \"\".join(c.lower() for c in s if c.isalnum())\n    return t == t[::-1]\n\nprint(solve(\"Never odd or even!\"))",
+        "name": "Clean and reverse",
+        "time": "n",
+        "space": "n"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-3sum",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Two Pointers",
+    "title": "3Sum",
+    "question": "List distinct sorted triples that sum to zero in lexicographic order.",
+    "input": "[-3, 1, 2, -1, 0, 1]",
+    "output": "[(-3, 1, 2), (-1, 0, 1)]",
+    "solution": "def solve(a):\n    a.sort()\n    out = set()\n    for i, x in enumerate(a):\n        l, r = i + 1, len(a) - 1\n        while l < r:\n            s = x + a[l] + a[r]\n            if s == 0:\n                out.add((x, a[l], a[r]))\n            if s <= 0:\n                l += 1\n            else:\n                r -= 1\n    return sorted(out)\n\nprint(solve([-3, 1, 2, -1, 0, 1]))",
+    "approach": {
+      "name": "Two pointers"
+    },
+    "alternatives": [
+      {
+        "id": "brute-force",
+        "solution": "def solve(a):\n    from itertools import combinations\n    triples = combinations(sorted(a), 3)\n    return sorted({t for t in triples if sum(t) == 0})\n\nprint(solve([-3, 1, 2, -1, 0, 1]))",
+        "name": "Brute force"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-container-with-most-water",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Two Pointers",
+    "title": "Container With Most Water",
+    "question": "Choose two vertical lines to maximize their distance times the shorter height.",
+    "input": "[3, 6, 2, 5]",
+    "output": "10",
+    "solution": "def solve(h):\n    l, r = 0, len(h) - 1\n    best = 0\n    while l < r:\n        best = max(best, (r - l) * min(h[l], h[r]))\n        if h[l] < h[r]:\n            l += 1\n        else:\n            r -= 1\n    return best\n\nprint(solve([3, 6, 2, 5]))",
+    "approach": {
+      "name": "Two pointers",
+      "time": "n",
+      "space": "1"
+    },
+    "alternatives": [
+      {
+        "id": "brute-force",
+        "solution": "def solve(h):\n    return max((j - i) * min(h[i], h[j])\n               for j in range(len(h)) for i in range(j))\n\nprint(solve([3, 6, 2, 5]))",
+        "name": "Brute force",
+        "time": "n^2",
+        "space": "1"
+      }
+    ]
+  }
+]

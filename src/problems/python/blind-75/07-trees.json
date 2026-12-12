@@ -1,0 +1,235 @@
+[
+  {
+    "id": "python-blind75-invert-binary-tree",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Trees",
+    "title": "Invert Binary Tree",
+    "question": "Swap the children at every node. Use [value, left, right] for each node.",
+    "input": "[4, [2, None, None], [7, None, None]]",
+    "output": "[4, [7, None, None], [2, None, None]]",
+    "solution": "def solve(t):\n    if t:\n        return [t[0], solve(t[2]), solve(t[1])]\n\nprint(solve([4, [2, None, None], [7, None, None]]))",
+    "approach": {
+      "name": "Recursion"
+    },
+    "alternatives": [
+      {
+        "id": "stack",
+        "solution": "def solve(t):\n    stack = [t]\n    while stack:\n        node = stack.pop()\n        if node:\n            node[1], node[2] = node[2], node[1]\n            stack.extend(node[1:])\n    return t\n\nprint(solve([4, [2, None, None], [7, None, None]]))",
+        "name": "Stack"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-maximum-depth-of-binary-tree",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Trees",
+    "title": "Maximum Depth of Binary Tree",
+    "question": "Count nodes on the longest root-to-leaf path. Use [value, left, right] for each node.",
+    "input": "[4, [2, None, None], [7, None, None]]",
+    "output": "2",
+    "solution": "def solve(t):\n    if not t:\n        return 0\n    return 1 + max(solve(t[1]), solve(t[2]))\n\nprint(solve([4, [2, None, None], [7, None, None]]))",
+    "approach": {
+      "name": "Recursion"
+    },
+    "alternatives": [
+      {
+        "id": "breadth-first-search",
+        "solution": "def solve(t):\n    level = [t] if t else []\n    depth = 0\n    while level:\n        depth += 1\n        level = [c for n in level for c in n[1:] if c]\n    return depth\n\nprint(solve([4, [2, None, None], [7, None, None]]))",
+        "name": "Breadth-first search"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-same-tree",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Trees",
+    "title": "Same Tree",
+    "question": "Compare structure and values of two trees. Use [value, left, right] for each node.",
+    "input": "[5, None, None], [5, None, None]",
+    "output": "True",
+    "solution": "def solve(a, b):\n    if not a or not b:\n        return a is b\n    return (a[0] == b[0] and solve(a[1], b[1])\n            and solve(a[2], b[2]))\n\nprint(solve([5, None, None], [5, None, None]))",
+    "approach": {
+      "name": "Recursion"
+    },
+    "alternatives": [
+      {
+        "id": "pair-stack",
+        "solution": "def solve(a, b):\n    pairs = [(a, b)]\n    while pairs:\n        x, y = pairs.pop()\n        if not x or not y:\n            if x is not y:\n                return False\n        elif x[0] != y[0]:\n            return False\n        else:\n            pairs.extend(zip(x[1:], y[1:]))\n    return True\n\nprint(solve([5, None, None], [5, None, None]))",
+        "name": "Pair stack"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-subtree-of-another-tree",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Trees",
+    "title": "Subtree of Another Tree",
+    "question": "Check whether the second nonempty tree occurs as a complete subtree. Use [value, left, right] for each node.",
+    "input": "[4, [2, None, None], [7, None, None]], [7, None, None]",
+    "output": "True",
+    "solution": "def solve(t, sub):\n    if not t:\n        return False\n    return t == sub or solve(t[1], sub) or solve(t[2], sub)\n\nprint(solve([4, [2, None, None], [7, None, None]], [7, None, None]))",
+    "approach": {
+      "name": "Recursion"
+    },
+    "alternatives": [
+      {
+        "id": "stack",
+        "solution": "def solve(t, sub):\n    stack = [t]\n    while stack:\n        n = stack.pop()\n        if n == sub:\n            return True\n        if n:\n            stack.extend(n[1:])\n    return False\n\nprint(solve([4, [2, None, None], [7, None, None]], [7, None, None]))",
+        "name": "Stack"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-lowest-common-ancestor-of-a-binary-search-tree",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Trees",
+    "title": "Lowest Common Ancestor of a Binary Search Tree",
+    "question": "Find the deepest common ancestor of two values in a BST. Use [value, left, right] for each node.",
+    "input": "[4, [2, None, None], [7, None, None]], 2, 7",
+    "output": "4",
+    "solution": "def solve(t, a, b):\n    while t:\n        if max(a, b) < t[0]:\n            t = t[1]\n        elif min(a, b) > t[0]:\n            t = t[2]\n        else:\n            return t[0]\n\nprint(solve([4, [2, None, None], [7, None, None]], 2, 7))",
+    "approach": {
+      "name": "Iterative descent"
+    },
+    "alternatives": [
+      {
+        "id": "recursion",
+        "solution": "def solve(t, a, b):\n    if a < t[0] and b < t[0]:\n        return solve(t[1], a, b)\n    if a > t[0] and b > t[0]:\n        return solve(t[2], a, b)\n    return t[0]\n\nprint(solve([4, [2, None, None], [7, None, None]], 2, 7))",
+        "name": "Recursion"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-binary-tree-level-order-traversal",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Trees",
+    "title": "Binary Tree Level Order Traversal",
+    "question": "Collect values by depth, left to right. Use [value, left, right] for each node.",
+    "input": "[4, [2, None, None], [7, None, None]]",
+    "output": "[[4], [2, 7]]",
+    "solution": "def solve(t):\n    out = []\n    level = [t] if t else []\n    while level:\n        out.append([n[0] for n in level])\n        level = [c for n in level for c in n[1:] if c]\n    return out\n\nprint(solve([4, [2, None, None], [7, None, None]]))",
+    "approach": {
+      "name": "Breadth-first search"
+    },
+    "alternatives": [
+      {
+        "id": "depth-first-search",
+        "solution": "def solve(t):\n    out = []\n    def visit(n, d):\n        if n:\n            if d == len(out):\n                out.append([])\n            out[d].append(n[0])\n            visit(n[1], d + 1)\n            visit(n[2], d + 1)\n    visit(t, 0)\n    return out\n\nprint(solve([4, [2, None, None], [7, None, None]]))",
+        "name": "Depth-first search"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-validate-binary-search-tree",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Trees",
+    "title": "Validate Binary Search Tree",
+    "question": "Check strict BST ordering across all descendants. Use [value, left, right] for each node.",
+    "input": "[4, [2, None, None], [7, None, None]]",
+    "output": "True",
+    "solution": "def solve(t):\n    def valid(n, lo, hi):\n        if not n:\n            return True\n        x, l, r = n\n        return lo < x < hi and valid(l, lo, x) and valid(r, x, hi)\n    return valid(t, -float(\"inf\"), float(\"inf\"))\n\nprint(solve([4, [2, None, None], [7, None, None]]))",
+    "approach": {
+      "name": "Bounds"
+    },
+    "alternatives": [
+      {
+        "id": "inorder-traversal",
+        "solution": "def solve(t):\n    def walk(n):\n        if n:\n            yield from walk(n[1])\n            yield n[0]\n            yield from walk(n[2])\n    a = list(walk(t))\n    return all(x < y for x, y in zip(a, a[1:]))\n\nprint(solve([4, [2, None, None], [7, None, None]]))",
+        "name": "Inorder traversal"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-kth-smallest-element-in-a-bst",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Trees",
+    "title": "Kth Smallest Element in a BST",
+    "question": "Find the kth smallest value using one-based indexing. Use [value, left, right] for each node.",
+    "input": "[4, [2, None, None], [7, None, None]], 2",
+    "output": "4",
+    "solution": "def solve(t, k):\n    stack = []\n    while t or stack:\n        while t:\n            stack.append(t)\n            t = t[1]\n        t = stack.pop()\n        k -= 1\n        if not k:\n            return t[0]\n        t = t[2]\n\nprint(solve([4, [2, None, None], [7, None, None]], 2))",
+    "approach": {
+      "name": "Iterative inorder"
+    },
+    "alternatives": [
+      {
+        "id": "recursion",
+        "solution": "def solve(t, k):\n    def walk(n):\n        if not n:\n            return []\n        return walk(n[1]) + [n[0]] + walk(n[2])\n    return walk(t)[k - 1]\n\nprint(solve([4, [2, None, None], [7, None, None]], 2))",
+        "name": "Recursion"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-construct-binary-tree-from-preorder-and-inorder-traversal",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Trees",
+    "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+    "question": "Rebuild a tree with distinct values from its two traversals. Use [value, left, right] for each node.",
+    "input": "[4, 2, 7], [2, 4, 7]",
+    "output": "[4, [2, None, None], [7, None, None]]",
+    "solution": "def solve(pre, ino):\n    where = {x: i for i, x in enumerate(ino)}\n    values = iter(pre)\n    def build(l, r):\n        if l >= r:\n            return None\n        x = next(values)\n        i = where[x]\n        return [x, build(l, i), build(i+1, r)]\n    return build(0, len(ino))\n\nprint(solve([4, 2, 7], [2, 4, 7]))",
+    "approach": {
+      "name": "Index map",
+      "time": "n",
+      "space": "n"
+    },
+    "alternatives": [
+      {
+        "id": "recursive-slicing",
+        "solution": "def solve(pre, ino):\n    if not pre:\n        return None\n    i = ino.index(pre[0])\n    l = solve(pre[1:i+1], ino[:i])\n    r = solve(pre[i+1:], ino[i+1:])\n    return [pre[0], l, r]\n\nprint(solve([4, 2, 7], [2, 4, 7]))",
+        "name": "Recursive slicing"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-binary-tree-maximum-path-sum",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Trees",
+    "title": "Binary Tree Maximum Path Sum",
+    "question": "Find the largest sum along any nonempty simple path. Use [value, left, right] for each node.",
+    "input": "[4, [2, None, None], [7, None, None]]",
+    "output": "13",
+    "solution": "def solve(t):\n    best = t[0]\n    def gain(n):\n        nonlocal best\n        if not n:\n            return 0\n        x, l, r = n\n        a, b = max(0, gain(l)), max(0, gain(r))\n        best = max(best, x + a + b)\n        return x + max(a, b)\n    gain(t)\n    return best\n\nprint(solve([4, [2, None, None], [7, None, None]]))",
+    "approach": {
+      "name": "Postorder"
+    },
+    "alternatives": [
+      {
+        "id": "brute-force",
+        "solution": "def solve(t):\n    def down(n):\n        if not n:\n            return 0\n        return max(0, n[0] + max(down(n[1]), down(n[2])))\n    if not t:\n        return -float(\"inf\")\n    x, l, r = t\n    return max(x + down(l) + down(r), solve(l), solve(r))\n\nprint(solve([4, [2, None, None], [7, None, None]]))",
+        "name": "Brute force"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-serialize-and-deserialize-binary-tree",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Trees",
+    "title": "Serialize and Deserialize Binary Tree",
+    "question": "Convert an integer tree to a string and reconstruct it. Use [value, left, right] for each node.",
+    "input": "[4, [2, None, None], [7, None, None]]",
+    "output": "[4, [2, None, None], [7, None, None]]",
+    "solution": "def solve(t):\n    def pack(n):\n        if not n:\n            return \"#\"\n        return f\"{n[0]} {pack(n[1])} {pack(n[2])}\"\n    tokens = iter(pack(t).split())\n    def read():\n        x = next(tokens)\n        if x != \"#\":\n            return [int(x), read(), read()]\n    return read()\n\nprint(solve([4, [2, None, None], [7, None, None]]))",
+    "approach": {
+      "name": "Preorder markers"
+    },
+    "alternatives": [
+      {
+        "id": "json-encoding",
+        "solution": "def solve(t):\n    import json\n    text = json.dumps(t)\n    return json.loads(text)\n\nprint(solve([4, [2, None, None], [7, None, None]]))",
+        "name": "JSON encoding"
+      }
+    ]
+  }
+]

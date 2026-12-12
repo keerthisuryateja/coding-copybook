@@ -1,0 +1,23 @@
+[
+  {
+    "id": "python-read-a-file",
+    "language": "Python",
+    "category": "File Handling",
+    "subcategory": "File Handling",
+    "title": "Read a File",
+    "question": "Read and print the contents of notes.txt.",
+    "input": "notes.txt = Hello",
+    "output": "Hello",
+    "solution": "with open(\"notes.txt\") as file:\n    print(file.read())",
+    "approach": {
+      "name": "Read all"
+    },
+    "alternatives": [
+      {
+        "id": "line-by-line",
+        "name": "Line by line",
+        "solution": "with open(\"notes.txt\") as file:\n    for line in file:\n        print(line, end=\"\")"
+      }
+    ]
+  }
+]

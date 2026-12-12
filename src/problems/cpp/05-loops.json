@@ -1,0 +1,52 @@
+[
+  {
+    "id": "cpp-factorial",
+    "language": "C++",
+    "category": "Loops",
+    "subcategory": "Loops",
+    "title": "Factorial",
+    "question": "Calculate 5 factorial.",
+    "input": "5",
+    "output": "120",
+    "solution": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\nint main() {\n    int total = 1;\n    for (int i = 1; i <= 5; i++) {\n        total *= i;\n    }\n    cout << total << endl;\n}",
+    "approach": {
+      "name": "Space optimized",
+      "time": "n",
+      "space": "1"
+    },
+    "alternatives": [
+      {
+        "id": "recursion",
+        "name": "Recursion",
+        "time": "n",
+        "space": "n",
+        "solution": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\nint factorial(int x) {\n    return x < 2 ? 1 : x * factorial(x - 1);\n}\nint main() {\n    cout << factorial(5) << endl;\n}"
+      }
+    ]
+  },
+  {
+    "id": "cpp-running-sum",
+    "language": "C++",
+    "category": "Loops",
+    "subcategory": "Loops",
+    "title": "Running Sum",
+    "question": "Add the integers from 1 to 5.",
+    "input": "5",
+    "output": "15",
+    "solution": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\nint main() {\n    int total = 0;\n    for (int i = 1; i <= 5; i++) {\n        total += i;\n    }\n    cout << total << endl;\n}",
+    "approach": {
+      "name": "Brute force",
+      "time": "n",
+      "space": "1"
+    },
+    "alternatives": [
+      {
+        "id": "time-optimized",
+        "name": "Time optimized",
+        "time": "1",
+        "space": "1",
+        "solution": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\nint main() {\n    int n = 5;\n    cout << n * (n + 1) / 2 << endl;\n}"
+      }
+    ]
+  }
+]

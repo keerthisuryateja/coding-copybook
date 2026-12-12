@@ -1,0 +1,23 @@
+[
+  {
+    "id": "javascript-cube",
+    "language": "JavaScript",
+    "category": "Functions",
+    "subcategory": "Functions",
+    "title": "Cube",
+    "question": "Return the cube of a number.",
+    "input": "3",
+    "output": "27",
+    "solution": "function cube(x) {\n    return x * x * x;\n}\nconsole.log(cube(3));",
+    "approach": {
+      "name": "Multiplication"
+    },
+    "alternatives": [
+      {
+        "id": "power-function",
+        "name": "Power function",
+        "solution": "console.log(3 ** 3);"
+      }
+    ]
+  }
+]

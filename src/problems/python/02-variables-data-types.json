@@ -1,0 +1,44 @@
+[
+  {
+    "id": "python-swap-values",
+    "language": "Python",
+    "category": "Variables & Data Types",
+    "subcategory": "Variables & Data Types",
+    "title": "Swap Values",
+    "question": "Swap two integers without a temporary variable.",
+    "input": "3, 8",
+    "output": "8 3",
+    "solution": "a, b = 3, 8\na, b = b, a\nprint(a, b)",
+    "approach": {
+      "name": "Unpacking"
+    },
+    "alternatives": [
+      {
+        "id": "arithmetic-swap",
+        "name": "Arithmetic swap",
+        "solution": "a, b = 3, 8\na += b\nb = a - b\na -= b\nprint(a, b)"
+      }
+    ]
+  },
+  {
+    "id": "python-type-conversion",
+    "language": "Python",
+    "category": "Variables & Data Types",
+    "subcategory": "Variables & Data Types",
+    "title": "Type Conversion",
+    "question": "Convert a string to an integer and double it.",
+    "input": "\"21\"",
+    "output": "42",
+    "solution": "value = \"21\"\nprint(int(value) * 2)",
+    "approach": {
+      "name": "Multiplication"
+    },
+    "alternatives": [
+      {
+        "id": "addition",
+        "name": "Addition",
+        "solution": "n = int(\"21\")\nprint(n + n)"
+      }
+    ]
+  }
+]

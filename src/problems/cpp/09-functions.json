@@ -1,0 +1,23 @@
+[
+  {
+    "id": "cpp-cube",
+    "language": "C++",
+    "category": "Functions",
+    "subcategory": "Functions",
+    "title": "Cube",
+    "question": "Return the cube of a number.",
+    "input": "3",
+    "output": "27",
+    "solution": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\nint cube(int x) {\n    return x * x * x;\n}\nint main() {\n    cout << cube(3) << endl;\n}",
+    "approach": {
+      "name": "Multiplication"
+    },
+    "alternatives": [
+      {
+        "id": "power-function",
+        "name": "Power function",
+        "solution": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n#include <cmath>\nint main() {\n    cout << static_cast<int>(pow(3, 3));\n}"
+      }
+    ]
+  }
+]

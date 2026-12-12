@@ -1,0 +1,46 @@
+[
+  {
+    "id": "sql-total-revenue",
+    "language": "SQL",
+    "category": "Aggregate Functions",
+    "subcategory": "Aggregate Functions",
+    "title": "Total Revenue",
+    "question": "Calculate total revenue.",
+    "input": "",
+    "output": "90",
+    "solution": "SELECT SUM(amount) FROM sales;",
+    "tables": [
+      {
+        "name": "sales",
+        "columns": [
+          "region",
+          "amount"
+        ],
+        "rows": [
+          [
+            "East",
+            20
+          ],
+          [
+            "West",
+            40
+          ],
+          [
+            "East",
+            30
+          ]
+        ]
+      }
+    ],
+    "approach": {
+      "name": "Aggregate"
+    },
+    "alternatives": [
+      {
+        "id": "window-sum",
+        "name": "Window sum",
+        "solution": "SELECT DISTINCT SUM(amount) OVER ()\nFROM sales;"
+      }
+    ]
+  }
+]

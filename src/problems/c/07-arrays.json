@@ -1,0 +1,23 @@
+[
+  {
+    "id": "c-array-traversal",
+    "language": "C",
+    "category": "Arrays",
+    "subcategory": "Arrays",
+    "title": "Array Traversal",
+    "question": "Print the array in reverse order.",
+    "input": "2, 5, 9",
+    "output": "9\n5\n2",
+    "solution": "#include <stdio.h>\n\nint main(void) {\n    int a[] = {2, 5, 9};\n    for (int i = 2; i >= 0; i--) {\n        printf(\"%d\\n\", a[i]);\n    }\n    return 0;\n}",
+    "approach": {
+      "name": "Reverse for loop"
+    },
+    "alternatives": [
+      {
+        "id": "while-loop",
+        "name": "While loop",
+        "solution": "#include <stdio.h>\n\nint main(void) {\n    int a[] = {2, 5, 9};\n    int i = 3;\n    while (i > 0) {\n        i--;\n        printf(\"%d\\n\", a[i]);\n    }\n    return 0;\n}"
+      }
+    ]
+  }
+]

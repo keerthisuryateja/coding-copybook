@@ -1,0 +1,23 @@
+[
+  {
+    "id": "c-last-digit",
+    "language": "C",
+    "category": "Operators",
+    "subcategory": "Operators",
+    "title": "Last Digit",
+    "question": "Print the last decimal digit.",
+    "input": "123",
+    "output": "3",
+    "solution": "#include <stdio.h>\n\nint main(void) {\n    printf(\"%d\\n\", 123 % 10);\n    return 0;\n}",
+    "approach": {
+      "name": "Modulo"
+    },
+    "alternatives": [
+      {
+        "id": "integer-division",
+        "name": "Integer division",
+        "solution": "#include <stdio.h>\n\nint main(void) {\n    int n = 123;\n    printf(\"%d\\n\", n - n / 10 * 10);\n    return 0;\n}"
+      }
+    ]
+  }
+]

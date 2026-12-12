@@ -1,0 +1,23 @@
+[
+  {
+    "id": "python-invalid-integer",
+    "language": "Python",
+    "category": "Exception Handling",
+    "subcategory": "Exception Handling",
+    "title": "Invalid Integer",
+    "question": "Handle an invalid integer conversion.",
+    "input": "abc",
+    "output": "Invalid",
+    "solution": "try:\n    print(int(\"abc\"))\nexcept ValueError:\n    print(\"Invalid\")",
+    "approach": {
+      "name": "Exception handling"
+    },
+    "alternatives": [
+      {
+        "id": "input-validation",
+        "name": "Input validation",
+        "solution": "s = \"abc\"\nif s.isdecimal():\n    print(int(s))\nelse:\n    print(\"Invalid\")"
+      }
+    ]
+  }
+]

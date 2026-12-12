@@ -1,0 +1,23 @@
+[
+  {
+    "id": "sql-create-authors",
+    "language": "SQL",
+    "category": "DDL",
+    "subcategory": "DDL",
+    "title": "Create Authors",
+    "question": "Create a table with a primary key and a required name.",
+    "input": "id, name",
+    "output": "Table created",
+    "solution": "CREATE TABLE authors (\n    id INT PRIMARY KEY,\n    name TEXT NOT NULL\n);",
+    "approach": {
+      "name": "Column constraint"
+    },
+    "alternatives": [
+      {
+        "id": "table-constraint",
+        "name": "Table constraint",
+        "solution": "CREATE TABLE authors (\n    id INT,\n    name TEXT NOT NULL,\n    PRIMARY KEY (id)\n);"
+      }
+    ]
+  }
+]

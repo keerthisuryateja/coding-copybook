@@ -1,0 +1,23 @@
+[
+  {
+    "id": "java-cube",
+    "language": "Java",
+    "category": "Methods",
+    "subcategory": "Methods",
+    "title": "Cube",
+    "question": "Return the cube of a number.",
+    "input": "3",
+    "output": "27",
+    "solution": "class Main {\n    static int cube(int x) {\n        return x * x * x;\n    }\n    public static void main(String[] args) {\n        System.out.println(cube(3));\n    }\n}",
+    "approach": {
+      "name": "Multiplication"
+    },
+    "alternatives": [
+      {
+        "id": "power-function",
+        "name": "Power function",
+        "solution": "class Main {\n    public static void main(String[] args) {\n        System.out.println((int) Math.pow(3, 3));\n    }\n}"
+      }
+    ]
+  }
+]

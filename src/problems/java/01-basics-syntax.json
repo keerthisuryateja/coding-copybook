@@ -1,0 +1,23 @@
+[
+  {
+    "id": "java-hello-world",
+    "language": "Java",
+    "category": "Basics & Syntax",
+    "subcategory": "Basics & Syntax",
+    "title": "Hello World",
+    "question": "Print a greeting.",
+    "input": "None",
+    "output": "Hello, world!",
+    "solution": "class Main {\n    public static void main(String[] args) {\n        System.out.println(\"Hello, world!\");\n    }\n}",
+    "approach": {
+      "name": "Direct output"
+    },
+    "alternatives": [
+      {
+        "id": "formatted-output",
+        "name": "Formatted output",
+        "solution": "class Main {\n    public static void main(String[] args) {\n        System.out.printf(\"Hello, %s!%n\", \"world\");\n    }\n}"
+      }
+    ]
+  }
+]

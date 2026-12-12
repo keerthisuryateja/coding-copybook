@@ -1,0 +1,23 @@
+[
+  {
+    "id": "javascript-map-squares",
+    "language": "JavaScript",
+    "category": "Array Methods",
+    "subcategory": "Array Methods",
+    "title": "Map Squares",
+    "question": "Square each item and join the results.",
+    "input": "2, 3",
+    "output": "4 9",
+    "solution": "const squares = [2, 3].map(x => x * x);\nconsole.log(squares.join(\" \"));",
+    "approach": {
+      "name": "Map"
+    },
+    "alternatives": [
+      {
+        "id": "for-loop",
+        "name": "For loop",
+        "solution": "const squares = [];\nfor (const x of [2, 3]) squares.push(x * x);\nconsole.log(squares.join(\" \"));"
+      }
+    ]
+  }
+]

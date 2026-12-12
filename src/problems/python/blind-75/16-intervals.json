@@ -1,0 +1,107 @@
+[
+  {
+    "id": "python-blind75-insert-interval",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Intervals",
+    "title": "Insert Interval",
+    "question": "Insert a closed interval into sorted disjoint intervals and merge overlaps.",
+    "input": "[[1, 3], [6, 9]], [2, 7]",
+    "output": "[[1, 9]]",
+    "solution": "def solve(intervals, new):\n    before, after = [], []\n    l, r = new\n    for a, b in intervals:\n        if b < l:\n            before.append([a, b])\n        elif a > r:\n            after.append([a, b])\n        else:\n            l, r = min(l, a), max(r, b)\n    return before + [[l, r]] + after\n\nprint(solve([[1, 3], [6, 9]], [2, 7]))",
+    "approach": {
+      "name": "Linear scan"
+    },
+    "alternatives": [
+      {
+        "id": "sort-and-merge",
+        "solution": "def solve(intervals, new):\n    intervals.append(new)\n    out = []\n    for l, r in sorted(intervals):\n        if out and l <= out[-1][1]:\n            out[-1][1] = max(out[-1][1], r)\n        else:\n            out.append([l, r])\n    return out\n\nprint(solve([[1, 3], [6, 9]], [2, 7]))",
+        "name": "Sort and merge"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-merge-intervals",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Intervals",
+    "title": "Merge Intervals",
+    "question": "Merge touching or overlapping closed intervals into sorted disjoint ranges.",
+    "input": "[[5, 7], [1, 3], [2, 4]]",
+    "output": "[[1, 4], [5, 7]]",
+    "solution": "def solve(intervals):\n    out = []\n    for l, r in sorted(intervals):\n        if out and l <= out[-1][1]:\n            out[-1][1] = max(out[-1][1], r)\n        else:\n            out.append([l, r])\n    return out\n\nprint(solve([[5, 7], [1, 3], [2, 4]]))",
+    "approach": {
+      "name": "Sort and merge"
+    },
+    "alternatives": [
+      {
+        "id": "sweep-line",
+        "solution": "def solve(intervals):\n    events = []\n    for a, b in intervals:\n        events.extend([(a, -1), (b, 1)])\n    active = 0\n    out = []\n    for x, delta in sorted(events):\n        if not active:\n            start = x\n        active -= delta\n        if not active:\n            out.append([start, x])\n    return out\n\nprint(solve([[5, 7], [1, 3], [2, 4]]))",
+        "name": "Sweep line"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-non-overlapping-intervals",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Intervals",
+    "title": "Non-overlapping Intervals",
+    "question": "Remove as few intervals as possible to avoid overlap. Touching endpoints are allowed. Return the removal count.",
+    "input": "[[1, 5], [2, 3], [3, 7]]",
+    "output": "1",
+    "solution": "def solve(intervals):\n    end = -float(\"inf\")\n    removed = 0\n    for a, b in sorted(intervals, key=lambda p: p[1]):\n        if a < end:\n            removed += 1\n        else:\n            end = b\n    return removed\n\nprint(solve([[1, 5], [2, 3], [3, 7]]))",
+    "approach": {
+      "name": "Earliest finish"
+    },
+    "alternatives": [
+      {
+        "id": "earliest-start",
+        "solution": "def solve(intervals):\n    end = -float(\"inf\")\n    removed = 0\n    for a, b in sorted(intervals):\n        if a < end:\n            removed += 1\n            end = min(end, b)\n        else:\n            end = b\n    return removed\n\nprint(solve([[1, 5], [2, 3], [3, 7]]))",
+        "name": "Earliest start"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-meeting-rooms",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Intervals",
+    "title": "Meeting Rooms",
+    "question": "Can one person attend every meeting? End times may equal later start times.",
+    "input": "[[8, 10], [9, 11]]",
+    "output": "False",
+    "solution": "def solve(meetings):\n    meetings.sort()\n    return all(a[1] <= b[0] for a, b in zip(meetings, meetings[1:]))\n\nprint(solve([[8, 10], [9, 11]]))",
+    "approach": {
+      "name": "Sorted neighbors"
+    },
+    "alternatives": [
+      {
+        "id": "brute-force",
+        "solution": "def solve(meetings):\n    from itertools import combinations\n    for (a, b), (c, d) in combinations(meetings, 2):\n        if max(a, c) < min(b, d):\n            return False\n    return True\n\nprint(solve([[8, 10], [9, 11]]))",
+        "name": "Brute force"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-meeting-rooms-ii",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Intervals",
+    "title": "Meeting Rooms II",
+    "question": "Find the fewest rooms needed for all meetings. A room is free at its end time.",
+    "input": "[[8, 10], [9, 11], [10, 12]]",
+    "output": "2",
+    "solution": "def solve(meetings):\n    from heapq import heappush, heappop\n    ends = []\n    for a, b in sorted(meetings):\n        if ends and ends[0] <= a:\n            heappop(ends)\n        heappush(ends, b)\n    return len(ends)\n\nprint(solve([[8, 10], [9, 11], [10, 12]]))",
+    "approach": {
+      "name": "Min heap"
+    },
+    "alternatives": [
+      {
+        "id": "sweep-line",
+        "solution": "def solve(meetings):\n    events = []\n    for a, b in meetings:\n        events.extend([(a, 1), (b, -1)])\n    peak = active = 0\n    for time, delta in sorted(events):\n        active += delta\n        peak = max(peak, active)\n    return peak\n\nprint(solve([[8, 10], [9, 11], [10, 12]]))",
+        "name": "Sweep line"
+      }
+    ]
+  }
+]

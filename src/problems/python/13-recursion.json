@@ -1,0 +1,27 @@
+[
+  {
+    "id": "python-recursive-sum",
+    "language": "Python",
+    "category": "Recursion",
+    "subcategory": "Recursion",
+    "title": "Recursive Sum",
+    "question": "Recursively add all integers from 1 to n.",
+    "input": "5",
+    "output": "15",
+    "solution": "def total(n):\n    if n == 0:\n        return 0\n    return n + total(n - 1)\n\nprint(total(5))",
+    "approach": {
+      "name": "Linear recursion",
+      "time": "n",
+      "space": "n"
+    },
+    "alternatives": [
+      {
+        "id": "divide-and-conquer",
+        "name": "Divide and conquer",
+        "time": "log n",
+        "space": "log n",
+        "solution": "def total(n):\n    if n == 0:\n        return 0\n    k = n // 2\n    result = 2 * total(k) + k * k\n    return result + (n if n % 2 else 0)\n\nprint(total(5))"
+      }
+    ]
+  }
+]

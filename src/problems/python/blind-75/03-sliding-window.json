@@ -1,0 +1,90 @@
+[
+  {
+    "id": "python-blind75-best-time-to-buy-and-sell-stock",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Sliding Window",
+    "title": "Best Time to Buy and Sell Stock",
+    "question": "Find the best profit from buying once and selling later. Return zero if no trade helps.",
+    "input": "[8, 3, 6, 2, 9]",
+    "output": "7",
+    "solution": "def solve(prices):\n    low = prices[0]\n    best = 0\n    for price in prices:\n        low = min(low, price)\n        best = max(best, price - low)\n    return best\n\nprint(solve([8, 3, 6, 2, 9]))",
+    "approach": {
+      "name": "One pass",
+      "time": "n",
+      "space": "1"
+    },
+    "alternatives": [
+      {
+        "id": "brute-force",
+        "solution": "def solve(prices):\n    return max(p - min(prices[:i+1])\n               for i, p in enumerate(prices))\n\nprint(solve([8, 3, 6, 2, 9]))",
+        "name": "Brute force"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-longest-substring-without-repeating-characters",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Sliding Window",
+    "title": "Longest Substring Without Repeating Characters",
+    "question": "Find the maximum length of a substring with all distinct characters.",
+    "input": "\"abcaef\"",
+    "output": "5",
+    "solution": "def solve(s):\n    last = {}\n    left = best = 0\n    for i, c in enumerate(s):\n        left = max(left, last.get(c, -1) + 1)\n        best = max(best, i - left + 1)\n        last[c] = i\n    return best\n\nprint(solve(\"abcaef\"))",
+    "approach": {
+      "name": "Last seen index",
+      "time": "n",
+      "space": "n"
+    },
+    "alternatives": [
+      {
+        "id": "brute-force",
+        "solution": "def solve(s):\n    best = 0\n    for i in range(len(s)):\n        seen = set()\n        for c in s[i:]:\n            if c in seen:\n                break\n            seen.add(c)\n        best = max(best, len(seen))\n    return best\n\nprint(solve(\"abcaef\"))",
+        "name": "Brute force"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-longest-repeating-character-replacement",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Sliding Window",
+    "title": "Longest Repeating Character Replacement",
+    "question": "Find the longest uniform substring achievable with at most k replacements.",
+    "input": "\"ABBAA\", 1",
+    "output": "3",
+    "solution": "def solve(s, k):\n    counts = {}\n    left = peak = 0\n    for i, c in enumerate(s):\n        counts[c] = counts.get(c, 0) + 1\n        peak = max(peak, counts[c])\n        if i - left + 1 > peak + k:\n            counts[s[left]] -= 1\n            left += 1\n    return len(s) - left\n\nprint(solve(\"ABBAA\", 1))",
+    "approach": {
+      "name": "Sliding window"
+    },
+    "alternatives": [
+      {
+        "id": "brute-force",
+        "solution": "def solve(s, k):\n    best = 0\n    for i in range(len(s)):\n        for j in range(i+1, len(s)+1):\n            t = s[i:j]\n            if len(t) - max(map(t.count, t)) <= k:\n                best = max(best, len(t))\n    return best\n\nprint(solve(\"ABBAA\", 1))",
+        "name": "Brute force"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-minimum-window-substring",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Sliding Window",
+    "title": "Minimum Window Substring",
+    "question": "Find the shortest substring covering every character of t with multiplicity. Return an empty string if none exists.",
+    "input": "\"ABXCA\", \"AC\"",
+    "output": "CA",
+    "solution": "def solve(s, t):\n    from collections import Counter\n    need = Counter(t)\n    missing = len(t)\n    left = 0\n    best = \"\"\n    for right, c in enumerate(s, 1):\n        missing -= need[c] > 0\n        need[c] -= 1\n        while not missing and t:\n            if not best or right - left < len(best):\n                best = s[left:right]\n            need[s[left]] += 1\n            missing += need[s[left]] > 0\n            left += 1\n    return best\n\nprint(solve(\"ABXCA\", \"AC\"))",
+    "approach": {
+      "name": "Sliding window"
+    },
+    "alternatives": [
+      {
+        "id": "brute-force",
+        "solution": "def solve(s, t):\n    from collections import Counter\n    need = Counter(t)\n    for size in range(len(t), len(s)+1):\n        for i in range(len(s)-size+1):\n            part = s[i:i+size]\n            if Counter(part) >= need:\n                return part\n    return \"\"\n\nprint(solve(\"ABXCA\", \"AC\"))",
+        "name": "Brute force"
+      }
+    ]
+  }
+]

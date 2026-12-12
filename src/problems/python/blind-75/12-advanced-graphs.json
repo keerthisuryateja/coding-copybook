@@ -1,0 +1,23 @@
+[
+  {
+    "id": "python-blind75-alien-dictionary",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Advanced Graphs",
+    "title": "Alien Dictionary",
+    "question": "Infer a possible alphabet from words sorted in an unknown language. Return an empty string if inconsistent.",
+    "input": "[\"aa\", \"ab\", \"ac\"]",
+    "output": "abc",
+    "solution": "def solve(words):\n    letters = set(\"\".join(words))\n    before = {c: set() for c in letters}\n    for a, b in zip(words, words[1:]):\n        for x, y in zip(a, b):\n            if x != y:\n                before[y].add(x)\n                break\n        else:\n            if len(a) > len(b):\n                return \"\"\n    out = \"\"\n    while before:\n        ready = sorted(c for c in before if not before[c])\n        if not ready:\n            return \"\"\n        x = ready[0]\n        out += x\n        del before[x]\n        for deps in before.values():\n            deps.discard(x)\n    return out\n\nprint(solve([\"aa\", \"ab\", \"ac\"]))",
+    "approach": {
+      "name": "Topological sort"
+    },
+    "alternatives": [
+      {
+        "id": "depth-first-search",
+        "solution": "def solve(words):\n    letters = set(\"\".join(words))\n    before = {c: set() for c in letters}\n    for a, b in zip(words, words[1:]):\n        for x, y in zip(a, b):\n            if x != y:\n                before[y].add(x)\n                break\n        else:\n            if len(a) > len(b):\n                return \"\"\n    seen, active, order = set(), set(), []\n    def visit(c):\n        if c in active:\n            return False\n        if c not in seen:\n            active.add(c)\n            if not all(visit(x) for x in sorted(before[c])):\n                return False\n            active.remove(c)\n            seen.add(c)\n            order.append(c)\n        return True\n    if all(visit(c) for c in sorted(letters)):\n        return \"\".join(order)\n    return \"\"\n\nprint(solve([\"aa\", \"ab\", \"ac\"]))",
+        "name": "Depth-first search"
+      }
+    ]
+  }
+]

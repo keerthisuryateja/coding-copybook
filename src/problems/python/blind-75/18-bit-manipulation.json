@@ -1,0 +1,111 @@
+[
+  {
+    "id": "python-blind75-number-of-1-bits",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Bit Manipulation",
+    "title": "Number of 1 Bits",
+    "question": "Count the set bits in a nonnegative integer.",
+    "input": "29",
+    "output": "4",
+    "solution": "def solve(n):\n    count = 0\n    while n:\n        n &= n - 1\n        count += 1\n    return count\n\nprint(solve(29))",
+    "approach": {
+      "name": "Clear lowest bit"
+    },
+    "alternatives": [
+      {
+        "id": "built-in-count",
+        "solution": "def solve(n):\n    return n.bit_count()\n\nprint(solve(29))",
+        "name": "Built-in count"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-counting-bits",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Bit Manipulation",
+    "title": "Counting Bits",
+    "question": "List the number of set bits for every integer from zero through n.",
+    "input": "6",
+    "output": "[0, 1, 1, 2, 1, 2, 2]",
+    "solution": "def solve(n):\n    out = [0]\n    for x in range(1, n+1):\n        out.append(out[x >> 1] + (x & 1))\n    return out\n\nprint(solve(6))",
+    "approach": {
+      "name": "Dynamic programming"
+    },
+    "alternatives": [
+      {
+        "id": "built-in-count",
+        "solution": "def solve(n):\n    return [x.bit_count() for x in range(n+1)]\n\nprint(solve(6))",
+        "name": "Built-in count"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-reverse-bits",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Bit Manipulation",
+    "title": "Reverse Bits",
+    "question": "Reverse all 32 bits of an unsigned integer, including leading zeros.",
+    "input": "5",
+    "output": "2684354560",
+    "solution": "def solve(n):\n    out = 0\n    for _ in range(32):\n        out = (out << 1) | (n & 1)\n        n >>= 1\n    return out\n\nprint(solve(5))",
+    "approach": {
+      "name": "Bit shifts"
+    },
+    "alternatives": [
+      {
+        "id": "binary-string",
+        "solution": "def solve(n):\n    return int(f\"{n:032b}\"[::-1], 2)\n\nprint(solve(5))",
+        "name": "Binary string"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-missing-number",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Bit Manipulation",
+    "title": "Missing Number",
+    "question": "Find the missing integer when n distinct values are drawn from 0 through n.",
+    "input": "[0, 3, 1]",
+    "output": "2",
+    "solution": "def solve(a):\n    missing = len(a)\n    for i, x in enumerate(a):\n        missing ^= i ^ x\n    return missing\n\nprint(solve([0, 3, 1]))",
+    "approach": {
+      "name": "XOR",
+      "time": "n",
+      "space": "1"
+    },
+    "alternatives": [
+      {
+        "id": "arithmetic-sum",
+        "solution": "def solve(a):\n    n = len(a)\n    return n * (n + 1) // 2 - sum(a)\n\nprint(solve([0, 3, 1]))",
+        "name": "Arithmetic sum",
+        "time": "n",
+        "space": "1"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-sum-of-two-integers",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Bit Manipulation",
+    "title": "Sum of Two Integers",
+    "question": "Add two signed 32-bit integers without the addition or subtraction operators. Use 32-bit wraparound.",
+    "input": "-9, 13",
+    "output": "4",
+    "solution": "def solve(a, b):\n    mask = 0xffffffff\n    while b:\n        carry = ((a & b) << 1) & mask\n        a = (a ^ b) & mask\n        b = carry\n    return a if a <= 0x7fffffff else ~(a ^ mask)\n\nprint(solve(-9, 13))",
+    "approach": {
+      "name": "Carry propagation"
+    },
+    "alternatives": [
+      {
+        "id": "full-adder",
+        "solution": "def solve(a, b):\n    out = carry = 0\n    for i in range(32):\n        x, y = (a >> i) & 1, (b >> i) & 1\n        out |= (x ^ y ^ carry) << i\n        carry = (x & y) | (carry & (x ^ y))\n    return out if out <= 0x7fffffff else ~(out ^ 0xffffffff)\n\nprint(solve(-9, 13))",
+        "name": "Full adder"
+      }
+    ]
+  }
+]

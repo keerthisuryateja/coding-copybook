@@ -1,0 +1,98 @@
+[
+  {
+    "id": "python-basic-create-and-update-a-dictionary",
+    "language": "Python",
+    "category": "Basic",
+    "subcategory": "Dictionaries, tuples and sets",
+    "title": "Create and update a dictionary",
+    "question": "Create a student dictionary with a name and score, then update the score.",
+    "input": "Maya, score 80 then 95",
+    "output": "{'name': 'Maya', 'score': 95}",
+    "solution": "student = {\"name\": \"Maya\", \"score\": 80}\nstudent[\"score\"] = 95\nprint(student)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "python-basic-count-word-frequency-using-a-dictionary",
+    "language": "Python",
+    "category": "Basic",
+    "subcategory": "Dictionaries, tuples and sets",
+    "title": "Count word frequency using a dictionary",
+    "question": "Count word frequency using a dictionary.",
+    "input": "red blue red",
+    "output": "{'red': 2, 'blue': 1}",
+    "solution": "counts = {}\nfor word in \"red blue red\".split():\n    counts[word] = counts.get(word, 0) + 1\nprint(counts)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "python-basic-merge-two-dictionaries",
+    "language": "Python",
+    "category": "Basic",
+    "subcategory": "Dictionaries, tuples and sets",
+    "title": "Merge two dictionaries",
+    "question": "Merge the dictionaries, using the second value for any shared key.",
+    "input": "{'a': 1}, {'a': 2, 'b': 3}",
+    "output": "{'a': 2, 'b': 3}",
+    "solution": "first = {\"a\": 1}\nsecond = {\"a\": 2, \"b\": 3}\nprint({**first, **second})",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "python-basic-sort-a-dictionary-by-values",
+    "language": "Python",
+    "category": "Basic",
+    "subcategory": "Dictionaries, tuples and sets",
+    "title": "Sort a dictionary by values",
+    "question": "Sort a dictionary by values.",
+    "input": "{'a': 3, 'b': 1}",
+    "output": "{'b': 1, 'a': 3}",
+    "solution": "scores = {\"a\": 3, \"b\": 1}\npairs = sorted(scores.items(), key=lambda pair: pair[1])\nprint(dict(pairs))",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "python-basic-find-the-key-with-the-maximum-value",
+    "language": "Python",
+    "category": "Basic",
+    "subcategory": "Dictionaries, tuples and sets",
+    "title": "Find the key with the maximum value",
+    "question": "Find the key with the maximum value.",
+    "input": "{'Ana': 87, 'Sam': 92}",
+    "output": "Sam",
+    "solution": "scores = {\"Ana\": 87, \"Sam\": 92}\nprint(max(scores, key=scores.get))",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "python-basic-convert-a-list-into-a-tuple",
+    "language": "Python",
+    "category": "Basic",
+    "subcategory": "Dictionaries, tuples and sets",
+    "title": "Convert a list into a tuple",
+    "question": "Convert a list into a tuple.",
+    "input": "[1, 2, 3]",
+    "output": "(1, 2, 3)",
+    "solution": "nums = [1, 2, 3]\nprint(tuple(nums))",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "python-basic-perform-set-union-intersection-and-difference",
+    "language": "Python",
+    "category": "Basic",
+    "subcategory": "Dictionaries, tuples and sets",
+    "title": "Perform set union, intersection and difference",
+    "question": "Print the union, intersection and first set minus second set as sorted lists.",
+    "input": "{1, 2}, {2, 3}",
+    "output": "[1, 2, 3]\n[2]\n[1]",
+    "solution": "a = {1, 2}\nb = {2, 3}\nprint(sorted(a | b))\nprint(sorted(a & b))\nprint(sorted(a - b))",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "python-basic-remove-duplicates-using-a-set",
+    "language": "Python",
+    "category": "Basic",
+    "subcategory": "Dictionaries, tuples and sets",
+    "title": "Remove duplicates using a set",
+    "question": "Use a set to remove duplicates, then print the values in ascending order.",
+    "input": "[3, 2, 3, 1]",
+    "output": "[1, 2, 3]",
+    "solution": "nums = [3, 2, 3, 1]\nprint(sorted(set(nums)))",
+    "difficulty": "Easy"
+  }
+]

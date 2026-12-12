@@ -1,0 +1,134 @@
+[
+  {
+    "id": "python-ai-build-a-dataframe",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Pandas Basics",
+    "subcategory": "Tables",
+    "title": "Build a DataFrame",
+    "question": "Create two columns for names and scores. Print the shape.",
+    "input": "Ada: 90, Sam: 85",
+    "output": "(2, 2)",
+    "approach": {
+      "name": "Column dictionary"
+    },
+    "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"name\": [\"Ada\", \"Sam\"], \"score\": [90, 85]})\nprint(df.shape)",
+    "alternatives": [
+      {
+        "id": "row-records",
+        "name": "Row records",
+        "solution": "import pandas as pd\n\nrows = [(\"Ada\", 90), (\"Sam\", 85)]\ndf = pd.DataFrame(rows, columns=[\"name\", \"score\"])\nprint(df.shape)"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-read-csv-data",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Pandas Basics",
+    "subcategory": "File formats",
+    "title": "Read CSV Data",
+    "question": "Read CSV text and total the units column.",
+    "input": "item,units\ntea,4\ncoffee,3",
+    "output": "7",
+    "approach": {
+      "name": "Read all columns"
+    },
+    "solution": "import pandas as pd\n\nfrom io import StringIO\n\ndata = StringIO(\"item,units\\ntea,4\\ncoffee,3\")\ndf = pd.read_csv(data)\nprint(df[\"units\"].sum())",
+    "alternatives": [
+      {
+        "id": "select-on-load",
+        "name": "Select on load",
+        "solution": "import pandas as pd\n\nfrom io import StringIO\n\ndata = StringIO(\"item,units\\ntea,4\\ncoffee,3\")\ndf = pd.read_csv(data, usecols=[\"units\"])\nprint(df[\"units\"].sum())"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-select-columns",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Pandas Basics",
+    "subcategory": "Indexing",
+    "title": "Select Columns",
+    "question": "Extract the names as a list.",
+    "input": "{\"name\": [\"Ada\", \"Sam\", \"Kai\"], \"score\": [90, 65, 82]}",
+    "output": "['Ada', 'Sam', 'Kai']",
+    "approach": {
+      "name": "Label access"
+    },
+    "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"name\": [\"Ada\", \"Sam\", \"Kai\"], \"score\": [90, 65, 82]})\nprint(df.loc[:, \"name\"].tolist())",
+    "alternatives": [
+      {
+        "id": "position-access",
+        "name": "Position access",
+        "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"name\": [\"Ada\", \"Sam\", \"Kai\"], \"score\": [90, 65, 82]})\nprint(df.iloc[:, 0].tolist())"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-filter-rows",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Pandas Basics",
+    "subcategory": "Indexing",
+    "title": "Filter Rows",
+    "question": "List names with scores of at least 80.",
+    "input": "{\"name\": [\"Ada\", \"Sam\", \"Kai\"], \"score\": [90, 65, 82]}",
+    "output": "['Ada', 'Kai']",
+    "approach": {
+      "name": "Boolean filter"
+    },
+    "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"name\": [\"Ada\", \"Sam\", \"Kai\"], \"score\": [90, 65, 82]})\nprint(df.loc[df[\"score\"] >= 80, \"name\"].tolist())",
+    "alternatives": [
+      {
+        "id": "query",
+        "name": "Query",
+        "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"name\": [\"Ada\", \"Sam\", \"Kai\"], \"score\": [90, 65, 82]})\nprint(df.query(\"score >= 80\")[\"name\"].tolist())"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-add-a-calculated-column",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Pandas Basics",
+    "subcategory": "Transformation",
+    "title": "Add a Calculated Column",
+    "question": "Calculate revenue per order.",
+    "input": "{\"price\": [4, 7], \"qty\": [3, 2]}",
+    "output": "[12, 14]",
+    "approach": {
+      "name": "Vector multiplication"
+    },
+    "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"price\": [4, 7], \"qty\": [3, 2]})\ndf[\"revenue\"] = df[\"price\"] * df[\"qty\"]\nprint(df[\"revenue\"].tolist())",
+    "alternatives": [
+      {
+        "id": "assign",
+        "name": "Assign",
+        "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"price\": [4, 7], \"qty\": [3, 2]})\ndf = df.assign(revenue=lambda d: d.price * d.qty)\nprint(df.revenue.tolist())"
+      }
+    ]
+  },
+  {
+    "id": "python-ai-sort-and-rank",
+    "language": "Python",
+    "collection": "AI / ML",
+    "category": "Pandas Basics",
+    "subcategory": "Ordering",
+    "title": "Sort and Rank",
+    "question": "Print the two highest scoring names in descending order.",
+    "input": "{\"name\": [\"Ada\", \"Sam\", \"Kai\"], \"score\": [90, 65, 82]}",
+    "output": "['Ada', 'Kai']",
+    "approach": {
+      "name": "Sort values"
+    },
+    "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"name\": [\"Ada\", \"Sam\", \"Kai\"], \"score\": [90, 65, 82]})\ntop = df.sort_values(\"score\", ascending=False).head(2)\nprint(top.name.tolist())",
+    "alternatives": [
+      {
+        "id": "largest-rows",
+        "name": "Largest rows",
+        "solution": "import pandas as pd\n\ndf = pd.DataFrame({\"name\": [\"Ada\", \"Sam\", \"Kai\"], \"score\": [90, 65, 82]})\nprint(df.nlargest(2, \"score\").name.tolist())"
+      }
+    ]
+  }
+]

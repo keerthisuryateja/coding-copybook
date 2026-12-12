@@ -1,0 +1,98 @@
+[
+  {
+    "id": "python-basic-factorial-using-recursion",
+    "language": "Python",
+    "category": "Basic",
+    "subcategory": "Functions and recursion",
+    "title": "Factorial using recursion",
+    "question": "Write a recursive function to calculate the factorial of a nonnegative integer.",
+    "input": "5",
+    "output": "120",
+    "solution": "def factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(5))",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "python-basic-fibonacci-using-recursion",
+    "language": "Python",
+    "category": "Basic",
+    "subcategory": "Functions and recursion",
+    "title": "Fibonacci using recursion",
+    "question": "Compute Fibonacci term n recursively, with F(0) = 0 and F(1) = 1.",
+    "input": "7",
+    "output": "13",
+    "solution": "def fib(n):\n    if n < 2:\n        return n\n    return fib(n - 1) + fib(n - 2)\n\nprint(fib(7))",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "python-basic-sum-of-natural-numbers-using-recursion",
+    "language": "Python",
+    "category": "Basic",
+    "subcategory": "Functions and recursion",
+    "title": "Sum of natural numbers using recursion",
+    "question": "Add the integers from 1 to n recursively.",
+    "input": "10",
+    "output": "55",
+    "solution": "def total(n):\n    if n == 0:\n        return 0\n    return n + total(n - 1)\n\nprint(total(10))",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "python-basic-calculate-power-using-recursion",
+    "language": "Python",
+    "category": "Basic",
+    "subcategory": "Functions and recursion",
+    "title": "Calculate power using recursion",
+    "question": "Use recursion to raise a number to a nonnegative integer power.",
+    "input": "2, 5",
+    "output": "32",
+    "solution": "def power(x, n):\n    if n == 0:\n        return 1\n    return x * power(x, n - 1)\n\nprint(power(2, 5))",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "python-basic-lambda-functions",
+    "language": "Python",
+    "category": "Basic",
+    "subcategory": "Functions and recursion",
+    "title": "Lambda functions",
+    "question": "Use a lambda to square each number in a list.",
+    "input": "[3, 1, 2]",
+    "output": "[9, 1, 4]",
+    "solution": "nums = [3, 1, 2]\nprint(list(map(lambda x: x ** 2, nums)))",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "python-basic-implement-map-filter-and-reduce",
+    "language": "Python",
+    "category": "Basic",
+    "subcategory": "Functions and recursion",
+    "title": "Implement map(), filter() and reduce()",
+    "question": "Use filter, map and reduce to sum the squares of the even numbers.",
+    "input": "[1, 2, 3, 4]",
+    "output": "20",
+    "solution": "from functools import reduce\n\nnums = [1, 2, 3, 4]\nevens = filter(lambda x: x % 2 == 0, nums)\nsquares = map(lambda x: x * x, evens)\nprint(reduce(lambda a, b: a + b, squares, 0))",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "python-basic-default-and-keyword-arguments",
+    "language": "Python",
+    "category": "Basic",
+    "subcategory": "Functions and recursion",
+    "title": "Default and keyword arguments",
+    "question": "Write a greeting function with a default greeting. Call it once with the default and once with keyword arguments.",
+    "input": "Maya, Ravi",
+    "output": "Hello Maya\nHi Ravi",
+    "solution": "def greet(name, greeting=\"Hello\"):\n    print(greeting, name)\n\ngreet(\"Maya\")\ngreet(greeting=\"Hi\", name=\"Ravi\")",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "python-basic-list-comprehension",
+    "language": "Python",
+    "category": "Basic",
+    "subcategory": "Functions and recursion",
+    "title": "List comprehension",
+    "question": "Build a list of squares of even numbers from 1 to 6 using a list comprehension.",
+    "input": "1 through 6",
+    "output": "[4, 16, 36]",
+    "solution": "print([x * x for x in range(1, 7) if x % 2 == 0])",
+    "difficulty": "Easy"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "c-hello-world",
+    "language": "C",
+    "category": "Basics & Syntax",
+    "subcategory": "Basics & Syntax",
+    "title": "Hello World",
+    "question": "Print a greeting.",
+    "input": "None",
+    "output": "Hello, world!",
+    "solution": "#include <stdio.h>\n\nint main(void) {\n    puts(\"Hello, world!\");\n    return 0;\n}",
+    "approach": {
+      "name": "Direct output"
+    },
+    "alternatives": [
+      {
+        "id": "formatted-output",
+        "name": "Formatted output",
+        "solution": "#include <stdio.h>\n\nint main(void) {\n    printf(\"Hello, %s!\\n\", \"world\");\n    return 0;\n}"
+      }
+    ]
+  }
+]

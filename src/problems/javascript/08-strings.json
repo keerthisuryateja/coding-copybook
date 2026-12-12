@@ -1,0 +1,23 @@
+[
+  {
+    "id": "javascript-string-length",
+    "language": "JavaScript",
+    "category": "Strings",
+    "subcategory": "Strings",
+    "title": "String Length",
+    "question": "Print the length of the word.",
+    "input": "code",
+    "output": "4",
+    "solution": "const s = \"code\";\nconsole.log(s.length);",
+    "approach": {
+      "name": "Stored length"
+    },
+    "alternatives": [
+      {
+        "id": "count-characters",
+        "name": "Count characters",
+        "solution": "let n = 0;\nfor (const c of \"code\") n++;\nconsole.log(n);"
+      }
+    ]
+  }
+]

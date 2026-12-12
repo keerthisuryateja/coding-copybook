@@ -1,0 +1,351 @@
+[
+  {
+    "id": "sql-inner-join",
+    "language": "SQL",
+    "category": "Joins",
+    "subcategory": "Joins",
+    "title": "INNER JOIN",
+    "question": "Return employee names with matching department names.",
+    "input": "",
+    "output": "Ada  Sales",
+    "solution": "SELECT e.name, d.department_name\nFROM employees e\nINNER JOIN departments d\nON e.department_id = d.id\nORDER BY e.name NULLS LAST;",
+    "tables": [
+      {
+        "name": "employees",
+        "columns": [
+          "id",
+          "name",
+          "department_id",
+          "manager_id"
+        ],
+        "rows": [
+          [
+            1,
+            "Ada",
+            10,
+            null
+          ],
+          [
+            2,
+            "Leo",
+            null,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "departments",
+        "columns": [
+          "id",
+          "department_name"
+        ],
+        "rows": [
+          [
+            10,
+            "Sales"
+          ],
+          [
+            20,
+            "Design"
+          ]
+        ]
+      }
+    ],
+    "approach": {
+      "name": "Inner join"
+    },
+    "alternatives": [
+      {
+        "id": "implicit-join",
+        "name": "Implicit join",
+        "solution": "SELECT e.name, d.department_name\nFROM employees e, departments d\nWHERE e.department_id = d.id\nORDER BY e.name;"
+      }
+    ]
+  },
+  {
+    "id": "sql-left-join",
+    "language": "SQL",
+    "category": "Joins",
+    "subcategory": "Joins",
+    "title": "LEFT JOIN",
+    "question": "Include every employee, even those without a department.",
+    "input": "",
+    "output": "Ada  Sales\nLeo  NULL",
+    "solution": "SELECT e.name, d.department_name\nFROM employees e\nLEFT JOIN departments d\nON e.department_id = d.id\nORDER BY e.name NULLS LAST;",
+    "tables": [
+      {
+        "name": "employees",
+        "columns": [
+          "id",
+          "name",
+          "department_id",
+          "manager_id"
+        ],
+        "rows": [
+          [
+            1,
+            "Ada",
+            10,
+            null
+          ],
+          [
+            2,
+            "Leo",
+            null,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "departments",
+        "columns": [
+          "id",
+          "department_name"
+        ],
+        "rows": [
+          [
+            10,
+            "Sales"
+          ],
+          [
+            20,
+            "Design"
+          ]
+        ]
+      }
+    ],
+    "approach": {
+      "name": "Left join"
+    },
+    "alternatives": [
+      {
+        "id": "reverse-table-order",
+        "name": "Reverse table order",
+        "solution": "SELECT e.name, d.department_name\nFROM departments d\nRIGHT JOIN employees e\nON d.id = e.department_id\nORDER BY e.name NULLS LAST;"
+      }
+    ]
+  },
+  {
+    "id": "sql-right-join",
+    "language": "SQL",
+    "category": "Joins",
+    "subcategory": "Joins",
+    "title": "RIGHT JOIN",
+    "question": "List all departments with their employees, including empty departments.",
+    "input": "",
+    "output": "Ada  Sales\nNULL  Design",
+    "solution": "SELECT e.name, d.department_name\nFROM employees e\nRIGHT JOIN departments d\nON e.department_id = d.id\nORDER BY e.name NULLS LAST;",
+    "tables": [
+      {
+        "name": "employees",
+        "columns": [
+          "id",
+          "name",
+          "department_id",
+          "manager_id"
+        ],
+        "rows": [
+          [
+            1,
+            "Ada",
+            10,
+            null
+          ],
+          [
+            2,
+            "Leo",
+            null,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "departments",
+        "columns": [
+          "id",
+          "department_name"
+        ],
+        "rows": [
+          [
+            10,
+            "Sales"
+          ],
+          [
+            20,
+            "Design"
+          ]
+        ]
+      }
+    ],
+    "approach": {
+      "name": "Right join"
+    },
+    "alternatives": [
+      {
+        "id": "reverse-table-order",
+        "name": "Reverse table order",
+        "solution": "SELECT e.name, d.department_name\nFROM departments d\nLEFT JOIN employees e\nON d.id = e.department_id\nORDER BY e.name NULLS LAST;"
+      }
+    ]
+  },
+  {
+    "id": "sql-full-outer-join",
+    "language": "SQL",
+    "category": "Joins",
+    "subcategory": "Joins",
+    "title": "FULL OUTER JOIN",
+    "question": "Include all employees and departments, even unmatched rows.",
+    "input": "",
+    "output": "Ada  Sales\nLeo  NULL\nNULL  Design",
+    "solution": "SELECT e.name, d.department_name\nFROM employees e\nFULL OUTER JOIN departments d\nON e.department_id = d.id\nORDER BY e.name NULLS LAST;",
+    "tables": [
+      {
+        "name": "employees",
+        "columns": [
+          "id",
+          "name",
+          "department_id",
+          "manager_id"
+        ],
+        "rows": [
+          [
+            1,
+            "Ada",
+            10,
+            null
+          ],
+          [
+            2,
+            "Leo",
+            null,
+            1
+          ]
+        ]
+      },
+      {
+        "name": "departments",
+        "columns": [
+          "id",
+          "department_name"
+        ],
+        "rows": [
+          [
+            10,
+            "Sales"
+          ],
+          [
+            20,
+            "Design"
+          ]
+        ]
+      }
+    ],
+    "approach": {
+      "name": "Full Outer join"
+    },
+    "alternatives": [
+      {
+        "id": "reverse-table-order",
+        "name": "Reverse table order",
+        "solution": "SELECT e.name, d.department_name\nFROM departments d\nFULL OUTER JOIN employees e\nON d.id = e.department_id\nORDER BY e.name NULLS LAST;"
+      }
+    ]
+  },
+  {
+    "id": "sql-cross-join",
+    "language": "SQL",
+    "category": "Joins",
+    "subcategory": "Joins",
+    "title": "CROSS JOIN",
+    "question": "List all size and color combinations.",
+    "input": "",
+    "output": "M  Blue\nM  Red\nS  Blue\nS  Red",
+    "solution": "SELECT size, color FROM sizes\nCROSS JOIN colors\nORDER BY size, color;",
+    "tables": [
+      {
+        "name": "sizes",
+        "columns": [
+          "size"
+        ],
+        "rows": [
+          [
+            "S"
+          ],
+          [
+            "M"
+          ]
+        ]
+      },
+      {
+        "name": "colors",
+        "columns": [
+          "color"
+        ],
+        "rows": [
+          [
+            "Red"
+          ],
+          [
+            "Blue"
+          ]
+        ]
+      }
+    ],
+    "approach": {
+      "name": "Cross join"
+    },
+    "alternatives": [
+      {
+        "id": "join-on-true",
+        "name": "Join on true",
+        "solution": "SELECT size, color FROM sizes\nJOIN colors ON TRUE\nORDER BY size, color;"
+      }
+    ]
+  },
+  {
+    "id": "sql-self-join",
+    "language": "SQL",
+    "category": "Joins",
+    "subcategory": "Joins",
+    "title": "SELF JOIN",
+    "question": "Pair employees with their managers.",
+    "input": "",
+    "output": "Leo  Ada",
+    "solution": "SELECT e.name, m.name\nFROM employees e\nJOIN employees m ON e.manager_id = m.id;",
+    "tables": [
+      {
+        "name": "employees",
+        "columns": [
+          "id",
+          "name",
+          "department_id",
+          "manager_id"
+        ],
+        "rows": [
+          [
+            1,
+            "Ada",
+            10,
+            null
+          ],
+          [
+            2,
+            "Leo",
+            null,
+            1
+          ]
+        ]
+      }
+    ],
+    "approach": {
+      "name": "Self join"
+    },
+    "alternatives": [
+      {
+        "id": "correlated-subquery",
+        "name": "Correlated subquery",
+        "solution": "SELECT e.name, (\n    SELECT m.name FROM employees m\n    WHERE m.id = e.manager_id\n)\nFROM employees e\nWHERE e.manager_id IS NOT NULL;"
+      }
+    ]
+  }
+]

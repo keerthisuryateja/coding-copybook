@@ -1,0 +1,186 @@
+[
+  {
+    "id": "python-blind75-contains-duplicate",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Arrays & Hashing",
+    "title": "Contains Duplicate",
+    "question": "Does the list contain any repeated value?",
+    "input": "[4, 8, 4]",
+    "output": "True",
+    "solution": "def solve(a):\n    return len(set(a)) != len(a)\n\nprint(solve([4, 8, 4]))",
+    "approach": {
+      "name": "Hash set",
+      "time": "n",
+      "space": "n"
+    },
+    "alternatives": [
+      {
+        "id": "brute-force",
+        "solution": "def solve(a):\n    for i in range(len(a)):\n        for j in range(i):\n            if a[i] == a[j]:\n                return True\n    return False\n\nprint(solve([4, 8, 4]))",
+        "name": "Brute force",
+        "time": "n^2",
+        "space": "1"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-valid-anagram",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Arrays & Hashing",
+    "title": "Valid Anagram",
+    "question": "Can the first word be rearranged into the second?",
+    "input": "\"earth\", \"heart\"",
+    "output": "True",
+    "solution": "def solve(s, t):\n    from collections import Counter\n    return Counter(s) == Counter(t)\n\nprint(solve(\"earth\", \"heart\"))",
+    "approach": {
+      "name": "Frequency map"
+    },
+    "alternatives": [
+      {
+        "id": "sorting",
+        "solution": "def solve(s, t):\n    return sorted(s) == sorted(t)\n\nprint(solve(\"earth\", \"heart\"))",
+        "name": "Sorting"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-two-sum",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Arrays & Hashing",
+    "title": "Two Sum",
+    "question": "Return the two distinct indices whose values sum to the target. Assume exactly one pair.",
+    "input": "[4, 1, 6, 8], 7",
+    "output": "[1, 2]",
+    "solution": "def solve(a, target):\n    seen = {}\n    for i, x in enumerate(a):\n        if target - x in seen:\n            return [seen[target - x], i]\n        seen[x] = i\n\nprint(solve([4, 1, 6, 8], 7))",
+    "approach": {
+      "name": "Hash map",
+      "time": "n",
+      "space": "n"
+    },
+    "alternatives": [
+      {
+        "id": "brute-force",
+        "solution": "def solve(a, target):\n    for i in range(len(a)):\n        for j in range(i + 1, len(a)):\n            if a[i] + a[j] == target:\n                return [i, j]\n\nprint(solve([4, 1, 6, 8], 7))",
+        "name": "Brute force",
+        "time": "n^2",
+        "space": "1"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-group-anagrams",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Arrays & Hashing",
+    "title": "Group Anagrams",
+    "question": "Group words with matching letter counts in first-seen order.",
+    "input": "[\"arc\", \"bee\", \"car\"]",
+    "output": "[['arc', 'car'], ['bee']]",
+    "solution": "def solve(words):\n    groups = {}\n    for w in words:\n        key = tuple(sorted(w))\n        groups.setdefault(key, []).append(w)\n    return list(groups.values())\n\nprint(solve([\"arc\", \"bee\", \"car\"]))",
+    "approach": {
+      "name": "Sorted keys"
+    },
+    "alternatives": [
+      {
+        "id": "frequency-keys",
+        "solution": "def solve(words):\n    from collections import Counter\n    groups = {}\n    for w in words:\n        key = frozenset(Counter(w).items())\n        groups.setdefault(key, []).append(w)\n    return list(groups.values())\n\nprint(solve([\"arc\", \"bee\", \"car\"]))",
+        "name": "Frequency keys"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-top-k-frequent-elements",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Arrays & Hashing",
+    "title": "Top K Frequent Elements",
+    "question": "Return the k most frequent values in descending frequency. Break ties by first appearance.",
+    "input": "[8, 2, 5, 8, 5, 8], 2",
+    "output": "[8, 5]",
+    "solution": "def solve(a, k):\n    from collections import Counter\n    bins = [[] for _ in range(len(a) + 1)]\n    for x, n in Counter(a).items():\n        bins[n].append(x)\n    return [x for b in reversed(bins) for x in b][:k]\n\nprint(solve([8, 2, 5, 8, 5, 8], 2))",
+    "approach": {
+      "name": "Buckets"
+    },
+    "alternatives": [
+      {
+        "id": "heap",
+        "solution": "def solve(a, k):\n    from collections import Counter\n    return [x for x, n in Counter(a).most_common(k)]\n\nprint(solve([8, 2, 5, 8, 5, 8], 2))",
+        "name": "Heap"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-product-of-array-except-self",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Arrays & Hashing",
+    "title": "Product of Array Except Self",
+    "question": "For each index, multiply all other values without division.",
+    "input": "[2, 3, 5]",
+    "output": "[15, 10, 6]",
+    "solution": "def solve(a):\n    out = [1] * len(a)\n    left = right = 1\n    for i, x in enumerate(a):\n        out[i] = left\n        left *= x\n    for i in reversed(range(len(a))):\n        out[i] *= right\n        right *= a[i]\n    return out\n\nprint(solve([2, 3, 5]))",
+    "approach": {
+      "name": "Prefix and suffix",
+      "time": "n",
+      "space": "1"
+    },
+    "alternatives": [
+      {
+        "id": "brute-force",
+        "solution": "def solve(a):\n    from math import prod\n    return [prod(a[:i] + a[i+1:]) for i in range(len(a))]\n\nprint(solve([2, 3, 5]))",
+        "name": "Brute force",
+        "time": "n^2",
+        "space": "n"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-encode-and-decode-strings",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Arrays & Hashing",
+    "title": "Encode and Decode Strings",
+    "question": "Pack a list into one string, then recover the original list, including empty strings.",
+    "input": "[\"a:b\", \"\", \"go\"]",
+    "output": "['a:b', '', 'go']",
+    "solution": "def solve(words):\n    data = \"\".join(f\"{len(w)}:{w}\" for w in words)\n    out = []\n    i = 0\n    while i < len(data):\n        j = data.index(\":\", i)\n        size = int(data[i:j])\n        i = j + 1 + size\n        out.append(data[j + 1:i])\n    return out\n\nprint(solve([\"a:b\", \"\", \"go\"]))",
+    "approach": {
+      "name": "Length prefixes"
+    },
+    "alternatives": [
+      {
+        "id": "json-encoding",
+        "solution": "def solve(words):\n    import json\n    data = json.dumps(words)\n    return json.loads(data)\n\nprint(solve([\"a:b\", \"\", \"go\"]))",
+        "name": "JSON encoding"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-longest-consecutive-sequence",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Arrays & Hashing",
+    "title": "Longest Consecutive Sequence",
+    "question": "Find the longest run of consecutive integers, ignoring order and duplicates.",
+    "input": "[6, 2, 5, 4, 5]",
+    "output": "3",
+    "solution": "def solve(a):\n    values = set(a)\n    best = 0\n    for x in values:\n        if x - 1 not in values:\n            y = x\n            while y in values:\n                y += 1\n            best = max(best, y - x)\n    return best\n\nprint(solve([6, 2, 5, 4, 5]))",
+    "approach": {
+      "name": "Hash set",
+      "time": "n",
+      "space": "n"
+    },
+    "alternatives": [
+      {
+        "id": "sorting",
+        "solution": "def solve(a):\n    best = run = 0\n    prev = None\n    for x in sorted(set(a)):\n        run = run + 1 if prev == x - 1 else 1\n        best = max(best, run)\n        prev = x\n    return best\n\nprint(solve([6, 2, 5, 4, 5]))",
+        "name": "Sorting",
+        "time": "n log n",
+        "space": "n"
+      }
+    ]
+  }
+]

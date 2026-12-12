@@ -1,0 +1,23 @@
+[
+  {
+    "id": "cpp-last-digit",
+    "language": "C++",
+    "category": "Operators",
+    "subcategory": "Operators",
+    "title": "Last Digit",
+    "question": "Print the last decimal digit.",
+    "input": "123",
+    "output": "3",
+    "solution": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\nint main() {\n    cout << 123 % 10 << endl;\n}",
+    "approach": {
+      "name": "Modulo"
+    },
+    "alternatives": [
+      {
+        "id": "integer-division",
+        "name": "Integer division",
+        "solution": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\nint main() {\n    int n = 123;\n    cout << n - n / 10 * 10 << endl;\n}"
+      }
+    ]
+  }
+]

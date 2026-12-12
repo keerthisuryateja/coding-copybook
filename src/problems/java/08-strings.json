@@ -1,0 +1,23 @@
+[
+  {
+    "id": "java-string-length",
+    "language": "Java",
+    "category": "Strings",
+    "subcategory": "Strings",
+    "title": "String Length",
+    "question": "Print the length of the word.",
+    "input": "code",
+    "output": "4",
+    "solution": "class Main {\n    public static void main(String[] args) {\n        String s = \"code\";\n        System.out.println(s.length());\n    }\n}",
+    "approach": {
+      "name": "Stored length"
+    },
+    "alternatives": [
+      {
+        "id": "count-characters",
+        "name": "Count characters",
+        "solution": "class Main {\n    public static void main(String[] args) {\n        int n = 0;\n        for (char c : \"code\".toCharArray()) n++;\n        System.out.println(n);\n    }\n}"
+      }
+    ]
+  }
+]

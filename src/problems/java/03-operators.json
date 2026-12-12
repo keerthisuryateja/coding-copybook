@@ -1,0 +1,23 @@
+[
+  {
+    "id": "java-last-digit",
+    "language": "Java",
+    "category": "Operators",
+    "subcategory": "Operators",
+    "title": "Last Digit",
+    "question": "Print the last decimal digit.",
+    "input": "123",
+    "output": "3",
+    "solution": "class Main {\n    public static void main(String[] args) {\n        System.out.println(123 % 10);\n    }\n}",
+    "approach": {
+      "name": "Modulo"
+    },
+    "alternatives": [
+      {
+        "id": "integer-division",
+        "name": "Integer division",
+        "solution": "class Main {\n    public static void main(String[] args) {\n        int n = 123;\n        System.out.println(n - n / 10 * 10);\n    }\n}"
+      }
+    ]
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "sql-affordable-products",
+    "language": "SQL",
+    "category": "Filtering & WHERE",
+    "subcategory": "Filtering & WHERE",
+    "title": "Affordable Products",
+    "question": "Find products priced below 5.",
+    "input": "",
+    "output": "Pen",
+    "solution": "SELECT name FROM products\nWHERE price < 5;",
+    "tables": [
+      {
+        "name": "products",
+        "columns": [
+          "name",
+          "price"
+        ],
+        "rows": [
+          [
+            "Pen",
+            3
+          ],
+          [
+            "Pad",
+            8
+          ],
+          [
+            "Bag",
+            22
+          ]
+        ]
+      }
+    ],
+    "approach": {
+      "name": "Where clause"
+    },
+    "alternatives": [
+      {
+        "id": "filtered-cte",
+        "name": "Filtered CTE",
+        "solution": "WITH affordable AS (\n    SELECT * FROM products WHERE price < 5\n)\nSELECT name FROM affordable;"
+      }
+    ]
+  }
+]

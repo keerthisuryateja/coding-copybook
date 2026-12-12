@@ -1,0 +1,52 @@
+[
+  {
+    "id": "java-factorial",
+    "language": "Java",
+    "category": "Loops",
+    "subcategory": "Loops",
+    "title": "Factorial",
+    "question": "Calculate 5 factorial.",
+    "input": "5",
+    "output": "120",
+    "solution": "class Main {\n    public static void main(String[] args) {\n        int total = 1;\n        for (int i = 1; i <= 5; i++) {\n            total *= i;\n        }\n        System.out.println(total);\n    }\n}",
+    "approach": {
+      "name": "Space optimized",
+      "time": "n",
+      "space": "1"
+    },
+    "alternatives": [
+      {
+        "id": "recursion",
+        "name": "Recursion",
+        "time": "n",
+        "space": "n",
+        "solution": "class Main {\n    static int factorial(int x) {\n        return x < 2 ? 1 : x * factorial(x - 1);\n    }\n    public static void main(String[] args) {\n        System.out.println(factorial(5));\n    }\n}"
+      }
+    ]
+  },
+  {
+    "id": "java-running-sum",
+    "language": "Java",
+    "category": "Loops",
+    "subcategory": "Loops",
+    "title": "Running Sum",
+    "question": "Add the integers from 1 to 5.",
+    "input": "5",
+    "output": "15",
+    "solution": "class Main {\n    public static void main(String[] args) {\n        int total = 0;\n        for (int i = 1; i <= 5; i++) {\n            total += i;\n        }\n        System.out.println(total);\n    }\n}",
+    "approach": {
+      "name": "Brute force",
+      "time": "n",
+      "space": "1"
+    },
+    "alternatives": [
+      {
+        "id": "time-optimized",
+        "name": "Time optimized",
+        "time": "1",
+        "space": "1",
+        "solution": "class Main {\n    public static void main(String[] args) {\n        int n = 5;\n        System.out.println(n * (n + 1) / 2);\n    }\n}"
+      }
+    ]
+  }
+]

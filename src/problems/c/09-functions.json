@@ -1,0 +1,23 @@
+[
+  {
+    "id": "c-cube",
+    "language": "C",
+    "category": "Functions",
+    "subcategory": "Functions",
+    "title": "Cube",
+    "question": "Return the cube of a number.",
+    "input": "3",
+    "output": "27",
+    "solution": "#include <stdio.h>\nint cube(int x) {\n    return x * x * x;\n}\nint main(void) {\n    printf(\"%d\\n\", cube(3));\n    return 0;\n}",
+    "approach": {
+      "name": "Multiplication"
+    },
+    "alternatives": [
+      {
+        "id": "repeated-addition",
+        "name": "Repeated addition",
+        "solution": "#include <stdio.h>\n\nint main(void) {\n    int x = 3, cube = 0;\n    for (int i = 0; i < x; i++) cube += x * x;\n    printf(\"%d\", cube);\n    return 0;\n}"
+      }
+    ]
+  }
+]

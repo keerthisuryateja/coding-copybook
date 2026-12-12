@@ -1,0 +1,27 @@
+[
+  {
+    "id": "java-rectangle-area",
+    "language": "Java",
+    "category": "Variables & Data Types",
+    "subcategory": "Variables & Data Types",
+    "title": "Rectangle Area",
+    "question": "Calculate the area of a rectangle.",
+    "input": "6, 4",
+    "output": "24",
+    "solution": "class Main {\n    public static void main(String[] args) {\n        int width = 6;\n        int height = 4;\n        System.out.println(width * height);\n    }\n}",
+    "approach": {
+      "name": "Multiplication",
+      "time": "1",
+      "space": "1"
+    },
+    "alternatives": [
+      {
+        "id": "repeated-addition",
+        "name": "Repeated addition",
+        "time": "n",
+        "space": "1",
+        "solution": "class Main {\n    public static void main(String[] args) {\n        int area = 0;\n        for (int i = 0; i < 4; i++) {\n            area += 6;\n        }\n        System.out.println(area);\n    }\n}"
+      }
+    ]
+  }
+]

@@ -1,0 +1,339 @@
+import { useLayoutEffect, useRef, useState, type RefObject } from 'react'
+import {
+  ArrowRight,
+  ChevronRight,
+  CodeXml,
+  Search,
+  Settings,
+  CheckCircle2,
+  Circle,
+  CircleDashed,
+  X,
+} from 'lucide-react'
+import {
+  languages,
+  blind75,
+  basic,
+  isCollection,
+  starters,
+  programs,
+  approaches,
+  progressKey,
+  type Problem,
+} from '../library'
+import type { State } from '../practice'
+import { Logo } from './Navigation'
+import './catalog.css'
+
+const ordered = languages.flatMap(programs)
+export type Filters = {
+  language: string
+  query: string
+  category: string
+  status: string
+  difficulty: string
+  top: boolean
+  method: string
+  scroll: number
+}
+export function Catalog({
+  state,
+  update,
+  current,
+  settings,
+  filters,
+}: {
+  state: State
+  update: (changes: Partial<State>) => void
+  current: Problem
+  settings: () => void
+  filters: RefObject<Filters>
+}) {
+  const [language, setLanguage] = useState(filters.current.language)
+  const [query, setQuery] = useState(filters.current.query)
+  const [category, setCategory] = useState(filters.current.category)
+  const [status, setStatus] = useState(filters.current.status)
+  const [method, setMethod] = useState(filters.current.method)
+  const [difficulty, setDifficulty] = useState(filters.current.difficulty)
+  const [top, setTop] = useState(filters.current.top)
+  const isBasic = language === basic
+  const main = useRef<HTMLElement>(null)
+  useLayoutEffect(() => {
+    const el = main.current!
+    el.scrollTop = filters.current.scroll
+    return () => {
+      filters.current = {
+        language,
+        query,
+        category,
+        status,
+        method,
+        difficulty,
+        top,
+        scroll: el.scrollTop,
+      }
+    }
+  }, [language, query, category, status, method, difficulty, top, filters])
+  const pool = ordered.filter((p) =>
+    isCollection(language)
+      ? p.category === language
+      : !language || p.language === language,
+  )
+  const topic = (p: Problem) =>
+    isCollection(language) ? p.subcategory : p.category
+  function getStatus(p: Problem) {
+    const keys = approaches(p).map((a) => progressKey(p, a.id))
+    if (keys.some((k) => state.completed.includes(k))) return 'Completed'
+    if (keys.some((k) => state.progress[k]?.copies.some((c) => c?.text)))
+      return 'In progress'
+    return 'Not started'
+  }
+  const done = starters.filter((p) => getStatus(p) === 'Completed').length
+  function resetStarters() {
+    if (
+      !window.confirm('Clear saved copies and completion for the Basic Top 15?')
+    )
+      return
+    const ids = new Set(starters.map((p) => p.id))
+    const progress = { ...state.progress }
+    for (const id of ids) delete progress[id]
+    update({
+      progress,
+      completed: state.completed.filter((id) => !ids.has(id)),
+    })
+  }
+  const results = (top ? starters : pool).filter(
+    (p) =>
+      (!category || category === topic(p)) &&
+      (!status || status === getStatus(p)) &&
+      (!difficulty || difficulty === p.difficulty) &&
+      (!method || approaches(p).some((a) => a.name.startsWith(method))) &&
+      [
+        p.title,
+        p.category,
+        p.subcategory,
+        p.category === blind75 ? 'NeetCode 75' : '',
+        p.language,
+        ...approaches(p).map((a) => a.name),
+      ]
+        .join(' ')
+        .toLowerCase()
+        .includes(query.toLowerCase().trim()),
+  )
+  function reset() {
+    setQuery('')
+    setCategory('')
+    setStatus('')
+    setLanguage('')
+    setMethod('')
+    setDifficulty('')
+    setTop(false)
+  }
+  const target = isBasic
+    ? results.includes(current)
+      ? current
+      : results[0]
+    : current
+  const resume = isBasic
+    ? target && getStatus(target) !== 'Not started'
+    : !!Object.keys(state.progress).length
+  return (
+    <>
+      <header className="catalog-head">
+        <div className="brand">
+          <CodeXml />
+          CodeCopy
+        </div>
+        <span className="caption">Coding Copybook</span>
+        <button className="settings" aria-label="Settings" onClick={settings}>
+          <Settings />
+        </button>
+      </header>
+      <main className="catalog" ref={main}>
+        <div className="collection">
+          <div className="catalog-title">
+            <h1>All problems</h1>
+            {target && (
+              <a className="continue" href={'#/practice/' + target.id}>
+                {resume ? 'Resume' : 'Start practice'}
+                <span>{target.title}</span>
+                <ArrowRight />
+              </a>
+            )}
+          </div>
+          <div className="languages">
+            {['', 'Python', basic, blind75, ...languages.slice(1)].map((l) => (
+              <button
+                key={l}
+                aria-pressed={l === language}
+                onClick={() => {
+                  setLanguage(l)
+                  setDifficulty('')
+                  setTop(false)
+                  setMethod('')
+                  setCategory('')
+                }}
+              >
+                {l && !isCollection(l) && <Logo name={l} />}
+                {l || 'All languages'}
+              </button>
+            ))}
+          </div>
+          {isBasic && (
+            <div className="starters">
+              <button aria-pressed={top} onClick={() => setTop(!top)}>
+                Top 15
+              </button>
+              <progress
+                aria-label="Top 15 progress"
+                value={done}
+                max={starters.length}
+              />
+              <span>
+                {done}/{starters.length} completed (
+                {Math.round((done * 100) / starters.length)}%)
+              </span>
+              <button onClick={resetStarters}>Reset Top 15 progress</button>
+            </div>
+          )}
+          <div className="filters">
+            <div className="find">
+              <Search />
+              <input
+                type="search"
+                placeholder="Search problems or approaches..."
+                aria-label="Search problems"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+              />
+            </div>
+            <select
+              aria-label="Topic"
+              value={category}
+              onChange={(e) => setCategory(e.target.value)}
+            >
+              <option value="">All topics</option>
+              {[...new Set(pool.map(topic))].sort().map((c) => (
+                <option key={c}>{c}</option>
+              ))}
+            </select>
+            {isBasic ? (
+              <select
+                aria-label="Difficulty"
+                value={difficulty}
+                onChange={(e) => setDifficulty(e.target.value)}
+              >
+                <option value="">All difficulties</option>
+                <option>Easy</option>
+                <option>Medium</option>
+              </select>
+            ) : (
+              <select
+                aria-label="Approach filter"
+                value={method}
+                onChange={(e) => setMethod(e.target.value)}
+              >
+                <option value="">All approaches</option>
+                {[
+                  'Brute force',
+                  'Time optimized',
+                  'Space optimized',
+                  'Dynamic programming',
+                  'Recursion',
+                ].map((m) => (
+                  <option key={m}>{m}</option>
+                ))}
+              </select>
+            )}
+            <select
+              aria-label="Progress"
+              value={status}
+              onChange={(e) => setStatus(e.target.value)}
+            >
+              <option value="">All progress</option>
+              {['Not started', 'In progress', 'Completed'].map((s) => (
+                <option key={s}>{s}</option>
+              ))}
+            </select>
+          </div>
+          <div className="matches">
+            <span aria-live="polite">
+              {results.length} problem{results.length === 1 ? '' : 's'}
+            </span>
+            {(language || query || category || status || method) && (
+              <button onClick={reset}>
+                <X />
+                Reset filters
+              </button>
+            )}
+          </div>
+          <div className="directory">
+            <div className="entry labels">
+              <span>Problem</span>
+              <span>Language</span>
+              <span>Topic</span>
+              <span>{isBasic ? 'Difficulty' : 'Approaches'}</span>
+            </div>
+            {results.map((p) => {
+              const progress = getStatus(p)
+              const Icon =
+                progress === 'Completed'
+                  ? CheckCircle2
+                  : progress === 'In progress'
+                    ? CircleDashed
+                    : Circle
+              const methods = approaches(p)
+              const selected =
+                methods.find((a) => method && a.name.startsWith(method)) ??
+                methods.find(
+                  (a) =>
+                    query.trim() &&
+                    a.name.toLowerCase().includes(query.trim().toLowerCase()),
+                )
+              return (
+                <a
+                  className="entry"
+                  key={p.id}
+                  href={
+                    '#/practice/' + p.id + (selected ? '/' + selected.id : '')
+                  }
+                >
+                  <strong>
+                    <Icon
+                      aria-label={progress}
+                      className={
+                        progress === 'Completed'
+                          ? 'done'
+                          : progress === 'In progress'
+                            ? 'started'
+                            : ''
+                      }
+                    />
+                    {p.title}
+                  </strong>
+                  <span className="lang">
+                    <Logo name={p.language} />
+                    {p.language}
+                  </span>
+                  <span className="category">{topic(p)}</span>
+                  <span
+                    className="count"
+                    title={methods.map((a) => a.name).join(', ')}
+                  >
+                    {isBasic ? p.difficulty : methods.length}
+                  </span>
+                  <ChevronRight />
+                </a>
+              )
+            })}
+            {!results.length && (
+              <p>
+                No matching problems. Try another search or reset the filters.
+              </p>
+            )}
+          </div>
+        </div>
+      </main>
+    </>
+  )
+}

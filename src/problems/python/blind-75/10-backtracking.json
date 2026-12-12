@@ -1,0 +1,44 @@
+[
+  {
+    "id": "python-blind75-combination-sum",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Backtracking",
+    "title": "Combination Sum",
+    "question": "Find unique combinations of distinct positive candidates that sum to the target. Values may repeat. Sort the results.",
+    "input": "[2, 3, 7], 7",
+    "output": "[[2, 2, 3], [7]]",
+    "solution": "def solve(nums, target):\n    nums.sort()\n    out = []\n    def search(i, left, path):\n        if left == 0:\n            out.append(path)\n        for j in range(i, len(nums)):\n            if nums[j] > left:\n                break\n            search(j, left - nums[j], path + [nums[j]])\n    search(0, target, [])\n    return out\n\nprint(solve([2, 3, 7], 7))",
+    "approach": {
+      "name": "Backtracking"
+    },
+    "alternatives": [
+      {
+        "id": "dynamic-programming",
+        "solution": "def solve(nums, target):\n    ways = [[] for _ in range(target + 1)]\n    ways[0] = [[]]\n    for x in sorted(nums):\n        for n in range(x, target + 1):\n            ways[n].extend(p + [x] for p in ways[n-x])\n    return sorted(ways[target])\n\nprint(solve([2, 3, 7], 7))",
+        "name": "Dynamic programming"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-word-search",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Backtracking",
+    "title": "Word Search",
+    "question": "Can you spell the word by moving up, down, left or right without reusing a cell?",
+    "input": "[\"ca\", \"rt\"], \"cat\"",
+    "output": "True",
+    "solution": "def solve(board, word):\n    rows, cols = len(board), len(board[0])\n    def visit(i, j, k, used):\n        if k == len(word):\n            return True\n        if not (0 <= i < rows and 0 <= j < cols):\n            return False\n        if (i, j) in used or board[i][j] != word[k]:\n            return False\n        used = used | {(i, j)}\n        return any(visit(i+x, j+y, k+1, used)\n                   for x, y in [(1, 0), (-1, 0), (0, 1), (0, -1)])\n    return any(visit(i, j, 0, set()) for i in range(rows)\n               for j in range(cols))\n\nprint(solve([\"ca\", \"rt\"], \"cat\"))",
+    "approach": {
+      "name": "Recursion"
+    },
+    "alternatives": [
+      {
+        "id": "stack-search",
+        "solution": "def solve(board, word):\n    rows, cols = len(board), len(board[0])\n    stack = [(i, j, set()) for i in range(rows)\n             for j in range(cols)]\n    while stack:\n        i, j, used = stack.pop()\n        if not (0 <= i < rows and 0 <= j < cols):\n            continue\n        if (i, j) in used or board[i][j] != word[len(used)]:\n            continue\n        if len(used) + 1 == len(word):\n            return True\n        for x, y in [(1, 0), (-1, 0), (0, 1), (0, -1)]:\n            stack.append((i+x, j+y, used | {(i, j)}))\n    return False\n\nprint(solve([\"ca\", \"rt\"], \"cat\"))",
+        "name": "Stack search"
+      }
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "sql-rank-scores",
+    "language": "SQL",
+    "category": "Window Functions",
+    "subcategory": "Window Functions",
+    "title": "Rank Scores",
+    "question": "Rank players by descending score.",
+    "input": "",
+    "output": "Ali  1\nSam  2",
+    "solution": "SELECT player,\n    RANK() OVER (ORDER BY score DESC)\nFROM games\nORDER BY score DESC;",
+    "tables": [
+      {
+        "name": "games",
+        "columns": [
+          "player",
+          "score"
+        ],
+        "rows": [
+          [
+            "Ali",
+            9
+          ],
+          [
+            "Sam",
+            7
+          ]
+        ]
+      }
+    ],
+    "approach": {
+      "name": "Window rank"
+    },
+    "alternatives": [
+      {
+        "id": "correlated-count",
+        "name": "Correlated count",
+        "solution": "SELECT g.player, 1 + (\n    SELECT COUNT(*) FROM games h\n    WHERE h.score > g.score\n)\nFROM games g ORDER BY g.score DESC;"
+      }
+    ]
+  }
+]

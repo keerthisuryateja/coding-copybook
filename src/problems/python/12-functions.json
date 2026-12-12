@@ -1,0 +1,23 @@
+[
+  {
+    "id": "python-square",
+    "language": "Python",
+    "category": "Functions",
+    "subcategory": "Functions",
+    "title": "Square",
+    "question": "Define and call a function that squares a number.",
+    "input": "8",
+    "output": "64",
+    "solution": "def square(x):\n    return x * x\n\nprint(square(8))",
+    "approach": {
+      "name": "Named function"
+    },
+    "alternatives": [
+      {
+        "id": "lambda",
+        "name": "Lambda",
+        "solution": "square = lambda x: x ** 2\nprint(square(8))"
+      }
+    ]
+  }
+]

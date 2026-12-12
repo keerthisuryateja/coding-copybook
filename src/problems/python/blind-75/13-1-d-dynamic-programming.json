@@ -1,0 +1,236 @@
+[
+  {
+    "id": "python-blind75-climbing-stairs",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "1-D Dynamic Programming",
+    "title": "Climbing Stairs",
+    "question": "Count ways to climb n steps using strides of one or two.",
+    "input": "6",
+    "output": "13",
+    "solution": "def solve(n):\n    a = b = 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a\n\nprint(solve(6))",
+    "approach": {
+      "name": "Space optimized",
+      "time": "n",
+      "space": "1"
+    },
+    "alternatives": [
+      {
+        "id": "memoization",
+        "solution": "def solve(n):\n    from functools import cache\n    @cache\n    def ways(x):\n        if x < 2:\n            return 1\n        return ways(x-1) + ways(x-2)\n    return ways(n)\n\nprint(solve(6))",
+        "name": "Memoization",
+        "time": "n",
+        "space": "n"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-house-robber",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "1-D Dynamic Programming",
+    "title": "House Robber",
+    "question": "Maximize the sum of nonadjacent values in a row of houses.",
+    "input": "[4, 1, 3, 6]",
+    "output": "10",
+    "solution": "def solve(a):\n    skip = take = 0\n    for x in a:\n        skip, take = max(skip, take), skip + x\n    return max(skip, take)\n\nprint(solve([4, 1, 3, 6]))",
+    "approach": {
+      "name": "Space optimized",
+      "time": "n",
+      "space": "1"
+    },
+    "alternatives": [
+      {
+        "id": "memoization",
+        "solution": "def solve(a):\n    from functools import cache\n    @cache\n    def best(i):\n        if i >= len(a):\n            return 0\n        return max(best(i+1), a[i] + best(i+2))\n    return best(0)\n\nprint(solve([4, 1, 3, 6]))",
+        "name": "Memoization",
+        "time": "n",
+        "space": "n"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-house-robber-ii",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "1-D Dynamic Programming",
+    "title": "House Robber II",
+    "question": "Maximize the sum of nonadjacent values when the first and last houses are also adjacent.",
+    "input": "[4, 1, 3, 6]",
+    "output": "7",
+    "solution": "def solve(a):\n    if len(a) == 1:\n        return a[0]\n    def line(a):\n        skip = take = 0\n        for x in a:\n            skip, take = max(skip, take), skip + x\n        return max(skip, take)\n    return max(line(a[:-1]), line(a[1:]))\n\nprint(solve([4, 1, 3, 6]))",
+    "approach": {
+      "name": "Two linear scans"
+    },
+    "alternatives": [
+      {
+        "id": "memoization",
+        "solution": "def solve(a):\n    if len(a) == 1:\n        return a[0]\n    def line(a):\n        from functools import cache\n        @cache\n        def best(i):\n            if i >= len(a):\n                return 0\n            return max(best(i+1), a[i] + best(i+2))\n        return best(0)\n    return max(line(a[:-1]), line(a[1:]))\n\nprint(solve([4, 1, 3, 6]))",
+        "name": "Memoization"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-longest-palindromic-substring",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "1-D Dynamic Programming",
+    "title": "Longest Palindromic Substring",
+    "question": "Return the earliest longest contiguous palindrome.",
+    "input": "\"civicday\"",
+    "output": "civic",
+    "solution": "def solve(s):\n    start = size = 0\n    for i in range(len(s)):\n        for j in (i, i+1):\n            l, r = i, j\n            while l >= 0 and r < len(s) and s[l] == s[r]:\n                if r-l+1 > size:\n                    start, size = l, r-l+1\n                l -= 1\n                r += 1\n    return s[start:start+size]\n\nprint(solve(\"civicday\"))",
+    "approach": {
+      "name": "Center expansion",
+      "time": "n^2",
+      "space": "1"
+    },
+    "alternatives": [
+      {
+        "id": "brute-force",
+        "solution": "def solve(s):\n    for n in range(len(s), 0, -1):\n        for i in range(len(s)-n+1):\n            part = s[i:i+n]\n            if part == part[::-1]:\n                return part\n    return \"\"\n\nprint(solve(\"civicday\"))",
+        "name": "Brute force"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-palindromic-substrings",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "1-D Dynamic Programming",
+    "title": "Palindromic Substrings",
+    "question": "Count palindromic substrings, counting different start positions separately.",
+    "input": "\"abba\"",
+    "output": "6",
+    "solution": "def solve(s):\n    count = 0\n    for i in range(len(s)):\n        for j in (i, i+1):\n            l, r = i, j\n            while l >= 0 and r < len(s) and s[l] == s[r]:\n                count += 1\n                l -= 1\n                r += 1\n    return count\n\nprint(solve(\"abba\"))",
+    "approach": {
+      "name": "Center expansion",
+      "time": "n^2",
+      "space": "1"
+    },
+    "alternatives": [
+      {
+        "id": "brute-force",
+        "solution": "def solve(s):\n    count = 0\n    for i in range(len(s)):\n        for j in range(i+1, len(s)+1):\n            t = s[i:j]\n            count += t == t[::-1]\n    return count\n\nprint(solve(\"abba\"))",
+        "name": "Brute force"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-decode-ways",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "1-D Dynamic Programming",
+    "title": "Decode Ways",
+    "question": "Count ways to decode digits using 1 through 26 for A through Z. Codes cannot start with zero.",
+    "input": "\"121\"",
+    "output": "3",
+    "solution": "def solve(s):\n    a, b = 0, 1\n    for i, c in enumerate(s):\n        ways = b if c != \"0\" else 0\n        if i and \"10\" <= s[i-1:i+1] <= \"26\":\n            ways += a\n        a, b = b, ways\n    return b\n\nprint(solve(\"121\"))",
+    "approach": {
+      "name": "Space optimized",
+      "time": "n",
+      "space": "1"
+    },
+    "alternatives": [
+      {
+        "id": "memoization",
+        "solution": "def solve(s):\n    from functools import cache\n    @cache\n    def ways(i):\n        if i == len(s):\n            return 1\n        if s[i] == \"0\":\n            return 0\n        total = ways(i+1)\n        if i+1 < len(s) and int(s[i:i+2]) <= 26:\n            total += ways(i+2)\n        return total\n    return ways(0)\n\nprint(solve(\"121\"))",
+        "name": "Memoization",
+        "time": "n",
+        "space": "n"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-coin-change",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "1-D Dynamic Programming",
+    "title": "Coin Change",
+    "question": "Find the fewest coins needed to reach the amount, using each denomination any number of times. Return -1 if impossible.",
+    "input": "[1, 3, 4], 6",
+    "output": "2",
+    "solution": "def solve(coins, amount):\n    best = [0] + [amount + 1] * amount\n    for x in coins:\n        for i in range(x, amount+1):\n            best[i] = min(best[i], 1 + best[i-x])\n    return best[-1] if best[-1] <= amount else -1\n\nprint(solve([1, 3, 4], 6))",
+    "approach": {
+      "name": "Dynamic programming"
+    },
+    "alternatives": [
+      {
+        "id": "breadth-first-search",
+        "solution": "def solve(coins, amount):\n    seen = {0}\n    level = {0}\n    steps = 0\n    while level:\n        if amount in level:\n            return steps\n        level = {i+x for i in level for x in coins\n                 if i+x <= amount} - seen\n        seen.update(level)\n        steps += 1\n    return -1\n\nprint(solve([1, 3, 4], 6))",
+        "name": "Breadth-first search"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-maximum-product-subarray",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "1-D Dynamic Programming",
+    "title": "Maximum Product Subarray",
+    "question": "Find the highest product of a nonempty contiguous subarray.",
+    "input": "[-2, 3, -4, 0]",
+    "output": "24",
+    "solution": "def solve(a):\n    lo = hi = best = a[0]\n    for i in range(1, len(a)):\n        x = a[i]\n        choices = x, x * lo, x * hi\n        lo, hi = min(choices), max(choices)\n        best = max(best, hi)\n    return best\n\nprint(solve([-2, 3, -4, 0]))",
+    "approach": {
+      "name": "Time optimized",
+      "time": "n",
+      "space": "1"
+    },
+    "alternatives": [
+      {
+        "id": "brute-force",
+        "solution": "def solve(a):\n    best = a[0]\n    for i in range(len(a)):\n        product = 1\n        for j in range(i, len(a)):\n            product *= a[j]\n            best = max(best, product)\n    return best\n\nprint(solve([-2, 3, -4, 0]))",
+        "name": "Brute force",
+        "time": "n^2",
+        "space": "1"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-word-break",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "1-D Dynamic Programming",
+    "title": "Word Break",
+    "question": "Can the string be split into words from the dictionary? Words may be reused.",
+    "input": "\"sunrise\", [\"sun\", \"rise\", \"run\"]",
+    "output": "True",
+    "solution": "def solve(s, words):\n    ok = [True] + [False] * len(s)\n    for i in range(len(s)):\n        if ok[i]:\n            for w in words:\n                if s.startswith(w, i):\n                    ok[i+len(w)] = True\n    return ok[-1]\n\nprint(solve(\"sunrise\", [\"sun\", \"rise\", \"run\"]))",
+    "approach": {
+      "name": "Dynamic programming"
+    },
+    "alternatives": [
+      {
+        "id": "memoization",
+        "solution": "def solve(s, words):\n    from functools import cache\n    @cache\n    def can(i):\n        if i == len(s):\n            return True\n        return any(can(i+len(w)) for w in words\n                   if w and s.startswith(w, i))\n    return can(0)\n\nprint(solve(\"sunrise\", [\"sun\", \"rise\", \"run\"]))",
+        "name": "Memoization"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-longest-increasing-subsequence",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "1-D Dynamic Programming",
+    "title": "Longest Increasing Subsequence",
+    "question": "Return the length of the longest strictly increasing subsequence. Elements may be skipped.",
+    "input": "[5, 1, 4, 2, 8]",
+    "output": "3",
+    "solution": "def solve(a):\n    from bisect import bisect_left\n    tails = []\n    for x in a:\n        i = bisect_left(tails, x)\n        if i == len(tails):\n            tails.append(x)\n        else:\n            tails[i] = x\n    return len(tails)\n\nprint(solve([5, 1, 4, 2, 8]))",
+    "approach": {
+      "name": "Time optimized",
+      "time": "n log n",
+      "space": "n"
+    },
+    "alternatives": [
+      {
+        "id": "dynamic-programming",
+        "solution": "def solve(a):\n    best = [1] * len(a)\n    for i, x in enumerate(a):\n        for j in range(i):\n            if a[j] < x:\n                best[i] = max(best[i], best[j] + 1)\n    return max(best, default=0)\n\nprint(solve([5, 1, 4, 2, 8]))",
+        "name": "Dynamic programming",
+        "time": "n^2",
+        "space": "n"
+      }
+    ]
+  }
+]

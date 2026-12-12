@@ -1,0 +1,48 @@
+[
+  {
+    "id": "python-blind75-unique-paths",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "2-D Dynamic Programming",
+    "title": "Unique Paths",
+    "question": "Count paths from the top left to the bottom right of an m by n grid using only right and down steps.",
+    "input": "3, 4",
+    "output": "10",
+    "solution": "def solve(m, n):\n    from math import comb\n    return comb(m+n-2, m-1)\n\nprint(solve(3, 4))",
+    "approach": {
+      "name": "Combinations"
+    },
+    "alternatives": [
+      {
+        "id": "dynamic-programming",
+        "solution": "def solve(m, n):\n    row = [1] * n\n    for i in range(1, m):\n        for j in range(1, n):\n            row[j] += row[j-1]\n    return row[-1]\n\nprint(solve(3, 4))",
+        "name": "Dynamic programming",
+        "time": "m*n",
+        "space": "n"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-longest-common-subsequence",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "2-D Dynamic Programming",
+    "title": "Longest Common Subsequence",
+    "question": "Find the maximum length of a sequence that occurs in both strings in order, allowing skips.",
+    "input": "\"planet\", \"paint\"",
+    "output": "4",
+    "solution": "def solve(a, b):\n    row = [0] * (len(b)+1)\n    for x in a:\n        prev = 0\n        for j, y in enumerate(b, 1):\n            old = row[j]\n            if x == y:\n                row[j] = prev + 1\n            else:\n                row[j] = max(row[j-1], old)\n            prev = old\n    return row[-1]\n\nprint(solve(\"planet\", \"paint\"))",
+    "approach": {
+      "name": "Space optimized",
+      "time": "m*n",
+      "space": "n"
+    },
+    "alternatives": [
+      {
+        "id": "memoization",
+        "solution": "def solve(a, b):\n    from functools import cache\n    @cache\n    def length(i, j):\n        if i == len(a) or j == len(b):\n            return 0\n        if a[i] == b[j]:\n            return 1 + length(i+1, j+1)\n        return max(length(i+1, j), length(i, j+1))\n    return length(0, 0)\n\nprint(solve(\"planet\", \"paint\"))",
+        "name": "Memoization"
+      }
+    ]
+  }
+]

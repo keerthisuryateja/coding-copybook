@@ -1,0 +1,27 @@
+[
+  {
+    "id": "c-rectangle-area",
+    "language": "C",
+    "category": "Variables & Data Types",
+    "subcategory": "Variables & Data Types",
+    "title": "Rectangle Area",
+    "question": "Calculate the area of a rectangle.",
+    "input": "6, 4",
+    "output": "24",
+    "solution": "#include <stdio.h>\n\nint main(void) {\n    int width = 6;\n    int height = 4;\n    printf(\"%d\\n\", width * height);\n    return 0;\n}",
+    "approach": {
+      "name": "Multiplication",
+      "time": "1",
+      "space": "1"
+    },
+    "alternatives": [
+      {
+        "id": "repeated-addition",
+        "name": "Repeated addition",
+        "time": "n",
+        "space": "1",
+        "solution": "#include <stdio.h>\n\nint main(void) {\n    int area = 0;\n    for (int i = 0; i < 4; i++) {\n        area += 6;\n    }\n    printf(\"%d\\n\", area);\n    return 0;\n}"
+      }
+    ]
+  }
+]

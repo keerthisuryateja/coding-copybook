@@ -1,0 +1,46 @@
+[
+  {
+    "id": "sql-regional-totals",
+    "language": "SQL",
+    "category": "GROUP BY",
+    "subcategory": "GROUP BY",
+    "title": "Regional Totals",
+    "question": "Sum revenue by region.",
+    "input": "",
+    "output": "East  50\nWest  40",
+    "solution": "SELECT region, SUM(amount)\nFROM sales\nGROUP BY region\nORDER BY region;",
+    "tables": [
+      {
+        "name": "sales",
+        "columns": [
+          "region",
+          "amount"
+        ],
+        "rows": [
+          [
+            "East",
+            20
+          ],
+          [
+            "West",
+            40
+          ],
+          [
+            "East",
+            30
+          ]
+        ]
+      }
+    ],
+    "approach": {
+      "name": "Group by"
+    },
+    "alternatives": [
+      {
+        "id": "window-sum",
+        "name": "Window sum",
+        "solution": "SELECT DISTINCT region,\n    SUM(amount) OVER (PARTITION BY region)\nFROM sales\nORDER BY region;"
+      }
+    ]
+  }
+]

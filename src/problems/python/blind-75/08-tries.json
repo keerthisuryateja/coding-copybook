@@ -1,0 +1,65 @@
+[
+  {
+    "id": "python-blind75-implement-trie-prefix-tree",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Tries",
+    "title": "Implement Trie (Prefix Tree)",
+    "question": "Insert the words, then report whether the query is a complete word and whether it is a prefix.",
+    "input": "[\"mint\", \"mine\"], \"min\"",
+    "output": "(False, True)",
+    "solution": "def solve(words, query):\n    root = {}\n    for word in words:\n        n = root\n        for c in word:\n            n = n.setdefault(c, {})\n        n[None] = True\n    n = root\n    for c in query:\n        if c not in n:\n            return False, False\n        n = n[c]\n    return None in n, True\n\nprint(solve([\"mint\", \"mine\"], \"min\"))",
+    "approach": {
+      "name": "Nested dictionaries"
+    },
+    "alternatives": [
+      {
+        "id": "prefix-sets",
+        "solution": "def solve(words, query):\n    prefixes = set()\n    for w in words:\n        for i in range(len(w) + 1):\n            prefixes.add(w[:i])\n    return query in set(words), query in prefixes\n\nprint(solve([\"mint\", \"mine\"], \"min\"))",
+        "name": "Prefix sets"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-design-add-and-search-words-data-structure",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Tries",
+    "title": "Design Add and Search Words Data Structure",
+    "question": "Store the words and test a pattern where each dot matches exactly one character.",
+    "input": "[\"fox\", \"fin\"], \"f.x\"",
+    "output": "True",
+    "solution": "def solve(words, pattern):\n    root = {}\n    for word in words:\n        n = root\n        for c in word:\n            n = n.setdefault(c, {})\n        n[None] = True\n    def match(n, i):\n        if i == len(pattern):\n            return None in n\n        c = pattern[i]\n        if c == \".\":\n            return any(match(n[k], i+1) for k in n if k)\n        return c in n and match(n[c], i+1)\n    return match(root, 0)\n\nprint(solve([\"fox\", \"fin\"], \"f.x\"))",
+    "approach": {
+      "name": "Trie search"
+    },
+    "alternatives": [
+      {
+        "id": "brute-force",
+        "solution": "def solve(words, pattern):\n    for w in words:\n        if len(w) != len(pattern):\n            continue\n        if all(p == \".\" or p == c for p, c in zip(pattern, w)):\n            return True\n    return False\n\nprint(solve([\"fox\", \"fin\"], \"f.x\"))",
+        "name": "Brute force"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-word-search-ii",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Tries",
+    "title": "Word Search II",
+    "question": "Find all listed words reachable by horizontal or vertical steps without reusing a cell. Sort the matches.",
+    "input": "[\"ca\", \"rt\"], [\"cat\", \"car\", \"art\", \"at\"]",
+    "output": "['at', 'cat']",
+    "solution": "def solve(board, words):\n    root = {}\n    for word in words:\n        n = root\n        for c in word:\n            n = n.setdefault(c, {})\n        n[None] = word\n    rows, cols = len(board), len(board[0])\n    found = set()\n    def walk(i, j, n, used):\n        if not (0 <= i < rows and 0 <= j < cols):\n            return\n        c = board[i][j]\n        if (i, j) in used or c not in n:\n            return\n        n = n[c]\n        if None in n:\n            found.add(n[None])\n        for x, y in [(1, 0), (-1, 0), (0, 1), (0, -1)]:\n            walk(i+x, j+y, n, used | {(i, j)})\n    for i in range(rows):\n        for j in range(cols):\n            walk(i, j, root, set())\n    return sorted(found)\n\nprint(solve([\"ca\", \"rt\"], [\"cat\", \"car\", \"art\", \"at\"]))",
+    "approach": {
+      "name": "Trie pruning"
+    },
+    "alternatives": [
+      {
+        "id": "individual-searches",
+        "solution": "def solve(board, words):\n    def exists(word):\n        rows, cols = len(board), len(board[0])\n        def visit(i, j, k, used):\n            if k == len(word):\n                return True\n            if not (0 <= i < rows and 0 <= j < cols):\n                return False\n            if (i, j) in used or board[i][j] != word[k]:\n                return False\n            used = used | {(i, j)}\n            return any(visit(i+x, j+y, k+1, used)\n                       for x, y in [(1, 0), (-1, 0), (0, 1), (0, -1)])\n        return any(visit(i, j, 0, set()) for i in range(rows)\n                   for j in range(cols))\n    return sorted({w for w in words if exists(w)})\n\nprint(solve([\"ca\", \"rt\"], [\"cat\", \"car\", \"art\", \"at\"]))",
+        "name": "Individual searches"
+      }
+    ]
+  }
+]

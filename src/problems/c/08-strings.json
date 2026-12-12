@@ -1,0 +1,23 @@
+[
+  {
+    "id": "c-string-length",
+    "language": "C",
+    "category": "Strings",
+    "subcategory": "Strings",
+    "title": "String Length",
+    "question": "Print the length of the word.",
+    "input": "code",
+    "output": "4",
+    "solution": "#include <stdio.h>\n\nint main(void) {\n    char s[] = \"code\";\n    printf(\"%d\\n\", (int)sizeof(s) - 1);\n    return 0;\n}",
+    "approach": {
+      "name": "Array size"
+    },
+    "alternatives": [
+      {
+        "id": "count-characters",
+        "name": "Count characters",
+        "solution": "#include <stdio.h>\n\nint main(void) {\n    char s[] = \"code\";\n    int n = 0;\n    while (s[n]) n++;\n    printf(\"%d\\n\", n);\n    return 0;\n}"
+      }
+    ]
+  }
+]

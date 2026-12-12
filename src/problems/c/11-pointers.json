@@ -1,0 +1,23 @@
+[
+  {
+    "id": "c-dereference",
+    "language": "C",
+    "category": "Pointers",
+    "subcategory": "Pointers",
+    "title": "Dereference",
+    "question": "Read a value through a pointer.",
+    "input": "7",
+    "output": "7",
+    "solution": "#include <stdio.h>\n\nint main(void) {\n    int value = 7;\n    int *ptr = &value;\n    printf(\"%d\", *ptr);\n    return 0;\n}",
+    "approach": {
+      "name": "Dereference"
+    },
+    "alternatives": [
+      {
+        "id": "pointer-indexing",
+        "name": "Pointer indexing",
+        "solution": "#include <stdio.h>\n\nint main(void) {\n    int value = 7;\n    int *ptr = &value;\n    printf(\"%d\", ptr[0]);\n    return 0;\n}"
+      }
+    ]
+  }
+]

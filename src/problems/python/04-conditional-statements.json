@@ -1,0 +1,23 @@
+[
+  {
+    "id": "python-even-or-odd",
+    "language": "Python",
+    "category": "Conditional Statements",
+    "subcategory": "Conditional Statements",
+    "title": "Even or Odd",
+    "question": "Check whether the integer is even or odd.",
+    "input": "n = 7",
+    "output": "Odd",
+    "solution": "n = 7\nif n % 2 == 0:\n    print(\"Even\")\nelse:\n    print(\"Odd\")",
+    "approach": {
+      "name": "Modulo"
+    },
+    "alternatives": [
+      {
+        "id": "bitwise-test",
+        "name": "Bitwise test",
+        "solution": "n = 7\nprint(\"Odd\" if n & 1 else \"Even\")"
+      }
+    ]
+  }
+]

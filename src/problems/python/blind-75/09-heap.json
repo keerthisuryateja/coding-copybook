@@ -1,0 +1,23 @@
+[
+  {
+    "id": "python-blind75-find-median-from-data-stream",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Heap",
+    "title": "Find Median from Data Stream",
+    "question": "Report the median after each new integer arrives.",
+    "input": "[8, 2, 6, 4]",
+    "output": "[8, 5.0, 6, 5.0]",
+    "solution": "def solve(stream):\n    from heapq import heappush, heappop\n    lo, hi, out = [], [], []\n    for x in stream:\n        heappush(lo, -x)\n        heappush(hi, -heappop(lo))\n        if len(hi) > len(lo):\n            heappush(lo, -heappop(hi))\n        m = -lo[0]\n        if len(hi) == len(lo):\n            m = (m + hi[0]) / 2\n        out.append(m)\n    return out\n\nprint(solve([8, 2, 6, 4]))",
+    "approach": {
+      "name": "Two heaps"
+    },
+    "alternatives": [
+      {
+        "id": "sorted-insertion",
+        "solution": "def solve(stream):\n    from bisect import insort\n    a, out = [], []\n    for x in stream:\n        insort(a, x)\n        i = len(a) // 2\n        out.append(a[i] if len(a) % 2 else (a[i-1] + a[i]) / 2)\n    return out\n\nprint(solve([8, 2, 6, 4]))",
+        "name": "Sorted insertion"
+      }
+    ]
+  }
+]

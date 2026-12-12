@@ -1,0 +1,23 @@
+[
+  {
+    "id": "python-stack",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Data Structures & Algorithms",
+    "title": "Stack",
+    "question": "Remove and print the top item from a stack.",
+    "input": "2, 5",
+    "output": "5",
+    "solution": "stack = []\nstack.append(2)\nstack.append(5)\nprint(stack.pop())",
+    "approach": {
+      "name": "List"
+    },
+    "alternatives": [
+      {
+        "id": "deque",
+        "name": "Deque",
+        "solution": "from collections import deque\nstack = deque([2, 5])\nprint(stack.pop())"
+      }
+    ]
+  }
+]

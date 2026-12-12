@@ -1,0 +1,23 @@
+[
+  {
+    "id": "cpp-reference-alias",
+    "language": "C++",
+    "category": "References",
+    "subcategory": "References",
+    "title": "Reference Alias",
+    "question": "Double a value through a reference.",
+    "input": "6",
+    "output": "12",
+    "solution": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\nint main() {\n    int x = 6;\n    int &ref = x;\n    ref *= 2;\n    cout << x;\n}",
+    "approach": {
+      "name": "Local reference"
+    },
+    "alternatives": [
+      {
+        "id": "pass-by-reference",
+        "name": "Pass by reference",
+        "solution": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\nvoid doubleValue(int &x) {\n    x *= 2;\n}\nint main() {\n    int x = 6;\n    doubleValue(x);\n    cout << x;\n}"
+      }
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "sql-open-orders",
+    "language": "SQL",
+    "category": "Common Table Expressions",
+    "subcategory": "Common Table Expressions",
+    "title": "Open Orders",
+    "question": "Count pending orders.",
+    "input": "",
+    "output": "1",
+    "solution": "WITH pending AS (\n    SELECT id FROM orders\n    WHERE status = 'open'\n)\nSELECT COUNT(*) FROM pending;",
+    "tables": [
+      {
+        "name": "orders",
+        "columns": [
+          "id",
+          "status"
+        ],
+        "rows": [
+          [
+            1,
+            "open"
+          ],
+          [
+            2,
+            "paid"
+          ]
+        ]
+      }
+    ],
+    "approach": {
+      "name": "CTE"
+    },
+    "alternatives": [
+      {
+        "id": "aggregate-filter",
+        "name": "Aggregate filter",
+        "solution": "SELECT COUNT(*) FILTER (WHERE status = 'open')\nFROM orders;"
+      }
+    ]
+  }
+]

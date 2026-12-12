@@ -1,0 +1,27 @@
+[
+  {
+    "id": "javascript-rectangle-area",
+    "language": "JavaScript",
+    "category": "Variables & Data Types",
+    "subcategory": "Variables & Data Types",
+    "title": "Rectangle Area",
+    "question": "Calculate the area of a rectangle.",
+    "input": "6, 4",
+    "output": "24",
+    "solution": "let width = 6;\nlet height = 4;\nconsole.log(width * height);",
+    "approach": {
+      "name": "Multiplication",
+      "time": "1",
+      "space": "1"
+    },
+    "alternatives": [
+      {
+        "id": "repeated-addition",
+        "name": "Repeated addition",
+        "time": "n",
+        "space": "1",
+        "solution": "let area = 0;\nfor (let i = 0; i < 4; i++) {\n    area += 6;\n}\nconsole.log(area);"
+      }
+    ]
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "python-blind75-number-of-islands",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Graphs",
+    "title": "Number of Islands",
+    "question": "Count groups of 1s connected along shared edges.",
+    "input": "[\"1100\", \"0101\", \"0001\"]",
+    "output": "2",
+    "solution": "def solve(board):\n    rows, cols = len(board), len(board[0])\n    land = {(i, j) for i in range(rows) for j in range(cols)\n            if board[i][j] == \"1\"}\n    count = 0\n    while land:\n        count += 1\n        stack = [land.pop()]\n        while stack:\n            i, j = stack.pop()\n            for x, y in [(1, 0), (-1, 0), (0, 1), (0, -1)]:\n                p = i+x, j+y\n                if p in land:\n                    land.remove(p)\n                    stack.append(p)\n    return count\n\nprint(solve([\"1100\", \"0101\", \"0001\"]))",
+    "approach": {
+      "name": "Flood fill"
+    },
+    "alternatives": [
+      {
+        "id": "recursion",
+        "solution": "def solve(board):\n    rows, cols = len(board), len(board[0])\n    land = {(i, j) for i in range(rows) for j in range(cols)\n            if board[i][j] == \"1\"}\n    def visit(i, j):\n        if (i, j) in land:\n            land.remove((i, j))\n            for x, y in [(1, 0), (-1, 0), (0, 1), (0, -1)]:\n                visit(i+x, j+y)\n    count = 0\n    while land:\n        visit(*next(iter(land)))\n        count += 1\n    return count\n\nprint(solve([\"1100\", \"0101\", \"0001\"]))",
+        "name": "Recursion"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-clone-graph",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Graphs",
+    "title": "Clone Graph",
+    "question": "Clone a connected undirected graph starting at node 0. Create independent nodes with the same edges and print the cloned adjacency list.",
+    "input": "[[1], [0, 2], [1]]",
+    "output": "[[1], [0, 2], [1]]",
+    "solution": "class Node:\n    def __init__(self, value):\n        self.value = value\n        self.neighbors = []\n\ndef clone(start):\n    copies = {}\n    def visit(node):\n        if node not in copies:\n            copies[node] = Node(node.value)\n            for other in node.neighbors:\n                copies[node].neighbors.append(visit(other))\n        return copies[node]\n    return visit(start)\n\nedges = [[1], [0, 2], [1]]\nnodes = [Node(i) for i in range(len(edges))]\nfor node, row in zip(nodes, edges):\n    node.neighbors = [nodes[j] for j in row]\n\nroot = clone(nodes[0])\nrows = [None] * len(nodes)\nstack = [root]\nwhile stack:\n    node = stack.pop()\n    if rows[node.value] is None:\n        rows[node.value] = [n.value for n in node.neighbors]\n        stack.extend(node.neighbors)\nprint(rows)",
+    "approach": {
+      "name": "Depth-first search"
+    },
+    "alternatives": [
+      {
+        "id": "breadth-first-search",
+        "name": "Breadth-first search",
+        "solution": "class Node:\n    def __init__(self, value):\n        self.value = value\n        self.neighbors = []\n\ndef clone(start):\n    from collections import deque\n    copies = {start: Node(start.value)}\n    queue = deque([start])\n    while queue:\n        node = queue.popleft()\n        for other in node.neighbors:\n            if other not in copies:\n                copies[other] = Node(other.value)\n                queue.append(other)\n            copies[node].neighbors.append(copies[other])\n    return copies[start]\n\nedges = [[1], [0, 2], [1]]\nnodes = [Node(i) for i in range(len(edges))]\nfor node, row in zip(nodes, edges):\n    node.neighbors = [nodes[j] for j in row]\n\nroot = clone(nodes[0])\nrows = [None] * len(nodes)\nstack = [root]\nwhile stack:\n    node = stack.pop()\n    if rows[node.value] is None:\n        rows[node.value] = [n.value for n in node.neighbors]\n        stack.extend(node.neighbors)\nprint(rows)"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-pacific-atlantic-water-flow",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Graphs",
+    "title": "Pacific Atlantic Water Flow",
+    "question": "Find cells draining to both top or left and bottom or right borders. Water moves to equal or lower neighbors along edges.",
+    "input": "[[1, 2], [3, 4]]",
+    "output": "[(0, 1), (1, 0), (1, 1)]",
+    "solution": "def solve(board):\n    rows, cols = len(board), len(board[0])\n    def reach(starts):\n        seen = set(starts)\n        stack = list(seen)\n        while stack:\n            i, j = stack.pop()\n            for x, y in [(1, 0), (-1, 0), (0, 1), (0, -1)]:\n                r, c = i+x, j+y\n                if not (0 <= r < rows and 0 <= c < cols):\n                    continue\n                if (r, c) in seen or board[r][c] < board[i][j]:\n                    continue\n                seen.add((r, c))\n                stack.append((r, c))\n        return seen\n    a = [(0, j) for j in range(cols)]\n    b = [(rows-1, j) for j in range(cols)]\n    a += [(i, 0) for i in range(rows)]\n    b += [(i, cols-1) for i in range(rows)]\n    return sorted(reach(a) & reach(b))\n\nprint(solve([[1, 2], [3, 4]]))",
+    "approach": {
+      "name": "Reverse traversal"
+    },
+    "alternatives": [
+      {
+        "id": "brute-force",
+        "solution": "def solve(board):\n    rows, cols = len(board), len(board[0])\n    def drains(start):\n        seen, stack = set(), [start]\n        a = b = False\n        while stack:\n            i, j = stack.pop()\n            if (i, j) in seen:\n                continue\n            seen.add((i, j))\n            a |= i == 0 or j == 0\n            b |= i == rows-1 or j == cols-1\n            for x, y in [(1, 0), (-1, 0), (0, 1), (0, -1)]:\n                r, c = i+x, j+y\n                if 0 <= r < rows and 0 <= c < cols:\n                    if board[r][c] <= board[i][j]:\n                        stack.append((r, c))\n        return a and b\n    return [(i, j) for i in range(rows) for j in range(cols)\n            if drains((i, j))]\n\nprint(solve([[1, 2], [3, 4]]))",
+        "name": "Brute force"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-course-schedule",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Graphs",
+    "title": "Course Schedule",
+    "question": "Each pair gives a course and its prerequisite. Can all n courses be completed?",
+    "input": "3, [(1, 0), (2, 1)]",
+    "output": "True",
+    "solution": "def solve(n, pairs):\n    from graphlib import TopologicalSorter, CycleError\n    g = TopologicalSorter()\n    for a, b in pairs:\n        g.add(a, b)\n    try:\n        g.prepare()\n        return True\n    except CycleError:\n        return False\n\nprint(solve(3, [(1, 0), (2, 1)]))",
+    "approach": {
+      "name": "Topological sort"
+    },
+    "alternatives": [
+      {
+        "id": "cycle-detection",
+        "solution": "def solve(n, pairs):\n    adj = [[] for _ in range(n)]\n    for a, b in pairs:\n        adj[a].append(b)\n    state = [0] * n\n    def visit(i):\n        if state[i]:\n            return state[i] == 2\n        state[i] = 1\n        if not all(visit(j) for j in adj[i]):\n            return False\n        state[i] = 2\n        return True\n    return all(visit(i) for i in range(n))\n\nprint(solve(3, [(1, 0), (2, 1)]))",
+        "name": "Cycle detection"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-number-of-connected-components-in-an-undirected-graph",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Graphs",
+    "title": "Number of Connected Components in an Undirected Graph",
+    "question": "Count connected groups including isolated vertices numbered 0 through n-1.",
+    "input": "5, [(0, 2), (1, 2), (3, 4)]",
+    "output": "2",
+    "solution": "def solve(n, edges):\n    parent = list(range(n))\n    def root(i):\n        while i != parent[i]:\n            parent[i] = parent[parent[i]]\n            i = parent[i]\n        return i\n    for a, b in edges:\n        parent[root(a)] = root(b)\n    return len({root(i) for i in range(n)})\n\nprint(solve(5, [(0, 2), (1, 2), (3, 4)]))",
+    "approach": {
+      "name": "Union-find"
+    },
+    "alternatives": [
+      {
+        "id": "depth-first-search",
+        "solution": "def solve(n, edges):\n    adj = [[] for _ in range(n)]\n    for i, j in edges:\n        adj[i].append(j)\n        adj[j].append(i)\n    seen = set()\n    def visit(i):\n        if i not in seen:\n            seen.add(i)\n            for j in adj[i]:\n                visit(j)\n    count = 0\n    for i in range(n):\n        if i not in seen:\n            count += 1\n            visit(i)\n    return count\n\nprint(solve(5, [(0, 2), (1, 2), (3, 4)]))",
+        "name": "Depth-first search"
+      }
+    ]
+  },
+  {
+    "id": "python-blind75-graph-valid-tree",
+    "language": "Python",
+    "category": "DSA \u00b7 Blind 75",
+    "subcategory": "Graphs",
+    "title": "Graph Valid Tree",
+    "question": "Do the undirected edges form one connected acyclic tree on n vertices?",
+    "input": "4, [(0, 1), (0, 2), (2, 3)]",
+    "output": "True",
+    "solution": "def solve(n, edges):\n    parent = list(range(n))\n    def root(i):\n        while i != parent[i]:\n            parent[i] = parent[parent[i]]\n            i = parent[i]\n        return i\n    for a, b in edges:\n        parent[root(a)] = root(b)\n    return len(edges) == n-1 and len({root(i) for i in range(n)}) == 1\n\nprint(solve(4, [(0, 1), (0, 2), (2, 3)]))",
+    "approach": {
+      "name": "Union-find"
+    },
+    "alternatives": [
+      {
+        "id": "depth-first-search",
+        "solution": "def solve(n, edges):\n    adj = [[] for _ in range(n)]\n    for i, j in edges:\n        adj[i].append(j)\n        adj[j].append(i)\n    seen = set()\n    def visit(i):\n        if i not in seen:\n            seen.add(i)\n            for j in adj[i]:\n                visit(j)\n    visit(0)\n    return len(edges) == n-1 and len(seen) == n\n\nprint(solve(4, [(0, 1), (0, 2), (2, 3)]))",
+        "name": "Depth-first search"
+      }
+    ]
+  }
+]

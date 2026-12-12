@@ -1,0 +1,23 @@
+[
+  {
+    "id": "c-larger-number",
+    "language": "C",
+    "category": "Conditional Statements",
+    "subcategory": "Conditional Statements",
+    "title": "Larger Number",
+    "question": "Print the larger of two numbers.",
+    "input": "8, 3",
+    "output": "8",
+    "solution": "#include <stdio.h>\n\nint main(void) {\n    int a = 8, b = 3;\n    printf(\"%d\\n\", (a > b ? a : b));\n    return 0;\n}",
+    "approach": {
+      "name": "Ternary operator"
+    },
+    "alternatives": [
+      {
+        "id": "if-else",
+        "name": "If / else",
+        "solution": "#include <stdio.h>\n\nint main(void) {\n    int a = 8, b = 3;\n    if (a > b) {\n        printf(\"%d\\n\", a);\n    } else {\n        printf(\"%d\\n\", b);\n    }\n    return 0;\n}"
+      }
+    ]
+  }
+]

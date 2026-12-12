@@ -1,0 +1,46 @@
+[
+  {
+    "id": "sql-above-average",
+    "language": "SQL",
+    "category": "Subqueries",
+    "subcategory": "Subqueries",
+    "title": "Above Average",
+    "question": "Find products priced above the average.",
+    "input": "",
+    "output": "Bag",
+    "solution": "SELECT name FROM products\nWHERE price > (\n    SELECT AVG(price) FROM products\n);",
+    "tables": [
+      {
+        "name": "products",
+        "columns": [
+          "name",
+          "price"
+        ],
+        "rows": [
+          [
+            "Pen",
+            3
+          ],
+          [
+            "Pad",
+            8
+          ],
+          [
+            "Bag",
+            22
+          ]
+        ]
+      }
+    ],
+    "approach": {
+      "name": "Subquery"
+    },
+    "alternatives": [
+      {
+        "id": "window-average",
+        "name": "Window average",
+        "solution": "SELECT name FROM (\n    SELECT name, price, AVG(price) OVER () AS avg_price\n    FROM products\n) AS ranked\nWHERE price > avg_price;"
+      }
+    ]
+  }
+]

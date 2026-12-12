@@ -1,0 +1,27 @@
+[
+  {
+    "id": "java-sum-to-n",
+    "language": "Java",
+    "category": "Recursion",
+    "subcategory": "Recursion",
+    "title": "Sum to N",
+    "question": "Sum the integers from 1 through n.",
+    "input": "3",
+    "output": "6",
+    "solution": "class Main {\n    static int sum(int x) {\n        return x == 0 ? 0 : x + sum(x - 1);\n    }\n    public static void main(String[] args) {\n        System.out.println(sum(3));\n    }\n}",
+    "approach": {
+      "name": "Recursion",
+      "time": "n",
+      "space": "n"
+    },
+    "alternatives": [
+      {
+        "id": "time-optimized",
+        "name": "Time optimized",
+        "time": "1",
+        "space": "1",
+        "solution": "class Main {\n    public static void main(String[] args) {\n        int n = 3;\n        System.out.println(n * (n + 1) / 2);\n    }\n}"
+      }
+    ]
+  }
+]
