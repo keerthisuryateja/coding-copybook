@@ -4,7 +4,7 @@ import arrays from '../src/problems/python/blind-75/01-arrays-hashing.json' with
 test('Python DSA collection, approach selection and Ctrl+Enter', async ({
   page,
 }) => {
-  await page.goto('/')
+  await page.goto('/#/problems')
   await page.getByRole('button', { name: 'DSA · Blind 75' }).click()
   await expect(page.locator('a.entry')).toHaveCount(75)
   await page

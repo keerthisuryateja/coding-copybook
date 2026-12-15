@@ -42,25 +42,37 @@ export function Catalog({
   current,
   settings,
   filters,
+  initialQuery,
 }: {
   state: State
   update: (changes: Partial<State>) => void
   current: Problem
   settings: () => void
   filters: RefObject<Filters>
+  initialQuery?: string
 }) {
-  const [language, setLanguage] = useState(filters.current.language)
-  const [query, setQuery] = useState(filters.current.query)
-  const [category, setCategory] = useState(filters.current.category)
-  const [status, setStatus] = useState(filters.current.status)
-  const [method, setMethod] = useState(filters.current.method)
-  const [difficulty, setDifficulty] = useState(filters.current.difficulty)
-  const [top, setTop] = useState(filters.current.top)
+  const [language, setLanguage] = useState(
+    initialQuery ? '' : filters.current.language,
+  )
+  const [query, setQuery] = useState(initialQuery ?? filters.current.query)
+  const [category, setCategory] = useState(
+    initialQuery ? '' : filters.current.category,
+  )
+  const [status, setStatus] = useState(
+    initialQuery ? '' : filters.current.status,
+  )
+  const [method, setMethod] = useState(
+    initialQuery ? '' : filters.current.method,
+  )
+  const [difficulty, setDifficulty] = useState(
+    initialQuery ? '' : filters.current.difficulty,
+  )
+  const [top, setTop] = useState(initialQuery ? false : filters.current.top)
   const isBasic = language === basic
   const main = useRef<HTMLElement>(null)
   useLayoutEffect(() => {
     const el = main.current!
-    el.scrollTop = filters.current.scroll
+    el.scrollTop = initialQuery ? 0 : filters.current.scroll
     return () => {
       filters.current = {
         language,
@@ -73,14 +85,24 @@ export function Catalog({
         scroll: el.scrollTop,
       }
     }
-  }, [language, query, category, status, method, difficulty, top, filters])
+  }, [
+    language,
+    query,
+    category,
+    status,
+    method,
+    difficulty,
+    top,
+    filters,
+    initialQuery,
+  ])
   const pool = ordered.filter((p) =>
     isCollection(language)
       ? p.category === language
       : !language || p.language === language,
   )
   const topic = (p: Problem) =>
-    isCollection(language) ? p.subcategory : p.category
+    isCollection(p.category) ? p.subcategory : p.category
   function getStatus(p: Problem) {
     const keys = approaches(p).map((a) => progressKey(p, a.id))
     if (keys.some((k) => state.completed.includes(k))) return 'Completed'
@@ -140,11 +162,11 @@ export function Catalog({
   return (
     <>
       <header className="catalog-head">
-        <div className="brand">
+        <a className="brand" href="#/roadmap">
           <CodeXml />
           CodeCopy
-        </div>
-        <span className="caption">Coding Copybook</span>
+        </a>
+        <span className="caption">All problems</span>
         <button className="settings" aria-label="Settings" onClick={settings}>
           <Settings />
         </button>

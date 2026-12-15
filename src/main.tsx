@@ -26,6 +26,7 @@ import {
   type Problem,
 } from './library'
 import { Catalog, type Filters } from './components/Catalog'
+import { Roadmap } from './components/Roadmap'
 import { usePractice, blank, fresh, errors, type Copy } from './practice'
 import { Editor } from './components/Editor'
 import { Header, Sidebar } from './components/Navigation'
@@ -67,14 +68,18 @@ function App() {
           prefs={prefs}
           configure={configure}
         />
-      ) : (
+      ) : route === 'problems' ? (
         <Catalog
+          key={slug || 'all'}
           filters={filters}
           update={practice.update}
           state={state}
           current={last}
           settings={() => configure(true)}
+          initialQuery={slug ? decodeURIComponent(slug) : undefined}
         />
+      ) : (
+        <Roadmap state={state} settings={() => configure(true)} />
       )}
       {prefs && (
         <Preferences
@@ -256,7 +261,7 @@ function Practice({
       />
       <main>
         <nav>
-          <a href="#" aria-label="All problems" title="All problems">
+          <a href="#/problems" aria-label="All problems" title="All problems">
             <House />
           </a>
           <ChevronRight />

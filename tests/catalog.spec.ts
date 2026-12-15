@@ -1,11 +1,18 @@
 import { test, expect } from '@playwright/test'
 import loops from '../src/problems/python/05-loops.json' with { type: 'json' }
 
+test('show the problem list directly by default', async ({ page }) => {
+  await page.goto('/#/problems')
+  await expect(page.locator('a.entry')).toHaveCount(421)
+  await expect(page.locator('.labels')).toContainText('Problem')
+  await expect(page.locator('a.entry').first()).toBeVisible()
+})
+
 test('filter problems and resume a separate draft per approach', async ({
   page,
 }) => {
-  await page.goto('/')
-  await expect(page.locator('a.entry')).toHaveCount(329)
+  await page.goto('/#/problems')
+  await expect(page.locator('a.entry')).toHaveCount(421)
   await page.getByRole('button', { name: 'Python' }).click()
   await page.getByLabel('Topic', { exact: true }).selectOption('Loops')
   await page.getByLabel('Approach filter').selectOption('Brute force')

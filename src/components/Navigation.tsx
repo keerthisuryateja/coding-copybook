@@ -127,7 +127,7 @@ export function Header({
       <button className="mobile" aria-label="Toggle topics" onClick={menu}>
         <Menu />
       </button>
-      <a href="#" className="brand" aria-label="All problems">
+      <a href="#/problems" className="brand" aria-label="All problems">
         <CodeXml />
         CodeCopy
       </a>

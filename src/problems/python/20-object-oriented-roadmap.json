@@ -1,0 +1,191 @@
+[
+  {
+    "id": "python-roadmap-class-and-object",
+    "language": "Python",
+    "category": "Object-Oriented Programming",
+    "subcategory": "OOP Fundamentals",
+    "title": "Class and Object",
+    "question": "Create a Student and print its name.",
+    "input": "name = Ada",
+    "output": "Ada",
+    "approach": {
+      "name": "Classes"
+    },
+    "solution": "class Student:\n    def __init__(self, name):\n        self.name = name\n\nstudent = Student(\"Ada\")\nprint(student.name)",
+    "alternatives": [
+      {
+        "id": "dataclass",
+        "name": "Dataclass",
+        "solution": "from dataclasses import dataclass\n\n@dataclass\nclass Student:\n    name: str\n\nprint(Student(\"Ada\").name)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-encapsulation",
+    "language": "Python",
+    "category": "Object-Oriented Programming",
+    "subcategory": "OOP Fundamentals",
+    "title": "Encapsulation",
+    "question": "Expose a balance only through a deposit method.",
+    "input": "deposit 40",
+    "output": "140",
+    "approach": {
+      "name": "Classes"
+    },
+    "solution": "class Account:\n    def __init__(self):\n        self.__balance = 100\n    def deposit(self, amount):\n        self.__balance += amount\n    def balance(self):\n        return self.__balance\n\naccount = Account()\naccount.deposit(40)\nprint(account.balance())",
+    "alternatives": [
+      {
+        "id": "property",
+        "name": "Property",
+        "solution": "class Account:\n    def __init__(self):\n        self._balance = 100\n    @property\n    def balance(self):\n        return self._balance\n    def deposit(self, amount):\n        self._balance += amount\n\naccount = Account()\naccount.deposit(40)\nprint(account.balance)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-inheritance",
+    "language": "Python",
+    "category": "Object-Oriented Programming",
+    "subcategory": "OOP Fundamentals",
+    "title": "Inheritance",
+    "question": "A Dog should inherit speak behavior from Animal.",
+    "input": "Dog",
+    "output": "Animal: Dog",
+    "approach": {
+      "name": "Classes"
+    },
+    "solution": "class Animal:\n    def speak(self):\n        return \"Animal: Dog\"\nclass Dog(Animal):\n    pass\nprint(Dog().speak())",
+    "alternatives": [
+      {
+        "id": "super-constructor",
+        "name": "Super constructor",
+        "solution": "class Animal:\n    def __init__(self, kind):\n        self.kind = kind\n    def speak(self):\n        return f\"Animal: {self.kind}\"\nclass Dog(Animal):\n    def __init__(self):\n        super().__init__(\"Dog\")\nprint(Dog().speak())"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-polymorphism",
+    "language": "Python",
+    "category": "Object-Oriented Programming",
+    "subcategory": "OOP Fundamentals",
+    "title": "Polymorphism",
+    "question": "Call area for Rectangle and Circle through their interface.",
+    "input": "rectangle, circle",
+    "output": "20 28.27",
+    "approach": {
+      "name": "Classes"
+    },
+    "solution": "from math import pi\nclass Rectangle:\n    def area(self):\n        return 4 * 5\nclass Circle:\n    def area(self):\n        return pi * 3 ** 2\nprint(Rectangle().area(), round(Circle().area(), 2))",
+    "alternatives": [
+      {
+        "id": "duck-typing",
+        "name": "Duck typing",
+        "solution": "from math import pi\nshapes = [lambda: 4 * 5, lambda: pi * 3 ** 2]\nprint(*[round(area(), 2) for area in shapes])"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-static-method",
+    "language": "Python",
+    "category": "Object-Oriented Programming",
+    "subcategory": "OOP Fundamentals",
+    "title": "Static Method",
+    "question": "Convert Celsius to Fahrenheit with a static method.",
+    "input": "25",
+    "output": "77.0",
+    "approach": {
+      "name": "Classes"
+    },
+    "solution": "class Weather:\n    @staticmethod\n    def to_fahrenheit(celsius):\n        return celsius * 9 / 5 + 32\nprint(Weather.to_fahrenheit(25))",
+    "alternatives": [
+      {
+        "id": "class-method",
+        "name": "Class method",
+        "solution": "class Weather:\n    scale = 9 / 5\n    @classmethod\n    def to_fahrenheit(cls, celsius):\n        return celsius * cls.scale + 32\nprint(Weather.to_fahrenheit(25))"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-singleton",
+    "language": "Python",
+    "category": "Object-Oriented Programming",
+    "subcategory": "OOP Fundamentals",
+    "title": "Singleton",
+    "question": "Every instance of Logger should share one object.",
+    "input": "create twice",
+    "output": "True",
+    "approach": {
+      "name": "Classes"
+    },
+    "solution": "class Logger:\n    instance = None\n    def __new__(cls):\n        if cls.instance is None:\n            cls.instance = super().__new__(cls)\n        return cls.instance\nprint(Logger() is Logger())",
+    "alternatives": [
+      {
+        "id": "module-level-state",
+        "name": "Module-level state",
+        "solution": "_logger = object()\ndef create_logger():\n    return _logger\nprint(create_logger() is create_logger())"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-abstract-class",
+    "language": "Python",
+    "category": "Object-Oriented Programming",
+    "subcategory": "Abstraction",
+    "title": "Abstract Class",
+    "question": "Implement a shape abstraction and print a square\u2019s area.",
+    "input": "side = 4",
+    "output": "16",
+    "approach": {
+      "name": "ABC"
+    },
+    "solution": "from abc import ABC, abstractmethod\nclass Shape(ABC):\n    @abstractmethod\n    def area(self):\n        pass\nclass Square(Shape):\n    def __init__(self, side):\n        self.side = side\n    def area(self):\n        return self.side ** 2\nprint(Square(4).area())",
+    "alternatives": [
+      {
+        "id": "protocol-by-convention",
+        "name": "Protocol by convention",
+        "solution": "class Square:\n    def __init__(self, side):\n        self.side = side\n    def area(self):\n        return self.side ** 2\nshape = Square(4)\nprint(shape.area())"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-composition",
+    "language": "Python",
+    "category": "Object-Oriented Programming",
+    "subcategory": "Relationships",
+    "title": "Composition",
+    "question": "A Car owns an Engine; print its engine type.",
+    "input": "engine = V8",
+    "output": "V8",
+    "approach": {
+      "name": "Composition"
+    },
+    "solution": "class Engine:\n    def __init__(self, kind):\n        self.kind = kind\nclass Car:\n    def __init__(self, engine):\n        self.engine = engine\ncar = Car(Engine(\"V8\"))\nprint(car.engine.kind)",
+    "alternatives": [
+      {
+        "id": "factory-method",
+        "name": "Factory method",
+        "solution": "class Car:\n    def __init__(self, kind):\n        self.engine_kind = kind\n    @classmethod\n    def with_engine(cls, kind):\n        return cls(kind)\nprint(Car.with_engine(\"V8\").engine_kind)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-method-resolution-order",
+    "language": "Python",
+    "category": "Object-Oriented Programming",
+    "subcategory": "Advanced OOP",
+    "title": "Method Resolution Order",
+    "question": "Print the method resolution order for class C.",
+    "input": "C inherits from A and B; both inherit from Root",
+    "output": "C A B Root",
+    "approach": {
+      "name": "MRO"
+    },
+    "solution": "class Root: pass\nclass A(Root): pass\nclass B(Root): pass\nclass C(A, B): pass\nprint(*[cls.__name__ for cls in C.mro()[:-1]])",
+    "alternatives": [
+      {
+        "id": "inspect-module",
+        "name": "Inspect module",
+        "solution": "from inspect import getmro\nclass Root: pass\nclass A(Root): pass\nclass B(Root): pass\nclass C(A, B): pass\nprint(*[cls.__name__ for cls in getmro(C)[:-1]])"
+      }
+    ]
+  }
+]

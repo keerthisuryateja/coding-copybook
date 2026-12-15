@@ -8,6 +8,8 @@ Pushes to main automatically build and deploy to GitHub Pages. To reproduce the 
 
 Run `npm ci` on a fresh checkout, then `npm run dev`. The production command `npm run build` creates a static site in `dist/`. Serve that directory from the root of a website.
 
+The home page is the single-column roadmap. Topics with matching exercises open the filtered catalog; **All problems** opens the full catalog at `#/problems`.
+
 ## Editing exercises
 
 The home page lists all exercises. Practice links use `#/practice/<problem-id>/<approach-id>`. The original solution uses the ID `default` and keeps its original progress. Completing all repetitions of any approach marks the problem complete. Checkmarks in the approach menu show which approaches are finished.

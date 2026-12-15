@@ -3,7 +3,7 @@ import { test, expect } from '@playwright/test'
 test('Basic Python topics, difficulty and Top 15 practice', async ({
   page,
 }) => {
-  await page.goto('/')
+  await page.goto('/#/problems')
   await page.getByRole('button', { name: 'Basic', exact: true }).click()
   const entries = page.locator('a.entry')
   await expect(entries).toHaveCount(96)

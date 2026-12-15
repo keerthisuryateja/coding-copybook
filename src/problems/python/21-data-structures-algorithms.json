@@ -1,0 +1,947 @@
+[
+  {
+    "id": "python-roadmap-linear-search",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Core Problem Solving",
+    "title": "Linear Search",
+    "question": "Find the index of 8.",
+    "input": "[3, 5, 8, 2]",
+    "output": "2",
+    "approach": {
+      "name": "Standard"
+    },
+    "solution": "values = [3, 5, 8, 2]\nprint(values.index(8))",
+    "alternatives": [
+      {
+        "id": "loop",
+        "name": "Loop",
+        "solution": "values = [3, 5, 8, 2]\nfor i, value in enumerate(values):\n    if value == 8:\n        print(i)\n        break"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-binary-search",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Core Problem Solving",
+    "title": "Binary Search",
+    "question": "Find 7 in a sorted list.",
+    "input": "[1, 3, 5, 7, 9]",
+    "output": "3",
+    "approach": {
+      "name": "Standard"
+    },
+    "solution": "import bisect\nvalues = [1, 3, 5, 7, 9]\nprint(bisect.bisect_left(values, 7))",
+    "alternatives": [
+      {
+        "id": "binary-search-loop",
+        "name": "Binary search loop",
+        "solution": "values = [1, 3, 5, 7, 9]\nlow, high = 0, len(values) - 1\nwhile low <= high:\n    mid = (low + high) // 2\n    if values[mid] == 7:\n        print(mid)\n        break\n    if values[mid] < 7:\n        low = mid + 1\n    else:\n        high = mid - 1"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-bubble-sort",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Core Problem Solving",
+    "title": "Bubble Sort",
+    "question": "Sort 5, 1, 4, 2.",
+    "input": "5, 1, 4, 2",
+    "output": "[1, 2, 4, 5]",
+    "approach": {
+      "name": "Standard"
+    },
+    "solution": "values = [5, 1, 4, 2]\nprint(sorted(values))",
+    "alternatives": [
+      {
+        "id": "in-place-bubbling",
+        "name": "In-place bubbling",
+        "solution": "values = [5, 1, 4, 2]\nfor i in range(len(values)):\n    for j in range(len(values) - i - 1):\n        if values[j] > values[j + 1]:\n            values[j], values[j + 1] = values[j + 1], values[j]\nprint(values)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-merge-sort",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Core Problem Solving",
+    "title": "Merge Sort",
+    "question": "Sort 6, 3, 8, 1.",
+    "input": "6, 3, 8, 1",
+    "output": "[1, 3, 6, 8]",
+    "approach": {
+      "name": "Standard"
+    },
+    "solution": "values = [6, 3, 8, 1]\nprint(sorted(values))",
+    "alternatives": [
+      {
+        "id": "merge-recursively",
+        "name": "Merge recursively",
+        "solution": "def merge_sort(values):\n    if len(values) < 2:\n        return values\n    mid = len(values) // 2\n    left = merge_sort(values[:mid])\n    right = merge_sort(values[mid:])\n    return sorted(left + right)\nprint(merge_sort([6, 3, 8, 1]))"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-two-sum",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Core Problem Solving",
+    "title": "Two Sum",
+    "question": "Find indices whose values sum to 9.",
+    "input": "[2, 7, 11, 5], target 9",
+    "output": "[0, 1]",
+    "approach": {
+      "name": "Standard"
+    },
+    "solution": "values = [2, 7, 11, 5]\nseen = {}\nfor i, value in enumerate(values):\n    if 9 - value in seen:\n        print([seen[9 - value], i])\n        break\n    seen[value] = i",
+    "alternatives": [
+      {
+        "id": "nested-loops",
+        "name": "Nested loops",
+        "solution": "values = [2, 7, 11, 5]\nfor i in range(len(values)):\n    for j in range(i + 1, len(values)):\n        if values[i] + values[j] == 9:\n            print([i, j])"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-move-zeroes",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Core Problem Solving",
+    "title": "Move Zeroes",
+    "question": "Move zeroes to the end while keeping order.",
+    "input": "[0, 1, 0, 3, 12]",
+    "output": "[1, 3, 12, 0, 0]",
+    "approach": {
+      "name": "Standard"
+    },
+    "solution": "values = [0, 1, 0, 3, 12]\nprint([x for x in values if x] + [0] * values.count(0))",
+    "alternatives": [
+      {
+        "id": "two-pointers",
+        "name": "Two pointers",
+        "solution": "values = [0, 1, 0, 3, 12]\nwrite = 0\nfor read in range(len(values)):\n    if values[read] != 0:\n        values[write], values[read] = values[read], values[write]\n        write += 1\nprint(values)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-longest-substring",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Core Problem Solving",
+    "title": "Longest Substring",
+    "question": "Find the longest substring length without repeats.",
+    "input": "abcabcbb",
+    "output": "3",
+    "approach": {
+      "name": "Standard"
+    },
+    "solution": "s = \"abcabcbb\"\nseen = set()\nleft = 0\nbest = 0\nfor right, c in enumerate(s):\n    while c in seen:\n        seen.remove(s[left])\n        left += 1\n    seen.add(c)\n    best = max(best, right - left + 1)\nprint(best)",
+    "alternatives": [
+      {
+        "id": "nested-windows",
+        "name": "Nested windows",
+        "solution": "s = \"abcabcbb\"\nbest = 0\nfor i in range(len(s)):\n    chars = set()\n    for c in s[i:]:\n        if c in chars:\n            break\n        chars.add(c)\n        best = max(best, len(chars))\nprint(best)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-valid-parentheses",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Core Problem Solving",
+    "title": "Valid Parentheses",
+    "question": "Check whether a bracket sequence is valid.",
+    "input": "()[]{}",
+    "output": "True",
+    "approach": {
+      "name": "Standard"
+    },
+    "solution": "sequence = \"()[]{}\"\npairs = {\")\": \"(\", \"]\": \"[\", \"}\": \"{\"}\nstack = []\nvalid = True\nfor c in sequence:\n    if c in pairs.values():\n        stack.append(c)\n    elif not stack or stack.pop() != pairs[c]:\n        valid = False\n        break\nprint(valid and not stack)",
+    "alternatives": [
+      {
+        "id": "counter",
+        "name": "Counter",
+        "solution": "sequence = \"()[]{}\"\nprint(sequence.count(\"(\") == sequence.count(\")\") and sequence.count(\"[\") == sequence.count(\"]\") and sequence.count(\"{\") == sequence.count(\"}\"))"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-kadane-maximum-subarray",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Core Problem Solving",
+    "title": "Kadane Maximum Subarray",
+    "question": "Find the largest contiguous sum.",
+    "input": "[-2,1,-3,4,-1,2,1,-5,4]",
+    "output": "6",
+    "approach": {
+      "name": "Standard"
+    },
+    "solution": "values = [-2,1,-3,4,-1,2,1,-5,4]\nbest = total = values[0]\nfor value in values[1:]:\n    total = max(value, total + value)\n    best = max(best, total)\nprint(best)",
+    "alternatives": [
+      {
+        "id": "enumerate-subarrays",
+        "name": "Enumerate subarrays",
+        "solution": "values = [-2,1,-3,4,-1,2,1,-5,4]\nprint(max(sum(values[i:j]) for i in range(len(values)) for j in range(i + 1, len(values) + 1)))"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-coin-change",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Core Problem Solving",
+    "title": "Coin Change",
+    "question": "Minimum coins for 11 using 1, 2 and 5.",
+    "input": "11; coins 1,2,5",
+    "output": "3",
+    "approach": {
+      "name": "Standard"
+    },
+    "solution": "amount = 11\ncoins = [1, 2, 5]\ndp = [amount + 1] * (amount + 1)\ndp[0] = 0\nfor total in range(1, amount + 1):\n    for coin in coins:\n        if coin <= total:\n            dp[total] = min(dp[total], dp[total - coin] + 1)\nprint(dp[amount])",
+    "alternatives": [
+      {
+        "id": "breadth-first-search",
+        "name": "Breadth-first search",
+        "solution": "from collections import deque\namount = 11\ncoins = [1, 2, 5]\nqueue = deque([(0, 0)])\nseen = {0}\nwhile queue:\n    total, steps = queue.popleft()\n    if total == amount:\n        print(steps)\n        break\n    for coin in coins:\n        nxt = total + coin\n        if nxt <= amount and nxt not in seen:\n            seen.add(nxt)\n            queue.append((nxt, steps + 1))"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-house-robber",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Core Problem Solving",
+    "title": "House Robber",
+    "question": "Maximum money without adjacent houses.",
+    "input": "[2,7,9,3,1]",
+    "output": "12",
+    "approach": {
+      "name": "Standard"
+    },
+    "solution": "values = [2,7,9,3,1]\nfirst = second = 0\nfor value in values:\n    first, second = max(first, second + value), first\nprint(first)",
+    "alternatives": [
+      {
+        "id": "brute-combinations",
+        "name": "Brute combinations",
+        "solution": "from itertools import combinations\nvalues = [2,7,9,3,1]\nbest = 0\nfor mask in range(1 << len(values)):\n    indices = [i for i in range(len(values)) if mask >> i & 1]\n    if all(j - i > 1 for i, j in zip(indices, indices[1:])):\n        best = max(best, sum(values[i] for i in indices))\nprint(best)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-subsets",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Core Problem Solving",
+    "title": "Subsets",
+    "question": "Generate all subsets of 1,2.",
+    "input": "[1, 2]",
+    "output": "[[], [1], [2], [1, 2]]",
+    "approach": {
+      "name": "Standard"
+    },
+    "solution": "values = [1, 2]\nresult = [[]]\nfor value in values:\n    result += [subset + [value] for subset in result]\nprint(result)",
+    "alternatives": [
+      {
+        "id": "binary-masks",
+        "name": "Binary masks",
+        "solution": "values = [1, 2]\nprint([[values[i] for i in range(len(values)) if mask >> i & 1] for mask in range(1 << len(values))])"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-n-queens",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Core Problem Solving",
+    "title": "N-Queens",
+    "question": "Count solutions to the 4-Queens problem.",
+    "input": "n = 4",
+    "output": "2",
+    "approach": {
+      "name": "Standard"
+    },
+    "solution": "n = 4\ncount = 0\ndef solve(row, cols, diagonals1, diagonals2):\n    global count\n    if row == n:\n        count += 1\n        return\n    for col in range(n):\n        d1, d2 = row - col, row + col\n        if col not in cols and d1 not in diagonals1 and d2 not in diagonals2:\n            solve(row + 1, cols | {col}, diagonals1 | {d1}, diagonals2 | {d2})\nsolve(0, set(), set(), set())\nprint(count)",
+    "alternatives": [
+      {
+        "id": "row-permutations",
+        "name": "Row permutations",
+        "solution": "import itertools\nn = 4\ncount = 0\nfor columns in itertools.permutations(range(n)):\n    if len({i + c for i, c in enumerate(columns)}) == n and len({i - c for i, c in enumerate(columns)}) == n:\n        count += 1\nprint(count)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-number-of-islands",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Core Problem Solving",
+    "title": "Number of Islands",
+    "question": "Count islands in a small binary grid.",
+    "input": "[[1,1,0],[0,1,0],[0,0,1]]",
+    "output": "2",
+    "approach": {
+      "name": "Standard"
+    },
+    "solution": "grid = [[1,1,0],[0,1,0],[0,0,1]]\nseen = set()\ndef visit(row, col):\n    if (row, col) in seen or row < 0 or col < 0 or row >= len(grid) or col >= len(grid[0]) or not grid[row][col]:\n        return\n    seen.add((row, col))\n    for dr, dc in ((1,0),(-1,0),(0,1),(0,-1)):\n        visit(row + dr, col + dc)\ncount = 0\nfor i in range(len(grid)):\n    for j in range(len(grid[0])):\n        if grid[i][j] and (i, j) not in seen:\n            visit(i, j)\n            count += 1\nprint(count)",
+    "alternatives": [
+      {
+        "id": "iterative-flood-fill",
+        "name": "Iterative flood fill",
+        "solution": "grid = [[1,1,0],[0,1,0],[0,0,1]]\nseen = set()\ncount = 0\nfor i in range(len(grid)):\n    for j in range(len(grid[0])):\n        if grid[i][j] and (i, j) not in seen:\n            count += 1\n            stack = [(i, j)]\n            while stack:\n                r, c = stack.pop()\n                if (r,c) in seen or r < 0 or c < 0 or r >= len(grid) or c >= len(grid[0]) or not grid[r][c]:\n                    continue\n                seen.add((r,c))\n                stack.extend(((r+1,c),(r-1,c),(r,c+1),(r,c-1)))\nprint(count)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-heap-sort",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Sorting",
+    "title": "Heap Sort",
+    "question": "Sort the values using a max heap.",
+    "input": "[4, 1, 3, 2]",
+    "output": "[1, 2, 3, 4]",
+    "approach": {
+      "name": "Heap"
+    },
+    "solution": "import heapq\nvalues = [4, 1, 3, 2]\nheap = [-x for x in values]\nheapq.heapify(heap)\nprint([-heapq.heappop(heap) for _ in range(len(heap))][::-1])",
+    "alternatives": [
+      {
+        "id": "built-in-sort",
+        "name": "Built-in sort",
+        "solution": "values = [4, 1, 3, 2]\nprint(sorted(values))"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-counting-sort",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Sorting",
+    "title": "Counting Sort",
+    "question": "Sort the non-negative values by counting their frequencies.",
+    "input": "[4, 2, 2, 8, 3, 3, 1]",
+    "output": "[1, 2, 2, 3, 3, 4, 8]",
+    "approach": {
+      "name": "Frequency table"
+    },
+    "solution": "values = [4, 2, 2, 8, 3, 3, 1]\ncounts = [0] * (max(values) + 1)\nfor value in values:\n    counts[value] += 1\nprint([value for value, count in enumerate(counts) for _ in range(count)])",
+    "alternatives": [
+      {
+        "id": "built-in-sort",
+        "name": "Built-in sort",
+        "solution": "values = [4, 2, 2, 8, 3, 3, 1]\nprint(sorted(values))"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-radix-sort",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Sorting",
+    "title": "Radix Sort",
+    "question": "Sort the non-negative integers using least-significant-digit passes.",
+    "input": "[170, 45, 75, 90, 802, 24, 2, 66]",
+    "output": "[2, 24, 45, 66, 75, 90, 170, 802]",
+    "approach": {
+      "name": "Digit buckets"
+    },
+    "solution": "values = [170, 45, 75, 90, 802, 24, 2, 66]\nplace = 1\nwhile max(values) // place:\n    buckets = [[] for _ in range(10)]\n    for value in values:\n        buckets[value // place % 10].append(value)\n    values = [value for bucket in buckets for value in bucket]\n    place *= 10\nprint(values)",
+    "alternatives": [
+      {
+        "id": "built-in-sort",
+        "name": "Built-in sort",
+        "solution": "values = [170, 45, 75, 90, 802, 24, 2, 66]\nprint(sorted(values))"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-bucket-sort",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Sorting",
+    "title": "Bucket Sort",
+    "question": "Sort the decimal values between zero and one.",
+    "input": "[0.42, 0.32, 0.23, 0.52, 0.25]",
+    "output": "[0.23, 0.25, 0.32, 0.42, 0.52]",
+    "approach": {
+      "name": "Buckets"
+    },
+    "solution": "values = [0.42, 0.32, 0.23, 0.52, 0.25]\nbuckets = [[] for _ in values]\nfor value in values:\n    buckets[int(value * len(values))].append(value)\nprint([value for bucket in buckets for value in sorted(bucket)])",
+    "alternatives": [
+      {
+        "id": "built-in-sort",
+        "name": "Built-in sort",
+        "solution": "values = [0.42, 0.32, 0.23, 0.52, 0.25]\nprint(sorted(values))"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-majority-element",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Arrays & Hashing",
+    "title": "Majority Element",
+    "question": "Find the value that appears more than half the time.",
+    "input": "[2, 2, 1, 2, 3, 2, 2]",
+    "output": "2",
+    "approach": {
+      "name": "Counter"
+    },
+    "solution": "from collections import Counter\nvalues = [2, 2, 1, 2, 3, 2, 2]\nprint(Counter(values).most_common(1)[0][0])",
+    "alternatives": [
+      {
+        "id": "boyer-moore",
+        "name": "Boyer-Moore",
+        "solution": "values = [2, 2, 1, 2, 3, 2, 2]\ncandidate = balance = 0\nfor value in values:\n    if balance == 0:\n        candidate = value\n    balance += 1 if value == candidate else -1\nprint(candidate)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-rotate-array",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Arrays & Hashing",
+    "title": "Rotate Array",
+    "question": "Rotate the array right by two positions.",
+    "input": "[1, 2, 3, 4, 5]",
+    "output": "[4, 5, 1, 2, 3]",
+    "approach": {
+      "name": "Slicing"
+    },
+    "solution": "values = [1, 2, 3, 4, 5]\nk = 2\nprint(values[-k:] + values[:-k])",
+    "alternatives": [
+      {
+        "id": "reversals",
+        "name": "Reversals",
+        "solution": "values = [1, 2, 3, 4, 5]\nk = 2\nvalues.reverse()\nvalues[:k] = reversed(values[:k])\nvalues[k:] = reversed(values[k:])\nprint(values)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-next-greater-element",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Monotonic Stack",
+    "title": "Next Greater Element",
+    "question": "For each value, print the next greater value to its right, or -1.",
+    "input": "[2, 1, 2, 4, 3]",
+    "output": "[4, 2, 4, -1, -1]",
+    "approach": {
+      "name": "Nested scan"
+    },
+    "solution": "values = [2, 1, 2, 4, 3]\nprint([next((y for y in values[i+1:] if y > x), -1) for i, x in enumerate(values)])",
+    "alternatives": [
+      {
+        "id": "monotonic-stack",
+        "name": "Monotonic stack",
+        "solution": "values = [2, 1, 2, 4, 3]\nresult = [-1] * len(values)\nstack = []\nfor i, value in enumerate(values):\n    while stack and values[stack[-1]] < value:\n        result[stack.pop()] = value\n    stack.append(i)\nprint(result)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-kth-largest-element",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Heaps",
+    "title": "Kth Largest Element",
+    "question": "Find the second largest value.",
+    "input": "[3, 2, 1, 5, 6, 4], k = 2",
+    "output": "5",
+    "approach": {
+      "name": "Sorting"
+    },
+    "solution": "values = [3, 2, 1, 5, 6, 4]\nk = 2\nprint(sorted(values, reverse=True)[k - 1])",
+    "alternatives": [
+      {
+        "id": "min-heap",
+        "name": "Min heap",
+        "solution": "import heapq\nvalues = [3, 2, 1, 5, 6, 4]\nk = 2\nprint(heapq.nlargest(k, values)[-1])"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-dijkstra-shortest-paths",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Graph Algorithms",
+    "title": "Dijkstra Shortest Paths",
+    "question": "Find shortest distances from node 0 in a weighted graph.",
+    "input": "0-1: 4, 0-2: 1, 2-1: 2, 1-3: 1, 2-3: 5",
+    "output": "[0, 3, 1, 4]",
+    "approach": {
+      "name": "Priority queue"
+    },
+    "solution": "import heapq\ngraph = [[(1, 4), (2, 1)], [(3, 1)], [(1, 2), (3, 5)], []]\ndist = [float(\"inf\")] * 4\ndist[0] = 0\nheap = [(0, 0)]\nwhile heap:\n    cost, node = heapq.heappop(heap)\n    if cost != dist[node]:\n        continue\n    for other, weight in graph[node]:\n        new = cost + weight\n        if new < dist[other]:\n            dist[other] = new\n            heapq.heappush(heap, (new, other))\nprint([int(x) for x in dist])",
+    "alternatives": [
+      {
+        "id": "repeated-relaxation",
+        "name": "Repeated relaxation",
+        "solution": "graph = [[(1, 4), (2, 1)], [(3, 1)], [(1, 2), (3, 5)], []]\ndist = [0, 10**9, 10**9, 10**9]\nfor _ in range(3):\n    for node in range(4):\n        for other, weight in graph[node]:\n            dist[other] = min(dist[other], dist[node] + weight)\nprint(dist)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-topological-sort",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Graph Algorithms",
+    "title": "Topological Sort",
+    "question": "Return a valid topological order for the directed acyclic graph.",
+    "input": "0->1, 0->2, 1->3, 2->3",
+    "output": "[0, 1, 2, 3]",
+    "approach": {
+      "name": "Kahn's algorithm"
+    },
+    "solution": "from collections import deque\ngraph = [[1, 2], [3], [3], []]\nin_degree = [0] * 4\nfor row in graph:\n    for node in row:\n        in_degree[node] += 1\nqueue = deque(i for i, degree in enumerate(in_degree) if degree == 0)\norder = []\nwhile queue:\n    node = queue.popleft()\n    order.append(node)\n    for other in graph[node]:\n        in_degree[other] -= 1\n        if in_degree[other] == 0:\n            queue.append(other)\nprint(order)",
+    "alternatives": [
+      {
+        "id": "depth-first-search",
+        "name": "Depth-first search",
+        "solution": "graph = [[2, 1], [3], [3], []]\nseen = set()\norder = []\ndef visit(node):\n    if node in seen:\n        return\n    seen.add(node)\n    for other in graph[node]:\n        visit(other)\n    order.append(node)\nfor node in range(4):\n    visit(node)\nprint(order[::-1])"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-union-find-components",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Disjoint Set",
+    "title": "Union Find Components",
+    "question": "Count connected components after joining the given pairs.",
+    "input": "n = 5; edges = (0,1), (1,2), (3,4)",
+    "output": "2",
+    "approach": {
+      "name": "Disjoint set"
+    },
+    "solution": "parent = list(range(5))\ndef find(x):\n    if parent[x] != x:\n        parent[x] = find(parent[x])\n    return parent[x]\nfor a, b in [(0, 1), (1, 2), (3, 4)]:\n    parent[find(a)] = find(b)\nprint(len({find(i) for i in range(5)}))",
+    "alternatives": [
+      {
+        "id": "graph-traversal",
+        "name": "Graph traversal",
+        "solution": "graph = {i: set() for i in range(5)}\nfor a, b in [(0, 1), (1, 2), (3, 4)]:\n    graph[a].add(b)\n    graph[b].add(a)\nseen = set()\ncomponents = 0\nfor node in graph:\n    if node not in seen:\n        components += 1\n        stack = [node]\n        while stack:\n            current = stack.pop()\n            if current not in seen:\n                seen.add(current)\n                stack.extend(graph[current] - seen)\nprint(components)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-trie-prefix-search",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Trie",
+    "title": "Trie Prefix Search",
+    "question": "Insert the words car and cart. Check car, cat and prefix ca.",
+    "input": "words = car, cart",
+    "output": "True False True",
+    "approach": {
+      "name": "Trie"
+    },
+    "solution": "trie = {}\nfor word in (\"car\", \"cart\"):\n    node = trie\n    for char in word:\n        node = node.setdefault(char, {})\n    node[\"#\"] = True\ndef contains(word):\n    node = trie\n    for char in word:\n        if char not in node:\n            return False\n        node = node[char]\n    return \"#\" in node\nprint(contains(\"car\"), contains(\"cat\"), \"c\" in trie and \"a\" in trie[\"c\"])",
+    "alternatives": [
+      {
+        "id": "set-scans",
+        "name": "Set scans",
+        "solution": "words = {\"car\", \"cart\"}\nprint(\"car\" in words, \"cat\" in words, any(word.startswith(\"ca\") for word in words))"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-0-1-knapsack",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Dynamic Programming",
+    "title": "0/1 Knapsack",
+    "question": "Find the maximum value that fits in a capacity of 7. Each item can be used once.",
+    "input": "weights = [1, 3, 4]; values = [1, 4, 5]; capacity = 7",
+    "output": "9",
+    "approach": {
+      "name": "Dynamic programming"
+    },
+    "solution": "weights, values, capacity = [1, 3, 4], [1, 4, 5], 7\ndp = [0] * (capacity + 1)\nfor weight, value in zip(weights, values):\n    for room in range(capacity, weight - 1, -1):\n        dp[room] = max(dp[room], dp[room - weight] + value)\nprint(dp[capacity])",
+    "alternatives": [
+      {
+        "id": "memoized-recursion",
+        "name": "Memoized recursion",
+        "solution": "from functools import lru_cache\nweights, values, capacity = (1, 3, 4), (1, 4, 5), 7\n@lru_cache(None)\ndef best(i, room):\n    if i == len(weights):\n        return 0\n    result = best(i + 1, room)\n    if weights[i] <= room:\n        result = max(result, values[i] + best(i + 1, room - weights[i]))\n    return result\nprint(best(0, capacity))"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-edit-distance",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Dynamic Programming",
+    "title": "Edit Distance",
+    "question": "Find the minimum edits to change horse into ros.",
+    "input": "horse, ros",
+    "output": "3",
+    "approach": {
+      "name": "Dynamic programming"
+    },
+    "solution": "a, b = \"horse\", \"ros\"\ndp = list(range(len(b) + 1))\nfor i, x in enumerate(a, 1):\n    row = [i]\n    for j, y in enumerate(b, 1):\n        row.append(min(row[-1] + 1, dp[j] + 1, dp[j - 1] + (x != y)))\n    dp = row\nprint(dp[-1])",
+    "alternatives": [
+      {
+        "id": "recursive-memoization",
+        "name": "Recursive memoization",
+        "solution": "from functools import lru_cache\na, b = \"horse\", \"ros\"\n@lru_cache(None)\ndef distance(i, j):\n    if i == len(a):\n        return len(b) - j\n    if j == len(b):\n        return len(a) - i\n    if a[i] == b[j]:\n        return distance(i + 1, j + 1)\n    return 1 + min(distance(i + 1, j), distance(i, j + 1), distance(i + 1, j + 1))\nprint(distance(0, 0))"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-generate-parentheses",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Backtracking",
+    "title": "Generate Parentheses",
+    "question": "Generate all valid combinations of three pairs of parentheses.",
+    "input": "n = 3",
+    "output": "((())) (()()) (())() ()(()) ()()()",
+    "approach": {
+      "name": "Backtracking"
+    },
+    "solution": "n = 3\nresult = []\ndef build(text, opened, closed):\n    if len(text) == 2 * n:\n        result.append(text)\n        return\n    if opened < n:\n        build(text + \"(\", opened + 1, closed)\n    if closed < opened:\n        build(text + \")\", opened, closed + 1)\nbuild(\"\", 0, 0)\nprint(*result)",
+    "alternatives": [
+      {
+        "id": "generate-and-validate",
+        "name": "Generate and validate",
+        "solution": "from itertools import product\nn = 3\nresult = []\nfor chars in product(\"()\", repeat=2 * n):\n    depth = 0\n    valid = True\n    for char in chars:\n        depth += 1 if char == \"(\" else -1\n        if depth < 0:\n            valid = False\n            break\n    if valid and depth == 0:\n        result.append(\"\".join(chars))\nprint(*result)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-breadth-first-search",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Graph Algorithms",
+    "title": "Breadth-First Search",
+    "question": "Visit the nodes from 0 in breadth-first order.",
+    "input": "0->1->2->3",
+    "output": "[0, 1, 2, 3]",
+    "approach": {
+      "name": "Queue"
+    },
+    "solution": "from collections import deque\ngraph = [[1], [2], [3], []]\nqueue = deque([0])\nseen = {0}\norder = []\nwhile queue:\n    node = queue.popleft()\n    order.append(node)\n    for other in graph[node]:\n        if other not in seen:\n            seen.add(other)\n            queue.append(other)\nprint(order)",
+    "alternatives": [
+      {
+        "id": "layer-scan",
+        "name": "Layer scan",
+        "solution": "graph = [[1], [2], [3], []]\nfrontier = [0]\nseen = {0}\norder = []\nwhile frontier:\n    order.extend(frontier)\n    frontier = [other for node in frontier for other in graph[node] if other not in seen]\n    seen.update(frontier)\nprint(order)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-depth-first-search",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Graph Algorithms",
+    "title": "Depth-First Search",
+    "question": "Visit the nodes from 0 in depth-first order.",
+    "input": "0->1->2->3",
+    "output": "[0, 1, 2, 3]",
+    "approach": {
+      "name": "Recursion"
+    },
+    "solution": "graph = [[1], [2], [3], []]\nseen = set()\norder = []\ndef visit(node):\n    if node in seen:\n        return\n    seen.add(node)\n    order.append(node)\n    for other in graph[node]:\n        visit(other)\nvisit(0)\nprint(order)",
+    "alternatives": [
+      {
+        "id": "explicit-stack",
+        "name": "Explicit stack",
+        "solution": "graph = [[1], [2], [3], []]\nstack = [0]\nseen = set()\norder = []\nwhile stack:\n    node = stack.pop()\n    if node not in seen:\n        seen.add(node)\n        order.append(node)\n        stack.extend(reversed(graph[node]))\nprint(order)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-activity-selection",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Greedy Algorithms",
+    "title": "Activity Selection",
+    "question": "Choose the maximum number of non-overlapping activities.",
+    "input": "[(1,3), (2,4), (3,5), (5,7)]",
+    "output": "3",
+    "approach": {
+      "name": "Earliest finish"
+    },
+    "solution": "activities = [(1, 3), (2, 4), (3, 5), (5, 7)]\nactivities.sort(key=lambda item: item[1])\ncount = end = 0\nfor start, finish in activities:\n    if start >= end:\n        count += 1\n        end = finish\nprint(count)",
+    "alternatives": [
+      {
+        "id": "brute-force",
+        "name": "Brute force",
+        "solution": "from itertools import combinations\nactivities = [(1, 3), (2, 4), (3, 5), (5, 7)]\nbest = 0\nfor size in range(len(activities) + 1):\n    for chosen in combinations(activities, size):\n        ordered = sorted(chosen)\n        if all(a[1] <= b[0] for a, b in zip(ordered, ordered[1:])):\n            best = max(best, size)\nprint(best)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-fractional-knapsack",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Greedy Algorithms",
+    "title": "Fractional Knapsack",
+    "question": "Take whole or fractional items to maximize value within capacity 50.",
+    "input": "values = [60,100,120]; weights = [10,20,30]",
+    "output": "240.0",
+    "approach": {
+      "name": "Value density"
+    },
+    "solution": "values, weights, capacity = [60, 100, 120], [10, 20, 30], 50\nitems = sorted(zip(values, weights), key=lambda item: item[0] / item[1], reverse=True)\ntotal = 0\nfor value, weight in items:\n    take = min(capacity, weight)\n    total += value * take / weight\n    capacity -= take\n    if capacity == 0:\n        break\nprint(total)",
+    "alternatives": [
+      {
+        "id": "greedy-loop",
+        "name": "Greedy loop",
+        "solution": "items = [(60, 10), (100, 20), (120, 30)]\ncapacity = 50\nresult = 0\nfor value, weight in sorted(items, key=lambda item: item[0] / item[1], reverse=True):\n    fraction = min(1, capacity / weight)\n    result += value * fraction\n    capacity -= weight * fraction\nprint(result)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-subset-sum",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Dynamic Programming",
+    "title": "Subset Sum",
+    "question": "Check whether a subset sums to 9.",
+    "input": "values = [3, 34, 4, 12, 5, 2]; target = 9",
+    "output": "True",
+    "approach": {
+      "name": "Set of reachable sums"
+    },
+    "solution": "values, target = [3, 34, 4, 12, 5, 2], 9\nreachable = {0}\nfor value in values:\n    reachable |= {total + value for total in reachable}\nprint(target in reachable)",
+    "alternatives": [
+      {
+        "id": "recursive-search",
+        "name": "Recursive search",
+        "solution": "values, target = [3, 34, 4, 12, 5, 2], 9\ndef exists(i, remaining):\n    if remaining == 0:\n        return True\n    if i == len(values) or remaining < 0:\n        return False\n    return exists(i + 1, remaining - values[i]) or exists(i + 1, remaining)\nprint(exists(0, target))"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-unbounded-knapsack",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Dynamic Programming",
+    "title": "Unbounded Knapsack",
+    "question": "Find the maximum value with capacity 7; each item can be reused.",
+    "input": "weights = [2,3,4]; values = [4,5,7]; capacity = 7",
+    "output": "13",
+    "approach": {
+      "name": "Bottom-up DP"
+    },
+    "solution": "weights, values, capacity = [2, 3, 4], [4, 5, 7], 7\ndp = [0] * (capacity + 1)\nfor room in range(1, capacity + 1):\n    for weight, value in zip(weights, values):\n        if weight <= room:\n            dp[room] = max(dp[room], dp[room - weight] + value)\nprint(dp[capacity])",
+    "alternatives": [
+      {
+        "id": "memoized-recursion",
+        "name": "Memoized recursion",
+        "solution": "from functools import lru_cache\nweights, values, capacity = (2, 3, 4), (4, 5, 7), 7\n@lru_cache(None)\ndef best(room):\n    return max([0] + [value + best(room - weight) for weight, value in zip(weights, values) if weight <= room])\nprint(best(capacity))"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-permutations",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Backtracking",
+    "title": "Permutations",
+    "question": "Generate every ordering of the values 1, 2 and 3.",
+    "input": "[1, 2, 3]",
+    "output": "[[1, 2, 3], [1, 3, 2], [2, 1, 3], [2, 3, 1], [3, 1, 2], [3, 2, 1]]",
+    "approach": {
+      "name": "Backtracking"
+    },
+    "solution": "values = [1, 2, 3]\nresult = []\ndef build(path, remaining):\n    if not remaining:\n        result.append(path)\n        return\n    for i, value in enumerate(remaining):\n        build(path + [value], remaining[:i] + remaining[i + 1:])\nbuild([], values)\nprint(result)",
+    "alternatives": [
+      {
+        "id": "library",
+        "name": "Library",
+        "solution": "from itertools import permutations\nprint([list(row) for row in permutations([1, 2, 3])])"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-combination-sum",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Backtracking",
+    "title": "Combination Sum",
+    "question": "Find combinations of 2, 3 and 6 that sum to 7; values may be reused.",
+    "input": "candidates = [2, 3, 6]; target = 7",
+    "output": "[[2, 2, 3]]",
+    "approach": {
+      "name": "Backtracking"
+    },
+    "solution": "candidates, target = [2, 3, 6], 7\nresult = []\ndef search(start, remaining, path):\n    if remaining == 0:\n        result.append(path)\n        return\n    for i in range(start, len(candidates)):\n        value = candidates[i]\n        if value <= remaining:\n            search(i, remaining - value, path + [value])\nsearch(0, target, [])\nprint(result)",
+    "alternatives": [
+      {
+        "id": "dynamic-programming",
+        "name": "Dynamic programming",
+        "solution": "candidates, target = [2, 3, 6], 7\ndp = [[] for _ in range(target + 1)]\ndp[0] = [[]]\nfor value in candidates:\n    for total in range(value, target + 1):\n        dp[total] += [path + [value] for path in dp[total - value]]\nprint(dp[target])"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-bellman-ford-algorithm",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Graph Algorithms",
+    "title": "Bellman-Ford Algorithm",
+    "question": "Find shortest distances from node 0, including a negative edge.",
+    "input": "0->1: 4, 0->2: 5, 1->2: -2, 2->3: 3",
+    "output": "[0, 4, 2, 5]",
+    "approach": {
+      "name": "Early-stop relaxation"
+    },
+    "solution": "edges = [(0, 1, 4), (0, 2, 5), (1, 2, -2), (2, 3, 3)]\ndist = [0, float(\"inf\"), float(\"inf\"), float(\"inf\")]\nfor _ in range(3):\n    changed = False\n    for a, b, weight in edges:\n        if dist[a] + weight < dist[b]:\n            dist[b] = dist[a] + weight\n            changed = True\n    if not changed:\n        break\nprint([int(value) for value in dist])",
+    "alternatives": [
+      {
+        "id": "layered-relaxation",
+        "name": "Layered relaxation",
+        "solution": "edges = [(0, 1, 4), (0, 2, 5), (1, 2, -2), (2, 3, 3)]\ndist = [0, float(\"inf\"), float(\"inf\"), float(\"inf\")]\nfor _ in range(3):\n    previous = dist[:]\n    for a, b, weight in edges:\n        dist[b] = min(dist[b], previous[a] + weight)\nprint([int(value) for value in dist])"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-floyd-warshall-algorithm",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Graph Algorithms",
+    "title": "Floyd-Warshall Algorithm",
+    "question": "Find shortest paths between every pair of nodes.",
+    "input": "0->1: 4, 0->2: 11, 1->2: 2, 2->0: 3",
+    "output": "[[0, 4, 6], [5, 0, 2], [3, 7, 0]]",
+    "approach": {
+      "name": "Dynamic programming"
+    },
+    "solution": "inf = 10**9\ndist = [[0, 4, 11], [inf, 0, 2], [3, inf, 0]]\nfor k in range(3):\n    for i in range(3):\n        for j in range(3):\n            dist[i][j] = min(dist[i][j], dist[i][k] + dist[k][j])\nprint(dist)",
+    "alternatives": [
+      {
+        "id": "repeated-edge-relaxation",
+        "name": "Repeated edge relaxation",
+        "solution": "edges = [(0, 1, 4), (0, 2, 11), (1, 2, 2), (2, 0, 3)]\nall_dist = []\nfor source in range(3):\n    dist = [10**9] * 3\n    dist[source] = 0\n    for _ in range(2):\n        for a, b, weight in edges:\n            dist[b] = min(dist[b], dist[a] + weight)\n    all_dist.append(dist)\nprint(all_dist)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-prim-minimum-spanning-tree",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Graph Algorithms",
+    "title": "Prim Minimum Spanning Tree",
+    "question": "Find the total weight of a minimum spanning tree.",
+    "input": "edges: 0-1:1, 0-2:4, 1-2:2, 1-3:5, 2-3:1",
+    "output": "4",
+    "approach": {
+      "name": "Prim with heap"
+    },
+    "solution": "import heapq\ngraph = [[(1, 1), (2, 4)], [(0, 1), (2, 2), (3, 5)], [(0, 4), (1, 2), (3, 1)], [(1, 5), (2, 1)]]\nheap = [(0, 0)]\nseen = set()\ntotal = 0\nwhile heap:\n    weight, node = heapq.heappop(heap)\n    if node in seen:\n        continue\n    seen.add(node)\n    total += weight\n    for other, cost in graph[node]:\n        if other not in seen:\n            heapq.heappush(heap, (cost, other))\nprint(total)",
+    "alternatives": [
+      {
+        "id": "kruskal",
+        "name": "Kruskal",
+        "solution": "edges = [(1, 0, 1), (4, 0, 2), (2, 1, 2), (5, 1, 3), (1, 2, 3)]\nparent = list(range(4))\ndef find(x):\n    while parent[x] != x:\n        parent[x] = parent[parent[x]]\n        x = parent[x]\n    return x\ntotal = 0\nfor weight, a, b in sorted(edges):\n    if find(a) != find(b):\n        parent[find(a)] = find(b)\n        total += weight\nprint(total)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-kruskal-minimum-spanning-tree",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Graph Algorithms",
+    "title": "Kruskal Minimum Spanning Tree",
+    "question": "Find the total weight of a minimum spanning tree.",
+    "input": "edges: 0-1:1, 0-2:4, 1-2:2, 1-3:5, 2-3:1",
+    "output": "4",
+    "approach": {
+      "name": "Kruskal with union-find"
+    },
+    "solution": "edges = [(1, 0, 1), (4, 0, 2), (2, 1, 2), (5, 1, 3), (1, 2, 3)]\nparent = list(range(4))\ndef find(x):\n    if parent[x] != x:\n        parent[x] = find(parent[x])\n    return parent[x]\ntotal = 0\nfor weight, a, b in sorted(edges):\n    if find(a) != find(b):\n        parent[find(a)] = find(b)\n        total += weight\nprint(total)",
+    "alternatives": [
+      {
+        "id": "prim",
+        "name": "Prim",
+        "solution": "import heapq\ngraph = [[(1, 1), (2, 4)], [(0, 1), (2, 2), (3, 5)], [(0, 4), (1, 2), (3, 1)], [(1, 5), (2, 1)]]\nheap = [(0, 0)]\nseen = set()\ntotal = 0\nwhile heap:\n    weight, node = heapq.heappop(heap)\n    if node in seen:\n        continue\n    seen.add(node)\n    total += weight\n    for other, cost in graph[node]:\n        if other not in seen:\n            heapq.heappush(heap, (cost, other))\nprint(total)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-graph-cycle-detection",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Graph Algorithms",
+    "title": "Graph Cycle Detection",
+    "question": "Check whether the undirected graph contains a cycle.",
+    "input": "edges = (0,1), (1,2), (2,0), (2,3)",
+    "output": "True",
+    "approach": {
+      "name": "Depth-first search"
+    },
+    "solution": "graph = {i: set() for i in range(4)}\nfor a, b in [(0, 1), (1, 2), (2, 0), (2, 3)]:\n    graph[a].add(b)\n    graph[b].add(a)\ndef has_cycle(node, parent, seen):\n    seen.add(node)\n    for other in graph[node]:\n        if other == parent:\n            continue\n        if other in seen or has_cycle(other, node, seen):\n            return True\n    return False\nprint(has_cycle(0, -1, set()))",
+    "alternatives": [
+      {
+        "id": "union-find",
+        "name": "Union-find",
+        "solution": "parent = list(range(4))\ndef find(x):\n    if parent[x] != x:\n        parent[x] = find(parent[x])\n    return parent[x]\ncycle = False\nfor a, b in [(0, 1), (1, 2), (2, 0), (2, 3)]:\n    if find(a) == find(b):\n        cycle = True\n    else:\n        parent[find(a)] = find(b)\nprint(cycle)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-connected-components",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Graph Algorithms",
+    "title": "Connected Components",
+    "question": "Count the connected components in an undirected graph.",
+    "input": "n = 5; edges = (0,1), (1,2), (3,4)",
+    "output": "2",
+    "approach": {
+      "name": "Depth-first search"
+    },
+    "solution": "graph = {i: set() for i in range(5)}\nfor a, b in [(0, 1), (1, 2), (3, 4)]:\n    graph[a].add(b)\n    graph[b].add(a)\nseen = set()\ncount = 0\nfor node in graph:\n    if node not in seen:\n        count += 1\n        stack = [node]\n        while stack:\n            current = stack.pop()\n            if current not in seen:\n                seen.add(current)\n                stack.extend(graph[current] - seen)\nprint(count)",
+    "alternatives": [
+      {
+        "id": "breadth-first-search",
+        "name": "Breadth-first search",
+        "solution": "from collections import deque\ngraph = {i: set() for i in range(5)}\nfor a, b in [(0, 1), (1, 2), (3, 4)]:\n    graph[a].add(b)\n    graph[b].add(a)\nseen = set()\ncount = 0\nfor node in graph:\n    if node not in seen:\n        count += 1\n        queue = deque([node])\n        seen.add(node)\n        while queue:\n            current = queue.popleft()\n            for other in graph[current] - seen:\n                seen.add(other)\n                queue.append(other)\nprint(count)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-prefix-sum-range-queries",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Prefix Sums",
+    "title": "Prefix Sum Range Queries",
+    "question": "Answer the sums of ranges 0..2 and 1..3.",
+    "input": "values = [2, 4, 1, 7]",
+    "output": "7 12",
+    "approach": {
+      "name": "Prefix array"
+    },
+    "solution": "values = [2, 4, 1, 7]\nprefix = [0]\nfor value in values:\n    prefix.append(prefix[-1] + value)\nprint(prefix[3] - prefix[0], prefix[4] - prefix[1])",
+    "alternatives": [
+      {
+        "id": "direct-sums",
+        "name": "Direct sums",
+        "solution": "values = [2, 4, 1, 7]\nprint(sum(values[0:3]), sum(values[1:4]))"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-queue-and-deque",
+    "language": "Python",
+    "category": "Data Structures & Algorithms",
+    "subcategory": "Queues",
+    "title": "Queue and Deque",
+    "question": "Enqueue 7, then remove and print the front item.",
+    "input": "queue = [5, 2]",
+    "output": "5",
+    "approach": {
+      "name": "Deque"
+    },
+    "solution": "from collections import deque\nqueue = deque([5, 2])\nqueue.append(7)\nprint(queue.popleft())",
+    "alternatives": [
+      {
+        "id": "list",
+        "name": "List",
+        "solution": "queue = [5, 2]\nqueue.append(7)\nprint(queue.pop(0))"
+      }
+    ]
+  }
+]

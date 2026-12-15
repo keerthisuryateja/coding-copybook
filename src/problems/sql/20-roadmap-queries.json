@@ -1,0 +1,254 @@
+[
+  {
+    "id": "sql-roadmap-filter-salary",
+    "language": "SQL",
+    "category": "SQL Interview Practice",
+    "subcategory": "Filtering",
+    "title": "Filter High Salaries",
+    "question": "Select employees with salaries at least 70000.",
+    "input": "employees(id, name, salary)",
+    "output": "Ada  80000\nSam  90000\nKai  100000",
+    "approach": {
+      "name": "WHERE"
+    },
+    "solution": "SELECT name, salary\nFROM employees\nWHERE salary >= 70000;",
+    "alternatives": [
+      {
+        "id": "inequality",
+        "name": "Inequality",
+        "solution": "SELECT name, salary\nFROM employees\nWHERE NOT salary < 70000;"
+      }
+    ]
+  },
+  {
+    "id": "sql-roadmap-distinct-departments",
+    "language": "SQL",
+    "category": "SQL Interview Practice",
+    "subcategory": "Distinct",
+    "title": "List Departments",
+    "question": "List each department once.",
+    "input": "employees(department)",
+    "output": "Engineering\nSales",
+    "approach": {
+      "name": "DISTINCT"
+    },
+    "solution": "SELECT DISTINCT department\nFROM employees;",
+    "alternatives": [
+      {
+        "id": "group-by",
+        "name": "GROUP BY",
+        "solution": "SELECT department\nFROM employees\nGROUP BY department;"
+      }
+    ]
+  },
+  {
+    "id": "sql-roadmap-average-salary",
+    "language": "SQL",
+    "category": "SQL Interview Practice",
+    "subcategory": "Aggregation",
+    "title": "Average Salary",
+    "question": "Calculate the average employee salary.",
+    "input": "employees(salary)",
+    "output": "82500.000000000000",
+    "approach": {
+      "name": "AVG"
+    },
+    "solution": "SELECT AVG(salary) AS avg_salary\nFROM employees;",
+    "alternatives": [
+      {
+        "id": "sum-and-count",
+        "name": "SUM and COUNT",
+        "solution": "SELECT SUM(salary)::numeric / NULLIF(COUNT(*), 0) AS avg_salary\nFROM employees;"
+      }
+    ]
+  },
+  {
+    "id": "sql-roadmap-department-count",
+    "language": "SQL",
+    "category": "SQL Interview Practice",
+    "subcategory": "Group By",
+    "title": "Employees per Department",
+    "question": "Count employees in each department.",
+    "input": "employees(department)",
+    "output": "Engineering  2\nSales  2",
+    "approach": {
+      "name": "GROUP BY"
+    },
+    "solution": "SELECT department, COUNT(*) AS employee_count\nFROM employees\nGROUP BY department;",
+    "alternatives": [
+      {
+        "id": "window-count",
+        "name": "Window count",
+        "solution": "SELECT DISTINCT department,\n       COUNT(*) OVER (PARTITION BY department) AS employee_count\nFROM employees;"
+      }
+    ]
+  },
+  {
+    "id": "sql-roadmap-department-average",
+    "language": "SQL",
+    "category": "SQL Interview Practice",
+    "subcategory": "Having",
+    "title": "Large Departments",
+    "question": "Find departments whose average salary exceeds 75000.",
+    "input": "employees(department, salary)",
+    "output": "Engineering\nSales",
+    "approach": {
+      "name": "HAVING"
+    },
+    "solution": "SELECT department\nFROM employees\nGROUP BY department\nHAVING AVG(salary) > 75000;",
+    "alternatives": [
+      {
+        "id": "cte",
+        "name": "CTE",
+        "solution": "WITH department_stats AS (\n  SELECT department, AVG(salary) AS average_salary\n  FROM employees\n  GROUP BY department\n)\nSELECT department\nFROM department_stats\nWHERE average_salary > 75000;"
+      }
+    ]
+  },
+  {
+    "id": "sql-roadmap-second-highest-salary",
+    "language": "SQL",
+    "category": "SQL Interview Practice",
+    "subcategory": "Ranking",
+    "title": "Second Highest Salary",
+    "question": "Return the second highest distinct salary.",
+    "input": "employees(salary)",
+    "output": "90000",
+    "approach": {
+      "name": "DENSE_RANK"
+    },
+    "solution": "WITH ranked AS (\n  SELECT DISTINCT salary,\n         DENSE_RANK() OVER (ORDER BY salary DESC) AS rank\n  FROM employees\n)\nSELECT salary\nFROM ranked\nWHERE rank = 2;",
+    "alternatives": [
+      {
+        "id": "offset",
+        "name": "DISTINCT with OFFSET",
+        "solution": "SELECT DISTINCT salary\nFROM employees\nORDER BY salary DESC\nOFFSET 1 LIMIT 1;"
+      }
+    ]
+  },
+  {
+    "id": "sql-roadmap-employee-manager",
+    "language": "SQL",
+    "category": "SQL Interview Practice",
+    "subcategory": "Joins",
+    "title": "Employee Manager",
+    "question": "Attach each manager name to every employee.",
+    "input": "employees(id, name, manager_id)",
+    "output": "Ada  NULL\nSam  Ada\nKai  Ada\nMia  Kai",
+    "approach": {
+      "name": "Self join"
+    },
+    "solution": "SELECT e.name AS employee, m.name AS manager\nFROM employees e\nLEFT JOIN employees m ON m.id = e.manager_id\nORDER BY e.id;",
+    "alternatives": [
+      {
+        "id": "correlated-subquery",
+        "name": "Correlated subquery",
+        "solution": "SELECT e.name AS employee,\n       (SELECT m.name FROM employees m WHERE m.id = e.manager_id) AS manager\nFROM employees e\nORDER BY e.id;"
+      }
+    ]
+  },
+  {
+    "id": "sql-roadmap-customers-without-orders",
+    "language": "SQL",
+    "category": "SQL Interview Practice",
+    "subcategory": "Anti Join",
+    "title": "Customers Without Orders",
+    "question": "Return customers who have no order.",
+    "input": "customers(id), orders(customer_id)",
+    "output": "Kai",
+    "approach": {
+      "name": "NOT EXISTS"
+    },
+    "solution": "SELECT c.name\nFROM customers c\nWHERE NOT EXISTS (\n  SELECT 1 FROM orders o WHERE o.customer_id = c.id\n);",
+    "alternatives": [
+      {
+        "id": "left-anti-join",
+        "name": "Left anti join",
+        "solution": "SELECT c.name\nFROM customers c\nLEFT JOIN orders o ON o.customer_id = c.id\nWHERE o.customer_id IS NULL;"
+      }
+    ]
+  },
+  {
+    "id": "sql-roadmap-running-total",
+    "language": "SQL",
+    "category": "SQL Interview Practice",
+    "subcategory": "Window Functions",
+    "title": "Running Sales Total",
+    "question": "Calculate a cumulative sales total in calendar order.",
+    "input": "sales(sale_date, amount)",
+    "output": "2026-01-02  100\n2026-01-03  250",
+    "approach": {
+      "name": "SUM OVER"
+    },
+    "solution": "SELECT sale_date,\n       SUM(amount) OVER (ORDER BY sale_date) AS running_total\nFROM sales;",
+    "alternatives": [
+      {
+        "id": "range-window",
+        "name": "RANGE window",
+        "solution": "SELECT sale_date,\n       SUM(amount) OVER (\n         ORDER BY sale_date\n         RANGE BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW\n       ) AS running_total\nFROM sales;"
+      }
+    ]
+  },
+  {
+    "id": "sql-roadmap-monthly-growth",
+    "language": "SQL",
+    "category": "SQL Interview Practice",
+    "subcategory": "LAG",
+    "title": "Month-on-Month Growth",
+    "question": "Compare monthly sales with the preceding month.",
+    "input": "sales(month, amount)",
+    "output": "1  NULL  NULL\n2  250  -150",
+    "approach": {
+      "name": "LAG"
+    },
+    "solution": "WITH totals AS (\n  SELECT month, SUM(amount) AS amount\n  FROM sales\n  GROUP BY month\n)\nSELECT month,\n       LAG(amount) OVER (ORDER BY month) AS previous_amount,\n       amount - LAG(amount) OVER (ORDER BY month) AS growth\nFROM totals\nORDER BY month;",
+    "alternatives": [
+      {
+        "id": "self-join",
+        "name": "Monthly self join",
+        "solution": "WITH totals AS (\n  SELECT month, SUM(amount) AS amount\n  FROM sales\n  GROUP BY month\n)\nSELECT current.month,\n       previous.amount AS previous_amount,\n       current.amount - previous.amount AS growth\nFROM totals current\nLEFT JOIN totals previous ON previous.month = current.month - 1\nORDER BY current.month;"
+      }
+    ]
+  },
+  {
+    "id": "sql-roadmap-top-three-per-group",
+    "language": "SQL",
+    "category": "SQL Interview Practice",
+    "subcategory": "Top N",
+    "title": "Top Three per Department",
+    "question": "Rank salaries within each department and keep ranks one through three.",
+    "input": "employees(department, name, salary)",
+    "output": "Engineering  Kai  100000\nEngineering  Sam  90000\nEngineering  Ada  80000\nSales  Mia  60000",
+    "approach": {
+      "name": "ROW_NUMBER"
+    },
+    "solution": "WITH ranked AS (\n  SELECT department, name, salary,\n         ROW_NUMBER() OVER (PARTITION BY department ORDER BY salary DESC) AS rank\n  FROM employees\n)\nSELECT department, name, salary\nFROM ranked\nWHERE rank <= 3\nORDER BY department, rank;",
+    "alternatives": [
+      {
+        "id": "rank",
+        "name": "RANK",
+        "solution": "WITH ranked AS (\n  SELECT department, name, salary,\n         RANK() OVER (PARTITION BY department ORDER BY salary DESC) AS rank\n  FROM employees\n)\nSELECT department, name, salary\nFROM ranked\nWHERE rank <= 3\nORDER BY department, rank;"
+      }
+    ]
+  },
+  {
+    "id": "sql-roadmap-coalesce-null",
+    "language": "SQL",
+    "category": "SQL Interview Practice",
+    "subcategory": "Null Handling",
+    "title": "Replacement for Missing Commission",
+    "question": "Show zero when commission is NULL.",
+    "input": "employees(commission)",
+    "output": "0\n500\n100\n0",
+    "approach": {
+      "name": "COALESCE"
+    },
+    "solution": "SELECT COALESCE(commission, 0) AS commission\nFROM employees;",
+    "alternatives": [
+      {
+        "id": "case",
+        "name": "CASE",
+        "solution": "SELECT CASE WHEN commission IS NULL THEN 0 ELSE commission END AS commission\nFROM employees;"
+      }
+    ]
+  }
+]

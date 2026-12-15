@@ -1,0 +1,464 @@
+[
+  {
+    "id": "python-roadmap-decimal-to-binary",
+    "language": "Python",
+    "category": "Mathematical Coding & Logic",
+    "subcategory": "Number and Matrix Problems",
+    "title": "Decimal to Binary",
+    "question": "Convert 13 to binary.",
+    "input": "13",
+    "output": "1101",
+    "approach": {
+      "name": "Library / built-in"
+    },
+    "solution": "n = 13\nprint(bin(n)[2:])",
+    "alternatives": [
+      {
+        "id": "division-and-remainder",
+        "name": "Division and remainder",
+        "solution": "n = 13\nbits = []\nwhile n:\n    bits.append(str(n % 2))\n    n //= 2\nprint(\"\".join(reversed(bits)))"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-binary-to-decimal",
+    "language": "Python",
+    "category": "Mathematical Coding & Logic",
+    "subcategory": "Number and Matrix Problems",
+    "title": "Binary to Decimal",
+    "question": "Convert 1011 from binary to decimal.",
+    "input": "1011",
+    "output": "11",
+    "approach": {
+      "name": "Library / built-in"
+    },
+    "solution": "s = '1011'\nprint(int(s, 2))",
+    "alternatives": [
+      {
+        "id": "positional-sum",
+        "name": "Positional sum",
+        "solution": "s = '1011'\ntotal = 0\nfor c in s:\n    total = total * 2 + int(c)\nprint(total)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-prime-number",
+    "language": "Python",
+    "category": "Mathematical Coding & Logic",
+    "subcategory": "Number and Matrix Problems",
+    "title": "Prime Number",
+    "question": "Check whether 29 is prime.",
+    "input": "29",
+    "output": "True",
+    "approach": {
+      "name": "Library / built-in"
+    },
+    "solution": "n = 29\nimport math\nprint(n >= 2 and all(n % d for d in range(2, math.isqrt(n) + 1)))",
+    "alternatives": [
+      {
+        "id": "trial-division",
+        "name": "Trial division",
+        "solution": "n = 29\nif n < 2:\n    print(False)\nelse:\n    prime = True\n    d = 2\n    while d * d <= n:\n        if n % d == 0:\n            prime = False\n            break\n        d += 1\n    print(prime)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-armstrong-number",
+    "language": "Python",
+    "category": "Mathematical Coding & Logic",
+    "subcategory": "Number and Matrix Problems",
+    "title": "Armstrong Number",
+    "question": "Check whether 153 is an Armstrong number.",
+    "input": "153",
+    "output": "True",
+    "approach": {
+      "name": "Library / built-in"
+    },
+    "solution": "n = 153\ndigits = list(map(int, str(n)))\nprint(sum(d ** len(digits) for d in digits) == n)",
+    "alternatives": [
+      {
+        "id": "digit-extraction",
+        "name": "Digit extraction",
+        "solution": "n = 153\ntotal = 0\nx = n\npower = len(str(n))\nwhile x:\n    total += (x % 10) ** power\n    x //= 10\nprint(total == n)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-strong-number",
+    "language": "Python",
+    "category": "Mathematical Coding & Logic",
+    "subcategory": "Number and Matrix Problems",
+    "title": "Strong Number",
+    "question": "Check whether 145 is a strong number.",
+    "input": "145",
+    "output": "True",
+    "approach": {
+      "name": "Library / built-in"
+    },
+    "solution": "n = 145\nimport math\nprint(sum(math.factorial(int(d)) for d in str(n)) == n)",
+    "alternatives": [
+      {
+        "id": "iterative-factorial",
+        "name": "Iterative factorial",
+        "solution": "n = 145\ntotal = 0\nx = n\nwhile x:\n    d = x % 10\n    f = 1\n    for i in range(2, d + 1):\n        f *= i\n    total += f\n    x //= 10\nprint(total == n)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-perfect-number",
+    "language": "Python",
+    "category": "Mathematical Coding & Logic",
+    "subcategory": "Number and Matrix Problems",
+    "title": "Perfect Number",
+    "question": "Check whether 28 is perfect.",
+    "input": "28",
+    "output": "True",
+    "approach": {
+      "name": "Library / built-in"
+    },
+    "solution": "n = 28\nprint(n > 0 and sum(d for d in range(1, n) if n % d == 0) == n)",
+    "alternatives": [
+      {
+        "id": "pair-divisors",
+        "name": "Pair divisors",
+        "solution": "n = 28\ntotal = 1\nfor d in range(2, int(n ** 0.5) + 1):\n    if n % d == 0:\n        total += d\n        if d * d != n:\n            total += n // d\nprint(total == n if n > 1 else False)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-digit-sum",
+    "language": "Python",
+    "category": "Mathematical Coding & Logic",
+    "subcategory": "Number and Matrix Problems",
+    "title": "Digit Sum",
+    "question": "Add the digits of 9876.",
+    "input": "9876",
+    "output": "30",
+    "approach": {
+      "name": "Library / built-in"
+    },
+    "solution": "n = 9876\nprint(sum(map(int, str(n))))",
+    "alternatives": [
+      {
+        "id": "while-loop",
+        "name": "While loop",
+        "solution": "n = 9876\ntotal = 0\nwhile n:\n    total += n % 10\n    n //= 10\nprint(total)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-reverse-digits",
+    "language": "Python",
+    "category": "Mathematical Coding & Logic",
+    "subcategory": "Number and Matrix Problems",
+    "title": "Reverse Digits",
+    "question": "Reverse 12340.",
+    "input": "12340",
+    "output": "4321",
+    "approach": {
+      "name": "Library / built-in"
+    },
+    "solution": "n = 12340\nprint(int(str(n)[::-1]))",
+    "alternatives": [
+      {
+        "id": "arithmetic",
+        "name": "Arithmetic",
+        "solution": "n = 12340\nreverse = 0\nwhile n:\n    reverse = reverse * 10 + n % 10\n    n //= 10\nprint(reverse)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-fibonacci-sequence",
+    "language": "Python",
+    "category": "Mathematical Coding & Logic",
+    "subcategory": "Number and Matrix Problems",
+    "title": "Fibonacci Sequence",
+    "question": "Print the first 8 Fibonacci numbers.",
+    "input": "8",
+    "output": "[0, 1, 1, 2, 3, 5, 8, 13]",
+    "approach": {
+      "name": "Library / built-in"
+    },
+    "solution": "n = 8\na, b = 0, 1\nvalues = []\nfor _ in range(n):\n    values.append(a)\n    a, b = b, a + b\nprint(values)",
+    "alternatives": [
+      {
+        "id": "memoized",
+        "name": "Memoized",
+        "solution": "n = 8\nmemo = {0: 0, 1: 1}\ndef fib(i):\n    if i not in memo:\n        memo[i] = fib(i - 1) + fib(i - 2)\n    return memo[i]\nprint([fib(i) for i in range(n)])"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-gcd",
+    "language": "Python",
+    "category": "Mathematical Coding & Logic",
+    "subcategory": "Number and Matrix Problems",
+    "title": "GCD",
+    "question": "Find the GCD of 48 and 18.",
+    "input": "48, 18",
+    "output": "6",
+    "approach": {
+      "name": "Library / built-in"
+    },
+    "solution": "a, b = 48, 18\nimport math\nprint(math.gcd(a, b))",
+    "alternatives": [
+      {
+        "id": "euclidean-subtraction",
+        "name": "Euclidean subtraction",
+        "solution": "a, b = 48, 18\nwhile b:\n    a, b = b, a % b\nprint(a)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-lcm",
+    "language": "Python",
+    "category": "Mathematical Coding & Logic",
+    "subcategory": "Number and Matrix Problems",
+    "title": "LCM",
+    "question": "Find the LCM of 12 and 18.",
+    "input": "12, 18",
+    "output": "36",
+    "approach": {
+      "name": "Library / built-in"
+    },
+    "solution": "a, b = 12, 18\nimport math\nprint(abs(a * b) // math.gcd(a, b))",
+    "alternatives": [
+      {
+        "id": "multiples",
+        "name": "Multiples",
+        "solution": "a, b = 12, 18\nstep = max(a, b)\nx = step\nwhile x % a or x % b:\n    x += step\nprint(x)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-sieve-of-eratosthenes",
+    "language": "Python",
+    "category": "Mathematical Coding & Logic",
+    "subcategory": "Number and Matrix Problems",
+    "title": "Sieve of Eratosthenes",
+    "question": "List primes up to 20.",
+    "input": "20",
+    "output": "[2, 3, 5, 7, 11, 13, 17, 19]",
+    "approach": {
+      "name": "Library / built-in"
+    },
+    "solution": "n = 20\nprimes = [True] * (n + 1)\nprimes[0] = primes[1] = False\nfor d in range(2, int(n ** 0.5) + 1):\n    if primes[d]:\n        for multiple in range(d*d, n + 1, d):\n            primes[multiple] = False\nprint([i for i, is_prime in enumerate(primes) if is_prime])",
+    "alternatives": [
+      {
+        "id": "candidate-filtering",
+        "name": "Candidate filtering",
+        "solution": "n = 20\nvalues = list(range(2, n + 1))\nfor d in range(2, int(n ** 0.5) + 1):\n    values = [x for x in values if x == d or x % d]\nprint(values)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-fast-exponentiation",
+    "language": "Python",
+    "category": "Mathematical Coding & Logic",
+    "subcategory": "Number and Matrix Problems",
+    "title": "Fast Exponentiation",
+    "question": "Compute 2 to the 10th power modulo 100.",
+    "input": "2, 10, 100",
+    "output": "24",
+    "approach": {
+      "name": "Library / built-in"
+    },
+    "solution": "a, b, m = 2, 10, 100\nprint(pow(a, b, m))",
+    "alternatives": [
+      {
+        "id": "binary-exponentiation",
+        "name": "Binary exponentiation",
+        "solution": "a, b, m = 2, 10, 100\nresult = 1\nwhile b:\n    if b & 1:\n        result = result * a % m\n    a = a * a % m\n    b >>= 1\nprint(result)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-matrix-addition",
+    "language": "Python",
+    "category": "Mathematical Coding & Logic",
+    "subcategory": "Number and Matrix Problems",
+    "title": "Matrix Addition",
+    "question": "Add [[1,2],[3,4]] and [[5,6],[7,8]].",
+    "input": "2 x 2 matrices",
+    "output": "[[6, 8], [10, 12]]",
+    "approach": {
+      "name": "Library / built-in"
+    },
+    "solution": "a = [[1,2],[3,4]]\nb = [[5,6],[7,8]]\na = [[1,2],[3,4]]\nb = [[5,6],[7,8]]\nprint([[a[i][j] + b[i][j] for j in range(len(a[0]))] for i in range(len(a))])",
+    "alternatives": [
+      {
+        "id": "nested-loops",
+        "name": "Nested loops",
+        "solution": "a = [[1,2],[3,4]]\nb = [[5,6],[7,8]]\nresult = [[0, 0], [0, 0]]\nfor i in range(2):\n    for j in range(2):\n        result[i][j] = a[i][j] + b[i][j]\nprint(result)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-happy-number",
+    "language": "Python",
+    "category": "Mathematical Coding & Logic",
+    "subcategory": "Number Problems",
+    "title": "Happy Number",
+    "question": "Check whether 19 reaches 1 by repeatedly summing the squares of its digits.",
+    "input": "19",
+    "output": "True",
+    "approach": {
+      "name": "Seen set"
+    },
+    "solution": "n = 19\nseen = set()\nwhile n != 1 and n not in seen:\n    seen.add(n)\n    n = sum(int(d) ** 2 for d in str(n))\nprint(n == 1)",
+    "alternatives": [
+      {
+        "id": "floyd-cycle-detection",
+        "name": "Floyd cycle detection",
+        "solution": "def next_value(n):\n    return sum(int(d) ** 2 for d in str(n))\nslow = fast = 19\nwhile fast != 1 and next_value(fast) != 1:\n    slow = next_value(slow)\n    fast = next_value(next_value(fast))\nprint(fast == 1 or next_value(fast) == 1)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-harshad-number",
+    "language": "Python",
+    "category": "Mathematical Coding & Logic",
+    "subcategory": "Number Problems",
+    "title": "Harshad Number",
+    "question": "Check whether 18 is divisible by the sum of its digits.",
+    "input": "18",
+    "output": "True",
+    "approach": {
+      "name": "Digit sum"
+    },
+    "solution": "n = 18\ndigit_sum = sum(map(int, str(n)))\nprint(n % digit_sum == 0)",
+    "alternatives": [
+      {
+        "id": "repeated-division",
+        "name": "Repeated division",
+        "solution": "n = 18\nx = n\ntotal = 0\nwhile x:\n    total += x % 10\n    x //= 10\nprint(n % total == 0)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-neon-number",
+    "language": "Python",
+    "category": "Mathematical Coding & Logic",
+    "subcategory": "Number Problems",
+    "title": "Neon Number",
+    "question": "Check whether the sum of the digits of 9 squared equals 9.",
+    "input": "9",
+    "output": "True",
+    "approach": {
+      "name": "String digits"
+    },
+    "solution": "n = 9\nprint(sum(map(int, str(n * n))) == n)",
+    "alternatives": [
+      {
+        "id": "arithmetic-digits",
+        "name": "Arithmetic digits",
+        "solution": "n = 9\nsquare = n * n\ntotal = 0\nwhile square:\n    total += square % 10\n    square //= 10\nprint(total == n)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-automorphic-number",
+    "language": "Python",
+    "category": "Mathematical Coding & Logic",
+    "subcategory": "Number Problems",
+    "title": "Automorphic Number",
+    "question": "Check whether 25 squared ends with 25.",
+    "input": "25",
+    "output": "True",
+    "approach": {
+      "name": "String suffix"
+    },
+    "solution": "n = 25\nprint(str(n * n).endswith(str(n)))",
+    "alternatives": [
+      {
+        "id": "modulo",
+        "name": "Modulo",
+        "solution": "n = 25\nprint(n * n % (10 ** len(str(n))) == n)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-prime-factorization",
+    "language": "Python",
+    "category": "Mathematical Coding & Logic",
+    "subcategory": "Number Problems",
+    "title": "Prime Factorization",
+    "question": "Print the prime factors of 84, including repeated factors.",
+    "input": "84",
+    "output": "[2, 2, 3, 7]",
+    "approach": {
+      "name": "Trial division"
+    },
+    "solution": "n = 84\nfactors = []\nd = 2\nwhile d * d <= n:\n    while n % d == 0:\n        factors.append(d)\n        n //= d\n    d += 1\nif n > 1:\n    factors.append(n)\nprint(factors)",
+    "alternatives": [
+      {
+        "id": "prime-candidates",
+        "name": "Prime candidates",
+        "solution": "n = 84\nresult = []\nfor d in range(2, n + 1):\n    while n % d == 0:\n        result.append(d)\n        n //= d\nprint(result)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-power-of-two",
+    "language": "Python",
+    "category": "Mathematical Coding & Logic",
+    "subcategory": "Number Problems",
+    "title": "Power of Two",
+    "question": "Check whether 64 is a power of two.",
+    "input": "64",
+    "output": "True",
+    "approach": {
+      "name": "Bit operation"
+    },
+    "solution": "n = 64\nprint(n > 0 and n & (n - 1) == 0)",
+    "alternatives": [
+      {
+        "id": "repeated-division",
+        "name": "Repeated division",
+        "solution": "n = 64\nwhile n > 1 and n % 2 == 0:\n    n //= 2\nprint(n == 1)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-pascal-triangle",
+    "language": "Python",
+    "category": "Mathematical Coding & Logic",
+    "subcategory": "Sequences",
+    "title": "Pascal Triangle",
+    "question": "Print the first five rows of Pascal\u2019s triangle.",
+    "input": "rows = 5",
+    "output": "[[1], [1, 1], [1, 2, 1], [1, 3, 3, 1], [1, 4, 6, 4, 1]]",
+    "approach": {
+      "name": "Build rows"
+    },
+    "solution": "rows = [[1]]\nfor _ in range(1, 5):\n    prev = rows[-1]\n    rows.append([1] + [prev[i - 1] + prev[i] for i in range(1, len(prev))] + [1])\nprint(rows)",
+    "alternatives": [
+      {
+        "id": "binomial-coefficients",
+        "name": "Binomial coefficients",
+        "solution": "import math\nprint([[math.comb(row, col) for col in range(row + 1)] for row in range(5)])"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-rotate-matrix",
+    "language": "Python",
+    "category": "Mathematical Coding & Logic",
+    "subcategory": "Matrices",
+    "title": "Rotate Matrix",
+    "question": "Rotate the matrix 90 degrees clockwise.",
+    "input": "[[1, 2], [3, 4]]",
+    "output": "[[3, 1], [4, 2]]",
+    "approach": {
+      "name": "Transpose and reverse"
+    },
+    "solution": "matrix = [[1, 2], [3, 4]]\nprint([list(row) for row in zip(*matrix[::-1])])",
+    "alternatives": [
+      {
+        "id": "index-mapping",
+        "name": "Index mapping",
+        "solution": "matrix = [[1, 2], [3, 4]]\nn = len(matrix)\nrotated = [[matrix[n - 1 - c][r] for c in range(n)] for r in range(n)]\nprint(rotated)"
+      }
+    ]
+  }
+]

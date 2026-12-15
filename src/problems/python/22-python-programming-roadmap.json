@@ -1,0 +1,86 @@
+[
+  {
+    "id": "python-roadmap-list-comprehension",
+    "language": "Python",
+    "category": "Python Programming",
+    "subcategory": "Comprehensions",
+    "title": "List Comprehension",
+    "question": "Create the squares of even values from 1 through 8.",
+    "input": "1 to 8",
+    "output": "[4, 16, 36, 64]",
+    "approach": {
+      "name": "List comprehension"
+    },
+    "solution": "print([n * n for n in range(1, 9) if n % 2 == 0])",
+    "alternatives": [
+      {
+        "id": "loop",
+        "name": "Loop",
+        "solution": "squares = []\nfor n in range(1, 9):\n    if n % 2 == 0:\n        squares.append(n * n)\nprint(squares)"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-generators",
+    "language": "Python",
+    "category": "Python Programming",
+    "subcategory": "Generators",
+    "title": "Generators",
+    "question": "Yield the first four positive even numbers and print them as a list.",
+    "input": "count = 4",
+    "output": "[2, 4, 6, 8]",
+    "approach": {
+      "name": "Generator"
+    },
+    "solution": "def evens(count):\n    for n in range(1, count + 1):\n        yield 2 * n\nprint(list(evens(4)))",
+    "alternatives": [
+      {
+        "id": "iterator",
+        "name": "Iterator",
+        "solution": "class Evens:\n    def __init__(self, count):\n        self.current, self.count = 1, count\n    def __iter__(self):\n        return self\n    def __next__(self):\n        if self.current > self.count:\n            raise StopIteration\n        value = self.current * 2\n        self.current += 1\n        return value\nprint(list(Evens(4)))"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-decorator",
+    "language": "Python",
+    "category": "Python Programming",
+    "subcategory": "Decorators",
+    "title": "Decorator",
+    "question": "Use a decorator to add brackets around the returned greeting.",
+    "input": "Ada",
+    "output": "[Hello Ada]",
+    "approach": {
+      "name": "Decorator"
+    },
+    "solution": "def bracket(fn):\n    def wrapped(name):\n        return \"[\" + fn(name) + \"]\"\n    return wrapped\n@bracket\ndef greet(name):\n    return \"Hello \" + name\nprint(greet(\"Ada\"))",
+    "alternatives": [
+      {
+        "id": "explicit-wrapper",
+        "name": "Explicit wrapper",
+        "solution": "def greet(name):\n    return \"Hello \" + name\n\ndef bracket(fn, name):\n    return \"[\" + fn(name) + \"]\"\nprint(bracket(greet, \"Ada\"))"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap-regex-search",
+    "language": "Python",
+    "category": "Python Programming",
+    "subcategory": "Regular Expressions",
+    "title": "Regex Search",
+    "question": "Find all two-digit numbers in the text.",
+    "input": "Room 12, floor 3, desk 45",
+    "output": "['12', '45']",
+    "approach": {
+      "name": "Regex"
+    },
+    "solution": "import re\ntext = \"Room 12, floor 3, desk 45\"\nprint(re.findall(r\"\\b\\d{2}\\b\", text))",
+    "alternatives": [
+      {
+        "id": "digit-scan",
+        "name": "Digit scan",
+        "solution": "text = \"Room 12, floor 3, desk 45\"\nwords = text.split()\nprint([word.strip(\",\") for word in words if word.strip(\",\").isdigit() and len(word.strip(\",\")) == 2])"
+      }
+    ]
+  }
+]
