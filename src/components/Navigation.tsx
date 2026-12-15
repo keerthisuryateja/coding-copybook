@@ -30,7 +30,7 @@ import {
 } from 'lucide-react'
 import { FaJava, FaPython } from 'react-icons/fa'
 import { SiC, SiCplusplus, SiJavascript } from 'react-icons/si'
-import { languages, library, isCollection, blind75, type Problem } from '../library'
+import { languages, library, isCollection, blind75, cognizant, type Problem } from '../library'
 type NavProps = { current: Problem; select: (p: Problem) => void }
 export function Logo({ name }: { name: string }) {
   const clip = useId()
@@ -84,6 +84,7 @@ export function Header({
   const [index, highlight] = useState(0)
   const box = useRef<HTMLInputElement>(null)
   const matches = library
+    .filter((p) => (p.category === cognizant) === (current.category === cognizant))
     .filter((p) =>
       [p.title, p.language, p.category, p.subcategory]
         .join(' ')
@@ -143,7 +144,7 @@ export function Header({
         </button>
         {popup === 'language' && (
           <div className="dropdown">
-            {languages.map((l) => (
+            {(current.category === cognizant ? ['Python', 'SQL'] : languages).map((l) => (
               <button
                 key={l}
                 onClick={() => {

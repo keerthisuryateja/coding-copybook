@@ -37,7 +37,7 @@ export const starters = basicPrograms
   .sort((a, b) => a.priority! - b.priority!)
 export const initial = library.find((p) => p.id === 'python-fibonacci-series')!
 export const programs = (language: string) =>
-  library.filter((p) => p.language === language)
+  library.filter((p) => p.language === language && p.category !== cognizant)
 
 export function approaches(p: Problem) {
   return [

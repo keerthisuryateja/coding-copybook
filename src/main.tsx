@@ -58,7 +58,7 @@ function App() {
   const [, route, slug, variant] = hash.split('/')
   const current =
     route === 'practice' ? library.find((p) => p.id === slug) : undefined
-  const last = library.find((p) => p.id === state.id) ?? initial
+  const last = library.find((p) => p.id === state.id && p.category !== cognizant) ?? initial
   return (
     <div className={'app' + (state.settings.light ? ' light' : '')}>
       {current ? (
@@ -189,10 +189,12 @@ function Practice({
     focus()
   }
   function switchTo(l: string) {
-    select(
-      library.find((p) => p.id === history[l]) ??
-        (l === 'Python' ? initial : programs(l)[0]),
-    )
+    const available = category === cognizant
+      ? cognizantPrograms.filter((p) => p.language === l)
+      : programs(l)
+    const target = available.find((p) => p.id === history[l]) ??
+      (category !== cognizant && l === 'Python' ? initial : available[0])
+    if (target) select(target)
   }
   function edit(next: Copy) {
     const saved = [...copies]

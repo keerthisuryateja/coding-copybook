@@ -172,7 +172,6 @@ export function Catalog({
           CodeCopy
         </a>
         <span className="caption">{companyPractice ? cognizant : "All problems"}</span>
-        {!companyPractice && <a className="roadmap-problems-link" href="#/cognizant">Cognizant Practice <ArrowRight /></a>}
         <button className="settings" aria-label="Settings" onClick={settings}>
           <Settings />
         </button>
@@ -195,7 +194,7 @@ export function Catalog({
             <span>{cognizantPrograms.filter(p => getStatus(p) === 'Completed').length}/{cognizantPrograms.length} completed</span>
           </div>}
           <div className="languages">
-            {(companyPractice ? ['', 'Python', 'SQL'] : ['', 'Python', basic, blind75, cognizant, ...languages.slice(1)]).map((l) => (
+            {(companyPractice ? ['', 'Python', 'SQL'] : ['', 'Python', basic, blind75, ...languages.slice(1)]).map((l) => (
               <button
                 key={l}
                 aria-pressed={l === language}
