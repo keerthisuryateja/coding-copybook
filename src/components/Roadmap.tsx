@@ -75,6 +75,11 @@ export function Roadmap({
           <div className="roadmap-title">
             <h1>Roadmap</h1>
           </div>
+          <section className="roadmap-section">
+            <h2>Cognizant Practice</h2>
+            <p>Python and SQL technical assessment preparation. Start with strings, arrays and SQL joins. Original practice questions, not confirmed past papers.</p>
+            <a className="roadmap-topic" href="#/cognizant"><ArrowRight /> Open Cognizant Practice</a>
+          </section>
           <div className="roadmap-sections">
             {roadmap.map((section) => (
               <section className="roadmap-section" key={section.number}>

@@ -18,6 +18,8 @@ import './style.css'
 import {
   initial,
   basicPrograms,
+  cognizant,
+  cognizantPrograms,
   starters,
   library,
   programs,
@@ -68,9 +70,10 @@ function App() {
           prefs={prefs}
           configure={configure}
         />
-      ) : route === 'problems' ? (
+      ) : route === 'problems' || route === 'cognizant' ? (
         <Catalog
-          key={slug || 'all'}
+          key={route + (slug || 'all')}
+          companyPractice={route === 'cognizant'}
           filters={filters}
           update={practice.update}
           state={state}
@@ -137,7 +140,7 @@ function Practice({
     })
     auto.current = false
   }, [id, variant])
-  const list = programs(language)
+  const list = category === cognizant ? cognizantPrograms : programs(language)
   const { index: stored, copies } = progress[id] ?? fresh
   const index = Math.min(stored, settings.repetitions - 1)
   const copy = copies[index] ?? blank
@@ -198,7 +201,7 @@ function Practice({
   }
   function go(step: number) {
     if (step === 1 && final) {
-      const sequence = top && starters.includes(current)
+      const sequence = category === cognizant ? cognizantPrograms : top && starters.includes(current)
         ? starters
         : basicPrograms.includes(current) ? basicPrograms : list
       select(sequence[(sequence.indexOf(current) + 1) % sequence.length])
@@ -261,7 +264,7 @@ function Practice({
       />
       <main>
         <nav>
-          <a href="#/problems" aria-label="All problems" title="All problems">
+          <a href={category === cognizant ? "#/cognizant" : "#/problems"} aria-label={category === cognizant ? "Cognizant Practice" : "All problems"} title="Back to problems">
             <House />
           </a>
           <ChevronRight />

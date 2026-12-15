@@ -1,0 +1,817 @@
+[
+  {
+    "id": "cts-sql-filter",
+    "language": "SQL",
+    "category": "Cognizant Practice",
+    "subcategory": "SQL essentials",
+    "title": "Filter and sort",
+    "question": "List employee names and salaries strictly above 50000, highest salary first.",
+    "input": "",
+    "output": "Neha  70000\nAsha  60000",
+    "solution": "SELECT name, salary\nFROM employees\nWHERE salary > 50000\nORDER BY salary DESC, name;",
+    "tables": [
+      {
+        "name": "employees",
+        "columns": [
+          "id",
+          "name",
+          "department_id",
+          "salary",
+          "manager_id"
+        ],
+        "rows": [
+          [
+            1,
+            "Asha",
+            10,
+            60000,
+            null
+          ],
+          [
+            2,
+            "Ravi",
+            10,
+            50000,
+            1
+          ],
+          [
+            3,
+            "Neha",
+            20,
+            70000,
+            1
+          ],
+          [
+            4,
+            "Kiran",
+            null,
+            50000,
+            3
+          ]
+        ]
+      }
+    ],
+    "difficulty": "Easy",
+    "priority": 26
+  },
+  {
+    "id": "cts-sql-inner",
+    "language": "SQL",
+    "category": "Cognizant Practice",
+    "subcategory": "SQL joins",
+    "title": "INNER JOIN",
+    "question": "List employees with matching department names. Sort by employee name.",
+    "input": "",
+    "output": "Asha  IT\nNeha  HR\nRavi  IT",
+    "solution": "SELECT e.name, d.department_name\nFROM employees e\nINNER JOIN departments d ON e.department_id = d.id\nORDER BY e.name;",
+    "tables": [
+      {
+        "name": "employees",
+        "columns": [
+          "id",
+          "name",
+          "department_id",
+          "salary",
+          "manager_id"
+        ],
+        "rows": [
+          [
+            1,
+            "Asha",
+            10,
+            60000,
+            null
+          ],
+          [
+            2,
+            "Ravi",
+            10,
+            50000,
+            1
+          ],
+          [
+            3,
+            "Neha",
+            20,
+            70000,
+            1
+          ],
+          [
+            4,
+            "Kiran",
+            null,
+            50000,
+            3
+          ]
+        ]
+      },
+      {
+        "name": "departments",
+        "columns": [
+          "id",
+          "department_name"
+        ],
+        "rows": [
+          [
+            10,
+            "IT"
+          ],
+          [
+            20,
+            "HR"
+          ],
+          [
+            30,
+            "Sales"
+          ]
+        ]
+      }
+    ],
+    "difficulty": "Easy",
+    "priority": 27
+  },
+  {
+    "id": "cts-sql-left",
+    "language": "SQL",
+    "category": "Cognizant Practice",
+    "subcategory": "SQL joins",
+    "title": "LEFT JOIN",
+    "question": "List all employees and department names, including unassigned employees. Sort by employee name.",
+    "input": "",
+    "output": "Asha  IT\nKiran  NULL\nNeha  HR\nRavi  IT",
+    "solution": "SELECT e.name, d.department_name\nFROM employees e\nLEFT JOIN departments d ON e.department_id = d.id\nORDER BY e.name;",
+    "tables": [
+      {
+        "name": "employees",
+        "columns": [
+          "id",
+          "name",
+          "department_id",
+          "salary",
+          "manager_id"
+        ],
+        "rows": [
+          [
+            1,
+            "Asha",
+            10,
+            60000,
+            null
+          ],
+          [
+            2,
+            "Ravi",
+            10,
+            50000,
+            1
+          ],
+          [
+            3,
+            "Neha",
+            20,
+            70000,
+            1
+          ],
+          [
+            4,
+            "Kiran",
+            null,
+            50000,
+            3
+          ]
+        ]
+      },
+      {
+        "name": "departments",
+        "columns": [
+          "id",
+          "department_name"
+        ],
+        "rows": [
+          [
+            10,
+            "IT"
+          ],
+          [
+            20,
+            "HR"
+          ],
+          [
+            30,
+            "Sales"
+          ]
+        ]
+      }
+    ],
+    "difficulty": "Easy",
+    "priority": 28
+  },
+  {
+    "id": "cts-sql-three",
+    "language": "SQL",
+    "category": "Cognizant Practice",
+    "subcategory": "SQL joins",
+    "title": "Three-table JOIN",
+    "question": "List employee, department and project names for employees with both a department and project. Sort by employee name.",
+    "input": "",
+    "output": "Asha  IT  Portal\nNeha  HR  Dashboard\nRavi  IT  App",
+    "solution": "SELECT e.name, d.department_name, p.project_name\nFROM employees e\nJOIN departments d ON e.department_id = d.id\nJOIN projects p ON p.employee_id = e.id\nORDER BY e.name;",
+    "tables": [
+      {
+        "name": "employees",
+        "columns": [
+          "id",
+          "name",
+          "department_id",
+          "salary",
+          "manager_id"
+        ],
+        "rows": [
+          [
+            1,
+            "Asha",
+            10,
+            60000,
+            null
+          ],
+          [
+            2,
+            "Ravi",
+            10,
+            50000,
+            1
+          ],
+          [
+            3,
+            "Neha",
+            20,
+            70000,
+            1
+          ],
+          [
+            4,
+            "Kiran",
+            null,
+            50000,
+            3
+          ]
+        ]
+      },
+      {
+        "name": "departments",
+        "columns": [
+          "id",
+          "department_name"
+        ],
+        "rows": [
+          [
+            10,
+            "IT"
+          ],
+          [
+            20,
+            "HR"
+          ],
+          [
+            30,
+            "Sales"
+          ]
+        ]
+      },
+      {
+        "name": "projects",
+        "columns": [
+          "id",
+          "employee_id",
+          "project_name"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            "Portal"
+          ],
+          [
+            2,
+            2,
+            "App"
+          ],
+          [
+            3,
+            3,
+            "Dashboard"
+          ]
+        ]
+      }
+    ],
+    "difficulty": "Medium",
+    "priority": 29
+  },
+  {
+    "id": "cts-sql-self",
+    "language": "SQL",
+    "category": "Cognizant Practice",
+    "subcategory": "SQL joins",
+    "title": "SELF JOIN",
+    "question": "List every employee and their manager name, including employees without managers. Sort by employee name.",
+    "input": "",
+    "output": "Asha  NULL\nKiran  Neha\nNeha  Asha\nRavi  Asha",
+    "solution": "SELECT e.name, m.name\nFROM employees e\nLEFT JOIN employees m ON e.manager_id = m.id\nORDER BY e.name;",
+    "tables": [
+      {
+        "name": "employees",
+        "columns": [
+          "id",
+          "name",
+          "department_id",
+          "salary",
+          "manager_id"
+        ],
+        "rows": [
+          [
+            1,
+            "Asha",
+            10,
+            60000,
+            null
+          ],
+          [
+            2,
+            "Ravi",
+            10,
+            50000,
+            1
+          ],
+          [
+            3,
+            "Neha",
+            20,
+            70000,
+            1
+          ],
+          [
+            4,
+            "Kiran",
+            null,
+            50000,
+            3
+          ]
+        ]
+      }
+    ],
+    "difficulty": "Medium",
+    "priority": 30
+  },
+  {
+    "id": "cts-sql-full",
+    "language": "SQL",
+    "category": "Cognizant Practice",
+    "subcategory": "SQL joins",
+    "title": "FULL OUTER JOIN",
+    "question": "List employee and department names including unmatched rows on both sides. Sort by employee name with NULL last.",
+    "input": "",
+    "output": "Asha  IT\nKiran  NULL\nNeha  HR\nRavi  IT\nNULL  Sales",
+    "solution": "SELECT e.name, d.department_name\nFROM employees e\nFULL OUTER JOIN departments d ON e.department_id = d.id\nORDER BY e.name NULLS LAST;",
+    "tables": [
+      {
+        "name": "employees",
+        "columns": [
+          "id",
+          "name",
+          "department_id",
+          "salary",
+          "manager_id"
+        ],
+        "rows": [
+          [
+            1,
+            "Asha",
+            10,
+            60000,
+            null
+          ],
+          [
+            2,
+            "Ravi",
+            10,
+            50000,
+            1
+          ],
+          [
+            3,
+            "Neha",
+            20,
+            70000,
+            1
+          ],
+          [
+            4,
+            "Kiran",
+            null,
+            50000,
+            3
+          ]
+        ]
+      },
+      {
+        "name": "departments",
+        "columns": [
+          "id",
+          "department_name"
+        ],
+        "rows": [
+          [
+            10,
+            "IT"
+          ],
+          [
+            20,
+            "HR"
+          ],
+          [
+            30,
+            "Sales"
+          ]
+        ]
+      }
+    ],
+    "difficulty": "Easy",
+    "priority": 31
+  },
+  {
+    "id": "cts-sql-count",
+    "language": "SQL",
+    "category": "Cognizant Practice",
+    "subcategory": "SQL aggregation",
+    "title": "Count per department",
+    "question": "Count employees in every department including empty departments. Sort by department name.",
+    "input": "",
+    "output": "HR  1\nIT  2\nSales  0",
+    "solution": "SELECT d.department_name, COUNT(e.id)\nFROM departments d\nLEFT JOIN employees e ON e.department_id = d.id\nGROUP BY d.department_name\nORDER BY d.department_name;",
+    "tables": [
+      {
+        "name": "employees",
+        "columns": [
+          "id",
+          "name",
+          "department_id",
+          "salary",
+          "manager_id"
+        ],
+        "rows": [
+          [
+            1,
+            "Asha",
+            10,
+            60000,
+            null
+          ],
+          [
+            2,
+            "Ravi",
+            10,
+            50000,
+            1
+          ],
+          [
+            3,
+            "Neha",
+            20,
+            70000,
+            1
+          ],
+          [
+            4,
+            "Kiran",
+            null,
+            50000,
+            3
+          ]
+        ]
+      },
+      {
+        "name": "departments",
+        "columns": [
+          "id",
+          "department_name"
+        ],
+        "rows": [
+          [
+            10,
+            "IT"
+          ],
+          [
+            20,
+            "HR"
+          ],
+          [
+            30,
+            "Sales"
+          ]
+        ]
+      }
+    ],
+    "difficulty": "Easy",
+    "priority": 32
+  },
+  {
+    "id": "cts-sql-having",
+    "language": "SQL",
+    "category": "Cognizant Practice",
+    "subcategory": "SQL aggregation",
+    "title": "GROUP BY and HAVING",
+    "question": "List assigned department IDs with at least two employees and their counts.",
+    "input": "",
+    "output": "10  2",
+    "solution": "SELECT department_id, COUNT(*)\nFROM employees\nWHERE department_id IS NOT NULL\nGROUP BY department_id\nHAVING COUNT(*) >= 2\nORDER BY department_id;",
+    "tables": [
+      {
+        "name": "employees",
+        "columns": [
+          "id",
+          "name",
+          "department_id",
+          "salary",
+          "manager_id"
+        ],
+        "rows": [
+          [
+            1,
+            "Asha",
+            10,
+            60000,
+            null
+          ],
+          [
+            2,
+            "Ravi",
+            10,
+            50000,
+            1
+          ],
+          [
+            3,
+            "Neha",
+            20,
+            70000,
+            1
+          ],
+          [
+            4,
+            "Kiran",
+            null,
+            50000,
+            3
+          ]
+        ]
+      }
+    ],
+    "difficulty": "Easy",
+    "priority": 33
+  },
+  {
+    "id": "cts-sql-second",
+    "language": "SQL",
+    "category": "Cognizant Practice",
+    "subcategory": "SQL subqueries",
+    "title": "Second highest distinct salary",
+    "question": "Return the second highest distinct salary, or NULL if it does not exist.",
+    "input": "",
+    "output": "60000",
+    "solution": "SELECT MAX(salary)\nFROM employees\nWHERE salary < (SELECT MAX(salary) FROM employees);",
+    "tables": [
+      {
+        "name": "employees",
+        "columns": [
+          "id",
+          "name",
+          "department_id",
+          "salary",
+          "manager_id"
+        ],
+        "rows": [
+          [
+            1,
+            "Asha",
+            10,
+            60000,
+            null
+          ],
+          [
+            2,
+            "Ravi",
+            10,
+            50000,
+            1
+          ],
+          [
+            3,
+            "Neha",
+            20,
+            70000,
+            1
+          ],
+          [
+            4,
+            "Kiran",
+            null,
+            50000,
+            3
+          ]
+        ]
+      }
+    ],
+    "difficulty": "Medium",
+    "priority": 34
+  },
+  {
+    "id": "cts-sql-avg",
+    "language": "SQL",
+    "category": "Cognizant Practice",
+    "subcategory": "SQL subqueries",
+    "title": "Above average salary",
+    "question": "List employees whose salary is higher than the overall average. Sort by name.",
+    "input": "",
+    "output": "Asha\nNeha",
+    "solution": "SELECT name\nFROM employees\nWHERE salary > (SELECT AVG(salary) FROM employees)\nORDER BY name;",
+    "tables": [
+      {
+        "name": "employees",
+        "columns": [
+          "id",
+          "name",
+          "department_id",
+          "salary",
+          "manager_id"
+        ],
+        "rows": [
+          [
+            1,
+            "Asha",
+            10,
+            60000,
+            null
+          ],
+          [
+            2,
+            "Ravi",
+            10,
+            50000,
+            1
+          ],
+          [
+            3,
+            "Neha",
+            20,
+            70000,
+            1
+          ],
+          [
+            4,
+            "Kiran",
+            null,
+            50000,
+            3
+          ]
+        ]
+      }
+    ],
+    "difficulty": "Easy",
+    "priority": 35
+  },
+  {
+    "id": "cts-sql-not-exists",
+    "language": "SQL",
+    "category": "Cognizant Practice",
+    "subcategory": "SQL subqueries",
+    "title": "Employees without projects",
+    "question": "List employee names with no project using NOT EXISTS. Sort by name.",
+    "input": "",
+    "output": "Kiran",
+    "solution": "SELECT e.name\nFROM employees e\nWHERE NOT EXISTS (\n    SELECT 1 FROM projects p WHERE p.employee_id = e.id\n)\nORDER BY e.name;",
+    "tables": [
+      {
+        "name": "employees",
+        "columns": [
+          "id",
+          "name",
+          "department_id",
+          "salary",
+          "manager_id"
+        ],
+        "rows": [
+          [
+            1,
+            "Asha",
+            10,
+            60000,
+            null
+          ],
+          [
+            2,
+            "Ravi",
+            10,
+            50000,
+            1
+          ],
+          [
+            3,
+            "Neha",
+            20,
+            70000,
+            1
+          ],
+          [
+            4,
+            "Kiran",
+            null,
+            50000,
+            3
+          ]
+        ]
+      },
+      {
+        "name": "projects",
+        "columns": [
+          "id",
+          "employee_id",
+          "project_name"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            "Portal"
+          ],
+          [
+            2,
+            2,
+            "App"
+          ],
+          [
+            3,
+            3,
+            "Dashboard"
+          ]
+        ]
+      }
+    ],
+    "difficulty": "Medium",
+    "priority": 36
+  },
+  {
+    "id": "cts-sql-rank",
+    "language": "SQL",
+    "category": "Cognizant Practice",
+    "subcategory": "SQL window functions",
+    "title": "Dense rank salary",
+    "question": "Return names and dense salary ranks descending by salary. Sort by rank then name.",
+    "input": "",
+    "output": "Neha  1\nAsha  2\nKiran  3\nRavi  3",
+    "solution": "SELECT name, DENSE_RANK() OVER (ORDER BY salary DESC) AS salary_rank\nFROM employees\nORDER BY salary_rank, name;",
+    "tables": [
+      {
+        "name": "employees",
+        "columns": [
+          "id",
+          "name",
+          "department_id",
+          "salary",
+          "manager_id"
+        ],
+        "rows": [
+          [
+            1,
+            "Asha",
+            10,
+            60000,
+            null
+          ],
+          [
+            2,
+            "Ravi",
+            10,
+            50000,
+            1
+          ],
+          [
+            3,
+            "Neha",
+            20,
+            70000,
+            1
+          ],
+          [
+            4,
+            "Kiran",
+            null,
+            50000,
+            3
+          ]
+        ]
+      }
+    ],
+    "difficulty": "Medium",
+    "priority": 37
+  }
+]

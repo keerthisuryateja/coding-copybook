@@ -23,12 +23,14 @@ export interface Problem {
 export const languages = ['Python', 'SQL', 'Java', 'C', 'C++', 'JavaScript']
 export const basic = 'Basic'
 export const blind75 = 'DSA · Blind 75'
-export const isCollection = (name: string) => name === basic || name === blind75
+export const cognizant = 'Cognizant Practice'
+export const isCollection = (name: string) => name === basic || name === blind75 || name === cognizant
 const files = import.meta.glob<Problem[]>('./problems/**/*.json', {
   eager: true,
   import: 'default',
 })
 export const library = Object.values(files).flat()
+export const cognizantPrograms = library.filter((p) => p.category === cognizant).sort((a, b) => a.priority! - b.priority!)
 export const basicPrograms = library.filter((p) => p.category === basic)
 export const starters = basicPrograms
   .filter((p) => p.priority)

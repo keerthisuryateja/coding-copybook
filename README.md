@@ -44,3 +44,7 @@ Click a character to reposition the cursor. Typing overwrites one position. Back
 ## Checks
 
 Run `npx playwright install chromium` once, then `npm test` for browser tests. Run `npm run check:sql` to execute the SQL exercises in a temporary PGlite database.
+
+## Cognizant Practice
+
+Open `#/cognizant` for 25 Python exercises and 12 SQL queries in a separate practice catalog with progress tracking. Start with strings, arrays and SQL joins, then practice searching, sorting, numerical problems and Python fundamentals. These are original practice questions, not verified previous Cognizant exam questions. The selection is informed by [GenC candidate experience (2025)](https://www.geeksforgeeks.org/interview-experiences/cognizant-hiring-experience-for-genc-role/) and [2025 candidate experience](https://www.naukri.com/code360/interview-experiences/cognizant-technology-pvt-ltd/cognizant-interview-experience-by-shubham-namasudra-off-campus-apr-2025). Confirm your assigned skill cluster in your own assessment invitation. SQL uses the existing PostgreSQL practice dialect. Run `python scripts/check-cognizant.py` for Python sample checks and `npm run check:sql` for SQL checks.

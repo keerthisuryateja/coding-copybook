@@ -14,6 +14,8 @@ import {
   languages,
   blind75,
   basic,
+  cognizant,
+  cognizantPrograms,
   isCollection,
   starters,
   programs,
@@ -43,6 +45,7 @@ export function Catalog({
   settings,
   filters,
   initialQuery,
+  companyPractice = false,
 }: {
   state: State
   update: (changes: Partial<State>) => void
@@ -50,25 +53,27 @@ export function Catalog({
   settings: () => void
   filters: RefObject<Filters>
   initialQuery?: string
+  companyPractice?: boolean
 }) {
   const [language, setLanguage] = useState(
-    initialQuery ? '' : filters.current.language,
+    companyPractice || initialQuery ? '' : filters.current.language,
   )
-  const [query, setQuery] = useState(initialQuery ?? filters.current.query)
+  const [query, setQuery] = useState(companyPractice ? '' : initialQuery ?? filters.current.query)
   const [category, setCategory] = useState(
-    initialQuery ? '' : filters.current.category,
+    companyPractice || initialQuery ? '' : filters.current.category,
   )
   const [status, setStatus] = useState(
-    initialQuery ? '' : filters.current.status,
+    companyPractice || initialQuery ? '' : filters.current.status,
   )
   const [method, setMethod] = useState(
-    initialQuery ? '' : filters.current.method,
+    companyPractice || initialQuery ? '' : filters.current.method,
   )
   const [difficulty, setDifficulty] = useState(
-    initialQuery ? '' : filters.current.difficulty,
+    companyPractice || initialQuery ? '' : filters.current.difficulty,
   )
-  const [top, setTop] = useState(initialQuery ? false : filters.current.top)
+  const [top, setTop] = useState(companyPractice || initialQuery ? false : filters.current.top)
   const isBasic = language === basic
+  const showDifficulty = isBasic || companyPractice || language === cognizant
   const main = useRef<HTMLElement>(null)
   useLayoutEffect(() => {
     const el = main.current!
@@ -96,7 +101,7 @@ export function Catalog({
     filters,
     initialQuery,
   ])
-  const pool = ordered.filter((p) =>
+  const pool = (companyPractice ? cognizantPrograms : ordered).filter((p) =>
     isCollection(language)
       ? p.category === language
       : !language || p.language === language,
@@ -151,12 +156,12 @@ export function Catalog({
     setDifficulty('')
     setTop(false)
   }
-  const target = isBasic
+  const target = companyPractice ? results.find((p) => getStatus(p) !== 'Completed') ?? results[0] : isBasic
     ? results.includes(current)
       ? current
       : results[0]
     : current
-  const resume = isBasic
+  const resume = companyPractice ? !!target && getStatus(target) !== 'Not started' : isBasic
     ? target && getStatus(target) !== 'Not started'
     : !!Object.keys(state.progress).length
   return (
@@ -166,7 +171,8 @@ export function Catalog({
           <CodeXml />
           CodeCopy
         </a>
-        <span className="caption">All problems</span>
+        <span className="caption">{companyPractice ? cognizant : "All problems"}</span>
+        {!companyPractice && <a className="roadmap-problems-link" href="#/cognizant">Cognizant Practice <ArrowRight /></a>}
         <button className="settings" aria-label="Settings" onClick={settings}>
           <Settings />
         </button>
@@ -174,7 +180,7 @@ export function Catalog({
       <main className="catalog" ref={main}>
         <div className="collection">
           <div className="catalog-title">
-            <h1>All problems</h1>
+            <h1>{companyPractice ? cognizant : 'All problems'}</h1>
             {target && (
               <a className="continue" href={'#/practice/' + target.id}>
                 {resume ? 'Resume' : 'Start practice'}
@@ -183,8 +189,13 @@ export function Catalog({
               </a>
             )}
           </div>
+          {companyPractice && <div className="starters">
+            <span>Original practice set · Python + SQL · Start with strings, arrays and SQL joins.</span>
+            <progress aria-label="Cognizant progress" value={cognizantPrograms.filter(p => getStatus(p) === 'Completed').length} max={cognizantPrograms.length} />
+            <span>{cognizantPrograms.filter(p => getStatus(p) === 'Completed').length}/{cognizantPrograms.length} completed</span>
+          </div>}
           <div className="languages">
-            {['', 'Python', basic, blind75, ...languages.slice(1)].map((l) => (
+            {(companyPractice ? ['', 'Python', 'SQL'] : ['', 'Python', basic, blind75, cognizant, ...languages.slice(1)]).map((l) => (
               <button
                 key={l}
                 aria-pressed={l === language}
@@ -197,7 +208,7 @@ export function Catalog({
                 }}
               >
                 {l && !isCollection(l) && <Logo name={l} />}
-                {l || 'All languages'}
+                {l || (companyPractice ? 'All Cognizant questions' : 'All languages')}
               </button>
             ))}
           </div>
@@ -239,7 +250,7 @@ export function Catalog({
                 <option key={c}>{c}</option>
               ))}
             </select>
-            {isBasic ? (
+            {showDifficulty ? (
               <select
                 aria-label="Difficulty"
                 value={difficulty}
@@ -294,7 +305,7 @@ export function Catalog({
               <span>Problem</span>
               <span>Language</span>
               <span>Topic</span>
-              <span>{isBasic ? 'Difficulty' : 'Approaches'}</span>
+              <span>{showDifficulty ? 'Difficulty' : 'Approaches'}</span>
             </div>
             {results.map((p) => {
               const progress = getStatus(p)
@@ -331,7 +342,7 @@ export function Catalog({
                             : ''
                       }
                     />
-                    {p.title}
+                    {companyPractice ? p.priority + '. ' : ''}{p.title}
                   </strong>
                   <span className="lang">
                     <Logo name={p.language} />
@@ -342,7 +353,7 @@ export function Catalog({
                     className="count"
                     title={methods.map((a) => a.name).join(', ')}
                   >
-                    {isBasic ? p.difficulty : methods.length}
+                    {showDifficulty ? p.difficulty : methods.length}
                   </span>
                   <ChevronRight />
                 </a>
