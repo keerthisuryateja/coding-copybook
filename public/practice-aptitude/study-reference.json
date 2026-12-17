@@ -1,0 +1,4416 @@
+{
+  "reference": {
+    "Percentages": {
+      "formulas": [
+        "amount = base × p/100",
+        "change % = (new − old)/old × 100",
+        "new = old × (1 ± p/100)"
+      ],
+      "glossary": [
+        [
+          "p",
+          "percentage rate"
+        ],
+        [
+          "base",
+          "original quantity"
+        ],
+        [
+          "old",
+          "initial value"
+        ],
+        [
+          "new",
+          "changed value"
+        ],
+        [
+          "p₁,p₂",
+          "successive percentage rates"
+        ]
+      ],
+      "note": "Always use the original value as the base for a percentage change.",
+      "source": "pre"
+    },
+    "Ratio & Proportion": {
+      "formulas": [
+        "a:b = a/b",
+        "a/b = c/d ⇒ ad = bc",
+        "share = total × part/sum of parts",
+        "inverse proportion: xy = constant"
+      ],
+      "glossary": [
+        [
+          "a,b,c,d",
+          "ratio terms"
+        ],
+        [
+          "x,y",
+          "proportional quantities"
+        ],
+        [
+          "part",
+          "ratio weight"
+        ]
+      ],
+      "note": "Make shared terms equal; keep units the same. For partnership use capital × time.",
+      "source": "pre"
+    },
+    "Averages": {
+      "formulas": [
+        "mean = S/n",
+        "S = mean × n",
+        "combined mean = (n₁m₁+n₂m₂)/(n₁+n₂)"
+      ],
+      "glossary": [
+        [
+          "S",
+          "sum of values"
+        ],
+        [
+          "n",
+          "count"
+        ],
+        [
+          "m₁,m₂",
+          "group means"
+        ],
+        [
+          "n₁,n₂",
+          "group counts"
+        ]
+      ],
+      "note": "Recover totals before adding/removing values or combining groups.",
+      "source": "pre"
+    },
+    "Profit & Loss": {
+      "formulas": [
+        "profit = SP − CP",
+        "loss = CP − SP",
+        "profit % = profit/CP × 100",
+        "loss % = loss/CP × 100",
+        "SP = MP × (1 − d/100)"
+      ],
+      "glossary": [
+        [
+          "CP",
+          "cost price"
+        ],
+        [
+          "SP",
+          "selling price"
+        ],
+        [
+          "MP",
+          "marked price"
+        ],
+        [
+          "d",
+          "discount percentage"
+        ],
+        [
+          "p",
+          "profit or loss rate in percent"
+        ]
+      ],
+      "note": "Profit and loss percentages use cost price, not selling price.",
+      "source": "pre"
+    },
+    "Simple & Compound Interest": {
+      "formulas": [
+        "SI = PRT/100",
+        "A = P(1 + R/(100m))^(mT)",
+        "CI = A − P",
+        "for annual compounding over 2 years: CI−SI = P(R/100)²"
+      ],
+      "glossary": [
+        [
+          "SI",
+          "simple interest"
+        ],
+        [
+          "CI",
+          "compound interest"
+        ],
+        [
+          "P",
+          "principal (initial amount)"
+        ],
+        [
+          "R",
+          "annual rate in percent"
+        ],
+        [
+          "T",
+          "years"
+        ],
+        [
+          "m",
+          "compounding periods/year"
+        ],
+        [
+          "A",
+          "final amount"
+        ],
+        [
+          "R₁,R₂",
+          "year-specific rates in percent"
+        ]
+      ],
+      "note": "Use periodic rate and number of periods, not the annual rate every period.",
+      "source": "interest"
+    },
+    "Time & Work": {
+      "formulas": [
+        "rate = W/t",
+        "W = rate × t",
+        "t = W/rate",
+        "combined rate = rate₁ + rate₂"
+      ],
+      "glossary": [
+        [
+          "W",
+          "total work units"
+        ],
+        [
+          "t",
+          "time (days/hours)"
+        ],
+        [
+          "rate",
+          "work units per time"
+        ],
+        [
+          "LCM",
+          "least common multiple"
+        ]
+      ],
+      "note": "Pick LCM of individual times as whole work when convenient. For wages multiply rate by actual duration.",
+      "source": "algebra"
+    },
+    "Pipes & Cisterns": {
+      "formulas": [
+        "fill rate = C/t",
+        "drain rate = −C/t",
+        "net rate = sum of signed rates",
+        "needed time = remaining capacity/net rate"
+      ],
+      "glossary": [
+        [
+          "C",
+          "full tank capacity in units"
+        ],
+        [
+          "t",
+          "time in hours"
+        ],
+        [
+          "rate",
+          "capacity units/hour"
+        ],
+        [
+          "LCM",
+          "least common multiple"
+        ]
+      ],
+      "note": "Inlets add; drains subtract. Treat partial work before a new pipe opens separately.",
+      "source": "algebra"
+    },
+    "Time, Speed & Distance": {
+      "formulas": [
+        "d = vt",
+        "v = d/t",
+        "t = d/v",
+        "average speed = total distance/total time",
+        "relative speed = v₁+v₂ (towards) or abs(v₁−v₂) (same direction)"
+      ],
+      "glossary": [
+        [
+          "d",
+          "distance"
+        ],
+        [
+          "v",
+          "speed (km/h or m/s)"
+        ],
+        [
+          "t",
+          "elapsed time"
+        ],
+        [
+          "v₁,v₂",
+          "speeds of two objects"
+        ]
+      ],
+      "note": "Convert units before calculations. Same distance implies time is inversely proportional to speed.",
+      "source": "motion"
+    },
+    "Trains": {
+      "formulas": [
+        "crossing t = (L₁+L₂)/relative speed",
+        "m/s = km/h × 5/18",
+        "relative speed = v₁+v₂ (opposite) or abs(v₁−v₂) (same)"
+      ],
+      "glossary": [
+        [
+          "L₁,L₂",
+          "lengths of train/platform or second train in metres"
+        ],
+        [
+          "t",
+          "seconds"
+        ],
+        [
+          "v₁,v₂",
+          "speeds"
+        ],
+        [
+          "km/h",
+          "kilometres per hour"
+        ],
+        [
+          "m/s",
+          "metres per second"
+        ]
+      ],
+      "note": "Passing a pole covers only the train length; a platform or second train adds its length.",
+      "source": "motion"
+    },
+    "Boats, Streams & Swimming": {
+      "formulas": [
+        "vdown=b+c",
+        "vup=b−c",
+        "b=(vdown+vup)/2",
+        "c=(vdown−vup)/2",
+        "t=d/v",
+        "drift=c×t"
+      ],
+      "glossary": [
+        [
+          "b",
+          "speed in still water"
+        ],
+        [
+          "c",
+          "current speed"
+        ],
+        [
+          "vdown",
+          "downstream speed"
+        ],
+        [
+          "vup",
+          "upstream speed"
+        ],
+        [
+          "d",
+          "distance"
+        ],
+        [
+          "t",
+          "time"
+        ]
+      ],
+      "note": "For across-river motion, use the across component to find crossing time.",
+      "source": "motion"
+    },
+    "Permutations & Combinations": {
+      "formulas": [
+        "n! = n×(n−1)×…×1",
+        "P(n,r)=n!/(n−r)!",
+        "C(n,r)=n!/[r!(n−r)!]",
+        "circular arrangements=(n−1)!",
+        "repeated letters=n!/(a!b!…)"
+      ],
+      "glossary": [
+        [
+          "n",
+          "total distinct items"
+        ],
+        [
+          "r",
+          "items chosen"
+        ],
+        [
+          "!",
+          "factorial"
+        ],
+        [
+          "P",
+          "ordered arrangements"
+        ],
+        [
+          "C",
+          "unordered selections"
+        ],
+        [
+          "a,b",
+          "repetition counts"
+        ]
+      ],
+      "note": "Order matters for permutations, not combinations. Use multiplication for independent choices.",
+      "source": "counting"
+    },
+    "Probability": {
+      "formulas": [
+        "P(E)=f/N",
+        "P(Aᶜ)=1−P(A)",
+        "P(A∩B)=P(A)P(B given A)",
+        "P(A∪B)=P(A)+P(B)−P(A∩B)"
+      ],
+      "glossary": [
+        [
+          "P",
+          "probability"
+        ],
+        [
+          "E,A,B",
+          "events"
+        ],
+        [
+          "f",
+          "favourable outcomes"
+        ],
+        [
+          "N",
+          "equally likely possible outcomes"
+        ],
+        [
+          "∩",
+          "both"
+        ],
+        [
+          "∪",
+          "either/both"
+        ],
+        [
+          "ᶜ",
+          "complement"
+        ],
+        [
+          "given",
+          "conditional probability"
+        ]
+      ],
+      "note": "For without replacement, update both the numerator and denominator.",
+      "source": "counting"
+    },
+    "Mixtures & Alligation": {
+      "formulas": [
+        "concentration % = solute/total ×100",
+        "weighted mean=(q₁c₁+q₂c₂)/(q₁+q₂)",
+        "low:high=(H−M):(M−L)",
+        "left after n replacements=Q(1−x/V)^n"
+      ],
+      "glossary": [
+        [
+          "q₁,q₂",
+          "mixture quantities"
+        ],
+        [
+          "c₁,c₂",
+          "concentrations"
+        ],
+        [
+          "H,L",
+          "higher/lower price or concentration"
+        ],
+        [
+          "M",
+          "target mean"
+        ],
+        [
+          "Q",
+          "initial pure component"
+        ],
+        [
+          "x",
+          "removed volume"
+        ],
+        [
+          "V",
+          "vessel volume"
+        ],
+        [
+          "n",
+          "replacements"
+        ]
+      ],
+      "note": "Adding only water leaves the amount of solute unchanged.",
+      "source": "algebra"
+    },
+    "Data Interpretation": {
+      "formulas": [
+        "total = sum of relevant values",
+        "mean = total/count",
+        "change %=(new−old)/old×100",
+        "pie share = angle/360° × total"
+      ],
+      "glossary": [
+        [
+          "old,new",
+          "values in two periods"
+        ],
+        [
+          "angle",
+          "pie sector angle"
+        ],
+        [
+          "%",
+          "per hundred"
+        ],
+        [
+          "units",
+          "chart's scale"
+        ]
+      ],
+      "note": "Read labels, units, and period before calculating; use the original value for percentage change.",
+      "source": "pre"
+    },
+    "Number System & Divisibility": {
+      "formulas": [
+        "N=dq+r (0≤r<d)",
+        "divisor count=∏(eᵢ+1)",
+        "trailing zeros of N! = floor(N/5)+floor(N/25)+…"
+      ],
+      "glossary": [
+        [
+          "N",
+          "number"
+        ],
+        [
+          "d",
+          "divisor"
+        ],
+        [
+          "q",
+          "quotient"
+        ],
+        [
+          "r",
+          "remainder"
+        ],
+        [
+          "eᵢ",
+          "prime exponents"
+        ],
+        [
+          "floor",
+          "round down to integer"
+        ],
+        [
+          "∏",
+          "multiply terms"
+        ]
+      ],
+      "note": "For 9 use digit sum; for 11 use alternating digit-sum difference. Cycles help with units digits.",
+      "source": "number"
+    },
+    "Fractions & Decimals": {
+      "formulas": [
+        "a/b + c/d = (ad+bc)/(bd)",
+        "(a/b)÷(c/d)=(a/b)×(d/c)",
+        "repeating block x: multiply x by 10^k then subtract x"
+      ],
+      "glossary": [
+        [
+          "a,c",
+          "numerators"
+        ],
+        [
+          "b,d",
+          "nonzero denominators"
+        ],
+        [
+          "k",
+          "repeating block length"
+        ],
+        [
+          "x",
+          "recurring decimal"
+        ]
+      ],
+      "note": "Use common denominators for addition/comparison and reciprocal for division. BODMAS: brackets, orders, division/multiplication, addition/subtraction.",
+      "source": "pre"
+    },
+    "Remainders": {
+      "formulas": [
+        "a mod m = remainder in 0,…,m−1",
+        "(a+b) mod m = [(a mod m)+(b mod m)] mod m",
+        "(ab) mod m=[(a mod m)(b mod m)] mod m"
+      ],
+      "glossary": [
+        [
+          "a,b",
+          "integers"
+        ],
+        [
+          "m",
+          "positive divisor/modulus"
+        ],
+        [
+          "mod",
+          "remainder operation"
+        ],
+        [
+          "≡",
+          "equal remainders"
+        ],
+        [
+          "N,q,r",
+          "dividend, quotient, nonnegative remainder"
+        ]
+      ],
+      "note": "Reduce numbers or use repeating powers before doing large calculations.",
+      "source": "discrete"
+    },
+    "HCF & LCM": {
+      "formulas": [
+        "HCF: product of lowest shared prime powers",
+        "LCM: product of highest prime powers",
+        "a×b=HCF(a,b)×LCM(a,b)"
+      ],
+      "glossary": [
+        [
+          "a,b",
+          "positive integers"
+        ],
+        [
+          "HCF",
+          "highest common factor"
+        ],
+        [
+          "GCD",
+          "greatest common divisor"
+        ],
+        [
+          "LCM",
+          "least common multiple"
+        ]
+      ],
+      "note": "HCF for largest equal tile/divisor; LCM for next simultaneous repetition.",
+      "source": "number"
+    },
+    "Mensuration": {
+      "formulas": [
+        "rectangle: A=LW, P=2(L+W)",
+        "triangle: s=(a+b+c)/2, A=√[s(s−a)(s−b)(s−c)]",
+        "circle: A=πr²",
+        "sector: A=θ/360×πr²",
+        "cube: V=a³, SA=6a²",
+        "cuboid: V=LWH",
+        "cylinder: V=πr²h"
+      ],
+      "glossary": [
+        [
+          "A",
+          "area"
+        ],
+        [
+          "P",
+          "perimeter"
+        ],
+        [
+          "V",
+          "volume"
+        ],
+        [
+          "SA",
+          "surface area"
+        ],
+        [
+          "L,W,H",
+          "length,width,height"
+        ],
+        [
+          "a,b,c",
+          "sides"
+        ],
+        [
+          "s",
+          "semi-perimeter (half perimeter)"
+        ],
+        [
+          "r",
+          "radius"
+        ],
+        [
+          "h",
+          "height"
+        ],
+        [
+          "θ",
+          "sector angle in degrees"
+        ],
+        [
+          "π",
+          "circle constant ≈3.14159"
+        ],
+        [
+          "abs",
+          "absolute value"
+        ]
+      ],
+      "note": "Length units, square units for area, cubic units for volume.",
+      "source": "geometry"
+    },
+    "Installments": {
+      "formulas": [
+        "balance = price − advance",
+        "equal interest-free payment = balance/n",
+        "for annual level payments: P = X/(1+i)+X/(1+i)²+…+X/(1+i)^n"
+      ],
+      "glossary": [
+        [
+          "P",
+          "initial loan principal"
+        ],
+        [
+          "X",
+          "equal payment"
+        ],
+        [
+          "i",
+          "decimal periodic interest rate"
+        ],
+        [
+          "n",
+          "number of payments"
+        ],
+        [
+          "balance",
+          "outstanding principal"
+        ]
+      ],
+      "note": "Payments and interest must be compared at the same point in time; distinguish equal payment vs equal principal.",
+      "source": "counting"
+    },
+    "Quadratic Equations": {
+      "formulas": [
+        "ax²+bx+c=0",
+        "x=(-b±√D)/(2a)",
+        "D=b²−4ac",
+        "α+β=−b/a",
+        "αβ=c/a",
+        "equation with new roots u,v: x²−(u+v)x+uv=0"
+      ],
+      "glossary": [
+        [
+          "a,b,c",
+          "coefficients with a≠0"
+        ],
+        [
+          "x",
+          "unknown"
+        ],
+        [
+          "D",
+          "discriminant"
+        ],
+        [
+          "α,β (alpha,beta)",
+          "roots"
+        ],
+        [
+          "u,v",
+          "transformed roots"
+        ]
+      ],
+      "note": "If D=0 roots are equal; if D>0 two distinct real roots. Check whether factorization is simpler.",
+      "source": "quadratic"
+    },
+    "Inequalities": {
+      "formulas": [
+        "same addition/subtraction → same sign",
+        "multiplication/division by positive → same sign",
+        "multiplication/division by negative → reverse sign"
+      ],
+      "glossary": [
+        [
+          "x",
+          "unknown"
+        ],
+        [
+          ">",
+          "greater than"
+        ],
+        [
+          "<",
+          "less than"
+        ],
+        [
+          "≥",
+          "greater or equal"
+        ],
+        [
+          "≤",
+          "less or equal"
+        ],
+        [
+          "abs",
+          "absolute value"
+        ],
+        [
+          "a,b",
+          "centre and nonnegative distance bound in absolute-value inequality"
+        ]
+      ],
+      "note": "For factored quadratic inequalities, test each interval separated by roots.",
+      "source": "inequality"
+    },
+    "Arithmetic Progressions": {
+      "formulas": [
+        "Tₙ=a+(n−1)d",
+        "Sₙ=n/2[2a+(n−1)d]=n(a+l)/2"
+      ],
+      "glossary": [
+        [
+          "AP",
+          "arithmetic progression"
+        ],
+        [
+          "a",
+          "first term"
+        ],
+        [
+          "d",
+          "common difference"
+        ],
+        [
+          "n",
+          "term number/count"
+        ],
+        [
+          "Tₙ",
+          "nth term"
+        ],
+        [
+          "Sₙ",
+          "sum of first n terms"
+        ],
+        [
+          "l",
+          "last term"
+        ]
+      ],
+      "note": "Common difference can be negative. For sum questions, check every positive-integer solution.",
+      "source": "counting"
+    },
+    "Geometric Progressions": {
+      "formulas": [
+        "Tₙ=ar^(n−1)",
+        "Sₙ=a(1−r^n)/(1−r), r≠1",
+        "S∞=a/(1−r) when abs(r)<1"
+      ],
+      "glossary": [
+        [
+          "GP",
+          "geometric progression"
+        ],
+        [
+          "a",
+          "first term"
+        ],
+        [
+          "r",
+          "common ratio"
+        ],
+        [
+          "n",
+          "term number/count"
+        ],
+        [
+          "Tₙ",
+          "nth term"
+        ],
+        [
+          "Sₙ",
+          "finite sum"
+        ],
+        [
+          "S∞",
+          "infinite sum"
+        ],
+        [
+          "abs",
+          "absolute value"
+        ]
+      ],
+      "note": "Find r by dividing consecutive terms. If r=1, finite sum is na.",
+      "source": "counting"
+    },
+    "Algebra – Minimum & Maximum": {
+      "formulas": [
+        "ax²+bx+c=a(x+b/2a)²+c−b²/(4a)",
+        "vertex x=−b/(2a)",
+        "(u+v)/2≥√(uv) for u,v≥0"
+      ],
+      "glossary": [
+        [
+          "x",
+          "variable"
+        ],
+        [
+          "a,b,c",
+          "coefficients"
+        ],
+        [
+          "u,v",
+          "nonnegative terms"
+        ],
+        [
+          "AM",
+          "arithmetic mean"
+        ],
+        [
+          "GM",
+          "geometric mean"
+        ]
+      ],
+      "note": "Quadratics open up for a>0 (minimum); down for a<0 (maximum).",
+      "source": "vertex"
+    },
+    "Problems on Ages": {
+      "formulas": [
+        "past age=present−t",
+        "future age=present+t",
+        "age difference is constant",
+        "ratio a:b means ages ax,bx"
+      ],
+      "glossary": [
+        [
+          "a,b",
+          "ratio parts"
+        ],
+        [
+          "x",
+          "size of one part"
+        ],
+        [
+          "t",
+          "years elapsed or ahead"
+        ]
+      ],
+      "note": "Apply the same years to everyone; write past/present/future separately.",
+      "source": "algebra"
+    },
+    "Escalator Problems": {
+      "formulas": [
+        "effective rate=w+e (same direction) or w−e (against)",
+        "N=effective rate×t",
+        "walked steps=w×t"
+      ],
+      "glossary": [
+        [
+          "w",
+          "person's walking speed in steps/s relative to escalator"
+        ],
+        [
+          "e",
+          "escalator speed in steps/s"
+        ],
+        [
+          "N",
+          "visible stationary-equivalent length"
+        ],
+        [
+          "t",
+          "seconds"
+        ]
+      ],
+      "note": "Distinguish visible steps from the number the person actually walks.",
+      "source": "motion"
+    },
+    "Clocks": {
+      "formulas": [
+        "hour angle=30H+0.5M",
+        "minute angle=6M",
+        "angle difference=abs(30H−5.5M)",
+        "smaller angle=min(diff,360−diff)",
+        "gain rate=5.5°/min"
+      ],
+      "glossary": [
+        [
+          "H",
+          "hour on 12-hour dial"
+        ],
+        [
+          "M",
+          "minutes after hour"
+        ],
+        [
+          "diff",
+          "absolute angle difference"
+        ],
+        [
+          "°",
+          "degrees"
+        ],
+        [
+          "min",
+          "minimum or minute according to context"
+        ]
+      ],
+      "note": "Hour hand keeps moving during the minutes. Mirror time is 12:00 minus reflected time.",
+      "source": "motion"
+    },
+    "Calendars": {
+      "formulas": [
+        "weekday shift=elapsed days mod 7",
+        "leap year: divisible by 4 except century years must be divisible by 400"
+      ],
+      "glossary": [
+        [
+          "mod",
+          "remainder"
+        ],
+        [
+          "elapsed days",
+          "difference between dates, excluding start"
+        ],
+        [
+          "Gregorian calendar",
+          "standard civil calendar"
+        ]
+      ],
+      "note": "Common year=365 days (1 odd day), leap=366 (2 odd days).",
+      "source": "discrete"
+    },
+    "Work & Wages": {
+      "formulas": [
+        "work=rate×time",
+        "wageᵢ=total wages×workᵢ/total work",
+        "rate=W/t"
+      ],
+      "glossary": [
+        [
+          "W",
+          "whole work"
+        ],
+        [
+          "t",
+          "duration"
+        ],
+        [
+          "rate",
+          "efficiency"
+        ],
+        [
+          "workᵢ",
+          "individual contribution"
+        ],
+        [
+          "wageᵢ",
+          "individual pay"
+        ]
+      ],
+      "note": "Wages are proportional to completed work under the stated assumption, not simply work days.",
+      "source": "algebra"
+    },
+    "Successive Discounts": {
+      "formulas": [
+        "SP=MP(1−d₁/100)(1−d₂/100)",
+        "equivalent % = 100[1−(1−d₁/100)(1−d₂/100)]"
+      ],
+      "glossary": [
+        [
+          "MP",
+          "marked price"
+        ],
+        [
+          "SP",
+          "final selling price"
+        ],
+        [
+          "d₁,d₂",
+          "first and second discount rates"
+        ],
+        [
+          "t",
+          "tax rate in percent"
+        ],
+        [
+          "d",
+          "discount rate in percent"
+        ]
+      ],
+      "note": "Apply the second discount to the reduced price, not the original price.",
+      "source": "pre"
+    },
+    "Data Sufficiency": {
+      "formulas": [
+        "test I alone",
+        "test II alone",
+        "if neither is sufficient, test I+II for one unique answer"
+      ],
+      "glossary": [
+        [
+          "I,II",
+          "statements"
+        ],
+        [
+          "sufficient",
+          "enough information for a unique result"
+        ],
+        [
+          "unknown",
+          "quantity requested"
+        ]
+      ],
+      "note": "Do not assume unstated facts. Exact calculation is optional when uniqueness is proved.",
+      "source": "algebra"
+    },
+    "Square Patterns": {
+      "formulas": [
+        "Test sums, doubled sums, squares and opposite-corner products across every example."
+      ],
+      "glossary": [
+        [
+          "TL",
+          "top-left"
+        ],
+        [
+          "TR",
+          "top-right"
+        ],
+        [
+          "BL",
+          "bottom-left"
+        ],
+        [
+          "BR",
+          "bottom-right"
+        ],
+        [
+          "C",
+          "centre"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Triangle Patterns": {
+      "formulas": [
+        "Compare the top and lower vertices; verify one arithmetic rule against each completed triangle."
+      ],
+      "glossary": [
+        [
+          "T",
+          "top"
+        ],
+        [
+          "L",
+          "lower-left"
+        ],
+        [
+          "R",
+          "lower-right"
+        ],
+        [
+          "C",
+          "centre"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Circle Patterns": {
+      "formulas": [
+        "Pair opposite positions first; test a constant sum, difference, scale or transformation."
+      ],
+      "glossary": [
+        [
+          "a,b",
+          "opposite values"
+        ],
+        [
+          "C",
+          "common sum"
+        ],
+        [
+          "k",
+          "multiplier"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Grid Patterns": {
+      "formulas": [
+        "Compare rows and columns separately; verify the same operation in each completed group."
+      ],
+      "glossary": [
+        [
+          "r",
+          "row"
+        ],
+        [
+          "c",
+          "column"
+        ],
+        [
+          "x",
+          "missing value"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Magic Squares": {
+      "formulas": [
+        "Each required row, column or diagonal totals the same target. Unknown = target − known entries."
+      ],
+      "glossary": [
+        [
+          "S",
+          "target sum"
+        ],
+        [
+          "x",
+          "missing value"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Deductive Number Grids": {
+      "formulas": [
+        "List allowed values; eliminate those already present in the row, column and block."
+      ],
+      "glossary": [
+        [
+          "x",
+          "unknown cell"
+        ],
+        [
+          "candidate",
+          "possible value"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Number Series": {
+      "formulas": [
+        "Compare consecutive differences, second differences, ratios, alternating subseries and powers."
+      ],
+      "glossary": [
+        [
+          "aₙ",
+          "nth term"
+        ],
+        [
+          "Δ",
+          "difference"
+        ],
+        [
+          "r",
+          "common ratio"
+        ]
+      ],
+      "note": "",
+      "source": "discrete"
+    },
+    "Letter Series": {
+      "formulas": [
+        "A=1, B=2, …, Z=26; compare shifts or alternation, wrapping after Z if rule needs it."
+      ],
+      "glossary": [
+        [
+          "n",
+          "alphabet position"
+        ],
+        [
+          "shift",
+          "steps forward/back"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Coding-Decoding": {
+      "formulas": [
+        "Identify mapping, reversal, positional shifts or substitutions; apply to each character independently."
+      ],
+      "glossary": [
+        [
+          "A1Z26",
+          "alphabet position mapping"
+        ],
+        [
+          "+",
+          "forward shift"
+        ],
+        [
+          "−",
+          "backward shift"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Blood Relations": {
+      "formulas": [
+        "Draw a family tree from the speaker; connect each relation one at a time."
+      ],
+      "glossary": [
+        [
+          "↑",
+          "parent/generation above"
+        ],
+        [
+          "↓",
+          "child/generation below"
+        ],
+        [
+          "sibling",
+          "same generation"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Directions & Distance": {
+      "formulas": [
+        "Net east-west and north-south separately. Straight-line distance=√(x²+y²)."
+      ],
+      "glossary": [
+        [
+          "x",
+          "signed east-west displacement"
+        ],
+        [
+          "y",
+          "signed north-south displacement"
+        ],
+        [
+          "N/E/S/W",
+          "north/east/south/west"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Syllogisms": {
+      "formulas": [
+        "Use sets: All A are B means A is contained in B; some means at least one overlap; no means disjoint."
+      ],
+      "glossary": [
+        [
+          "⊆",
+          "subset"
+        ],
+        [
+          "∩",
+          "intersection"
+        ],
+        [
+          "∅",
+          "empty set"
+        ]
+      ],
+      "note": "",
+      "source": "discrete"
+    },
+    "Seating Arrangements": {
+      "formulas": [
+        "Draw labeled seats; place fixed clues first and test adjacency, relative order and facing direction."
+      ],
+      "glossary": [
+        [
+          "CW",
+          "clockwise"
+        ],
+        [
+          "CCW",
+          "counterclockwise"
+        ],
+        [
+          "adjacent",
+          "next to"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Logical Puzzles": {
+      "formulas": [
+        "Build a constraint table, mark definite matches and exclusions, then propagate them until one result remains."
+      ],
+      "glossary": [
+        [
+          "✓",
+          "possible/confirmed match"
+        ],
+        [
+          "×",
+          "excluded option"
+        ]
+      ],
+      "note": "",
+      "source": "discrete"
+    },
+    "Statement & Conclusion": {
+      "formulas": [
+        "Choose only a conclusion that necessarily follows from the premises, not a plausible extra assumption."
+      ],
+      "glossary": [
+        [
+          "premise",
+          "stated fact"
+        ],
+        [
+          "conclusion",
+          "proposed inference"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Statements & Assumptions": {
+      "formulas": [
+        "An assumption is an unstated condition that the argument or decision needs to work."
+      ],
+      "glossary": [
+        [
+          "assumption",
+          "implicit premise"
+        ],
+        [
+          "statement",
+          "quoted claim"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Classification": {
+      "formulas": [
+        "Find a shared property among most items and identify the item that violates it."
+      ],
+      "glossary": [
+        [
+          "category",
+          "common property"
+        ],
+        [
+          "exception",
+          "item outside the group"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Cryptarithmetic": {
+      "formulas": [
+        "Each distinct letter represents one distinct digit unless stated otherwise. Track carries column by column."
+      ],
+      "glossary": [
+        [
+          "carry",
+          "value transferred to next place"
+        ],
+        [
+          "leading digit",
+          "first digit, usually nonzero"
+        ]
+      ],
+      "note": "",
+      "source": "discrete"
+    },
+    "Analogies": {
+      "formulas": [
+        "Determine the specific relation of the first pair; apply that same relation and direction to the second pair."
+      ],
+      "glossary": [
+        [
+          "A:B::C:D",
+          "A relates to B as C relates to D"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Most Logical Choice": {
+      "formulas": [
+        "Match the question's constraints and use directly relevant evidence; avoid extreme or unsupported choices."
+      ],
+      "glossary": [
+        [
+          "constraint",
+          "requirement"
+        ],
+        [
+          "inference",
+          "conclusion supported by evidence"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Logical Deduction": {
+      "formulas": [
+        "Apply stated implications and constraints; a valid conclusion must hold in all allowed cases."
+      ],
+      "glossary": [
+        [
+          "P⇒Q",
+          "if P then Q"
+        ],
+        [
+          "¬",
+          "not"
+        ]
+      ],
+      "note": "",
+      "source": "discrete"
+    },
+    "Selection & Grouping": {
+      "formulas": [
+        "List membership rules and test candidate combinations against every required and forbidden pairing."
+      ],
+      "glossary": [
+        [
+          "AND",
+          "all requirements"
+        ],
+        [
+          "OR",
+          "at least one"
+        ],
+        [
+          "NOT",
+          "excluded"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Visual Reasoning": {
+      "formulas": [
+        "Track shape count, orientation, position, shading and transformations separately."
+      ],
+      "glossary": [
+        [
+          "rotation",
+          "turn"
+        ],
+        [
+          "reflection",
+          "mirror"
+        ],
+        [
+          "sequence",
+          "ordered frames"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Ranking & Ordering": {
+      "formulas": [
+        "If one person ranks p from top and q from bottom, total=p+q−1; draw ordered slots for relative rank."
+      ],
+      "glossary": [
+        [
+          "p",
+          "position from start"
+        ],
+        [
+          "q",
+          "position from end"
+        ],
+        [
+          "total",
+          "count"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "For Loops": {
+      "formulas": [
+        "Initialize, check condition, run body, update counter, repeat. Record every changed variable."
+      ],
+      "glossary": [
+        [
+          "i,j",
+          "loop counters"
+        ],
+        [
+          "init",
+          "starting value"
+        ],
+        [
+          "update",
+          "next value"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "While Loops": {
+      "formulas": [
+        "Check condition before every iteration; stop when it becomes false; track variable updates."
+      ],
+      "glossary": [
+        [
+          "condition",
+          "Boolean test"
+        ],
+        [
+          "iteration",
+          "one loop execution"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Recursion": {
+      "formulas": [
+        "Write the base case first; expand calls toward it and combine return values back upwards."
+      ],
+      "glossary": [
+        [
+          "base case",
+          "stopping condition"
+        ],
+        [
+          "recursive call",
+          "function calls itself"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Arrays & Loops": {
+      "formulas": [
+        "Track each index and value; follow the specified zero- or one-based indexing and loop bounds."
+      ],
+      "glossary": [
+        [
+          "i",
+          "index"
+        ],
+        [
+          "a[i]",
+          "element at index i"
+        ],
+        [
+          "n",
+          "number of elements"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Bitwise Operators": {
+      "formulas": [
+        "Convert operands to binary. AND: both 1; OR: either 1; XOR: exactly one 1; shifts move bits."
+      ],
+      "glossary": [
+        [
+          "&",
+          "AND"
+        ],
+        [
+          "OR",
+          "bitwise inclusive OR"
+        ],
+        [
+          "^",
+          "XOR in bitwise syntax"
+        ],
+        [
+          "<<",
+          "left shift"
+        ],
+        [
+          ">>",
+          "right shift"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Arithmetic & Operators": {
+      "formulas": [
+        "Apply precedence first, then arithmetic. Compute integer division and remainder using given language conventions."
+      ],
+      "glossary": [
+        [
+          "DIV",
+          "integer quotient"
+        ],
+        [
+          "MOD/%",
+          "remainder"
+        ],
+        [
+          "*",
+          "multiply"
+        ],
+        [
+          "^",
+          "exponent or XOR according to question"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Conditionals": {
+      "formulas": [
+        "Evaluate each condition, choose only the branch that runs, then update/print exactly as written."
+      ],
+      "glossary": [
+        [
+          "if",
+          "condition test"
+        ],
+        [
+          "else",
+          "alternative"
+        ],
+        [
+          "Boolean",
+          "true/false"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Strings": {
+      "formulas": [
+        "Track characters in order and check indexing and case sensitivity. Preserve spaces unless the code removes them."
+      ],
+      "glossary": [
+        [
+          "len",
+          "length"
+        ],
+        [
+          "s",
+          "string"
+        ],
+        [
+          "i",
+          "character index"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Data Structures": {
+      "formulas": [
+        "Follow the data structure's insertion/removal rule and track contents after each operation."
+      ],
+      "glossary": [
+        [
+          "LIFO",
+          "last in first out (stack)"
+        ],
+        [
+          "FIFO",
+          "first in first out (queue)"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Searching & Sorting": {
+      "formulas": [
+        "For search, compare the target with candidates; for sort, track each swap/pass. Binary search requires sorted input."
+      ],
+      "glossary": [
+        [
+          "lo,hi",
+          "bounds"
+        ],
+        [
+          "mid",
+          "midpoint"
+        ],
+        [
+          "key",
+          "searched value"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Time Complexity": {
+      "formulas": [
+        "Count how often the dominant operation executes as n grows. Drop constant factors and lower-order terms."
+      ],
+      "glossary": [
+        [
+          "n",
+          "input size"
+        ],
+        [
+          "O(…)",
+          "asymptotic upper bound"
+        ],
+        [
+          "log",
+          "logarithmic growth"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Subject-Verb Agreement": {
+      "formulas": [
+        "Find the true subject, not the nearest noun. Match the verb to its number and person."
+      ],
+      "glossary": [
+        [
+          "subject",
+          "who/what performs action"
+        ],
+        [
+          "verb",
+          "action/state"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Verb Tenses": {
+      "formulas": [
+        "Identify time and whether the action is simple, ongoing or completed; choose the matching verb form."
+      ],
+      "glossary": [
+        [
+          "V1",
+          "base form"
+        ],
+        [
+          "V2",
+          "past form"
+        ],
+        [
+          "V3",
+          "past participle"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Articles & Determiners": {
+      "formulas": [
+        "Use a/an for nonspecific singular countable nouns by sound; the for a specific known noun."
+      ],
+      "glossary": [
+        [
+          "article",
+          "a/an/the"
+        ],
+        [
+          "determiner",
+          "word specifying a noun"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Prepositions": {
+      "formulas": [
+        "Choose the preposition required by meaning, time/place or standard word combinations."
+      ],
+      "glossary": [
+        [
+          "in/on/at",
+          "location or time"
+        ],
+        [
+          "collocation",
+          "common word combination"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Active & Passive Voice": {
+      "formulas": [
+        "Active: subject + verb + object. Passive: object + matching form of be + past participle."
+      ],
+      "glossary": [
+        [
+          "S",
+          "subject"
+        ],
+        [
+          "V",
+          "verb"
+        ],
+        [
+          "O",
+          "object"
+        ],
+        [
+          "V3",
+          "past participle"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Direct & Indirect Speech": {
+      "formulas": [
+        "Identify reporting verb, pronouns and tense; adjust time references when context requires it."
+      ],
+      "glossary": [
+        [
+          "reported speech",
+          "retelling"
+        ],
+        [
+          "direct speech",
+          "quoted words"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Conjunctions": {
+      "formulas": [
+        "Choose a connector matching the relationship: addition, contrast, reason, condition or result."
+      ],
+      "glossary": [
+        [
+          "and",
+          "addition"
+        ],
+        [
+          "but",
+          "contrast"
+        ],
+        [
+          "because",
+          "reason"
+        ],
+        [
+          "if",
+          "condition"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Pronouns": {
+      "formulas": [
+        "Find the noun the pronoun refers to; check person, number and case."
+      ],
+      "glossary": [
+        [
+          "antecedent",
+          "referred noun"
+        ],
+        [
+          "subject pronoun",
+          "I/he/she/they"
+        ],
+        [
+          "object pronoun",
+          "me/him/her/them"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Adjectives & Adverbs": {
+      "formulas": [
+        "Adjectives modify nouns; adverbs commonly modify verbs, adjectives or other adverbs."
+      ],
+      "glossary": [
+        [
+          "adjective",
+          "noun modifier"
+        ],
+        [
+          "adverb",
+          "modifier of manner/time/degree"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Reading Comprehension": {
+      "formulas": [
+        "Find the relevant passage evidence. Distinguish stated facts from reasonable inferences."
+      ],
+      "glossary": [
+        [
+          "main idea",
+          "central claim"
+        ],
+        [
+          "inference",
+          "evidence-based conclusion"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Verbal Analogies": {
+      "formulas": [
+        "Identify the meaning relationship in the first pair and apply it to the second."
+      ],
+      "glossary": [
+        [
+          "synonym",
+          "similar meaning"
+        ],
+        [
+          "antonym",
+          "opposite meaning"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Critical Reasoning": {
+      "formulas": [
+        "Identify premises and conclusion; look for logical gaps, assumptions, strengths or weaknesses."
+      ],
+      "glossary": [
+        [
+          "premise",
+          "evidence"
+        ],
+        [
+          "conclusion",
+          "claim"
+        ],
+        [
+          "assumption",
+          "unstated premise"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Fill in the Blanks": {
+      "formulas": [
+        "Read the full sentence before choosing; test grammar, meaning, tone and collocation."
+      ],
+      "glossary": [
+        [
+          "context",
+          "surrounding words"
+        ],
+        [
+          "collocation",
+          "natural word pairing"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Sentence Jumbles": {
+      "formulas": [
+        "Find subject/verb and dependencies; place modifiers and clauses in a coherent order."
+      ],
+      "glossary": [
+        [
+          "clause",
+          "subject + predicate"
+        ],
+        [
+          "modifier",
+          "describing phrase"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Paragraph Jumbles": {
+      "formulas": [
+        "Find opening sentence, then pronoun references, sequence, connectors and concluding line."
+      ],
+      "glossary": [
+        [
+          "connector",
+          "transition word"
+        ],
+        [
+          "antecedent",
+          "earlier noun referred to"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "One-Word Substitution": {
+      "formulas": [
+        "Match the whole definition to a single precise word; eliminate words that fit only part of it."
+      ],
+      "glossary": [
+        [
+          "definition",
+          "exact meaning"
+        ],
+        [
+          "suffix",
+          "word ending"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Idioms & Phrases": {
+      "formulas": [
+        "Choose the conventional figurative meaning, not a literal word-by-word translation."
+      ],
+      "glossary": [
+        [
+          "idiom",
+          "fixed expression with nonliteral meaning"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Synonyms": {
+      "formulas": [
+        "Find the closest meaning in context, including tone and part of speech."
+      ],
+      "glossary": [
+        [
+          "synonym",
+          "similar meaning"
+        ],
+        [
+          "context",
+          "surrounding use"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Antonyms": {
+      "formulas": [
+        "Find the opposite meaning in the same context and part of speech."
+      ],
+      "glossary": [
+        [
+          "antonym",
+          "opposite meaning"
+        ],
+        [
+          "context",
+          "surrounding use"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Spelling": {
+      "formulas": [
+        "Compare letter order and common spelling patterns with the correctly formed word."
+      ],
+      "glossary": [
+        [
+          "prefix",
+          "word beginning"
+        ],
+        [
+          "suffix",
+          "word ending"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Sentence Improvement": {
+      "formulas": [
+        "Identify the exact problem, then choose the revision that fixes it without changing the intended meaning."
+      ],
+      "glossary": [
+        [
+          "agreement",
+          "matching subject and verb"
+        ],
+        [
+          "parallelism",
+          "consistent grammatical structure"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Correct Sentence": {
+      "formulas": [
+        "Check subject-verb agreement, tense, articles, word order, prepositions and meaning."
+      ],
+      "glossary": [
+        [
+          "S",
+          "subject"
+        ],
+        [
+          "V",
+          "verb"
+        ],
+        [
+          "O",
+          "object"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Error Spotting": {
+      "formulas": [
+        "Read the full sentence; isolate the grammatical or usage error rather than editing a correct part."
+      ],
+      "glossary": [
+        [
+          "error",
+          "incorrect grammar/usage"
+        ],
+        [
+          "no error",
+          "accept sentence if all checks pass"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Social Issues": {
+      "formulas": [
+        "Use an introduction with thesis, distinct body points with evidence and a balanced conclusion."
+      ],
+      "glossary": [
+        [
+          "thesis",
+          "main claim"
+        ],
+        [
+          "evidence",
+          "example/fact supporting a claim"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Education & Society": {
+      "formulas": [
+        "Introduce the issue; explain key impacts, give realistic examples and conclude with a clear view."
+      ],
+      "glossary": [
+        [
+          "thesis",
+          "central position"
+        ],
+        [
+          "example",
+          "concrete evidence"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Technology & Employment": {
+      "formulas": [
+        "Present the issue, benefits, limitations and practical implications; conclude with a balanced assessment."
+      ],
+      "glossary": [
+        [
+          "claim",
+          "position"
+        ],
+        [
+          "evidence",
+          "support"
+        ],
+        [
+          "implication",
+          "consequence"
+        ]
+      ],
+      "note": "",
+      "source": null
+    },
+    "Society & Public Services": {
+      "formulas": [
+        "Explain the problem, stakeholders, possible solutions and limitations; conclude with the main recommendation."
+      ],
+      "glossary": [
+        [
+          "stakeholder",
+          "affected group"
+        ],
+        [
+          "thesis",
+          "main argument"
+        ]
+      ],
+      "note": "",
+      "source": null
+    }
+  },
+  "detailed": {
+    "original-qa-percentages-1": [
+      "Original price = ₹240; increase rate = 15%.",
+      "Convert percent: 15/100 = 0.15.",
+      "Increase = 240 × 0.15.",
+      "Increase = ₹36.",
+      "New price = 240 + 36 = ₹276."
+    ],
+    "original-qa-percentages-2": [
+      "Assume the original number is 100.",
+      "Decrease = 100 × 20/100 = 20.",
+      "After decrease: 100 − 20 = 80.",
+      "Increase = 80 × 25/100 = 20.",
+      "Final number = 80 + 20 = 100.",
+      "Net change = (100 − 100)/100 × 100 = 0%."
+    ],
+    "original-qa-percentages-3": [
+      "72 marks represent 60% of the maximum M.",
+      "60/100 × M = 72.",
+      "M = 72 × 100/60 = 120.",
+      "Target marks = 120 × 80/100 = 96.",
+      "Additional marks = 96 − 72 = 24."
+    ],
+    "original-qa-ratio-proportion-1": [
+      "The numbers are 3 parts and 5 parts; total = 96.",
+      "Total parts = 3 + 5 = 8.",
+      "One part = 96 ÷ 8 = 12.",
+      "Smaller number = 3 × 12 = 36."
+    ],
+    "original-qa-ratio-proportion-2": [
+      "A:B = 2:3 and B:C = 4:5.",
+      "LCM of 3 and 4 = 12, so make B equal to 12 in both.",
+      "Multiply A:B by 4: 2×4 : 3×4 = 8:12.",
+      "Multiply B:C by 3: 4×3 : 5×3 = 12:15.",
+      "Combine the shared B: A:B:C = 8:12:15."
+    ],
+    "original-qa-ratio-proportion-3": [
+      "Let the original numbers be 4x and 7x.",
+      "After adding 6: (4x+6)/(7x+6) = 5/8.",
+      "Cross multiply: 8(4x+6) = 5(7x+6).",
+      "Expand: 32x+48 = 35x+30.",
+      "Move terms: 48−30 = 35x−32x.",
+      "18 = 3x, so x = 18/3 = 6.",
+      "Smaller number = 4×6 = 24."
+    ],
+    "original-qa-averages-1": [
+      "Average = 18, count = 6.",
+      "Average = total ÷ count.",
+      "Total = average × count.",
+      "Total = 18 × 6 = 108."
+    ],
+    "original-qa-averages-2": [
+      "Initial count = 8; average = 24.",
+      "Initial total = 8×24 = 192.",
+      "Remove 31: remaining total = 192−31 = 161.",
+      "Remaining count = 8−1 = 7.",
+      "New average = 161÷7 = 23."
+    ],
+    "original-qa-averages-3": [
+      "Initial count = 10; average = 18.",
+      "Initial total = 10×18 = 180.",
+      "Added scores = 25+29 = 54.",
+      "New total = 180+54 = 234.",
+      "New count = 10+2 = 12.",
+      "New average = 234÷12 = 19.5."
+    ],
+    "original-qa-profit-loss-1": [
+      "Cost price CP = ₹600; selling price SP = ₹750.",
+      "Profit = SP−CP = 750−600 = ₹150.",
+      "Profit fraction = 150/600 = 1/4.",
+      "Profit percentage = 1/4 × 100 = 25%."
+    ],
+    "original-qa-profit-loss-2": [
+      "Marked price = ₹1,200; discount = 15%; cost = ₹850.",
+      "Discount = 1200×15/100 = ₹180.",
+      "Selling price = 1200−180 = ₹1,020.",
+      "Profit = 1020−850 = ₹170.",
+      "Profit percentage = 170/850×100 = 20%."
+    ],
+    "original-qa-profit-loss-3": [
+      "Both selling prices are ₹1,200.",
+      "First SP is 120% of CP: CP₁ = 1200×100/120 = ₹1,000.",
+      "Second SP is 80% of CP: CP₂ = 1200×100/80 = ₹1,500.",
+      "Total CP = 1000+1500 = ₹2,500.",
+      "Total SP = 1200+1200 = ₹2,400.",
+      "Loss = 2500−2400 = ₹100.",
+      "Loss percentage = 100/2500×100 = 4%."
+    ],
+    "original-qa-simple-compound-interest-1": [
+      "Principal P = ₹5,000; annual rate R = 8%; T = 3 years.",
+      "SI = P×R×T/100.",
+      "One year's interest = 5000×8/100 = ₹400.",
+      "Three years of simple interest = 400×3 = ₹1,200."
+    ],
+    "original-qa-simple-compound-interest-2": [
+      "P = ₹8,000; annual rate = 10%; 2 years.",
+      "Year 1 interest = 8000×10/100 = ₹800.",
+      "Year 1 amount = 8000+800 = ₹8,800.",
+      "Year 2 interest = 8800×10/100 = ₹880.",
+      "Year 2 amount = 8800+880 = ₹9,680.",
+      "CI = 9680−8000 = ₹1,680."
+    ],
+    "original-qa-simple-compound-interest-3": [
+      "CI−SI = ₹36; annual R = 6%; T = 2.",
+      "For 2 years with yearly compounding, difference = P(R/100)².",
+      "R/100 = 6/100 = 0.06.",
+      "0.06² = 0.06×0.06 = 0.0036.",
+      "36 = P×0.0036.",
+      "P = 36÷0.0036 = ₹10,000."
+    ],
+    "original-qa-time-speed-distance-1": [
+      "Distance d = 150 km; time t = 3 h.",
+      "Speed = distance ÷ time.",
+      "Speed = 150÷3 = 50 km/h."
+    ],
+    "original-qa-time-speed-distance-2": [
+      "Outbound distance = 120 km; return = 120 km.",
+      "Outbound time = 120÷40 = 3 h.",
+      "Return time = 120÷60 = 2 h.",
+      "Total time = 3+2 = 5 h.",
+      "Total distance = 120+120 = 240 km.",
+      "Average speed = 240÷5 = 48 km/h."
+    ],
+    "original-qa-time-speed-distance-3": [
+      "Assume original speed = 100 units/h and distance = 100 units.",
+      "Original time = 100÷100 = 1 h.",
+      "Reduced speed = 100−20 = 80 units/h.",
+      "New time = 100÷80 = 1.25 h.",
+      "Increase = 1.25−1 = 0.25 h.",
+      "Percentage increase = 0.25/1×100 = 25%."
+    ],
+    "original-qa-mixtures-alligation-1": [
+      "Total = 20 L; milk:water = 3:2.",
+      "Total parts = 3+2 = 5.",
+      "One part = 20÷5 = 4 L.",
+      "Milk = 3×4 = 12 L; water = 2×4 = 8 L.",
+      "We need 12 L of water to match milk.",
+      "Water to add = 12−8 = 4 L."
+    ],
+    "original-qa-mixtures-alligation-2": [
+      "Cheap price L=40; dear price H=60; target M=48.",
+      "Cheap quantity weight = H−M = 60−48 = 12.",
+      "Dear quantity weight = M−L = 48−40 = 8.",
+      "Ratio = 12:8.",
+      "Divide both sides by 4: 3:2."
+    ],
+    "original-qa-mixtures-alligation-3": [
+      "Volume = 40 L; replaced portion = 10 L each time.",
+      "Milk removed on first round = 10 L; milk left = 30 L.",
+      "First mixture's milk fraction = 30/40 = 3/4.",
+      "Milk removed in second 10 L = 10×3/4 = 7.5 L.",
+      "Remaining milk = 30−7.5 = 22.5 L."
+    ],
+    "original-qa-data-interpretation-1": [
+      "Locate the row labelled Product B.",
+      "2024 sales = 150 units.",
+      "2025 sales = 180 units.",
+      "Total = 150+180 = 330 units."
+    ],
+    "original-qa-data-interpretation-2": [
+      "Product A: 2024 = 120; 2025 = 150.",
+      "Increase = 150−120 = 30.",
+      "Use the earlier year as the base: 30/120 = 1/4.",
+      "Percentage increase = 1/4×100 = 25%."
+    ],
+    "original-qa-data-interpretation-3": [
+      "2024 values: 120,150,180.",
+      "2024 total = 120+150+180 = 450.",
+      "2025 values: 150,180,210.",
+      "2025 total = 150+180+210 = 540.",
+      "Increase = 540−450 = 90.",
+      "Increase percentage = 90/450×100 = 20%."
+    ],
+    "original-qa-number-system-divisibility-1": [
+      "Digit sum for 4726:4+7+2+6=19; 19 is not divisible by 9.",
+      "For 4725:4+7+2+5=18; 18÷9=2, so it is divisible by 9.",
+      "For 4721:4+7+2+1=14; not divisible by 9.",
+      "For 4715:4+7+1+5=17; not divisible by 9.",
+      "Only 4725 works."
+    ],
+    "original-qa-number-system-divisibility-2": [
+      "Number = 5x36.",
+      "Sum of 1st and 3rd digits = 5+3 = 8.",
+      "Sum of 2nd and 4th digits = x+6.",
+      "Difference = 8−(x+6) = 2−x.",
+      "For x from 0 to 9 this difference is between −7 and 2; only multiple of 11 there is 0.",
+      "2−x=0, so x=2."
+    ],
+    "original-qa-number-system-divisibility-3": [
+      "Each trailing zero is produced by a factor pair 2×5.",
+      "Factors of 5 limit the number of pairs.",
+      "Multiples of 5: floor(100/5) = 20.",
+      "Multiples of 25 contribute another factor of 5: floor(100/25)=4.",
+      "125 exceeds 100, so no further factors.",
+      "Total trailing zeros = 20+4 = 24."
+    ],
+    "original-qa-mensuration-1": [
+      "Perimeter P = 54 cm; length L = 15 cm.",
+      "P=2(L+W).",
+      "54=2(15+W).",
+      "Divide by 2: 27=15+W.",
+      "W=27−15=12 cm.",
+      "Area = L×W = 15×12 = 180 cm²."
+    ],
+    "original-qa-mensuration-2": [
+      "Radius r=7 cm; height h=10 cm; π=22/7.",
+      "V=πr²h.",
+      "r²=7×7=49.",
+      "V=(22/7)×49×10.",
+      "49÷7=7; 22×7=154.",
+      "154×10=1540 cm³."
+    ],
+    "original-qa-mensuration-3": [
+      "Garden 30×20 m; path width=2 m on both sides of each dimension.",
+      "Outer length = 30+2+2 = 34 m.",
+      "Outer width = 20+2+2 = 24 m.",
+      "Outer area = 34×24 = 816 m².",
+      "Inner area = 30×20 = 600 m².",
+      "Path area = 816−600 = 216 m²."
+    ],
+    "original-qa-installments-1": [
+      "Cash price=₹12,000; advance=₹3,000.",
+      "Balance = 12000−3000 = ₹9,000.",
+      "There are 6 equal payments, no interest.",
+      "Payment = 9000÷6 = ₹1,500."
+    ],
+    "original-qa-installments-2": [
+      "Cash price=₹15,000; upfront ₹3,000; six payments ₹2,200.",
+      "Payments total = 6×2200 = ₹13,200.",
+      "Total paid = 3000+13200 = ₹16,200.",
+      "Extra cost = 16200−15000 = ₹1,200."
+    ],
+    "original-qa-installments-3": [
+      "Principal=₹10,000; two equal principal repayments; yearly rate=10%.",
+      "Annual principal portion = 10000÷2 = ₹5,000.",
+      "After year 1 principal payment, outstanding = 10000−5000 = ₹5,000.",
+      "Year 2 interest = 5000×10/100 = ₹500.",
+      "Payment = principal portion + interest = 5000+500 = ₹5,500."
+    ],
+    "original-qa-inequalities-1": [
+      "Start: 3x+2 > 11.",
+      "Subtract 2 from both sides: 3x > 11−2.",
+      "3x > 9.",
+      "Divide both sides by positive 3; inequality remains >.",
+      "x > 3."
+    ],
+    "original-qa-inequalities-2": [
+      "First: 2x−1 ≥ 5.",
+      "Add 1: 2x ≥ 6.",
+      "Divide by 2: x ≥ 3.",
+      "Second: x+3 < 8.",
+      "Subtract 3: x < 5.",
+      "Both must hold, so 3 ≤ x < 5."
+    ],
+    "original-qa-inequalities-3": [
+      "Factors are x−5 and x+2.",
+      "Zeros are x=5 and x=−2.",
+      "For x<−2, both factors are negative, making product positive.",
+      "For −2<x<5, x−5 is negative and x+2 positive, making product negative.",
+      "For x>5, both positive.",
+      "Exclude the zero endpoints: −2<x<5."
+    ],
+    "original-qa-geometric-progressions-1": [
+      "First term a=3; r=6/3=2; n=6.",
+      "Tₙ=a×r^(n−1).",
+      "n−1=5.",
+      "2⁵=2×2×2×2×2=32.",
+      "T₆=3×32=96."
+    ],
+    "original-qa-geometric-progressions-2": [
+      "a=2; r=6/2=3.",
+      "T₁=2.",
+      "T₂=2×3=6.",
+      "T₃=6×3=18.",
+      "T₄=18×3=54.",
+      "S₄=2+6+18+54=80."
+    ],
+    "original-qa-geometric-progressions-3": [
+      "a=12; r=1/3; absolute value of r is below 1, so the series converges.",
+      "S∞=a/(1−r).",
+      "Denominator = 1−1/3 = 2/3.",
+      "S∞=12÷(2/3).",
+      "Multiply by reciprocal: 12×3/2 = 18."
+    ],
+    "original-qa-boats-streams-swimming-1": [
+      "Downstream speed D=18; upstream U=10 km/h.",
+      "D=b+c; U=b−c.",
+      "Add: D+U=2b.",
+      "b=(18+10)/2=28/2=14 km/h."
+    ],
+    "original-qa-boats-streams-swimming-2": [
+      "Still-water speed b=8; current c=4 km/h; distance=24 km.",
+      "Upstream speed = b−c = 8−4 = 4 km/h.",
+      "Time = distance ÷ speed = 24÷4 = 6 hours."
+    ],
+    "original-qa-boats-streams-swimming-3": [
+      "Width=400 m=0.4 km; across speed=2 km/h; current=1 km/h.",
+      "Crossing time=0.4÷2=0.2 h.",
+      "Drift = current speed × crossing time.",
+      "Drift=1×0.2=0.2 km.",
+      "Convert: 0.2×1000=200 m."
+    ],
+    "original-qa-algebra-minimum-maximum-1": [
+      "Expression x²−6x+13.",
+      "Half of coefficient −6 is −3; square it: 9.",
+      "Add and subtract 9: x²−6x+9+13−9.",
+      "Rewrite: (x−3)²+4.",
+      "Square is ≥0 and equals 0 at x=3.",
+      "Minimum = 0+4 = 4."
+    ],
+    "original-qa-algebra-minimum-maximum-2": [
+      "Let numbers be x and 20−x.",
+      "Product = x(20−x)=20x−x².",
+      "Rewrite = −(x²−20x+100)+100.",
+      "Product = 100−(x−10)².",
+      "The square cannot be negative, so maximum occurs at x=10.",
+      "Other number =20−10=10; maximum product=100."
+    ],
+    "original-qa-algebra-minimum-maximum-3": [
+      "x>0; both x and 1/x are positive.",
+      "AM-GM: average of two positive terms ≥ square root of product.",
+      "Their product = x×1/x = 1.",
+      "√1=1.",
+      "(x+1/x)/2 ≥1.",
+      "Multiply by 2: x+1/x ≥2, equality at x=1."
+    ],
+    "original-qa-problems-on-ages-1": [
+      "Ages in ratio 5:3; total 48 years.",
+      "Total parts=5+3=8.",
+      "One part=48÷8=6 years.",
+      "Older age=5×6=30 years."
+    ],
+    "original-qa-problems-on-ages-2": [
+      "Let son now=x; father now=3x.",
+      "Six years ago: son=x−6; father=3x−6.",
+      "Equation: 3x−6=4(x−6).",
+      "Expand: 3x−6=4x−24.",
+      "Add 24: 3x+18=4x.",
+      "Subtract 3x: x=18 years."
+    ],
+    "original-qa-problems-on-ages-3": [
+      "Let younger age=x; older=x+24.",
+      "After 6 years: younger=x+6, older=x+30.",
+      "x+30=2(x+6).",
+      "Expand: x+30=2x+12.",
+      "Subtract x and 12: x=18.",
+      "Older age now=18+24=42 years."
+    ],
+    "original-qa-escalator-problems-1": [
+      "Visible steps=60; walking rate=2; escalator rate=1 step/s upward.",
+      "Same direction: effective rate=2+1=3 steps/s.",
+      "Time=60÷3=20 seconds."
+    ],
+    "original-qa-escalator-problems-2": [
+      "Effective upward rate=2+1=3 steps/s.",
+      "Time to reach top=60÷3=20 s.",
+      "Actual walked steps count only walking relative to escalator.",
+      "Steps walked=2×20=40."
+    ],
+    "original-qa-escalator-problems-3": [
+      "Let escalator speed=e steps/s and length=L steps.",
+      "First person: L=30+15e.",
+      "Second person: L=20+20e.",
+      "Equate: 30+15e=20+20e.",
+      "30−20=20e−15e.",
+      "10=5e, so e=2.",
+      "L=30+15×2=60 steps."
+    ],
+    "original-qa-clocks-1": [
+      "H=3; M=30.",
+      "Hour angle=30H+0.5M=30×3+0.5×30.",
+      "Hour angle=90+15=105°.",
+      "Minute angle=6×30=180°.",
+      "Difference=180−105=75°.",
+      "75° is less than 180°, so smaller angle=75°."
+    ],
+    "original-qa-clocks-2": [
+      "H=6; M=20.",
+      "Hour angle=30×6+0.5×20=180+10=190°.",
+      "Minute angle=6×20=120°.",
+      "Difference=190−120=70°.",
+      "Smaller angle=70°."
+    ],
+    "original-qa-clocks-3": [
+      "At 4:00 the hour hand is 4×30=120° ahead.",
+      "Minute hand speed=6°/min; hour hand=0.5°/min.",
+      "Relative speed=6−0.5=5.5°/min.",
+      "Catch-up time=120÷5.5=240/11.",
+      "240=11×21+9.",
+      "Time=21 9/11 minutes."
+    ],
+    "original-qa-calendars-1": [
+      "Week repeats every 7 days.",
+      "100÷7 gives 14 full weeks and remainder 2 (14×7=98).",
+      "Only the remaining 2 days matter.",
+      "Monday +1=Tuesday; +1=Wednesday."
+    ],
+    "original-qa-calendars-2": [
+      "From Feb 1 to Feb 29 there are 29−1=28 elapsed days.",
+      "28÷7=4 full weeks.",
+      "Remainder=0; there is no weekday shift.",
+      "Thursday stays Thursday."
+    ],
+    "original-qa-calendars-3": [
+      "2024 is divisible by 4 and is not a century year, so February has 29 days.",
+      "From Jan 1 to Feb 1:31 days.",
+      "From Feb 1 to March 1:29 days.",
+      "Total=31+29=60 days.",
+      "60=7×8+4; remainder=4.",
+      "Mon→Tue→Wed→Thu→Fri."
+    ],
+    "original-qa-work-wages-1": [
+      "Efficiency ratio A:B=2:3; equal work time.",
+      "Work ratio is also 2:3.",
+      "Total parts=2+3=5.",
+      "One part=1000÷5=₹200.",
+      "A's share=2×200=₹400."
+    ],
+    "original-qa-work-wages-2": [
+      "A takes 10 days; B takes 15 days.",
+      "Choose whole job=LCM(10,15)=30 units.",
+      "A's daily work=30÷10=3 units; B's=30÷15=2.",
+      "They work for equal time, so share ratio=3:2.",
+      "B share=2/5×3000=₹1,200."
+    ],
+    "original-qa-work-wages-3": [
+      "A completes 4 of 12 days; B completes 6 of 18 days.",
+      "A actual work=4/12=1/3.",
+      "B actual work=6/18=1/3.",
+      "Work ratio is 1:1.",
+      "One share=1800÷2=₹900."
+    ],
+    "pattern-qa-percentages-1": [
+      "Assume price per unit=100 and consumption=100 units.",
+      "Original spending=100×100=10000.",
+      "New price=100+25=125.",
+      "Consumption at same spending=10000÷125=80 units.",
+      "Decrease=100−80=20 units.",
+      "Decrease%=20/100×100=20%."
+    ],
+    "pattern-qa-percentages-2": [
+      "Old income=₹40,000; expense rate=75%.",
+      "Old expense=40000×75/100=₹30,000.",
+      "Old savings=40000−30000=₹10,000.",
+      "Income increase=40000×20/100=₹8,000; new income=48000.",
+      "Expense increase=30000×10/100=₹3,000; new expense=33000.",
+      "New savings=48000−33000=₹15,000.",
+      "Savings increase=15000−10000=₹5,000.",
+      "Percentage=5000/10000×100=50%."
+    ],
+    "pattern-qa-percentages-3": [
+      "Initial population=20,000.",
+      "First-year increase=20000×10/100=2000.",
+      "Population after year 1=20000+2000=22000.",
+      "Second-year increase=22000×5/100=1100.",
+      "Final population=22000+1100=23100."
+    ],
+    "pattern-qa-percentages-4": [
+      "Total votes=10000; invalid=4%.",
+      "Invalid votes=10000×4/100=400.",
+      "Valid votes=10000−400=9600.",
+      "Winner=9600×55/100=5280 votes.",
+      "Loser=9600−5280=4320 votes.",
+      "Winning margin=5280−4320=960 votes."
+    ],
+    "pattern-qa-percentages-5": [
+      "Scored marks=180; shortfall=20.",
+      "Passing marks=180+20=200.",
+      "Let maximum marks be M.",
+      "40/100×M=200.",
+      "M=200×100/40=500."
+    ],
+    "pattern-qa-percentages-6": [
+      "Discount=30%; final price=₹4900.",
+      "Remaining percent=100−30=70%.",
+      "70/100×original=4900.",
+      "Original=4900×100/70=₹7000."
+    ],
+    "pattern-qa-ratio-proportion-1": [
+      "8 notebooks cost ₹360.",
+      "Price of one notebook=360÷8=₹45.",
+      "Price of 14 notebooks=14×45=₹630."
+    ],
+    "pattern-qa-ratio-proportion-2": [
+      "15 workers need 12 days.",
+      "Total work in worker-days=15×12=180.",
+      "With 20 equal workers, time=180÷20=9 days."
+    ],
+    "pattern-qa-ratio-proportion-3": [
+      "A investment=12000 for 10 months; B=15000 for 8 months.",
+      "A weight=12000×10=120000 rupee-months.",
+      "B weight=15000×8=120000 rupee-months.",
+      "Weights are equal, so ratio=1:1.",
+      "A share=8000÷2=₹4000."
+    ],
+    "pattern-qa-averages-1": [
+      "12 students average 70; 18 average 80.",
+      "First group's total=12×70=840.",
+      "Second group's total=18×80=1440.",
+      "Combined total=840+1440=2280.",
+      "Combined count=12+18=30.",
+      "Combined average=2280÷30=76."
+    ],
+    "pattern-qa-averages-2": [
+      "20 values; recorded average=45.",
+      "Recorded total=20×45=900.",
+      "Remove incorrect value:900−25=875.",
+      "Add correct value:875+65=940.",
+      "Corrected average=940÷20=47."
+    ],
+    "pattern-qa-profit-loss-1": [
+      "CP=₹800; desired profit=25%; discount=20%.",
+      "Profit=800×25/100=₹200.",
+      "Target SP=800+200=1000.",
+      "Discounted sale is 80% of MP.",
+      "MP×80/100=1000.",
+      "MP=1000×100/80=₹1250."
+    ],
+    "pattern-qa-profit-loss-2": [
+      "Assume cost is ₹1 per gram to make calculation easy.",
+      "Seller receives ₹1000 but delivers only 800 g costing ₹800.",
+      "Profit=1000−800=₹200.",
+      "Profit%=200/800×100=25%."
+    ],
+    "pattern-qa-simple-compound-interest-1": [
+      "P=4500; T=4; SI=1080.",
+      "SI=P×R×T/100.",
+      "1080=4500×R×4/100.",
+      "4500×4=18000.",
+      "1080=180R.",
+      "R=1080÷180=6%."
+    ],
+    "pattern-qa-simple-compound-interest-2": [
+      "P=10000; annual R=10%; half-yearly means 2 periods.",
+      "Rate per period=10÷2=5%.",
+      "First period interest=10000×5/100=500.",
+      "First amount=10500.",
+      "Second interest=10500×5/100=525.",
+      "Final amount=10500+525=11025.",
+      "CI=11025−10000=₹1025."
+    ],
+    "pattern-qa-simple-compound-interest-3": [
+      "P=20000; year 1 rate=5%; year 2=10%.",
+      "Year 1 interest=20000×5/100=1000.",
+      "End year 1 amount=20000+1000=21000.",
+      "Year 2 interest=21000×10/100=2100.",
+      "Final amount=21000+2100=₹23100."
+    ],
+    "pattern-qa-time-work-1": [
+      "A takes 12 days; B takes 18 days.",
+      "Choose job=LCM(12,18)=36 units.",
+      "A daily work=36÷12=3 units.",
+      "B daily work=36÷18=2 units.",
+      "Together=3+2=5 units/day.",
+      "Time=36÷5=7.2 days."
+    ],
+    "pattern-qa-time-work-2": [
+      "A takes 6 days; B takes 12 days.",
+      "Whole job=12 units.",
+      "A daily work=12÷6=2; B daily work=12÷12=1.",
+      "In one 2-day cycle, work=2+1=3.",
+      "Number of complete cycles=12÷3=4.",
+      "Days=4×2=8 days."
+    ],
+    "pattern-qa-time-work-3": [
+      "A takes 20 days; B takes 30 days; A alone works 5 days.",
+      "Whole job=60 units.",
+      "A daily=60÷20=3; B daily=60÷30=2.",
+      "A's completed work=3×5=15.",
+      "Remaining=60−15=45.",
+      "Together daily=3+2=5.",
+      "Additional days=45÷5=9."
+    ],
+    "pattern-qa-time-work-4": [
+      "Let Q's rate=1 unit/day; P's rate=2 units/day.",
+      "Combined rate=1+2=3 units/day.",
+      "Whole job=3×8=24 units.",
+      "Q alone completes 1 unit each day.",
+      "Days=24÷1=24."
+    ],
+    "pattern-qa-pipes-cisterns-1": [
+      "Fill time=10 h; drain time=20 h.",
+      "Choose capacity=20 units.",
+      "Fill rate=20÷10=2 units/h.",
+      "4 hours alone fills 2×4=8 units.",
+      "Remaining=20−8=12.",
+      "Drain rate=20÷20=1 unit/h.",
+      "Net rate=2−1=1 unit/h.",
+      "Additional time=12÷1=12 h."
+    ],
+    "pattern-qa-pipes-cisterns-2": [
+      "A takes 6 h and B takes 12 h.",
+      "Capacity=12 units.",
+      "A fills 12÷6=2 units/h; B fills 12÷12=1 unit/h.",
+      "One hour each fills 2+1=3 units.",
+      "Cycles=12÷3=4.",
+      "Total time=4×2=8 hours."
+    ],
+    "pattern-qa-time-speed-distance-1": [
+      "Car speed=72; bus speed=54 km/h; initial gap=90 km.",
+      "For same direction, closing speed=72−54=18 km/h.",
+      "Time=gap÷closing speed=90÷18=5 h."
+    ],
+    "pattern-qa-time-speed-distance-2": [
+      "Gap=300 km, speeds 60 and 90 km/h toward each other.",
+      "Closing speed=60+90=150 km/h.",
+      "Time=300÷150=2 h."
+    ],
+    "pattern-qa-time-speed-distance-3": [
+      "Slow travel is 12 min late; faster travel is 8 min early.",
+      "Time difference=12+8=20 min=20/60=1/3 h.",
+      "Let distance=d km. Times d/5 and d/6.",
+      "d/5−d/6=1/3.",
+      "Common denominator 30: (6d−5d)/30=1/3.",
+      "d/30=1/3.",
+      "d=30/3=10 km."
+    ],
+    "pattern-qa-trains-1": [
+      "Lengths 120 and 180 m; speeds both 54 km/h.",
+      "Total length=120+180=300 m.",
+      "Opposite relative speed=54+54=108 km/h.",
+      "Convert:108×5/18=30 m/s.",
+      "Crossing time=300÷30=10 s."
+    ],
+    "pattern-qa-trains-2": [
+      "Length=150+100=250 m.",
+      "Same direction speed difference=72−54=18 km/h.",
+      "Convert:18×5/18=5 m/s.",
+      "Time=250÷5=50 s."
+    ],
+    "pattern-qa-boats-streams-swimming-1": [
+      "Each leg distance=24 km; still speed=10; current=2 km/h.",
+      "Downstream speed=10+2=12 km/h.",
+      "Downstream time=24÷12=2 h.",
+      "Upstream speed=10−2=8 km/h.",
+      "Upstream time=24÷8=3 h.",
+      "Total=2+3=5 h."
+    ],
+    "pattern-qa-permutations-combinations-1": [
+      "PLANT has five distinct letters.",
+      "First position:5 choices, second:4, then 3, 2, 1.",
+      "Multiply:5×4=20.",
+      "20×3=60; 60×2=120; 120×1=120.",
+      "Total=120."
+    ],
+    "pattern-qa-permutations-combinations-2": [
+      "LEVEL has 5 letters; E occurs twice and L twice.",
+      "All arrangements pretending distinct=5!=120.",
+      "Each identical pair can be swapped in 2!=2 ways without changing word.",
+      "Divide by both repeats:120/(2×2)=120/4=30."
+    ],
+    "pattern-qa-permutations-combinations-3": [
+      "Treat the two specified friends as one block.",
+      "There are 3 other friends plus 1 block=4 units.",
+      "Arrange units:4!=4×3×2×1=24.",
+      "Order inside block:2!=2.",
+      "Total=24×2=48."
+    ],
+    "pattern-qa-permutations-combinations-4": [
+      "Round table: rotating the whole arrangement does not change it.",
+      "Fix one person's seat, leaving 5 to arrange.",
+      "5!=5×4×3×2×1.",
+      "5×4=20; ×3=60; ×2=120; ×1=120."
+    ],
+    "pattern-qa-permutations-combinations-5": [
+      "Choose 2 women from 5: C(5,2)=5×4/2=10.",
+      "Choose 2 men from 6: C(6,2)=6×5/2=15.",
+      "Each women's pair can combine with any men's pair.",
+      "Total=10×15=150."
+    ],
+    "pattern-qa-permutations-combinations-6": [
+      "An even number must end in 2 or 4:2 choices.",
+      "After choosing units digit, 4 unused digits remain for hundreds.",
+      "After hundreds, 3 remain for tens.",
+      "Total=2×4×3.",
+      "2×4=8; 8×3=24."
+    ],
+    "pattern-qa-probability-1": [
+      "Three tosses; two outcomes for each.",
+      "Total outcomes=2×2×2=8.",
+      "Exactly two heads: HHT, HTH, THH.",
+      "Favourable outcomes=3.",
+      "Probability=3/8."
+    ],
+    "pattern-qa-probability-2": [
+      "Two dice each have 6 possible values.",
+      "Total ordered outcomes=6×6=36.",
+      "Sum 9 pairs: (3,6),(4,5),(5,4),(6,3).",
+      "Favourable=4.",
+      "Probability=4/36=1/9."
+    ],
+    "pattern-qa-probability-3": [
+      "Given the die is even, possible outcomes=2,4,6.",
+      "Only 4 and 6 are greater than 3.",
+      "Favourable=2 of 3.",
+      "Probability=2/3."
+    ],
+    "pattern-qa-probability-4": [
+      "Total balls=4+6=10.",
+      "Complement: no red means both blue.",
+      "First blue probability=6/10.",
+      "Second blue probability=5/9 (one removed).",
+      "P(no red)=6/10×5/9=30/90=1/3.",
+      "P(at least one red)=1−1/3=2/3."
+    ],
+    "pattern-qa-probability-5": [
+      "Total cards=52; kings=4; hearts=13.",
+      "King of hearts belongs to both sets.",
+      "Favourable=4+13−1=16.",
+      "Probability=16/52.",
+      "Divide numerator and denominator by 4:4/13."
+    ],
+    "pattern-qa-mixtures-alligation-1": [
+      "Use 100 L from each mixture because quantities are equal.",
+      "First milk=100×30/100=30 L.",
+      "Second milk=100×70/100=70 L.",
+      "Total milk=30+70=100 L.",
+      "Mixture=100+100=200 L.",
+      "Milk%=100/200×100=50%."
+    ],
+    "pattern-qa-mixtures-alligation-2": [
+      "Initial mixture=30 L; concentration=40%.",
+      "Salt equivalent=30×40/100=12 L.",
+      "Adding water doesn't change salt.",
+      "Target concentration=25/100=0.25.",
+      "Final volume=12÷0.25=48 L.",
+      "Water to add=48−30=18 L."
+    ],
+    "pattern-qa-data-interpretation-1": [
+      "Total monthly spending=18000; full pie=360°.",
+      "Rent=18000×120/360=6000.",
+      "Food=18000×90/360=4500.",
+      "Difference=6000−4500=₹1500."
+    ],
+    "pattern-qa-data-interpretation-2": [
+      "Values:80,120,100,140,60.",
+      "Sum=80+120+100+140+60=500.",
+      "Count=5 days; average=500÷5=100.",
+      "Only 120 and 140 are strictly greater than 100.",
+      "Answer=2 days."
+    ],
+    "pattern-qa-data-interpretation-3": [
+      "2022→2023: increase=25−20=5; 5/20×100=25%.",
+      "2023→2024: increase=30−25=5; 5/25×100=20%.",
+      "2024→2025: change=27−30=−3; −3/30×100=−10%.",
+      "Compare 25%,20%,−10%.",
+      "Largest positive increase=25% in 2022–2023."
+    ],
+    "pattern-qa-number-system-divisibility-1": [
+      "7¹ ends in 7.",
+      "7²=49 ends in 9.",
+      "9×7=63 ends in 3; 3×7=21 ends in 1.",
+      "Next 1×7 ends in 7; cycle length=4.",
+      "43=4×10+3.",
+      "Third cycle digit=3."
+    ],
+    "pattern-qa-number-system-divisibility-2": [
+      "Factor 72: 72=8×9.",
+      "8=2³; 9=3².",
+      "A divisor can use exponent 0,1,2,3 of 2 (4 choices).",
+      "It can use 0,1,2 of 3 (3 choices).",
+      "Total=4×3=12 divisors."
+    ],
+    "pattern-qa-number-system-divisibility-3": [
+      "247÷12: 12×20=240.",
+      "Remainder=247−240=7.",
+      "Next multiple=240+12=252.",
+      "Required addition=252−247=5."
+    ],
+    "pattern-qa-number-system-divisibility-4": [
+      "Digit sum of 43x5=4+3+x+5=12+x.",
+      "x is a digit 0 through 9, so sum is between 12 and 21.",
+      "The only multiple of 9 in range is 18.",
+      "12+x=18.",
+      "x=18−12=6."
+    ],
+    "pattern-qa-fractions-decimals-1": [
+      "Use common denominator 120.",
+      "5/8 = 75/120; 7/12 = 70/120.",
+      "3/5 = 72/120; 11/20 = 66/120.",
+      "With equal denominators compare numerators:75>72>70>66.",
+      "Largest=75/120=5/8."
+    ],
+    "pattern-qa-fractions-decimals-2": [
+      "Let x=0.272727…",
+      "Multiply by 100 to shift one repeating block:100x=27.272727…",
+      "Subtract x:100x−x=27.272727…−0.272727…",
+      "99x=27.",
+      "x=27/99.",
+      "Divide by 9:3/11."
+    ],
+    "pattern-qa-fractions-decimals-3": [
+      "First calculate parentheses:3/4+1/2.",
+      "Convert:1/2=2/4.",
+      "Sum=3/4+2/4=5/4.",
+      "Divide by 5/8 by multiplying its reciprocal 8/5.",
+      "5/4×8/5=40/20=2."
+    ],
+    "pattern-qa-remainders-1": [
+      "23=5×4+3, so first remainder=3.",
+      "37=5×7+2, second remainder=2.",
+      "Multiply remainders:3×2=6.",
+      "6=5×1+1.",
+      "Final remainder=1."
+    ],
+    "pattern-qa-remainders-2": [
+      "2¹ mod 7=2.",
+      "2² mod 7=4.",
+      "2³=8, remainder=1.",
+      "The next power returns to 2, so cycle length=3.",
+      "100=3×33+1.",
+      "Use first cycle result=2."
+    ],
+    "pattern-qa-hcf-lcm-1": [
+      "Intervals:12=2²×3; 18=2×3²; 24=2³×3.",
+      "LCM uses highest powers:2³×3².",
+      "8×9=72 minutes.",
+      "72 min=1 hour 12 min.",
+      "9:00 +1:12=10:12 a.m."
+    ],
+    "pattern-qa-hcf-lcm-2": [
+      "HCF=6; LCM=180; first integer=30.",
+      "Product of the two positive integers=HCF×LCM.",
+      "Product=6×180=1080.",
+      "Other integer=1080÷30=36."
+    ],
+    "pattern-qa-mensuration-1": [
+      "a=13,b=14,c=15 cm.",
+      "Semi-perimeter s=(13+14+15)/2=42/2=21.",
+      "s−a=8; s−b=7; s−c=6.",
+      "Heron's area=√(21×8×7×6).",
+      "21×8=168; 7×6=42; 168×42=7056.",
+      "√7056=84 (84×84=7056).",
+      "Area=84 cm²."
+    ],
+    "pattern-qa-mensuration-2": [
+      "Radius=14 cm; angle=90°; π=22/7.",
+      "Sector fraction=90/360=1/4.",
+      "Circle area=(22/7)×14×14.",
+      "14÷7=2; 22×2×14=616 cm².",
+      "Sector area=616÷4=154 cm²."
+    ],
+    "pattern-qa-mensuration-3": [
+      "Cuboid dimensions 12×8×6 cm; cube side=2 cm.",
+      "Along length=12÷2=6 cubes.",
+      "Along width=8÷2=4 cubes.",
+      "Along height=6÷2=3 cubes.",
+      "Total=6×4×3=24×3=72."
+    ],
+    "pattern-qa-mensuration-4": [
+      "Cube edge=5 cm; closed cube has 6 faces.",
+      "Area of one face=5×5=25 cm².",
+      "Total surface area=6×25=150 cm²."
+    ],
+    "pattern-qa-installments-1": [
+      "Principal=21000; annual factor=1+10/100=1.1.",
+      "Value at end of year 2=21000×1.1×1.1.",
+      "21000×1.1=23100; 23100×1.1=25410.",
+      "Let each payment be X. First payment is worth 1.1X at end year 2; second is X.",
+      "1.1X+X=25410.",
+      "2.1X=25410.",
+      "X=25410÷2.1=₹12100."
+    ],
+    "pattern-qa-quadratic-equations-1": [
+      "Equation x²−9x+20=0.",
+      "Find two numbers with product 20 and sum −9: −4 and −5.",
+      "Rewrite x²−4x−5x+20=0.",
+      "Group x(x−4)−5(x−4)=0.",
+      "Factor (x−4)(x−5)=0.",
+      "Either x−4=0 or x−5=0.",
+      "Roots=4,5."
+    ],
+    "pattern-qa-quadratic-equations-2": [
+      "Equation x²−6x+k=0; a=1,b=−6,c=k.",
+      "Equal real roots mean D=b²−4ac=0.",
+      "Substitute (−6)²−4×1×k=0.",
+      "36−4k=0.",
+      "4k=36.",
+      "k=36÷4=9."
+    ],
+    "pattern-qa-inequalities-1": [
+      "Start: −3x+5 ≥14.",
+      "Subtract 5: −3x ≥9.",
+      "Divide both sides by −3; reverse ≥ to ≤ because divisor is negative.",
+      "x≤9/(−3)=−3."
+    ],
+    "pattern-qa-arithmetic-progressions-1": [
+      "First term a=7; common difference d=11−7=4.",
+      "n=15, and nth term=a+(n−1)d.",
+      "15−1=14.",
+      "14×4=56.",
+      "T₁₅=7+56=63."
+    ],
+    "pattern-qa-arithmetic-progressions-2": [
+      "The odd sequence is 1,3,5,…; a=1,d=2,n=20.",
+      "Last term=1+(20−1)×2=1+38=39.",
+      "Sum=n(a+last)/2.",
+      "Sum=20×(1+39)/2.",
+      "Sum=10×40=400."
+    ],
+    "pattern-qa-geometric-progressions-1": [
+      "T₃=ar²=20; T₅=ar⁴=80.",
+      "Divide: T₅/T₃=(ar⁴)/(ar²)=r².",
+      "r²=80÷20=4.",
+      "Positive r means r=√4=2."
+    ],
+    "pattern-qa-algebra-minimum-maximum-1": [
+      "Start:18x−2x².",
+      "Factor −2: −2(x²−9x).",
+      "Half of −9 is −4.5; square=20.25.",
+      "Add and subtract 20.25 inside:−2[(x−4.5)²−20.25].",
+      "Expand=40.5−2(x−4.5)².",
+      "Square is nonnegative; max occurs at x=4.5.",
+      "Maximum=40.5."
+    ],
+    "pattern-qa-problems-on-ages-1": [
+      "Five years ago the ages were 2x and 3x.",
+      "Five years from now is 10 years after that: 2x+10 and 3x+10.",
+      "Ratio equals 4/5.",
+      "Cross multiply:5(2x+10)=4(3x+10).",
+      "10x+50=12x+40.",
+      "50−40=12x−10x → 10=2x.",
+      "x=5.",
+      "Younger now=2×5+5=15 years."
+    ],
+    "pattern-qa-escalator-problems-1": [
+      "Visible length=40 steps; walking up=3, escalator down=1 step/s.",
+      "Opposite directions: net up speed=3−1=2 steps/s.",
+      "Time=40÷2=20 s."
+    ],
+    "pattern-qa-clocks-1": [
+      "Mirror time=3:40.",
+      "Actual+mirror time=12:00 on a 12-hour dial.",
+      "Borrow an hour:12:00=11:60.",
+      "Subtract 3:40: minutes=60−40=20; hours=11−3=8.",
+      "Actual time=8:20."
+    ],
+    "pattern-qa-clocks-2": [
+      "At 2:00 hour hand is 2×30=60° ahead.",
+      "Minute hand gains 6−0.5=5.5°/min.",
+      "Initially hands are only 60° apart; first right angle requires minute hand to catch up then lead by 90°.",
+      "Required relative gain=60+90=150°.",
+      "Time=150/5.5=300/11.",
+      "300=11×27+3, so 27 3/11 minutes."
+    ],
+    "pattern-qa-calendars-1": [
+      "Each option is a century year, so each must divide by 400 exactly to be leap.",
+      "2000÷400=5, exact.",
+      "1900=400×4+300; not exact.",
+      "2200=400×5+200; not exact.",
+      "2100=400×5+100; not exact.",
+      "Only 2000 is a leap year."
+    ],
+    "pattern-qa-calendars-2": [
+      "From Aug 15, 2025 to Aug 15, 2026 there are 365 elapsed days.",
+      "365=52×7+1.",
+      "Weekday moves one day forward.",
+      "Friday + 1 = Saturday."
+    ],
+    "pattern-qa-work-wages-1": [
+      "Efficiencies 3:2; durations 4 and 6 days.",
+      "First work weight=3×4=12.",
+      "Second weight=2×6=12.",
+      "Total weight=12+12=24.",
+      "First share=12/24×2400=₹1200."
+    ],
+    "pattern-qa-successive-discounts-1": [
+      "Assume initial price=100.",
+      "First discount=15, remaining price=100−15=85.",
+      "Second discount=85×20/100=17.",
+      "Final price=85−17=68.",
+      "Total reduction=100−68=32.",
+      "Equivalent discount=32/100×100=32%."
+    ],
+    "pattern-qa-data-sufficiency-1": [
+      "Target is one unique value of x.",
+      "I: x+y=12. For example x=5,y=7 or x=6,y=6 both work.",
+      "So statement I alone is insufficient.",
+      "II: x=5, gives one unique value directly.",
+      "II alone is sufficient."
+    ],
+    "1-mathematical-1": [
+      "Choose tank capacity = LCM(12,24,40) = 120 units.",
+      "A fills 120/12=10 units per hour.",
+      "B fills 120/24=5 units per hour.",
+      "Leak removes 120/40=3 units per hour.",
+      "Net rate=10+5−3=12 units/hour.",
+      "Time=120/12=10 hours."
+    ],
+    "1-mathematical-2": [
+      "Given a=1,b=2,c=−3.",
+      "By root relations α+β=−b/a=−2; αβ=c/a=−3.",
+      "New root sum=α²+β²=(α+β)²−2αβ.",
+      "Substitute: (−2)²−2(−3)=4+6=10.",
+      "New product=α²β²=(αβ)²=(−3)²=9.",
+      "Equation=x²−(sum)x+product=0.",
+      "x²−10x+9=0."
+    ],
+    "1-mathematical-3": [
+      "Given the first three children are girls.",
+      "Assume independent equally likely boy/girl outcomes, as in the intended aptitude model.",
+      "Only two equally probable cases remain: GGGG and GGGB.",
+      "Last child is a girl in 1 case.",
+      "Probability=1/2."
+    ],
+    "1-mathematical-4": [
+      "Total players=12; exclude the specified player.",
+      "Eligible players=12−1=11.",
+      "Order does not matter, so choose 4 of 11.",
+      "C(11,4)=11!/(4!×7!).",
+      "Cancel 7!: (11×10×9×8)/(4×3×2×1).",
+      "Numerator=7920; denominator=24.",
+      "7920÷24=330."
+    ],
+    "1-mathematical-5": [
+      "7 divided by 4 leaves remainder 3, equivalent to −1 modulo 4.",
+      "7⁷≡(−1)⁷ mod 4.",
+      "Odd exponent means result −1, ordinary remainder 3.",
+      "6 mod 4=2.",
+      "Add remainders:3+2=5.",
+      "5 mod 4=1."
+    ],
+    "1-mathematical-6": [
+      "Choose whole work=LCM(15,10)=30 units.",
+      "A's daily rate=30/15=2 units; B's=30/10=3.",
+      "Same duration means work ratio=2:3.",
+      "Total parts=2+3=5.",
+      "A's share=3600×2/5.",
+      "3600/5=720; 720×2=₹1440."
+    ],
+    "1-mathematical-7": [
+      "a=1,b=5,c=6; α+β=−5, αβ=6.",
+      "α/β+β/α=(α²+β²)/(αβ).",
+      "α²+β²=(α+β)²−2αβ.",
+      "Substitute: (−5)²−2×6=25−12=13.",
+      "Required value=13/6."
+    ],
+    "1-mathematical-8": [
+      "4≡−1 modulo 5.",
+      "43 is odd, so 4⁴³≡(−1)⁴³=−1, remainder 4.",
+      "Add 4: 4+4=8.",
+      "8÷5 gives quotient 1, remainder 3.",
+      "Answer=3."
+    ],
+    "1-mathematical-9": [
+      "Each die has 6 faces.",
+      "Probability of no 5 on a single die=5/6.",
+      "For three independent dice, P(no 5)=(5/6)³.",
+      "5³=125 and 6³=216.",
+      "P(no 5)=125/216.",
+      "Complement:1−125/216=(216−125)/216=91/216."
+    ],
+    "1-mathematical-10": [
+      "Each handshake is an unordered pair of people.",
+      "9 people each have 8 partners:9×8=72 directed counts.",
+      "Every handshake is counted from both participants.",
+      "Divide by 2:72/2=36."
+    ],
+    "9-mathematical-1": [
+      "Original price=20000.",
+      "X: first discount=20000×20/100=4000; remainder=16000.",
+      "Second discount=16000×30/100=4800; X pays=11200.",
+      "Y: first discount=20000×45/100=9000; remainder=11000.",
+      "Second discount=11000×5/100=550; Y pays=10450.",
+      "Difference=11200−10450=₹750."
+    ],
+    "9-mathematical-2": [
+      "Capacity=LCM(12,20,40)=120 units.",
+      "A rate=120/12=10; B rate=120/20=6.",
+      "Leak rate=120/40=3 units/h.",
+      "Net rate=10+6−3=13 units/h.",
+      "Time=120/13=9.230769…≈9.23 h."
+    ],
+    "9-mathematical-3": [
+      "First draw: 4 aces out of 52 cards.",
+      "First probability=4/52=1/13.",
+      "After one ace is removed, 3 aces and 51 total cards remain.",
+      "Second probability=3/51=1/17.",
+      "Both=1/13×1/17=1/(13×17)=1/221."
+    ],
+    "9-mathematical-4": [
+      "Compute powers modulo 9: 2,4,8,7,5,1.",
+      "Period=6 because 2⁶≡1.",
+      "45=6×7+3, so 2⁴⁵≡2³≡8.",
+      "8+3=11.",
+      "11=9×1+2; remainder=2."
+    ],
+    "9-mathematical-5": [
+      "Largest square tile side must divide both 70 and 105.",
+      "105−70=35; 70=35×2 and 105=35×3.",
+      "HCF=35 m, so tile side=35 m.",
+      "Along length=70/35=2.",
+      "Along width=105/35=3.",
+      "Tiles=2×3=6."
+    ],
+    "9-mathematical-6": [
+      "Same-direction relative speed=54−18=36 km/h.",
+      "Convert to m/s: 36×5/18=10.",
+      "Train length=10×17=170 m.",
+      "Train's actual speed=54×5/18=15 m/s.",
+      "Tunnel crossing distance=15×54=810 m.",
+      "Distance includes train and tunnel lengths.",
+      "Tunnel length=810−170=640 m."
+    ],
+    "9-mathematical-7": [
+      "Root sum S=−b/a=−1; product P=c/a=−6.",
+      "Use α³+β³=S³−3PS.",
+      "S³=(−1)³=−1.",
+      "3PS=3×(−6)×(−1)=18.",
+      "Result=−1−18=−19."
+    ],
+    "9-mathematical-8": [
+      "8 vertices; each vertex cannot join itself or its 2 adjacent vertices for a diagonal.",
+      "Diagonals from each vertex=8−3=5.",
+      "Directed counts=8×5=40.",
+      "Each diagonal counted twice.",
+      "Number=40/2=20."
+    ],
+    "9-mathematical-9": [
+      "Target: A's individual time.",
+      "Statement I gives A+B daily rate=1/12 but not A's share.",
+      "Statement II gives rate ratio 2:1 but no total rate.",
+      "Together, A fraction=2/(2+1)=2/3 of joint rate.",
+      "A daily rate=(2/3)×(1/12)=2/36=1/18.",
+      "A alone needs 18 days; both statements necessary."
+    ],
+    "9-mathematical-10": [
+      "a=32, d=28−32=−4, Sₙ=132.",
+      "Sₙ=n/2[2a+(n−1)d].",
+      "Substitute:132=n/2[64−4(n−1)].",
+      "Expand bracket:64−4n+4=68−4n.",
+      "132=n(34−2n)=34n−2n².",
+      "2n²−34n+132=0; divide 2: n²−17n+66=0.",
+      "Factor (n−6)(n−11)=0.",
+      "Both n=6 and n=11 are positive integers and satisfy the sum."
+    ],
+    "10-mathematical-1": [
+      "a=1,b=−1,c=−6.",
+      "α+β=1 and αβ=−6.",
+      "α²+β²=(α+β)²−2αβ=1²−2(−6).",
+      "1+12=13.",
+      "Squared root product=(−6)²=36.",
+      "New equation=x²−13x+36=0."
+    ],
+    "10-mathematical-2": [
+      "a=26,d=24−26=−2,Sₙ=126.",
+      "Use sum=n/2[2a+(n−1)d].",
+      "126=n/2[52−2(n−1)].",
+      "Expand:126=n/2(54−2n)=n(27−n).",
+      "n²−27n+126=0.",
+      "Factor (n−6)(n−21)=0.",
+      "Both 6 and 21 terms satisfy the sum."
+    ],
+    "10-mathematical-3": [
+      "Choose whole job=LCM(24,36)=72 units.",
+      "A rate=72/24=3; B rate=72/36=2 units/day.",
+      "Combined daily=3+2=5.",
+      "Three days completed=5×3=15 units.",
+      "Remaining=72−15=57 units.",
+      "B alone needs 57/2=28.5 more days."
+    ],
+    "10-mathematical-4": [
+      "A handshake uses 2 different people from 11.",
+      "Count pairs:11×10=110 directed choices.",
+      "Divide by 2 because order does not matter.",
+      "110/2=55."
+    ],
+    "10-mathematical-5": [
+      "Target: square side s.",
+      "From I, diagonal=s√2.",
+      "s=10√2/√2=10 cm.",
+      "From II, area=s².",
+      "s=√100=10 cm, taking positive length.",
+      "Either statement alone is sufficient."
+    ],
+    "10-mathematical-6": [
+      "7≡−1 modulo 4.",
+      "Since 22 is even, (−1)²²=1.",
+      "Add 2:1+2=3.",
+      "3<4, so remainder=3."
+    ],
+    "10-mathematical-7": [
+      "Equal remainder means the divisor divides pairwise differences.",
+      "201−145=56; 215−201=14.",
+      "HCF(56,14)=14 because 56=14×4.",
+      "Check:145=14×10+5; 201=14×14+5; 215=14×15+5.",
+      "Greatest valid divisor=14."
+    ],
+    "10-mathematical-8": [
+      "Original price=8000.",
+      "X: first-discount price=8000×0.60=4800.",
+      "Second-discount price=4800×0.90=4320.",
+      "Y: first-discount price=8000×0.55=4400.",
+      "Second-discount price=4400×0.95=4180.",
+      "Difference=4320−4180=₹140."
+    ],
+    "10-mathematical-9": [
+      "Passing a pole covers only train length L in 18 s.",
+      "Passing platform covers L+285 in 37 s.",
+      "Extra distance=285 m; extra time=37−18=19 s.",
+      "Speed=285/19=15 m/s.",
+      "Train length=15×18=270 m."
+    ],
+    "10-mathematical-10": [
+      "Given first two children are boys.",
+      "In the standard independent, equally likely model, last child can be a boy or girl.",
+      "Possible cases: BBB and BBG.",
+      "Favourable=1 of 2.",
+      "Probability=1/2."
+    ],
+    "1-numerical-1": [
+      "Check square 1:5+2+1+9=17.",
+      "Check square 2:2+5+4+4=15.",
+      "Same rule for square 3:3+8+8+8.",
+      "3+8=11; 11+8=19; 19+8=27.",
+      "Missing value=27."
+    ],
+    "1-numerical-2": [
+      "Square 1 sum=6+7+7+3=23; double=46.",
+      "Square 2 sum=8+4+5+9=26; double=52.",
+      "Square 3 sum=1+6+8+2.",
+      "1+6=7; 7+8=15; 15+2=17.",
+      "Double=2×17=34."
+    ],
+    "1-numerical-3": [
+      "Rule: multiply top by lower-left, subtract lower-right.",
+      "Check 9×8−1=72−1=71.",
+      "Check 9×5−5=45−5=40.",
+      "Target 8×8−3=64−3.",
+      "Missing=61."
+    ],
+    "1-numerical-4": [
+      "Check:6+6+8=20; 5+2+9=16.",
+      "So add all three vertices.",
+      "Target:6+9+6.",
+      "6+9=15; 15+6=21."
+    ],
+    "9-numerical-1": [
+      "Rule: multiply opposite corners, then add both products.",
+      "Check 2×4+2×2=8+4=12.",
+      "Check 5×8+1×7=40+7=47.",
+      "Target:8×4+8×2.",
+      "First product=32; second=16.",
+      "Sum=48."
+    ],
+    "9-numerical-2": [
+      "Rule: top × sum of lower corners.",
+      "Check 4×(6+1)=4×7=28.",
+      "Check 7×(6+2)=7×8=56.",
+      "Target:5×(7+1)=5×8=40."
+    ],
+    "9-numerical-3": [
+      "Opposite greater value=2×smaller+1.",
+      "Check:2×4+1=9; 2×9+1=19; 2×6+1=13.",
+      "Target smaller=7.",
+      "2×7=14; 14+1=15."
+    ],
+    "9-numerical-4": [
+      "Rule: first squared minus second squared.",
+      "Check 7²−4²=49−16=33.",
+      "Check 9²−8²=81−64=17.",
+      "Target:8²−7²=64−49=15."
+    ],
+    "10-numerical-1": [
+      "Rule: add product of top row to product of bottom row.",
+      "Check 5×3+1×7=15+7=22.",
+      "Check 9×4+3×9=36+27=63.",
+      "Target:6×7+4×6.",
+      "42+24=66."
+    ],
+    "10-numerical-2": [
+      "Rule: double the sum of first and second.",
+      "Check 2×(3+7)=20 and 2×(9+9)=36.",
+      "Target sum=4+5=9.",
+      "Double=2×9=18."
+    ],
+    "10-numerical-3": [
+      "Rule: add top to product of lower corners.",
+      "Check 8+8×9=8+72=80.",
+      "Check 2+2×2=2+4=6.",
+      "Target 4+5×2.",
+      "Multiply first:5×2=10.",
+      "Add 4+10=14."
+    ],
+    "10-numerical-4": [
+      "Rule: opposite larger value=3×smaller.",
+      "Check 3×3=9, 8×3=24, 4×3=12.",
+      "Target:7×3=21."
+    ],
+    "pattern-np-square-patterns-1": [
+      "Rule: multiply top-left by bottom-right and top-right by bottom-left.",
+      "Check first:2×5+3×4=10+12=22.",
+      "Check second:3×4+5×2=12+10=22.",
+      "Target:4×5=20; 6×3=18.",
+      "Centre=20+18=38."
+    ],
+    "pattern-np-square-patterns-2": [
+      "Rule: square each of four corners and add.",
+      "Check the first:1+4+9+16=30.",
+      "Check second:4+4+9+9=26.",
+      "Target squares:1²=1,3²=9,2²=4,5²=25.",
+      "Sum=1+9+4+25=39."
+    ],
+    "pattern-np-triangle-patterns-1": [
+      "Rule: top×first lower−second lower.",
+      "Check 4×3−2=12−2=10; 6×5−4=30−4=26.",
+      "Target:7×4−3.",
+      "7×4=28; 28−3=25."
+    ],
+    "pattern-np-triangle-patterns-2": [
+      "Rule: centre is average of 3 vertex values.",
+      "Check 6+9+12=27; 27/3=9.",
+      "Check 3+15+18=36; 36/3=12.",
+      "Target 10+13+22=45.",
+      "45/3=15."
+    ],
+    "pattern-np-circle-patterns-1": [
+      "Opposite pairs are positions 1&4, 2&5, 3&6.",
+      "8+12=20 and 5+15=20.",
+      "Therefore 13+missing=20.",
+      "Missing=20−13=7."
+    ],
+    "pattern-np-grid-patterns-1": [
+      "Rule: third=first×(second+1).",
+      "Check 3×(4+1)=15 and 5×(2+1)=15.",
+      "Target second+1=5+1=6.",
+      "Third=6×6=36."
+    ],
+    "pattern-np-grid-patterns-2": [
+      "Rule: bottom=top×middle.",
+      "Check 2×4=8 and 3×6=18.",
+      "Target =5×7=35."
+    ],
+    "pattern-np-magic-squares-1": [
+      "The second row must add to 15.",
+      "Known entries=3+5=8.",
+      "Unknown=15−8=7.",
+      "Check third column:6+7+2=15."
+    ],
+    "pattern-np-deductive-number-grids-1": [
+      "Allowed values are 1,2,3,4 once per row.",
+      "First row contains 1,3,4; only 2 is missing.",
+      "Column 2 contains 4,1,3; only 2 is missing there too.",
+      "X=2."
+    ],
+    "1-reasoning-1": [
+      "Start from Rakesh and move up to his grandfather.",
+      "Grandfather's only son is Rakesh's father (the intended family relation).",
+      "That son's daughter is Rakesh's father's daughter.",
+      "A father's daughter is Rakesh's sister."
+    ],
+    "1-reasoning-2": [
+      "Y @ P: Y is P's son.",
+      "P × K: P is K's sister.",
+      "K + X: K is X's father.",
+      "So P is X's paternal aunt.",
+      "Her son Y is X's cousin."
+    ],
+    "1-reasoning-3": [
+      "Statement I: P is older than Q and R. Q and R are not ordered; S is unknown.",
+      "Statement II: S is older than P. Q and R are unknown.",
+      "Together: S > P > both Q and R.",
+      "The youngest could be Q or R; no clue compares them.",
+      "Neither statement, even combined, fixes a unique youngest."
+    ],
+    "1-reasoning-4": [
+      "Draw Buses inside Trucks and Trucks inside Vans.",
+      "Some Cars overlap Buses, so those Cars also belong to Vans: I follows.",
+      "Every Bus is inside Trucks and therefore Vans: II follows.",
+      "The stated existence of some Cars that are Buses forces at least one Bus and Truck, hence some Vans are Trucks: III follows.",
+      "All three follow."
+    ],
+    "1-reasoning-5": [
+      "Align TUNE with 1079: T=1,U=0,N=7,E=9.",
+      "Align THRONE with 185279: H=8,R=5,O=2, and verify T,N,E.",
+      "Encode H=8,O=2,R=5,N=7,E=9,T=1.",
+      "Join digits:825791."
+    ],
+    "1-reasoning-6": [
+      "LIGHT → HTLIG moves final HT to the front.",
+      "Apply rule to HTLIG: final IG, remaining HTL.",
+      "Join IG + HTL = IGHTL.",
+      "Verify next shift: final TL, then IGH → TLIGH."
+    ],
+    "1-reasoning-7": [
+      "Pens are contained in Pencils; some Pencils overlap Erasers; Erasers and Sharpeners do not overlap.",
+      "I: under the traditional aptitude-test convention that pens exist, some Pencils are Pens. In strict modern logic, this would need existence to be stated.",
+      "II: Some Pencils are Erasers directly implies some Erasers are Pencils.",
+      "III: Other Pencils could still be Sharpeners, so 'no Pencil is a Sharpener' is not guaranteed.",
+      "Intended aptitude answer: only I and II; strict predicate logic would guarantee only II."
+    ],
+    "1-reasoning-8": [
+      "The speaker is a woman.",
+      "Her mother's only daughter is the speaker herself.",
+      "The man's wife is that daughter.",
+      "The woman is the man's wife."
+    ],
+    "1-reasoning-9": [
+      "Compare SUPER with EUSRP: choose old positions 4,2,1,5,3.",
+      "EUSRP has E=pos1,U=pos2,S=pos3,R=pos4,P=pos5.",
+      "New letters: R,U,E,P,S.",
+      "Combine: RUEPS."
+    ],
+    "1-reasoning-10": [
+      "A course for interested students presupposes at least some students have an interest: I is implicit.",
+      "It does not say coding is the only useful skill.",
+      "Assumption II is an extreme unsupported claim.",
+      "Only I is implicit."
+    ],
+    "1-reasoning-11": [
+      "Equations 1 and 2 share 'good' and code 'pe', so good=pe.",
+      "Equations 1 and 3 share 'very' and code 'mu', so very=mu.",
+      "Equations 2 and 3 share 'sun' and code 'qo', so sun=qo.",
+      "Therefore very sun=mu qo."
+    ],
+    "1-reasoning-12": [
+      "Statements 1 and 2 share apple, so apple=ji.",
+      "Statements 1 and 3 share falls, so falls=ti.",
+      "In statement 1, remove falls=ti and apple=ji.",
+      "Remaining rain matches xe."
+    ],
+    "1-reasoning-13": [
+      "STREAM→725431: S=7,T=2,R=5,E=4,A=3,M=1.",
+      "CARPET→035942: C=0,A=3,R=5,P=9,E=4,T=2.",
+      "SPECTRA = S P E C T R A.",
+      "Replace individually:7 9 4 0 2 5 3.",
+      "Code=7940253."
+    ],
+    "1-reasoning-14": [
+      "I alone provides 3 codes for 3 words without a unique mapping.",
+      "In II compare 'go home now' and 'come home now'.",
+      "Common words home, now correspond to common codes ka, ta in some order.",
+      "Only unique word 'go' corresponds to unique code la.",
+      "II alone is sufficient."
+    ],
+    "1-reasoning-15": [
+      "R + Y: R is Y's daughter.",
+      "Y / V: Y is V's brother.",
+      "V @ G: V is G's husband.",
+      "Y is therefore G's brother-in-law.",
+      "Y's daughter R is G's niece."
+    ],
+    "9-reasoning-2": [
+      "Total N=45; Divya is 9th from left.",
+      "Priya is 17th from right, i.e. 45−17+1=29th from left.",
+      "Midpoint=(9+29)/2=38/2=19th from left.",
+      "From right=45−19+1=27th."
+    ],
+    "9-reasoning-6": [
+      "Test rule previous×2+3:4×2+3=11.",
+      "11×2+3=25; 25×2+3=53; 53×2+3=109.",
+      "Next=109×2+3=218+3=221."
+    ],
+    "9-reasoning-9": [
+      "C younger than K, older than H: K>C>H.",
+      "E younger than A, older than K: A>E>K.",
+      "Combine into A>E>K>C>H.",
+      "Read second from eldest: E."
+    ],
+    "9-reasoning-15": [
+      "Walk west 12 m; right from west means north 8 m.",
+      "Right from north means east 9 m; right from east means south 4 m.",
+      "Net west =12−9=3 m; net north=8−4=4 m.",
+      "Distance=√(3²+4²)=√(9+16)=√25=5 m.",
+      "Direction is north-west."
+    ],
+    "10-reasoning-3": [
+      "4×2=8; 8+2=10.",
+      "10×2=20; 20+2=22.",
+      "Operations alternate ×2 then +2.",
+      "Next=22×2=44."
+    ],
+    "10-reasoning-5": [
+      "North 6 m; right from north means east 15 m.",
+      "Left from east means north 4 m; right from north means east 9 m.",
+      "Net north=6+4=10 m; net east=15+9=24 m.",
+      "Distance=√(10²+24²)=√(100+576)=√676=26 m.",
+      "Direction=north-east."
+    ],
+    "10-reasoning-7": [
+      "Total=45 students; Swathi is 11th from left.",
+      "Nikhil is 13th from right, so from left=45−13+1=33rd.",
+      "Position difference=33−11=22.",
+      "Exclude the endpoints:22−1=21 students between them."
+    ],
+    "pattern-lr-number-series-1": [
+      "21−14=7; 28−21=7; 35−28=7.",
+      "Constant difference=7.",
+      "Next=35+7=42."
+    ],
+    "pattern-lr-number-series-2": [
+      "7−3=4; 13−7=6; 21−13=8; 31−21=10.",
+      "Gaps increase by 2.",
+      "Next gap=10+2=12.",
+      "Next term=31+12=43."
+    ],
+    "pattern-lr-number-series-3": [
+      "2=1²+1; 5=2²+1; 10=3²+1; 17=4²+1; 26=5²+1.",
+      "Next index=6.",
+      "6²+1=36+1=37."
+    ],
+    "pattern-lr-number-series-4": [
+      "8=2³; 27=3³; 64=4³; 216=6³.",
+      "Missing fifth-base cube=5³.",
+      "5×5=25; 25×5=125."
+    ],
+    "pattern-lr-number-series-5": [
+      "Terms are consecutive primes.",
+      "24 is even, 25=5×5, 26 even, 27=3×9, 28 even.",
+      "29 has no prime factor 2,3,5 (all primes up to √29).",
+      "Next prime=29."
+    ],
+    "pattern-lr-number-series-6": [
+      "Split odd positions:2,4,6,8 (+2).",
+      "Split even positions:10,20,30 (+10).",
+      "The missing eighth term belongs to even positions.",
+      "30+10=40."
+    ],
+    "pattern-lr-number-series-7": [
+      "Expected squares:2²=4,3²=9,4²=16,5²=25,6²=36,7²=49.",
+      "Compare each to the provided terms.",
+      "35 should be 36, so wrong term=35."
+    ],
+    "pattern-lr-directions-distance-2": [
+      "West displacement=9 m and north displacement=12 m.",
+      "Right triangle: distance=√(9²+12²).",
+      "9²=81; 12²=144.",
+      "81+144=225; √225=15.",
+      "Shortest distance=15 m."
+    ]
+  },
+  "sourceLinks": {
+    "pre": [
+      "OpenStax · Prealgebra 2e",
+      "https://openstax.org/books/prealgebra-2e/pages/6-key-concepts"
+    ],
+    "interest": [
+      "OpenStax · Simple Interest",
+      "https://openstax.org/books/prealgebra-2e/pages/6-4-solve-simple-interest-applications"
+    ],
+    "algebra": [
+      "OpenStax · Elementary Algebra 2e",
+      "https://openstax.org/books/elementary-algebra-2e/pages/3-key-concepts"
+    ],
+    "motion": [
+      "OpenStax · Distance, Rate & Time",
+      "https://openstax.org/books/prealgebra-2e/pages/9-7-solve-a-formula-for-a-specific-variable"
+    ],
+    "counting": [
+      "OpenStax · College Algebra 2e, chapter 9",
+      "https://openstax.org/books/college-algebra-2e/pages/9-key-concepts"
+    ],
+    "number": [
+      "OpenStax · Prime Factorization & LCM",
+      "https://openstax.org/books/prealgebra-2e/pages/2-5-prime-factorization-and-the-least-common-multiple"
+    ],
+    "geometry": [
+      "OpenStax · Geometry formulas",
+      "https://openstax.org/books/prealgebra-2e/pages/9-key-concepts"
+    ],
+    "discrete": [
+      "Oscar Levin · Discrete Mathematics (UNC)",
+      "https://digscholarship.unco.edu/mathfacpub/3/"
+    ],
+    "quadratic": [
+      "OpenStax · Quadratic Formula",
+      "https://openstax.org/books/elementary-algebra-2e/pages/10-3-solve-quadratic-equations-using-the-quadratic-formula"
+    ],
+    "inequality": [
+      "OpenStax · Linear Inequalities",
+      "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities"
+    ],
+    "vertex": [
+      "OpenStax · Quadratic Functions",
+      "https://openstax.org/books/college-algebra-2e/pages/5-1-quadratic-functions"
+    ]
+  },
+  "overrides": {
+    "Percentages": [
+      [
+        "Price & Consumption",
+        "spending = price × quantity; quantity = fixed spending / new price; change % = (new−old)/old × 100"
+      ],
+      [
+        "Savings|Salary",
+        "savings = income − expenses; change % = (new−old)/old × 100; new = old × (1 + p/100)"
+      ],
+      [
+        "Reverse|Original|Pass Marks",
+        "amount = base × p/100; base = amount × 100/p; reverse discount: original = new/(1−p/100)"
+      ],
+      [
+        "Successive|Population",
+        "new = old × (1 ± p₁/100)(1 ± p₂/100)"
+      ],
+      [
+        "Election",
+        "valid votes = total − invalid; winning margin = winner votes − loser votes"
+      ],
+      [
+        "Basic",
+        "increase = old × p/100; new = old + increase"
+      ]
+    ],
+    "Ratio & Proportion": [
+      [
+        "Partnership",
+        "profit share = total profit × (capital × time)/total investment-time weights"
+      ],
+      [
+        "Inverse",
+        "xy = constant; workers × days = total worker-days"
+      ],
+      [
+        "Direct",
+        "unit price = total price/count; new total = unit price × new count"
+      ],
+      [
+        "Combined|Three",
+        "make shared ratio part equal using LCM; share = total × part/sum of parts"
+      ],
+      [
+        "Changing",
+        "a/b = c/d ⇒ ad = bc"
+      ],
+      [
+        "Basic",
+        "share = total × part/sum of parts"
+      ]
+    ],
+    "Averages": [
+      [
+        "Weighted",
+        "combined mean = (n₁m₁+n₂m₂)/(n₁+n₂)"
+      ],
+      [
+        "Remove|Add|Replacement",
+        "S = mean × n; corrected S = recorded S − wrong value + right value; mean = S/n"
+      ],
+      [
+        "Consecutive",
+        "mean of evenly spaced terms = (first+last)/2"
+      ]
+    ],
+    "Profit & Loss": [
+      [
+        "Marked|Discount",
+        "SP = MP(1−d/100); profit %=(SP−CP)/CP×100"
+      ],
+      [
+        "Equal Selling|Find Cost",
+        "CP=SP/(1±p/100); net profit/loss = total SP − total CP; loss %=loss/CP×100"
+      ],
+      [
+        "Faulty",
+        "profit %= (charged quantity−delivered quantity)/delivered quantity ×100"
+      ],
+      [
+        "Basic",
+        "profit=SP−CP; profit %=profit/CP×100"
+      ]
+    ],
+    "Simple & Compound Interest": [
+      [
+        "Basic Simple|Finding Rate",
+        "SI=PRT/100; R=SI×100/(PT)"
+      ],
+      [
+        "Difference",
+        "CI−SI=P(R/100)² (2 years, annual compounding)"
+      ],
+      [
+        "Quarterly|Half-Yearly|Annual",
+        "A=P(1+R/(100m))^(mT); CI=A−P"
+      ],
+      [
+        "Different",
+        "A=P×(1+R₁/100)×(1+R₂/100)"
+      ]
+    ],
+    "Time & Work": [
+      [
+        "Wage",
+        "rate=W/t; wage share=total wages × individual work/total work"
+      ],
+      [
+        ".*",
+        "rate=W/t; combined rate=rate₁+rate₂; completed work=rate×t; t=remaining work/rate"
+      ]
+    ],
+    "Pipes & Cisterns": [
+      [
+        ".*",
+        "rate=C/t; net rate = fill rates − drain rates; completed capacity=rate×t; remaining time=remaining capacity/net rate"
+      ]
+    ],
+    "Time, Speed & Distance": [
+      [
+        "Average",
+        "average speed=total distance/total time; t=d/v"
+      ],
+      [
+        "Same Direction",
+        "closing speed=v₁−v₂; t=d/closing speed"
+      ],
+      [
+        "Opposite",
+        "closing speed=v₁+v₂; t=d/closing speed"
+      ],
+      [
+        "Early or Late",
+        "time difference=d/v₁−d/v₂; convert minutes to hours"
+      ],
+      [
+        "Speed–Time",
+        "t=d/v; for fixed d, t₂/t₁=v₁/v₂"
+      ],
+      [
+        "Conversion|Basic",
+        "v=d/t; 1 km=1000 m; 1 hour=60 minutes"
+      ]
+    ],
+    "Trains": [
+      [
+        ".*",
+        "v(m/s)=v(km/h)×5/18; crossing distance=L₁+L₂; t=distance/relative speed; relative speed=abs(v₁−v₂) or v₁+v₂"
+      ]
+    ],
+    "Boats, Streams & Swimming": [
+      [
+        "Swimming",
+        "crossing time=d/v; drift=c×t"
+      ],
+      [
+        "Current|Downstream & Upstream",
+        "vdown=b+c; vup=b−c; b=(vdown+vup)/2; c=(vdown−vup)/2"
+      ],
+      [
+        ".*",
+        "vdown=b+c; vup=b−c; t=d/v"
+      ]
+    ],
+    "Permutations & Combinations": [
+      [
+        "Handshake",
+        "C(n,2)=n(n−1)/2"
+      ],
+      [
+        "Polygon",
+        "diagonals=n(n−3)/2"
+      ],
+      [
+        "Repeated",
+        "arrangements=n!/(a!b!…)"
+      ],
+      [
+        "Circular",
+        "arrangements=(n−1)!"
+      ],
+      [
+        "Together",
+        "treat required adjacent group as one unit; arrange units × internal arrangements"
+      ],
+      [
+        "Distinct Letter",
+        "arrangements=n!"
+      ],
+      [
+        "Digit",
+        "multiply choices for each digit position"
+      ],
+      [
+        "At Least",
+        "valid choices=all combinations−excluded combinations; C(n,r)=n!/[r!(n−r)!]"
+      ],
+      [
+        "Restricted",
+        "C(n,r)=n!/[r!(n−r)!]; multiply choices from independent groups"
+      ]
+    ],
+    "Probability": [
+      [
+        "Complement",
+        "P(at least one)=1−P(none); P(Aᶜ)=1−P(A)"
+      ],
+      [
+        "Without Replacement",
+        "P(A∩B)=P(A)×P(B given A); update remaining counts"
+      ],
+      [
+        "Mutually Inclusive",
+        "P(A∪B)=P(A)+P(B)−P(A∩B)"
+      ],
+      [
+        "Independent",
+        "P(A∩B)=P(A)×P(B) for independent events"
+      ],
+      [
+        "Conditional",
+        "P(A given B)=P(A∩B)/P(B)"
+      ],
+      [
+        "Coins|Dice",
+        "P(E)=f/N; total outcomes=outcomes per trial multiplied"
+      ]
+    ],
+    "Mixtures & Alligation": [
+      [
+        "Alligation Ratio",
+        "low:high=(H−M):(M−L)"
+      ],
+      [
+        "Repeated",
+        "left=Q(1−x/V)^n"
+      ],
+      [
+        "Two Mixtures|Unequal",
+        "weighted mean=(q₁c₁+q₂c₂)/(q₁+q₂)"
+      ],
+      [
+        "Ratio and Dilution|Concentration",
+        "solute=total×concentration/100; new total=solute/(target concentration/100); water added=new total−old total"
+      ]
+    ],
+    "Data Interpretation": [
+      [
+        "Pie",
+        "pie share=angle/360° × total"
+      ],
+      [
+        "Percentage|Growth|Line",
+        "change %=(new−old)/old×100"
+      ],
+      [
+        "Bar",
+        "mean=total/count"
+      ],
+      [
+        "Ratio",
+        "ratio=a:b; simplify using HCF"
+      ],
+      [
+        "Totals",
+        "total=sum of relevant observations"
+      ]
+    ],
+    "Number System & Divisibility": [
+      [
+        "Divisibility by 11",
+        "sum of alternating digits difference must be divisible by 11"
+      ],
+      [
+        "Divisibility by 9|Digit Sum",
+        "digit sum must be divisible by 9"
+      ],
+      [
+        "Missing Digit",
+        "by 2: final digit even; by 9: sum of digits divisible by 9"
+      ],
+      [
+        "Trailing",
+        "trailing zeros of N! = floor(N/5)+floor(N/25)+…"
+      ],
+      [
+        "Unit Digit",
+        "find repeating units-digit cycle; index=exponent mod cycle length"
+      ],
+      [
+        "Factors",
+        "divisor count=∏(eᵢ+1)"
+      ],
+      [
+        "Adjustment",
+        "N=dq+r; amount to next multiple=d−r when r>0"
+      ]
+    ],
+    "Fractions & Decimals": [
+      [
+        "Comparison",
+        "a/b=c/d only when ad=bc; compare on common denominator"
+      ],
+      [
+        "Recurring",
+        "multiply x by 10^k then subtract x to remove repeats"
+      ],
+      [
+        "BODMAS",
+        "a/b+c/d=(ad+bc)/(bd); divide by fraction by multiplying reciprocal"
+      ],
+      [
+        "Fraction of",
+        "portion remaining = original × (1 − removed fraction)"
+      ]
+    ],
+    "Remainders": [
+      [
+        ".*",
+        "a mod m = remainder in 0,…,m−1; N=mq+r; (a+b) mod m = [(a mod m)+(b mod m)] mod m; (ab) mod m=[(a mod m)(b mod m)] mod m"
+      ]
+    ],
+    "HCF & LCM": [
+      [
+        "Tiling|Common Remainder",
+        "HCF: highest common factor; tile count=(L/HCF)×(W/HCF); equal remainders imply divisor divides differences"
+      ],
+      [
+        "Product",
+        "a×b=HCF(a,b)×LCM(a,b)"
+      ],
+      [
+        "Repetition|Smallest",
+        "LCM: product of highest prime powers; common remainder candidate=LCM×k+r"
+      ]
+    ],
+    "Mensuration": [
+      [
+        "Rectangle|Path",
+        "A=LW; P=2(L+W); area of path=outer area−inner area"
+      ],
+      [
+        "Triangle",
+        "s=(a+b+c)/2; A=√[s(s−a)(s−b)(s−c)]"
+      ],
+      [
+        "Sector",
+        "A=θ/360×πr²"
+      ],
+      [
+        "Cylinder",
+        "V=πr²h"
+      ],
+      [
+        "Sphere",
+        "V=(4/3)πr³"
+      ],
+      [
+        "Cube & Cuboid",
+        "V=LWH; cube volume=a³; number of cubes=V/a³"
+      ],
+      [
+        "Surface",
+        "SA=6a²"
+      ]
+    ],
+    "Installments": [
+      [
+        "Interest-Free",
+        "balance=price−advance; payment=balance/n"
+      ],
+      [
+        "Compare",
+        "total paid=advance+nX; extra cost=total paid−cash price"
+      ],
+      [
+        "Equal Principal|Outstanding",
+        "interest=outstanding principal×i; balance=old balance+interest−payment"
+      ],
+      [
+        "End-of-Year",
+        "P=X/(1+i)+X/(1+i)²+…; equivalently for 2 years: P(1+i)²=X(1+i)+X"
+      ]
+    ],
+    "Quadratic Equations": [
+      [
+        "Transformed|Symmetric",
+        "α+β=−b/a; αβ=c/a; α²+β²=(α+β)²−2αβ; α³+β³=(α+β)³−3αβ(α+β); (new roots u,v): x²−(u+v)x+uv=0"
+      ],
+      [
+        "Factorisation",
+        "(x−u)(x−v)=0 ⇒ x=u or x=v"
+      ],
+      [
+        "Discriminant",
+        "D=b²−4ac; equal roots when D=0"
+      ],
+      [
+        "Quadratic Formula",
+        "D=b²−4ac; x=(−b±√D)/(2a)"
+      ]
+    ],
+    "Inequalities": [
+      [
+        "Absolute",
+        "abs(x−a)≤b ⇒ a−b≤x≤a+b, b≥0"
+      ],
+      [
+        "Quadratic",
+        "find zeros and test factor signs in each interval"
+      ],
+      [
+        ".*",
+        "add/subtract same value: sign unchanged; divide/multiply positive: unchanged; divide/multiply negative: reverse"
+      ]
+    ],
+    "Arithmetic Progressions": [
+      [
+        "Sum|Number of Terms",
+        "Sₙ=n/2[2a+(n−1)d]=n(a+l)/2"
+      ],
+      [
+        ".*",
+        "Tₙ=a+(n−1)d; d=Tₙ₊₁−Tₙ"
+      ]
+    ],
+    "Geometric Progressions": [
+      [
+        "Infinite Sum",
+        "S∞=a/(1−r) for abs(r)<1"
+      ],
+      [
+        "Finite Sum",
+        "Sₙ=a(1−r^n)/(1−r) for r≠1"
+      ],
+      [
+        ".*",
+        "Tₙ=ar^(n−1); r=Tₙ₊₁/Tₙ"
+      ]
+    ],
+    "Algebra – Minimum & Maximum": [
+      [
+        "AM-GM",
+        "(u+v)/2≥√(uv) for u,v≥0; equality at u=v"
+      ],
+      [
+        ".*",
+        "ax²+bx+c=a(x+b/2a)²+c−b²/(4a); vertex x=−b/(2a)"
+      ]
+    ],
+    "Problems on Ages": [
+      [
+        ".*",
+        "past=present−t; future=present+t; ratio a:b represents ax and bx; age difference constant"
+      ]
+    ],
+    "Escalator Problems": [
+      [
+        ".*",
+        "effective rate=w+e (same) or w−e (opposite); N=effective rate×t; walked steps=w×t"
+      ]
+    ],
+    "Clocks": [
+      [
+        "Mirror",
+        "actual time=12:00−mirror time (12-hour dial)"
+      ],
+      [
+        "Overlap|Right Angle|Opposite",
+        "gain=6−0.5=5.5°/min; time=required relative angle gain/5.5"
+      ],
+      [
+        "Clock Angle",
+        "hour angle=30H+0.5M; minute angle=6M; smaller angle=min(abs(diff),360−abs(diff))"
+      ]
+    ],
+    "Calendars": [
+      [
+        "Leap Year Rules",
+        "Gregorian leap year: divisible by 4; for century years divisible by 400"
+      ],
+      [
+        ".*",
+        "weekday shift=elapsed days mod 7; common year 365, leap year 366"
+      ]
+    ],
+    "Work & Wages": [
+      [
+        ".*",
+        "work=rate×time; wageᵢ=total wages×workᵢ/total work; rate=W/t"
+      ]
+    ],
+    "Successive Discounts": [
+      [
+        "Tax",
+        "discounted SP=MP(1−d/100); final price=SP(1+t/100)"
+      ],
+      [
+        ".*",
+        "SP=MP(1−d₁/100)(1−d₂/100); equivalent %=100(1−SP/MP)"
+      ]
+    ],
+    "Data Sufficiency": [
+      [
+        ".*",
+        "test I alone; test II alone; test both together only if necessary; require one unique solution"
+      ]
+    ],
+    "Square Patterns": [
+      [
+        "Opposite Corner",
+        "C=TL×BR+TR×BL"
+      ],
+      [
+        "Double Corner",
+        "C=2×(TL+TR+BL+BR)"
+      ],
+      [
+        "Corner Sum",
+        "C=TL+TR+BL+BR"
+      ],
+      [
+        "Sum of Squares",
+        "C=TL²+TR²+BL²+BR²"
+      ],
+      [
+        "Row Products",
+        "C=TL×TR+BL×BR"
+      ]
+    ],
+    "Triangle Patterns": [
+      [
+        "Product Minus Third",
+        "C=T×L−R"
+      ],
+      [
+        "Sum of Vertices",
+        "C=T+L+R"
+      ],
+      [
+        "Top Times Lower Sum",
+        "C=T×(L+R)"
+      ],
+      [
+        "Product Plus Third",
+        "C=T+L×R"
+      ],
+      [
+        "Average",
+        "C=(T+L+R)/3"
+      ]
+    ],
+    "Circle Patterns": [
+      [
+        "Constant Sum",
+        "a+b=C"
+      ],
+      [
+        "Transformation",
+        "b=2a+1"
+      ],
+      [
+        "Ratio",
+        "b=ka"
+      ]
+    ],
+    "Grid Patterns": [
+      [
+        "Difference of Squares",
+        "third=first²−second²"
+      ],
+      [
+        "Double Row",
+        "third=2×(first+second)"
+      ],
+      [
+        "Row Arithmetic",
+        "third=first×(second+1)"
+      ],
+      [
+        "Column Arithmetic",
+        "bottom=top×middle"
+      ]
+    ]
+  }
+}

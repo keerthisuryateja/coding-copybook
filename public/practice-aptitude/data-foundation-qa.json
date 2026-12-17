@@ -1,0 +1,856 @@
+[
+  {
+    "id": "foundation-qa-01",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 1,
+    "section": "Mathematical Ability",
+    "topic": "Percentages",
+    "pattern": "Successive Reverse Changes",
+    "question": "A school has 660 students after enrollment rises by 10% and then 20%. What was the original enrollment?",
+    "options": [
+      "550",
+      "600",
+      "480",
+      "500"
+    ],
+    "answer": 3,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "Let original enrollment be x.",
+      "First multiplier=1+10/100=1.10.",
+      "Second multiplier=1+20/100=1.20.",
+      "Combined multiplier=1.10×1.20=1.32.",
+      "1.32x=660, so x=660÷1.32=500."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-02",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 2,
+    "section": "Mathematical Ability",
+    "topic": "Ratio & Proportion",
+    "pattern": "Ratio of Three Quantities",
+    "question": "A:B=3:4 and B:C=6:5. If the total of A, B and C is 310, find C.",
+    "options": [
+      "100",
+      "120",
+      "90",
+      "75"
+    ],
+    "answer": 0,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "Make B the same: LCM(4,6)=12.",
+      "A:B=9:12; B:C=12:10.",
+      "A:B:C=9:12:10.",
+      "Total parts=9+12+10=31.",
+      "One part=310÷31=10.",
+      "C=10×10=100."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-03",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 3,
+    "section": "Mathematical Ability",
+    "topic": "Averages",
+    "pattern": "Consecutive Integers",
+    "question": "The average of five consecutive even integers is 24. What is the greatest integer?",
+    "options": [
+      "32",
+      "28",
+      "26",
+      "30"
+    ],
+    "answer": 1,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "Five consecutive even integers are x−4,x−2,x,x+2,x+4.",
+      "Their sum=5x because offsets cancel.",
+      "Average=5x/5=x.",
+      "x=24, so greatest=24+4=28."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-04",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 4,
+    "section": "Mathematical Ability",
+    "topic": "Profit & Loss",
+    "pattern": "Find Cost from Loss",
+    "question": "An item sells for ₹960 at a loss of 20%. What was the cost price?",
+    "options": [
+      "₹800",
+      "₹1250",
+      "₹1200",
+      "₹1152"
+    ],
+    "answer": 2,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "Loss rate=20%; SP is 100−20=80% of CP.",
+      "960=CP×80/100.",
+      "CP=960×100/80.",
+      "96000÷80=1200.",
+      "Cost price=₹1200."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-05",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 5,
+    "section": "Mathematical Ability",
+    "topic": "Simple & Compound Interest",
+    "pattern": "Quarterly Compounding",
+    "question": "₹16000 is invested for six months at 20% per annum compounded quarterly. Find the compound interest.",
+    "options": [
+      "₹1600",
+      "₹1680",
+      "₹800",
+      "₹1640"
+    ],
+    "answer": 3,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "Quarterly rate=20/4=5%.",
+      "Six months=2 quarters.",
+      "Quarter 1 interest=16000×5/100=800; amount=16800.",
+      "Quarter 2 interest=16800×5/100=840; amount=17640.",
+      "CI=17640−16000=₹1640."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-06",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 6,
+    "section": "Mathematical Ability",
+    "topic": "Time & Work",
+    "pattern": "Finding Unknown Worker",
+    "question": "A and B finish a job together in 8 days. A alone takes 12 days. How many days does B alone take?",
+    "options": [
+      "24 days",
+      "20 days",
+      "18 days",
+      "16 days"
+    ],
+    "answer": 0,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "Choose job=LCM(8,12)=24 work units.",
+      "Joint rate=24/8=3 units/day.",
+      "A rate=24/12=2 units/day.",
+      "B rate=3−2=1 unit/day.",
+      "Time=24/1=24 days."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-07",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 7,
+    "section": "Mathematical Ability",
+    "topic": "Pipes & Cisterns",
+    "pattern": "Two Inlets Filling at Different Times",
+    "question": "A fills a tank in 8 hours, B in 12 hours. A runs for 2 hours alone, then B joins. How many more hours are required?",
+    "options": [
+      "4.8 h",
+      "3.6 h",
+      "4 h",
+      "5 h"
+    ],
+    "answer": 1,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "Capacity=LCM(8,12)=24 units.",
+      "A rate=24/8=3; B rate=24/12=2.",
+      "A alone fills 3×2=6 units.",
+      "Remaining=24−6=18 units.",
+      "Joint rate=3+2=5 units/h.",
+      "Additional time=18/5=3.6 h."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-08",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 8,
+    "section": "Mathematical Ability",
+    "topic": "Time, Speed & Distance",
+    "pattern": "Speed Unit Conversion",
+    "question": "A runner covers 900 m in 3 minutes. Find speed in km/h.",
+    "options": [
+      "12 km/h",
+      "30 km/h",
+      "18 km/h",
+      "5 km/h"
+    ],
+    "answer": 2,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "Distance=900/1000=0.9 km.",
+      "Time=3/60=0.05 h.",
+      "Speed=0.9÷0.05.",
+      "Multiply numerator and denominator by 100:90/5=18 km/h."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-09",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 9,
+    "section": "Mathematical Ability",
+    "topic": "Trains",
+    "pattern": "Find Platform Length",
+    "question": "A train of length 180 m moves at 72 km/h and crosses a platform in 21 seconds. Find platform length.",
+    "options": [
+      "420 m",
+      "220 m",
+      "180 m",
+      "240 m"
+    ],
+    "answer": 3,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "Convert speed:72×5/18=20 m/s.",
+      "Total crossing distance=20×21=420 m.",
+      "That distance=train+platform.",
+      "Platform=420−180=240 m."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-10",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 10,
+    "section": "Mathematical Ability",
+    "topic": "Boats, Streams & Swimming",
+    "pattern": "Find Current from Travel Times",
+    "question": "A boat covers 36 km downstream in 3 hours and upstream in 6 hours. Find the current speed.",
+    "options": [
+      "3 km/h",
+      "9 km/h",
+      "6 km/h",
+      "4 km/h"
+    ],
+    "answer": 0,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "Downstream speed=36÷3=12 km/h.",
+      "Upstream speed=36÷6=6 km/h.",
+      "Difference=12−6=6 km/h.",
+      "Current speed=half the difference=6÷2=3 km/h."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-11",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 11,
+    "section": "Mathematical Ability",
+    "topic": "Permutations & Combinations",
+    "pattern": "At Least One Selected",
+    "question": "From 5 boys and 3 girls choose a team of 3. How many teams contain at least one girl?",
+    "options": [
+      "36",
+      "46",
+      "56",
+      "30"
+    ],
+    "answer": 1,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "Total students=5+3=8.",
+      "All teams=C(8,3)=8×7×6/(3×2×1)=56.",
+      "All-boy teams=C(5,3)=5×4×3/6=10.",
+      "At least one girl=all teams−all-boy teams=56−10=46."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-12",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 12,
+    "section": "Mathematical Ability",
+    "topic": "Probability",
+    "pattern": "Independent Events",
+    "question": "A fair coin is tossed and a fair die rolled. Find the probability of heads AND an even die result.",
+    "options": [
+      "1/6",
+      "3/4",
+      "1/4",
+      "1/2"
+    ],
+    "answer": 2,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "P(heads)=1/2.",
+      "Even face values are 2,4,6, so P(even)=3/6=1/2.",
+      "Coin and die outcomes are independent.",
+      "Multiply:1/2×1/2=1/4."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-13",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 13,
+    "section": "Mathematical Ability",
+    "topic": "Mixtures & Alligation",
+    "pattern": "Mixture Cost with Unequal Weights",
+    "question": "Mix 6 kg rice at ₹40/kg and 4 kg at ₹65/kg. Find price per kg of mixture.",
+    "options": [
+      "₹52.50",
+      "₹45",
+      "₹55",
+      "₹50"
+    ],
+    "answer": 3,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "First cost=6×40=₹240.",
+      "Second cost=4×65=₹260.",
+      "Total cost=240+260=₹500.",
+      "Total weight=6+4=10 kg.",
+      "Average price=500/10=₹50/kg."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-14",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 14,
+    "section": "Mathematical Ability",
+    "topic": "Data Interpretation",
+    "pattern": "Ratio Between Categories",
+    "question": "A library lends 144 science books, 216 fiction books and 90 history books. What is the ratio of science to fiction loans in lowest terms?",
+    "options": [
+      "2:3",
+      "3:2",
+      "8:9",
+      "5:6"
+    ],
+    "answer": 0,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "Science=144; fiction=216.",
+      "Ratio=144:216.",
+      "HCF=72.",
+      "144/72=2; 216/72=3.",
+      "Simplified ratio=2:3."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-15",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 15,
+    "section": "Mathematical Ability",
+    "topic": "Number System & Divisibility",
+    "pattern": "Remainder and Missing Digit",
+    "question": "Which digit x makes 72x divisible by both 2 and 9?",
+    "options": [
+      "9",
+      "0",
+      "2",
+      "6"
+    ],
+    "answer": 1,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "Divisibility by 2 requires x to be 0,2,4,6 or 8.",
+      "Digit sum=7+2+x=9+x.",
+      "A digit x gives sum between 9 and 18.",
+      "Multiples of 9 in this range are 9 and 18.",
+      "Therefore x=0 or x=9.",
+      "Only 0 is even, so x=0."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-16",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 16,
+    "section": "Mathematical Ability",
+    "topic": "Fractions & Decimals",
+    "pattern": "Fraction of a Fraction",
+    "question": "A tank is 3/5 full. Two thirds of the water is removed. What fraction of the whole tank remains full?",
+    "options": [
+      "3/10",
+      "1/3",
+      "1/5",
+      "2/5"
+    ],
+    "answer": 2,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "Initially filled fraction=3/5.",
+      "Removing 2/3 of the water leaves 1−2/3=1/3 of that water.",
+      "Remaining fraction=(3/5)×(1/3).",
+      "Multiply=3/15; reduce by 3:1/5."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-17",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 17,
+    "section": "Mathematical Ability",
+    "topic": "Remainders",
+    "pattern": "Negative Remainders",
+    "question": "What is the nonnegative remainder when −38 is divided by 7?",
+    "options": [
+      "3",
+      "5",
+      "−3",
+      "4"
+    ],
+    "answer": 3,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "We need −38=7q+r with 0≤r<7.",
+      "Choose q=−6 because 7×(−6)=−42.",
+      "r=−38−(−42).",
+      "r=−38+42=4."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-18",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 18,
+    "section": "Mathematical Ability",
+    "topic": "HCF & LCM",
+    "pattern": "Smallest Multiple with Common Remainder",
+    "question": "Find the smallest positive integer greater than 50 that leaves remainder 2 when divided by 6, 8 and 10.",
+    "options": [
+      "122",
+      "120",
+      "62",
+      "242"
+    ],
+    "answer": 0,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "Subtract 2 from the target. The remaining number must be divisible by 6,8,10.",
+      "6=2×3, 8=2³, 10=2×5.",
+      "LCM=2³×3×5=8×15=120.",
+      "Add remainder:120+2=122.",
+      "The earlier candidate 2 is not above 50, so 122 is smallest."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-19",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 19,
+    "section": "Mathematical Ability",
+    "topic": "Mensuration",
+    "pattern": "Sphere Volume",
+    "question": "Find the volume of a sphere of radius 3 cm. Use π symbolically.",
+    "options": [
+      "108π cm³",
+      "36π cm³",
+      "27π cm³",
+      "12π cm³"
+    ],
+    "answer": 1,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "r=3 cm.",
+      "V=(4/3)πr³.",
+      "r³=3×3×3=27.",
+      "V=(4/3)×π×27.",
+      "27/3=9; 4×9=36.",
+      "V=36π cm³."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-20",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 20,
+    "section": "Mathematical Ability",
+    "topic": "Installments",
+    "pattern": "Outstanding Balance After Payment",
+    "question": "A loan of ₹10000 earns 10% yearly interest. At year-end ₹4000 is paid. What balance remains immediately after payment?",
+    "options": [
+      "₹6600",
+      "₹8000",
+      "₹7000",
+      "₹6000"
+    ],
+    "answer": 2,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "First-year interest=10000×10/100=₹1000.",
+      "Balance before payment=10000+1000=₹11000.",
+      "Subtract repayment:11000−4000=₹7000."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-21",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 21,
+    "section": "Mathematical Ability",
+    "topic": "Quadratic Equations",
+    "pattern": "Quadratic Formula",
+    "question": "Solve 2x²−5x−3=0.",
+    "options": [
+      "−3 and 1/2",
+      "3 and 1/2",
+      "−1 and 3",
+      "3 and −1/2"
+    ],
+    "answer": 3,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "Identify a=2,b=−5,c=−3.",
+      "D=b²−4ac=(−5)²−4×2×(−3).",
+      "D=25+24=49; √D=7.",
+      "x=[−b±√D]/(2a)=(5±7)/4.",
+      "First root=(5+7)/4=12/4=3.",
+      "Second root=(5−7)/4=−2/4=−1/2."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-22",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 22,
+    "section": "Mathematical Ability",
+    "topic": "Inequalities",
+    "pattern": "Absolute Value Inequality",
+    "question": "Solve |x−4|≤3.",
+    "options": [
+      "1≤x≤7",
+      "x≤1 or x≥7",
+      "−7≤x≤1",
+      "x≥7"
+    ],
+    "answer": 0,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "Absolute value ≤3 means −3≤x−4≤3.",
+      "Add 4 to all three parts.",
+      "−3+4≤x≤3+4.",
+      "1≤x≤7."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-23",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 23,
+    "section": "Mathematical Ability",
+    "topic": "Arithmetic Progressions",
+    "pattern": "Find Common Difference",
+    "question": "The 4th term of an AP is 17 and its 9th term is 37. Find common difference.",
+    "options": [
+      "6",
+      "4",
+      "5",
+      "3"
+    ],
+    "answer": 1,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "T₄=a+3d=17.",
+      "T₉=a+8d=37.",
+      "Subtract first equation from second:5d=20.",
+      "d=20/5=4."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-24",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 24,
+    "section": "Mathematical Ability",
+    "topic": "Geometric Progressions",
+    "pattern": "Find First Term",
+    "question": "The third term of a GP is 36, and common ratio is 3. Find the first term.",
+    "options": [
+      "9",
+      "6",
+      "4",
+      "12"
+    ],
+    "answer": 2,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "T₃=a×r².",
+      "Substitute 36=a×3².",
+      "3²=9.",
+      "36=9a.",
+      "a=36/9=4."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-25",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 25,
+    "section": "Mathematical Ability",
+    "topic": "Algebra – Minimum & Maximum",
+    "pattern": "Minimum of Quadratic with Leading Coefficient",
+    "question": "Find the minimum of 2x²−8x+11.",
+    "options": [
+      "−3",
+      "11",
+      "2",
+      "3"
+    ],
+    "answer": 3,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "Factor 2 from x terms:2(x²−4x)+11.",
+      "Half of −4 is −2, square=4.",
+      "Rewrite x²−4x=(x−2)²−4.",
+      "Expression=2(x−2)²−8+11.",
+      "Simplify=2(x−2)²+3.",
+      "Square reaches 0 at x=2. Minimum=3."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-26",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 26,
+    "section": "Mathematical Ability",
+    "topic": "Problems on Ages",
+    "pattern": "Age Difference and Ratio",
+    "question": "A mother is 28 years older than her daughter. Their current ages are in ratio 5:1. Find daughter's age.",
+    "options": [
+      "7 years",
+      "6 years",
+      "8 years",
+      "9 years"
+    ],
+    "answer": 0,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "Let daughter=x and mother=5x.",
+      "Difference=5x−x=4x.",
+      "Given 4x=28.",
+      "x=28÷4=7 years."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-27",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 27,
+    "section": "Mathematical Ability",
+    "topic": "Escalator Problems",
+    "pattern": "Find Escalator Speed",
+    "question": "A stationary 48-step escalator takes a person 12 seconds to walk up. When it moves upward, the same person takes 8 seconds. Find escalator speed.",
+    "options": [
+      "6 steps/s",
+      "2 steps/s",
+      "3 steps/s",
+      "4 steps/s"
+    ],
+    "answer": 1,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "Walking rate on stationary escalator=48/12=4 steps/s.",
+      "Moving total rate=48/8=6 steps/s.",
+      "Escalator rate=6−4=2 steps/s."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-28",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 28,
+    "section": "Mathematical Ability",
+    "topic": "Clocks",
+    "pattern": "Opposite Hands",
+    "question": "How many minutes after 3:00 will the clock hands first be opposite each other?",
+    "options": [
+      "32 8/11 minutes",
+      "45 minutes",
+      "49 1/11 minutes",
+      "16 4/11 minutes"
+    ],
+    "answer": 2,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "At 3:00 the hour hand is 3×30=90° ahead.",
+      "Minute gains 6−0.5=5.5°/min.",
+      "First opposition requires minute hand to gain 90+180=270°.",
+      "Time=270/5.5=540/11.",
+      "540=49×11+1, so 49 1/11 minutes."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-29",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 29,
+    "section": "Mathematical Ability",
+    "topic": "Calendars",
+    "pattern": "Odd Days Across Leap Day",
+    "question": "If 1 February 2024 was Thursday, what day was 1 February 2025?",
+    "options": [
+      "Friday",
+      "Sunday",
+      "Thursday",
+      "Saturday"
+    ],
+    "answer": 3,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "The interval includes 29 February 2024, so it spans 366 days.",
+      "366=52×7+2.",
+      "Remainder=2 days.",
+      "Thursday→Friday→Saturday."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-30",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 30,
+    "section": "Mathematical Ability",
+    "topic": "Work & Wages",
+    "pattern": "Partial Job Contribution",
+    "question": "A completes 3/8 of an assigned job, B completes 1/4, and C finishes the rest. Divide ₹8000; find C's share.",
+    "options": [
+      "₹3000",
+      "₹2000",
+      "₹4000",
+      "₹2500"
+    ],
+    "answer": 0,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "A work=3/8; B=1/4=2/8.",
+      "Together=3/8+2/8=5/8.",
+      "C work=1−5/8=3/8.",
+      "C share=8000×3/8.",
+      "8000÷8=1000; 1000×3=₹3000."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-31",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 31,
+    "section": "Mathematical Ability",
+    "topic": "Successive Discounts",
+    "pattern": "Discount Followed by Tax",
+    "question": "An item marked ₹2500 is discounted 20%, then charged 5% tax on the discounted price. Find final price.",
+    "options": [
+      "₹2375",
+      "₹2100",
+      "₹2125",
+      "₹2000"
+    ],
+    "answer": 1,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "Discount=2500×20/100=₹500.",
+      "Discounted price=2500−500=₹2000.",
+      "Tax=2000×5/100=₹100.",
+      "Final price=2000+100=₹2100."
+    ],
+    "level": "Foundation"
+  },
+  {
+    "id": "foundation-qa-32",
+    "test": "original",
+    "source": "Original Foundation Practice",
+    "number": 32,
+    "section": "Mathematical Ability",
+    "topic": "Data Sufficiency",
+    "pattern": "Neither Statement Sufficient",
+    "question": "What is x? I. x+y=15. II. y+z=9. Assume real numbers. Decide which statement(s) are sufficient.",
+    "options": [
+      "II alone",
+      "Both together",
+      "Neither, even together",
+      "I alone"
+    ],
+    "answer": 2,
+    "images": [],
+    "solutionImages": [],
+    "steps": [
+      "I alone allows many x,y pairs, so insufficient.",
+      "II alone does not contain x, so insufficient.",
+      "Combine: subtract equations to get x−z=6.",
+      "z is not known, so x is not unique.",
+      "Example: z=0 gives x=6; z=1 gives x=7.",
+      "Neither statement is sufficient even together."
+    ],
+    "level": "Foundation"
+  }
+]

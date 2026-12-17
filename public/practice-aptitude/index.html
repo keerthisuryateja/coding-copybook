@@ -46,6 +46,42 @@ main{min-width:0;padding:28px 34px 48px}.crumb{font-size:12px;color:var(--muted)
 .trace-table tr:last-child td{border-bottom:0}
 .trace-table tbody tr:nth-child(even){background:color-mix(in srgb,var(--raised) 65%,var(--bg))}
 @media(max-width:570px){.execution-visual{padding:12px}.flow-path.with-branches .flow-row{grid-template-columns:minmax(0,1fr) minmax(76px,.5fr);gap:10px}.flow-alternate:before{left:-11px;width:10px}.flow-node{padding:9px;font-size:12px;gap:5px}.trace-table th,.trace-table td{padding:8px 9px}}
+
+/* Study rail and calculation-by-calculation working */
+.work{grid-template-columns:minmax(0,1fr) minmax(255px,310px);gap:20px}
+.right-rail{display:flex;flex-direction:column;gap:14px;min-width:0;max-height:calc(100dvh - 112px);position:sticky;top:90px;overflow:auto;scrollbar-width:thin;padding-bottom:2px}
+.right-rail .map-card{position:static;width:100%;padding:16px}
+.reference-card{background:var(--panel);border:1px solid var(--border);border-radius:12px;min-width:0;overflow:hidden}
+.reference-card summary{cursor:pointer;list-style:none;padding:15px 16px;display:flex;align-items:center;gap:9px;font-weight:650;font-size:14px}
+.reference-card summary::-webkit-details-marker{display:none}
+.reference-card summary svg{height:17px;width:17px;flex:none;color:var(--blue)}
+.reference-card summary .ref-chevron{margin-left:auto;color:var(--muted);transform:rotate(90deg)}
+.reference-card:not([open]) .ref-chevron{transform:rotate(0)}
+.reference-card[open] summary{border-bottom:1px solid var(--border)}
+.ref-body{padding:15px 16px}
+.ref-pattern{font-size:12px;color:var(--muted);margin:0 0 12px;overflow-wrap:anywhere}
+.ref-formula{font:13px/1.6 "JetBrains Mono",Consolas,monospace;border:1px solid var(--border);background:var(--raised);border-radius:8px;padding:10px 11px;margin:0 0 8px;overflow-wrap:anywhere;white-space:pre-wrap;color:var(--ink)}
+.ref-subtitle{font-size:12px;font-weight:680;color:var(--muted);margin:15px 0 7px}
+.ref-terms{display:grid;grid-template-columns:minmax(38px,auto) minmax(0,1fr);gap:0;margin:0;font-size:12px}
+.ref-terms dt,.ref-terms dd{margin:0;padding:7px 0;border-top:1px solid var(--border);line-height:1.5}
+.ref-terms dt{color:var(--blue);font-family:Consolas,monospace;font-weight:650;max-width:94px;overflow-wrap:anywhere;padding-right:10px}
+.ref-terms dd{color:var(--muted);overflow-wrap:anywhere}
+.ref-note{font-size:12px;line-height:1.65;margin:12px 0 0;color:var(--muted)}
+.ref-source{display:block;font-size:12px;color:var(--blue);margin-top:13px;line-height:1.5;text-decoration:underline;text-underline-offset:3px}
+.solution .detailed-steps{list-style:none;padding:0;margin:14px 0;display:grid;gap:8px}
+.solution .detailed-steps li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;padding:12px;border:1px solid var(--border);border-radius:9px;background:var(--bg);margin:0;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65}
+.step-index{color:var(--blue);display:grid;place-items:center;align-self:start;background:var(--raised);border:1px solid var(--border);border-radius:7px;height:28px;width:28px;font:650 12px/1 system-ui}
+.solution .used-formulas{background:var(--raised);border:1px solid var(--border);border-radius:9px;padding:13px;margin:12px 0}
+.used-formulas h4{margin:0 0 8px;font-size:12px;color:var(--muted)}
+.used-formulas p{margin:5px 0;font-family:Consolas,monospace;font-size:13px;overflow-wrap:anywhere}
+.source-worked{border:1px solid var(--border);border-radius:9px;padding:10px 13px;margin-top:16px}
+.source-worked summary{cursor:pointer;color:var(--muted);font-size:13px}
+.source-worked img{max-width:100%}
+.solution-final{border:1px solid color-mix(in srgb,var(--green) 45%,var(--border));border-radius:8px;background:color-mix(in srgb,var(--green) 7%,var(--panel));padding:11px 13px;color:var(--green);font-size:14px;font-weight:650}
+@media(max-width:1080px){.work{grid-template-columns:minmax(0,1fr) minmax(230px,255px);gap:12px}.reference-card summary,.ref-body{padding:13px}.right-rail .map-card{padding:13px}}
+@media(max-width:820px){.right-rail{top:76px;max-height:calc(100dvh - 92px)}}
+@media(max-width:680px){.work{display:flex;flex-direction:column;gap:14px}.right-rail{position:static;max-height:none;overflow:visible;display:contents}.reference-card{width:100%;order:-1}.right-rail .map-card{width:100%;order:1}.question-card{width:100%}.number-grid{grid-template-columns:repeat(7,1fr)}.solution .detailed-steps li{padding:10px;gap:8px;grid-template-columns:27px minmax(0,1fr)}}
+
 </style>
 </head>
 <body>
@@ -53,14 +89,14 @@ main{min-width:0;padding:28px 34px 48px}.crumb{font-size:12px;color:var(--muted)
  <button id="menu" class="icon-button" aria-label="Open topic navigation" aria-expanded="false"></button>
  <a class="brand" href="../" aria-label="CodeCopy home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/></svg><span>CodeCopy</span></a>
  <span class="header-title">Practice Aptitude</span><span class="grow"></span>
- <div class="header-progress"><span id="overall">0 / 427 practiced</span><div class="track" aria-hidden="true"><span id="progress-bar"></span></div></div>
+ <div class="header-progress"><span id="overall">0 practiced</span><div class="track" aria-hidden="true"><span id="progress-bar"></span></div></div>
  <button id="theme" class="icon-button" aria-label="Switch light or dark theme"></button>
 </header>
 <div class="layout">
  <aside aria-label="Practice topics">
   <div class="sidebar-top"><h2>Topics</h2><label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg><input type="search" id="search" placeholder="Find a topic" aria-label="Find a topic"></label></div>
   <div class="side-list" id="sidebar"></div>
-  <div class="sidebar-bottom"><span>427 questions · 7 sections</span><br><span>Pattern mocks + original practice · not official company exam questions.<br><a href="https://prepinsta.com/infosys-syllabus/" target="_blank" rel="noopener noreferrer">Syllabus guide</a> · <a href="https://www.placementpreparation.io/infosys/syllabus-and-test-pattern/" target="_blank" rel="noopener noreferrer">Test pattern guide</a></span><a class="nav-link" href="../">← Back to CodeCopy</a></div>
+  <div class="sidebar-bottom"><span id="bank-summary">Loading questions…</span><br><span>Pattern mocks + original practice · not official company exam questions.<br><a href="https://prepinsta.com/infosys-syllabus/" target="_blank" rel="noopener noreferrer">Syllabus guide</a> · <a href="https://www.placementpreparation.io/infosys/syllabus-and-test-pattern/" target="_blank" rel="noopener noreferrer">Test pattern guide</a></span><a class="nav-link" href="../">← Back to CodeCopy</a></div>
  </aside>
  <button class="mobile-overlay" aria-label="Close navigation"></button>
  <main id="main"><div class="status" role="status">Loading question bank…</div></main>
@@ -68,7 +104,9 @@ main{min-width:0;padding:28px 34px 48px}.crumb{font-size:12px;color:var(--muted)
 <script>
 'use strict';
 const sections = ['Reasoning Ability','Mathematical Ability','Numerical Puzzles','Verbal Ability','English Grammar','Pseudocode','Essay Writing'];
-const files = ['reasoning','mathematical','numerical','verbal','english','pseudocode','essay','extra-qa','extra-lr','pattern-qa','pattern-lr','pattern-other'];
+const files = ['reasoning','mathematical','numerical','verbal','english','pseudocode','essay','extra-qa','extra-lr','pattern-qa','pattern-lr','pattern-other','foundation-qa'];
+let studyData=null;
+let referenceOpen=window.matchMedia('(min-width: 681px)').matches;
 const icons = {chevron:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>',menu:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>',sun:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M19 5l-1.5 1.5m-11 11L5 19"/></svg>',moon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20.5 14.5A9 9 0 0 1 9.5 3.5 9 9 0 1 0 20.5 14.5Z"/></svg>'};
 const $=id=>document.getElementById(id);
 const storageKey='codecopy.infosys-se.v1';
@@ -148,6 +186,40 @@ function syncHash(){const hash='#'+encodeURIComponent(activeId);if(location.hash
 function jump(q){if(!q)return;resetSelection(q);render();syncHash();window.scrollTo({top:0,behavior:'instant'})}
 function formatImages(q){return q.images.map((src,i)=>'<img class="figure" src="'+esc(src)+'" alt="Question diagram '+(i+1)+'">').join('')}
 function persist(q,s,a){history[q.id]={status:s,...(Number.isInteger(a)?{selected:a}:{})};writeStorage(storageKey,history)}
+
+function referenceFor(q){
+ const base=studyData?.reference?.[q.topic];
+ if(!base)return {formulas:[],glossary:[],note:'',source:null};
+ const options=studyData?.overrides?.[q.topic]||[];
+ const matched=options.find(([pattern])=>new RegExp(pattern,'i').test(q.pattern||''));
+ const formulas=matched?matched[1].split('; '):base.formulas;
+ const words=formulas.join(' ').split(/[^A-Za-z0-9_\u0370-\u03ff\u2070-\u209f]+/).filter(Boolean);
+ const terms=base.glossary.filter(([term])=>!matched||term.split(/[,/]/).some(part=>{
+   const token=part.trim().split(' ')[0];return words.some(w=>w===token||w.replace(/[\d₀₁₂₃₄₅₆₇₈₉²³]+$/,'')===token);
+ }));
+ return {...base,formulas,glossary:terms.length?terms:base.glossary};
+}
+function renderReference(q){
+ const ref=referenceFor(q);
+ const icon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5a2 2 0 0 1 2-2h14v18H6a2 2 0 0 1-2-2zM4 17h16M9 7h7M9 11h7"/></svg>';
+ const source=studyData?.sourceLinks?.[ref.source];
+ const definitions=ref.glossary.map(([symbol,meaning])=>'<dt>'+esc(symbol)+'</dt><dd>'+esc(meaning||'')+'</dd>').join('');
+ return '<details id="reference-panel" class="reference-card" '+(referenceOpen?'open':'')+'><summary>'+icon+'Formulas &amp; symbols<span class="ref-chevron">'+icons.chevron+'</span></summary><div class="ref-body"><p class="ref-pattern">'+esc(q.pattern||q.topic)+'</p>'+(ref.formulas.length?ref.formulas.map(f=>'<div class="ref-formula">'+esc(f)+'</div>').join(''):'<p class="ref-note">This question uses reasoning rather than a numerical formula.</p>')+(definitions?'<h3 class="ref-subtitle">What each symbol means</h3><dl class="ref-terms">'+definitions+'</dl>':'')+(ref.note?'<p class="ref-note">'+esc(ref.note)+'</p>':'')+(source?'<a class="ref-source" href="'+esc(source[1])+'" target="_blank" rel="noopener noreferrer">Reference: '+esc(source[0])+'</a>':'')+'</div></details>';
+}
+function detailedSteps(q){
+ const authored=studyData?.detailed?.[q.id];
+ if(authored)return authored;
+ return (q.steps||[]).flatMap(step=>String(step).split(/\s{2,}\|\s{2,}|(?<=[.!?])\s+(?=[A-Z][a-z])/g)).map(t=>t.trim()).filter(Boolean);
+}
+function renderSolution(q,title){
+ const steps=detailedSteps(q),ref=referenceFor(q),numeric=q.section==='Mathematical Ability'||q.section==='Numerical Puzzles';
+ const formulaIntro=numeric&&ref.formulas.length?'<div class="used-formulas"><h4>Formula / rule</h4>'+ref.formulas.map(f=>'<p>'+esc(f)+'</p>').join('')+'</div>':'';
+ const images=q.solutionImages.map((src,i)=>'<img loading="lazy" src="'+esc(src)+'" alt="Worked solution diagram '+(i+1)+'">').join('');
+ const sourceImages=images&&studyData?.detailed?.[q.id]?'<details class="source-worked"><summary>Original visual working</summary>'+images+'</details>':images;
+ const final=Number.isInteger(q.answer)&&!q.unscored?'<div class="solution-final">Final answer: '+esc(q.options[q.answer])+'</div>':'';
+ return '<section class="solution" aria-live="polite"><h3>'+title+'</h3>'+formulaIntro+'<ol class="detailed-steps">'+steps.map((step,i)=>'<li><span class="step-index">'+(i+1)+'</span><span>'+esc(step)+'</span></li>').join('')+'</ol>'+drawExecution(q)+sourceImages+(q.note?'<p class="note">'+esc(q.note)+'</p>':'')+(Number.isInteger(q.sourceAnswer)&&q.sourceAnswer!==q.answer?'<p class="note">Original source key: '+label(q.sourceAnswer)+'. '+esc(q.options[q.sourceAnswer])+'</p>':'')+final+'</section>';
+}
+
 function render(){
  updateProgress();drawSidebar();const all=items(),qs=visibleItems(),q=qs.find(x=>x.id===activeId);const index=qs.findIndex(x=>x.id===activeId);
  const top='<div class="crumb">'+esc(activeSection)+icons.chevron+'<b>'+esc(activeTopic)+'</b>'+(activePattern==='all'?'':icons.chevron+'<span>'+esc(activePattern)+'</span>')+'</div><div class="titlebar"><div><h1>'+esc(activeTopic)+'</h1><p>'+all.length+' questions · '+countDone(all)+' practiced</p></div><label class="filter"><select id="mode" aria-label="Filter questions"><option value="all">All questions</option><option value="new">Unanswered</option><option value="wrong">Incorrect</option></select></label></div>';
@@ -157,10 +229,10 @@ function render(){
  const solutionTitle=isEssay?'Model response / outline':'Step-by-step solution';
  let summary='';
  if(revealed){if(isEssay)summary='<div class="result neutral">Essay outline</div>';else if(q.unscored)summary='<div class="result neutral">Source question has no valid answer · not scored</div>';else if(answer)summary='<div class="result '+(checked?(s==='right'?'right':s==='wrong'?'wrong':'neutral'):'neutral')+'">'+(checked&&s==='right'?'Correct!':checked&&s==='wrong'?'Not quite. ':'')+' Correct answer: '+label(q.answer)+'. '+esc(q.options[q.answer])+'</div>'}
- const sol=revealed?'<section class="solution" aria-live="polite"><h3>'+solutionTitle+'</h3><ol>'+q.steps.map(step=>'<li>'+esc(step)+'</li>').join('')+'</ol>'+drawExecution(q)+q.solutionImages.map((src,i)=>'<img loading="lazy" src="'+esc(src)+'" alt="Worked solution diagram '+(i+1)+'">').join('')+(q.note?'<p class="note">'+esc(q.note)+'</p>':'')+(Number.isInteger(q.sourceAnswer)&&q.sourceAnswer!==q.answer?'<p class="note">Original source key: '+label(q.sourceAnswer)+'. '+esc(q.options[q.sourceAnswer])+'</p>':'')+'</section>':'';
+ const sol=revealed?renderSolution(q,solutionTitle):'';
  const map=qs.map((item,k)=>'<button class="number '+status(item)+(item.id===q.id?' current':'')+'" data-id="'+esc(item.id)+'" aria-label="Question '+(k+1)+(status(item)?' '+status(item):' unanswered')+'" '+(item.id===q.id?'aria-current="step"':'')+'>'+(k+1)+'</button>').join('');
  const question='<div class="question-card"><div class="question-header"><strong>Question '+(index+1)+' of '+qs.length+'</strong><span class="source">'+esc(q.source||('Pattern Mock '+q.test))+' · Q'+q.number+'</span></div><div class="qbody"><div class="pattern-label">'+esc(q.pattern||'Mixed Practice')+'</div><div class="prompt '+(q.section==='Pseudocode'||q.topic==='Data Interpretation'||(q.section==='Numerical Puzzles'&&q.test==='original')?'code-prompt':'')+'">'+esc(q.question)+'</div>'+formatImages(q)+(isEssay?'<textarea class="essay-input" id="essay" placeholder="Write your essay here…" aria-label="Your essay">'+esc(drafts[q.id]||'')+'</textarea><div class="wordcount" id="wordcount"></div>':'<div class="options" role="group" aria-label="Answer choices">'+opt+'</div>')+'<div class="actions">'+(revealed?'<button id="retry">Retry question</button>':isEssay?'<button class="primary" id="check">Mark practiced</button><button class="subtle" id="reveal">Show outline</button>':q.unscored?'<button class="primary" id="reveal">Review source issue</button>':'<button class="primary" id="check" '+(selected===null?'disabled':'')+'>Check answer</button><button class="subtle" id="reveal">Show solution</button>')+'</div>'+summary+sol+'</div><div class="question-footer"><button class="step-button" id="prev" '+(index===0?'disabled':'')+'>‹ Previous</button><span>'+(index+1)+' / '+qs.length+'</span><button class="step-button" id="next">'+(index===qs.length-1?'Next topic':'Next question')+' ›</button></div></div>';
- $('main').innerHTML=top+'<div class="work">'+question+'<section class="map-card"><h2>Question navigator</h2><p>'+countDone(all)+' of '+all.length+' practiced<br>'+all.filter(q=>status(q)==='right').length+' correct · '+all.filter(q=>status(q)==='wrong').length+' incorrect</p><div class="number-grid">'+map+'</div><div class="legend"><span><i class="dot right"></i>Correct</span><span><i class="dot wrong"></i>Incorrect</span><span><i class="dot review"></i>Reviewed</span><span><i class="dot"></i>Unanswered</span></div></section></div>';
+ $('main').innerHTML=top+'<div class="work">'+question+'<div class="right-rail">'+renderReference(q)+'<section class="map-card"><h2>Question navigator</h2><p>'+countDone(all)+' of '+all.length+' practiced<br>'+all.filter(q=>status(q)==='right').length+' correct · '+all.filter(q=>status(q)==='wrong').length+' incorrect</p><div class="number-grid">'+map+'</div><div class="legend"><span><i class="dot right"></i>Correct</span><span><i class="dot wrong"></i>Incorrect</span><span><i class="dot review"></i>Reviewed</span><span><i class="dot"></i>Unanswered</span></div></section></div></div>';const refPanel=$('reference-panel');if(refPanel)refPanel.addEventListener('toggle',()=>{referenceOpen=refPanel.open});
  $('mode').value=mode;$('mode').onchange=changeMode;
  document.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>{selected=Number(b.dataset.choice);document.querySelectorAll('[data-choice]').forEach(x=>{x.classList.toggle('selected',Number(x.dataset.choice)===selected);x.setAttribute('aria-pressed',String(Number(x.dataset.choice)===selected))});if($('check'))$('check').disabled=false});
  if($('essay')){const update=()=>{drafts[q.id]=$('essay').value;writeStorage(storageKey+'.essays',drafts);$('wordcount').textContent=(drafts[q.id].trim()?drafts[q.id].trim().split(/\s+/).length:0)+' words'};$('essay').oninput=update;update()}
@@ -174,7 +246,7 @@ function changeMode(){mode=$('mode').value;refreshFilter();const qs=visibleItems
 function nextTopic(){const list=sections.flatMap(s=>[...groups.get(s).keys()].map(t=>[s,t]));const index=list.findIndex(([s,t])=>s===activeSection&&t===activeTopic);const [s,t]=list[(index+1)%list.length];chooseTopic(s,t)}
 function goToHash(){let id;try{id=decodeURIComponent(location.hash.slice(1))}catch{return false}const q=bank.find(item=>item.id===id);if(q){chooseTopic(q.section,q.topic,q.id);return true}return false}
 window.addEventListener('hashchange',goToHash);
-async function init(){try{const results=await Promise.all(files.map(async f=>{const r=await fetch('data-'+f+'.json');if(!r.ok)throw new Error('Missing '+f);return r.json()}));bank=results.flat();if(bank.length!==427)throw new Error('Question bank incomplete');const patternResponse=await fetch('pattern-index.json');if(!patternResponse.ok)throw new Error('Pattern index missing');const patternIndex=await patternResponse.json();bank=bank.map(q=>({...q,pattern:q.pattern||patternIndex[q.id]||'Mixed Practice'}));for(const s of sections){const list=bank.filter(q=>q.section===s);const topics=new Map();for(const q of list){if(!topics.has(q.topic))topics.set(q.topic,[]);topics.get(q.topic).push(q)}groups.set(s,new Map([...topics.entries()].sort(([a],[b])=>a.localeCompare(b))))}if(!goToHash())chooseTopic(sections[0],'Blood Relations');}catch(e){$('main').innerHTML='<div class="status"><strong>Question bank could not load.</strong><p>'+esc(e.message)+'</p><button id="reload">Retry</button></div>';$('reload').onclick=()=>location.reload()}}
+async function init(){try{const results=await Promise.all(files.map(async f=>{const r=await fetch('data-'+f+'.json');if(!r.ok)throw new Error('Missing '+f);return r.json()}));bank=results.flat();if(bank.length<459||new Set(bank.map(q=>q.id)).size!==bank.length)throw new Error('Question bank incomplete or duplicate question IDs');$('bank-summary').textContent=bank.length+' questions · '+sections.length+' sections';const refResponse=await fetch('study-reference.json');if(!refResponse.ok)throw new Error('Formula reference missing');studyData=await refResponse.json();const patternResponse=await fetch('pattern-index.json');if(!patternResponse.ok)throw new Error('Pattern index missing');const patternIndex=await patternResponse.json();bank=bank.map(q=>({...q,pattern:q.pattern||patternIndex[q.id]||'Mixed Practice'}));for(const s of sections){const list=bank.filter(q=>q.section===s);const topics=new Map();for(const q of list){if(!topics.has(q.topic))topics.set(q.topic,[]);topics.get(q.topic).push(q)}groups.set(s,new Map([...topics.entries()].sort(([a],[b])=>a.localeCompare(b))))}if(!goToHash())chooseTopic(sections[0],'Blood Relations');}catch(e){$('main').innerHTML='<div class="status"><strong>Question bank could not load.</strong><p>'+esc(e.message)+'</p><button id="reload">Retry</button></div>';$('reload').onclick=()=>location.reload()}}
 init();
 </script>
 </body>
