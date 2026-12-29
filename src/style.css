@@ -842,3 +842,14 @@ output {
     font-size: 0.88em;
   }
 }
+.gate-link {
+  color: var(--blue);
+  font-weight: 550;
+  white-space: nowrap;
+}
+.gate-link:hover { text-decoration: underline; }
+@media(max-width: 540px){
+  .catalog-head .roadmap-problems-link {font-size:12px;padding:6px;}
+  .catalog-head .roadmap-problems-link svg {display:none;}
+  .catalog-head {gap:2vw;font-size:13px;}
+}

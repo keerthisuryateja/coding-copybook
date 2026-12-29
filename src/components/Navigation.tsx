@@ -132,7 +132,7 @@ export function Header({
         <CodeXml />
         CodeCopy
       </a>
-      <span className="caption">Coding Copybook</span>
+      <a className="caption gate-link" href="./gate-pyqs/">GATE CSE</a>
       <div className="popup language">
         <button
           aria-expanded={popup === 'language'}

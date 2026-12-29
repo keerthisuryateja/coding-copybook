@@ -172,6 +172,7 @@ export function Catalog({
           CodeCopy
         </a>
         <span className="caption">{companyPractice ? cognizant : "All problems"}</span>
+        <a className="gate-link" href="./gate-pyqs/">GATE CSE</a>
         <button className="settings" aria-label="Settings" onClick={settings}>
           <Settings />
         </button>

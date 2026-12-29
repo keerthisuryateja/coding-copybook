@@ -62,6 +62,7 @@ export function Roadmap({
           CodeCopy
         </a>
         <span className="caption">Roadmap</span>
+        <a className="gate-link" href="./gate-pyqs/">GATE CSE</a>
         <a className="roadmap-problems-link" href="#/problems">
           All problems
           <ArrowRight />
