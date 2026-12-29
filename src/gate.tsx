@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState, type CSSProperties } from 'react'
 import { createRoot } from 'react-dom/client'
 import {
   CodeXml,
@@ -14,6 +14,8 @@ import {
   ExternalLink,
   Sun,
   Moon,
+  PanelLeftClose,
+  PanelLeftOpen,
 } from 'lucide-react'
 import '@fontsource-variable/geist'
 import './style.css'
@@ -92,60 +94,60 @@ const sorted = [...questions].sort((a, b) => {
     a.no - b.no
   )
 })
-function Branch({
-  label,
-  expanded,
-  group,
-  children,
-}: {
-  label: string
-  expanded: boolean
-  group: Item[]
-  children: React.ReactNode
-}) {
-  const [visible, set] = useState(expanded)
-  return (
-    <details open={visible} onToggle={(e) => set(e.currentTarget.open)}>
-      <summary>
-        <span>{label}</span>
-        <small>{group.length}</small>
-      </summary>
-      {visible && children}
-    </details>
-  )
+// Number questions independently within their full topic path, keeping labels
+// stable even when the sidebar is filtered by a search.
+const topicNumbers = new Map<string, number>()
+const topicCounts = new Map<string, number>()
+for (const item of sorted) {
+  const path = JSON.stringify(item.path)
+  const number = (topicCounts.get(path) ?? 0) + 1
+  topicCounts.set(path, number)
+  topicNumbers.set(item.id, number)
 }
 function Tree({
   items,
   depth = 0,
   current,
-  all,
   answers,
   close,
 }: {
   items: Item[]
   depth?: number
   current: Item
-  all: boolean
   answers: Record<string, string>
   close: () => void
 }) {
   if (depth === 3)
     return (
-      <>
-        {items.map((item) => (
-          <a
-            key={item.id}
-            href={'#/' + item.id}
-            aria-current={current === item ? 'page' : undefined}
-            title={item.text.slice(0, 180)}
-            onClick={close}
-          >
-            {paperTitle(item.paper)} ·{' '}
-            {item.number.startsWith('GA-') ? item.number : 'Q' + item.number}
-            {answers[item.id] && <span>✓</span>}
-          </a>
-        ))}
-      </>
+      <div className="g-grid g-topic-grid">
+        {items.map((item) => {
+          const number = topicNumbers.get(item.id)!
+          const sourceLabel =
+            paperTitle(item.paper) +
+            ' · ' +
+            (item.number.startsWith('GA-') ? item.number : 'Q' + item.number)
+          const attempted = !!answers[item.id]
+          return (
+            <a
+              key={item.id}
+              href={'#/' + item.id}
+              aria-current={current === item ? 'page' : undefined}
+              aria-label={
+                'Question ' +
+                number +
+                ', ' +
+                sourceLabel +
+                (attempted ? ', attempted' : '')
+              }
+              title={sourceLabel + ' — ' + item.text.slice(0, 200)}
+              className={attempted ? 'done' : ''}
+              onClick={close}
+            >
+              {number}
+            </a>
+          )
+        })}
+      </div>
     )
   const groups = new Map<string, Item[]>()
   for (const item of items) {
@@ -156,27 +158,38 @@ function Tree({
   return (
     <>
       {Array.from(groups, ([label, group]) => (
-        <Branch
-          key={label}
-          label={label}
-          group={group}
-          expanded={all || group.includes(current)}
-        >
+        <details key={label} open>
+          <summary>
+            <span>{label}</span>
+            <small>{group.length}</small>
+          </summary>
           <Tree
             items={group}
             depth={depth + 1}
             current={current}
-            all={all}
             answers={answers}
             close={close}
           />
-        </Branch>
+        </details>
       ))}
     </>
   )
 }
 const base = import.meta.env.BASE_URL
 const key = 'codecopy.gate.responses.v1'
+const sidebarKey = 'codecopy.gate.sidebar.v1'
+function readSidebar(): { width: number | null; hidden: boolean } {
+  try {
+    const saved = JSON.parse(localStorage.getItem(sidebarKey) || '{}')
+    const width =
+      typeof saved.width === 'number' && Number.isFinite(saved.width)
+        ? saved.width
+        : null
+    return { width, hidden: saved.hidden === true }
+  } catch {
+    return { width: null, hidden: false }
+  }
+}
 function read() {
   try {
     return JSON.parse(localStorage.getItem(key) || '{}') as Record<
@@ -216,6 +229,33 @@ function Gate() {
   const [open, toggle] = useState(false)
   const [query, search] = useState('')
   const [light, theme] = useState(false)
+  const [sidebar, setSidebar] = useState(readSidebar)
+  const [viewport, setViewport] = useState(window.innerWidth)
+  const drag = useRef<{ pointer: number; x: number; width: number } | null>(
+    null,
+  )
+  const minWidth = 260
+  const maxWidth = Math.max(
+    minWidth,
+    Math.min(620, Math.floor(viewport * 0.55)),
+  )
+  const defaultWidth = Math.max(288, Math.min(360, Math.round(viewport * 0.22)))
+  const clampWidth = (width: number) =>
+    Math.max(minWidth, Math.min(maxWidth, Math.round(width)))
+  const sidebarWidth = clampWidth(sidebar.width ?? defaultWidth)
+  function resizeSidebar(width: number) {
+    setSidebar((previous) => ({ ...previous, width: clampWidth(width) }))
+  }
+  useEffect(() => {
+    const resize = () => setViewport(window.innerWidth)
+    window.addEventListener('resize', resize)
+    return () => window.removeEventListener('resize', resize)
+  }, [])
+  useEffect(() => {
+    try {
+      localStorage.setItem(sidebarKey, JSON.stringify(sidebar))
+    } catch {}
+  }, [sidebar])
 
   const [, slug, num, mode] = hash.split('/')
   const q =
@@ -244,11 +284,20 @@ function Gate() {
     toggle(false)
   }
   useEffect(() => {
-    if (!term)
-      document
-        .querySelector('.g-side [aria-current]')
-        ?.scrollIntoView({ block: 'nearest' })
-  }, [id, byPaper, open, term])
+    if (!term) {
+      const active = document.querySelector('.g-side [aria-current]')
+      // Keep manually collapsed branches closed unless they hide the current question.
+      for (
+        let parent = active?.parentElement;
+        parent;
+        parent = parent.parentElement
+      ) {
+        if (parent instanceof HTMLDetailsElement) parent.open = true
+        if (parent.classList.contains('g-side')) break
+      }
+      active?.scrollIntoView({ block: 'nearest' })
+    }
+  }, [id, byPaper, open, term, sidebar.hidden])
   useEffect(() => {
     const change = (event: HashChangeEvent) => {
       setHash(location.hash)
@@ -345,11 +394,35 @@ function Gate() {
     )
   }
   return (
-    <div className={'app gate' + (light ? ' light' : '')}>
+    <div
+      className={
+        'app gate' +
+        (light ? ' light' : '') +
+        (sidebar.hidden ? ' g-sidebar-hidden' : '')
+      }
+      style={{ '--g-side-width': sidebarWidth + 'px' } as CSSProperties}
+    >
       <header>
+        <button
+          className="g-desktop-toggle"
+          aria-label={sidebar.hidden ? 'Show sidebar' : 'Hide sidebar'}
+          title={sidebar.hidden ? 'Show sidebar' : 'Hide sidebar'}
+          aria-controls="gate-sidebar"
+          aria-expanded={!sidebar.hidden}
+          onClick={() =>
+            setSidebar((previous) => ({
+              ...previous,
+              hidden: !previous.hidden,
+            }))
+          }
+        >
+          {sidebar.hidden ? <PanelLeftOpen /> : <PanelLeftClose />}
+        </button>
         <button
           className="g-menu"
           aria-label="Questions"
+          aria-controls="gate-sidebar"
+          aria-expanded={open}
           onClick={() => toggle(!open)}
         >
           {open ? <X /> : <Menu />}
@@ -373,7 +446,7 @@ function Gate() {
           onClick={() => toggle(false)}
         />
       )}
-      <div className={'g-side' + (open ? ' show' : '')}>
+      <div id="gate-sidebar" className={'g-side' + (open ? ' show' : '')}>
         <div className="g-tabs">
           <button
             aria-pressed={!byPaper}
@@ -445,11 +518,10 @@ function Gate() {
             ))}
           </div>
         ) : (
-          <div className="g-tree" key={id + term}>
+          <div className="g-tree" key={term}>
             <Tree
               items={matches}
               current={q}
-              all={!!term}
               answers={answers}
               close={() => toggle(false)}
             />
@@ -465,6 +537,61 @@ function Gate() {
           Official papers <ExternalLink />
         </a>
       </div>
+      {!sidebar.hidden && (
+        <div
+          className="g-sidebar-resizer"
+          role="separator"
+          tabIndex={0}
+          aria-label="Resize sidebar"
+          aria-orientation="vertical"
+          aria-controls="gate-sidebar"
+          aria-valuemin={minWidth}
+          aria-valuemax={maxWidth}
+          aria-valuenow={sidebarWidth}
+          title="Drag to resize; double-click to reset"
+          onPointerDown={(event) => {
+            if (event.button !== 0) return
+            event.preventDefault()
+            drag.current = {
+              pointer: event.pointerId,
+              x: event.clientX,
+              width: sidebarWidth,
+            }
+            event.currentTarget.setPointerCapture(event.pointerId)
+          }}
+          onPointerMove={(event) => {
+            const start = drag.current
+            if (start?.pointer === event.pointerId)
+              resizeSidebar(start.width + event.clientX - start.x)
+          }}
+          onPointerUp={(event) => {
+            drag.current = null
+            if (event.currentTarget.hasPointerCapture(event.pointerId))
+              event.currentTarget.releasePointerCapture(event.pointerId)
+          }}
+          onPointerCancel={() => {
+            drag.current = null
+          }}
+          onLostPointerCapture={() => {
+            drag.current = null
+          }}
+          onDoubleClick={() =>
+            setSidebar((previous) => ({ ...previous, width: null }))
+          }
+          onKeyDown={(event) => {
+            if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key))
+              return
+            event.preventDefault()
+            resizeSidebar(
+              event.key === 'Home'
+                ? minWidth
+                : event.key === 'End'
+                  ? maxWidth
+                  : sidebarWidth + (event.key === 'ArrowLeft' ? -24 : 24),
+            )
+          }}
+        />
+      )}
       <div className="g-main" key={id}>
         <div className="g-crumb">
           {q.path.join('  /  ')}
