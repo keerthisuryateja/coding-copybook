@@ -20,9 +20,124 @@ import './style.css'
 import './gate.css'
 import data from './gate.json'
 
-type Question = { type: string; page: number; parts: [string, number][] }
+type Block =
+  | string
+  | {
+      width: number
+      top: number
+      height: number
+      art: [number, number, number, number] | null
+      runs: [number, number, number, number, string, number][]
+    }
+type Question = { type: string; page: number; parts: Block[][]; path: string[] }
 const bank = data as unknown as Record<string, Question[]>
-const papers = Object.keys(bank)
+const papers = Object.keys(bank).sort().reverse()
+const questions = Object.entries(bank).flatMap(([paper, qs]) =>
+  qs.map((q, i) => ({
+    ...q,
+    paper,
+    no: i + 1,
+    id: paper + '/' + (i + 1),
+    text: q.parts[0]
+      .map((part) =>
+        typeof part === 'string' ? part : part.runs.map((r) => r[4]).join(' '),
+      )
+      .join(' '),
+  })),
+)
+type Item = (typeof questions)[number]
+const order = [
+  'Verbal Aptitude',
+  'Quantitative Aptitude',
+  'Analytical Aptitude',
+  'Spatial Aptitude',
+  'Engineering Mathematics',
+  'Discrete Mathematics',
+  'Digital Logic',
+  'Computer Organization',
+  'C Programming',
+  'Data Structures',
+  'Algorithms',
+  'Theory of Computation',
+  'Compiler Design',
+  'Operating Systems',
+  'Databases',
+  'Computer Networks',
+]
+const sorted = [...questions].sort((a, b) => {
+  const subject = order.indexOf(a.path[0]) - order.indexOf(b.path[0])
+  if (subject) return subject
+  const labels = (q: Item) =>
+    q.path
+      .slice(1)
+      .map((t) => (t === 'Vocabulary' || t === 'Antonyms' ? '!' : t))
+      .join('/')
+  return (
+    labels(a).localeCompare(labels(b)) ||
+    b.paper.slice(0, 4).localeCompare(a.paper.slice(0, 4)) ||
+    a.paper.localeCompare(b.paper) ||
+    a.no - b.no
+  )
+})
+function Tree({
+  items,
+  depth = 0,
+  current,
+  all,
+  answers,
+  close,
+}: {
+  items: Item[]
+  depth?: number
+  current: Item
+  all: boolean
+  answers: Record<string, string>
+  close: () => void
+}) {
+  if (depth === 3)
+    return (
+      <>
+        {items.map((item) => (
+          <a
+            key={item.id}
+            href={'#/' + item.id}
+            aria-current={current === item ? 'page' : undefined}
+            title={item.text}
+            onClick={close}
+          >
+            {paperTitle(item.paper)} · Q{item.no}
+            {answers[item.id] && <span>✓</span>}
+          </a>
+        ))}
+      </>
+    )
+  const groups = new Map<string, Item[]>()
+  for (const item of items) {
+    const title = item.path[depth]
+    if (!groups.has(title)) groups.set(title, [])
+    groups.get(title)!.push(item)
+  }
+  return (
+    <>
+      {Array.from(groups, ([label, group]) => (
+        <details key={label} open={all || group.includes(current)}>
+          <summary>
+            <span>{label}</span>
+            <small>{group.length}</small>
+          </summary>
+          <Tree
+            items={group}
+            depth={depth + 1}
+            current={current}
+            all={all}
+            answers={answers}
+            close={close}
+          />
+        </details>
+      ))}
+    </>
+  )
+}
 const base = import.meta.env.BASE_URL
 const key = 'codecopy.gate.responses.v1'
 function read() {
@@ -61,28 +176,45 @@ function Gate() {
   const [open, toggle] = useState(false)
   const [query, search] = useState('')
   const [light, theme] = useState(false)
-  const [, slug, num] = hash.split('/')
-  const paper = papers.includes(slug) ? slug : '2026-1'
-  const list = bank[paper]
-  const no = Number.isInteger(+num) && list[+num - 1] ? +num : 1
-  const q = list[no - 1],
-    id = paper + '/' + no,
-    value = answers[id] || ''
-  const count = list.filter((_, i) => answers[paper + '/' + (i + 1)]).length
+
+  const [, slug, num, mode] = hash.split('/')
+  const q =
+    questions.find((item) => item.id === slug + '/' + num) ||
+    questions.find((item) => item.id === '2026-1/1')!
+  const { id, no, paper } = q
+  const value = answers[id] || ''
+  const byPaper = mode === 'paper'
+  const list = byPaper
+    ? questions.filter((item) => item.paper === paper)
+    : sorted
+  const count = list.filter((item) => answers[item.id]).length
   const term = query.toLowerCase().trim()
-  const matches = list
-    .map((p, i) => ({ p, n: i + 1 }))
-    .filter(
-      ({ p, n }) =>
-        !term ||
-        ('q' + n + ' ' + p.type + ' ' + p.parts[0][0])
-          .toLowerCase()
-          .includes(term),
-    )
+  const matches = list.filter((item) =>
+    [...item.path, item.paper, 'Q' + item.no, item.type, item.text]
+      .join(' ')
+      .toLowerCase()
+      .includes(term),
+  )
+  const sequence = matches.includes(q) ? matches : list
+  const position = sequence.indexOf(q)
+  function go(item: Item) {
+    location.hash = '/' + item.id + (byPaper ? '/paper' : '')
+    toggle(false)
+  }
   useEffect(() => {
-    const change = () => {
+    if (!term)
+      document
+        .querySelector('.g-side [aria-current]')
+        ?.scrollIntoView({ block: 'nearest' })
+  }, [id, byPaper, open, term])
+  useEffect(() => {
+    const change = (event: HashChangeEvent) => {
       setHash(location.hash)
-      toggle(false)
+      if (
+        new URL(event.oldURL).hash.endsWith('/paper') ===
+        location.hash.endsWith('/paper')
+      )
+        toggle(false)
     }
     const escape = (e: KeyboardEvent) => {
       if (e.key === 'Escape') toggle(false)
@@ -105,14 +237,65 @@ function Gate() {
       localStorage.setItem(key, JSON.stringify(next))
     } catch {}
   }
+
   function part(i: number) {
-    const [text, width] = q.parts[i]
     return (
-      <img
-        style={{ width: width / 24 + 'em' }}
-        src={base + 'gate/' + paper + '/' + no + '-' + i + '.webp'}
-        alt={text || 'Figure ' + i}
-      />
+      <span className="g-content">
+        {q.parts[i].map((block, index) => {
+          if (typeof block === 'string')
+            return (
+              <span
+                key={index}
+                className={
+                  /#include|int main|printf\(|while\s*\(/.test(block)
+                    ? 'g-code'
+                    : ''
+                }
+              >
+                {block}
+              </span>
+            )
+          const { width, top, height, runs, art } = block
+          return (
+            <span key={index} className="g-math">
+              <svg
+                viewBox={[-2, top - 2, width + 5, height + 5].join(' ')}
+                style={{ width: (width + 5) / 33 + 'em' }}
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                {art && (
+                  <image
+                    href={
+                      base + 'figures/' + paper + '-' + no + '-' + i + '.webp'
+                    }
+                    x={art[0]}
+                    y={art[1]}
+                    width={art[2]}
+                    height={art[3]}
+                    aria-label={'Diagram for question ' + no}
+                  />
+                )}
+                {runs.map(([x, y, size, length, t, font], j) => (
+                  <text
+                    key={j}
+                    x={x}
+                    y={y}
+                    fontSize={size}
+                    fontFamily={
+                      font === 2 ? 'monospace' : 'Times New Roman, serif'
+                    }
+                    fontWeight={font === 1 ? 700 : 400}
+                    textLength={length > 0 ? length : undefined}
+                    lengthAdjust="spacingAndGlyphs"
+                  >
+                    {t}
+                  </text>
+                ))}
+              </svg>
+            </span>
+          )
+        })}
+      </span>
     )
   }
   return (
@@ -145,27 +328,52 @@ function Gate() {
         />
       )}
       <div className={'g-side' + (open ? ' show' : '')}>
-        <label htmlFor="paper">Question paper</label>
-        <select
-          id="paper"
-          value={paper}
-          onChange={(e) => {
-            search('')
-            location.hash = '/' + e.target.value + '/1'
-          }}
-        >
-          {papers.map((k) => (
-            <option key={k} value={k}>
-              {paperTitle(k)}
-            </option>
-          ))}
-        </select>
+        <div className="g-tabs">
+          <button
+            aria-pressed={!byPaper}
+            onClick={() => {
+              search('')
+              location.hash = '/' + id
+            }}
+          >
+            By topic
+          </button>
+          <button
+            aria-pressed={byPaper}
+            onClick={() => {
+              search('')
+              location.hash = '/' + id + '/paper'
+            }}
+          >
+            By paper
+          </button>
+        </div>
+        {byPaper && (
+          <select
+            aria-label="Question paper"
+            value={paper}
+            onChange={(e) => {
+              search('')
+              go(questions.find((item) => item.paper === e.target.value)!)
+            }}
+          >
+            {papers.map((k) => (
+              <option key={k} value={k}>
+                {paperTitle(k)}
+              </option>
+            ))}
+          </select>
+        )}
         <div className="g-search">
           <Search />
           <input
             type="search"
-            placeholder="Search this paper"
-            aria-label="Search this paper"
+            placeholder={
+              byPaper ? 'Search this paper' : 'Search topics or questions'
+            }
+            aria-label={
+              byPaper ? 'Search this paper' : 'Search topics or questions'
+            }
             value={query}
             onChange={(e) => search(e.target.value)}
           />
@@ -174,38 +382,46 @@ function Gate() {
           {count} of {list.length} attempted
         </div>
         <progress max={list.length} value={count} />
-        {['General Aptitude', 'Computer Science'].map((section, index) => {
-          const items = matches.filter(({ n }) => (index ? n > 10 : n <= 10))
-          return items.length ? (
-            <section key={section}>
-              <h3>{section}</h3>
-              <div className="g-grid">
-                {items.map(({ n, p }) => (
-                  <a
-                    key={n}
-                    onClick={() => toggle(false)}
-                    title={p.type + ' · ' + p.parts[0][0].slice(0, 110)}
-                    href={'#/' + paper + '/' + n}
-                    aria-label={'Question ' + n}
-                    aria-current={n === no ? 'page' : undefined}
-                    className={answers[paper + '/' + n] ? 'done' : ''}
-                  >
-                    {n}
-                  </a>
-                ))}
-              </div>
-            </section>
-          ) : null
-        })}
+
+        {byPaper ? (
+          <div className="g-grid">
+            {matches.map((item) => (
+              <a
+                key={item.id}
+                href={'#/' + item.id + '/paper'}
+                onClick={() => toggle(false)}
+                aria-current={item === q ? 'page' : undefined}
+                className={answers[item.id] ? 'done' : ''}
+                title={item.text}
+              >
+                {item.no}
+              </a>
+            ))}
+          </div>
+        ) : (
+          <div className="g-tree" key={id + !!term}>
+            <Tree
+              items={matches}
+              current={q}
+              all={!!term}
+              answers={answers}
+              close={() => toggle(false)}
+            />
+          </div>
+        )}
         {!matches.length && <p>No matching questions</p>}
-        <a className="g-archive" href="https://gate2026.iitg.ac.in/download.html" target="_blank" rel="noreferrer">
-          Older papers <ExternalLink/>
+        <a
+          className="g-archive"
+          href="https://gate2026.iitg.ac.in/download.html"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Older papers <ExternalLink />
         </a>
       </div>
       <div className="g-main" key={id}>
         <div className="g-crumb">
-          {paperTitle(paper)} <span>/</span>{' '}
-          {no <= 10 ? 'General Aptitude' : 'Computer Science'}{' '}
+          {q.path.join('  /  ')}
           <a
             href={source(paper) + '#page=' + q.page}
             target="_blank"
@@ -221,18 +437,10 @@ function Gate() {
               <h1>Question {no}</h1>
             </div>
             <div className="g-meta">
-              {q.type} ·{' '}
+              {paperTitle(paper)} · {q.type} ·{' '}
               {no <= 5 || (no >= 11 && no <= 35) ? '1 mark' : '2 marks'}
             </div>
-            <div className="g-body">
-              <a
-                href={base + 'gate/' + paper + '/' + no + '-0.webp'}
-                target="_blank"
-                rel="noreferrer"
-              >
-                {part(0)}
-              </a>
-            </div>
+            <div className="g-body">{part(0)}</div>
           </section>
           <section className="g-card">
             <div className="g-title">
@@ -265,7 +473,14 @@ function Gate() {
                       key={letter}
                       className="g-option"
                       aria-pressed={on}
-                      onClick={() =>
+                      onClick={(event) => {
+                        const selection = window.getSelection()
+                        if (
+                          selection &&
+                          !selection.isCollapsed &&
+                          event.currentTarget.contains(selection.anchorNode)
+                        )
+                          return
                         answer(
                           q.type === 'MCQ'
                             ? letter
@@ -273,7 +488,7 @@ function Gate() {
                               ? value.replace(letter, '')
                               : value + letter,
                         )
-                      }
+                      }}
                     >
                       <b>{letter}</b>
                       {part(i + 1)}
@@ -289,14 +504,14 @@ function Gate() {
               </button>
               <button
                 aria-label="Previous question"
-                disabled={no === 1}
-                onClick={() => (location.hash = '/' + paper + '/' + (no - 1))}
+                disabled={position === 0}
+                onClick={() => go(sequence[position - 1])}
               >
                 <ChevronLeft />
               </button>
               <button
-                disabled={no === list.length}
-                onClick={() => (location.hash = '/' + paper + '/' + (no + 1))}
+                disabled={position === sequence.length - 1}
+                onClick={() => go(sequence[position + 1])}
               >
                 Next <ArrowRight />
               </button>
