@@ -24,10 +24,14 @@
   color: var(--blue);
 }
 .gate .g-menu,
+.gate .g-desktop-toggle,
+.g-sidebar-resizer,
 .g-shade {
   display: none;
 }
 .g-side {
+  min-width: 0;
+  min-height: 0;
   padding: 1.4em 1.1em;
   border-right: 1px solid var(--border);
   overflow: auto;
@@ -98,6 +102,7 @@
   background: var(--hover);
 }
 .g-grid a.done {
+  width: 100%;
   color: var(--green);
   border-color: var(--green);
 }
@@ -108,6 +113,9 @@
   font-weight: 650;
 }
 .g-main {
+  min-width: 0;
+  min-height: 0;
+  container-type: inline-size;
   padding: 0 var(--gap) var(--gap);
   overflow: auto;
 }
@@ -381,7 +389,63 @@
 }
 @media (min-width: 1051px) {
   .gate {
-    grid-template-columns: clamp(288px, 22vw, 360px) minmax(0, 1fr);
+    grid-template-columns: var(--g-side-width, clamp(288px, 22vw, 360px)) minmax(0, 1fr);
+  }
+  .gate.g-sidebar-hidden {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .gate.g-sidebar-hidden .g-side {
+    display: none;
+  }
+  .gate .g-desktop-toggle {
+    display: flex;
+    padding: 0.45em;
+    color: var(--muted);
+    margin-right: -0.8vw;
+  }
+  .gate .g-side {
+    grid-column: 1;
+    grid-row: 2;
+  }
+  .gate .g-main {
+    grid-column: 2;
+    grid-row: 2;
+  }
+  .gate.g-sidebar-hidden .g-main {
+    grid-column: 1;
+  }
+  .gate .g-sidebar-resizer {
+    display: block;
+    grid-column: 1;
+    grid-row: 2;
+    justify-self: end;
+    align-self: stretch;
+    width: 12px;
+    margin-right: -6px;
+    z-index: 3;
+    cursor: col-resize;
+    touch-action: none;
+    background: transparent;
+  }
+  .gate .g-sidebar-resizer::after {
+    content: '';
+    position: absolute;
+    width: 3px;
+    height: 32px;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 3px;
+    background: var(--muted);
+  }
+  .gate .g-sidebar-resizer:hover::after,
+  .gate .g-sidebar-resizer:focus-visible::after {
+    background: var(--blue);
+  }
+}
+@container (max-width: 740px) {
+  .g-panels {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 @media (max-width: 780px) {
