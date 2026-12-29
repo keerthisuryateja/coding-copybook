@@ -1,0 +1,1402 @@
+{
+  "Analogies": {
+    "principle": "Identify the relation rather than the common subject.",
+    "steps": [
+      "State the first pair as a relation",
+      "Apply exactly that relation and direction to the second pair",
+      "Eliminate merely associated words."
+    ]
+  },
+  "Antonyms": {
+    "principle": "An antonym has an opposite sense in the relevant context.",
+    "steps": [
+      "Identify the meaning of the given word",
+      "Compare each option with its opposite",
+      "Check the word's sense and grammatical category."
+    ]
+  },
+  "Homophones": {
+    "principle": "Homophones sound alike but differ in spelling or meaning.",
+    "steps": [
+      "Read the complete sentence",
+      "Identify the meaning required at each blank",
+      "Match the word spelling to that meaning."
+    ]
+  },
+  "Synonyms": {
+    "principle": "A synonym shares the relevant meaning, not necessarily every connotation.",
+    "steps": [
+      "Define the word in context",
+      "Replace it with each candidate",
+      "Choose the replacement that preserves meaning."
+    ]
+  },
+  "Word intensity": {
+    "principle": "Order words by degree of the same quality.",
+    "steps": [
+      "Determine the common meaning",
+      "Arrange weak to strong",
+      "Match the required degree and direction."
+    ]
+  },
+  "Word usage": {
+    "principle": "Check meaning, grammatical fit and collocation.",
+    "steps": [
+      "Read the words before and after the blank",
+      "Test each candidate in context",
+      "Prefer the natural expression with the intended meaning."
+    ]
+  },
+  "Passage inference": {
+    "principle": "An inference must follow from the passage, not outside assumptions.",
+    "steps": [
+      "Identify the exact evidence",
+      "Distinguish statements asserted from those merely possible",
+      "Eliminate overgeneralizations and reversed cause/effect."
+    ]
+  },
+  "Sentence ordering": {
+    "principle": "A coherent sequence follows introductions, references and logical transitions.",
+    "steps": [
+      "Find the opening sentence",
+      "Link pronouns and connectors to their antecedents",
+      "Check time/order and closing idea."
+    ]
+  },
+  "Articles": {
+    "principle": "Use a/an for a non-specific singular count noun; the for a specific referent. A/an follows sound, not spelling.",
+    "steps": [
+      "Identify countability and specificity",
+      "Choose a/an from the next spoken sound",
+      "Use the only if the context identifies the noun."
+    ]
+  },
+  "Sentence completion": {
+    "principle": "Subject–verb agreement, tense, prepositions and idiomatic usage govern the choice.",
+    "steps": [
+      "Identify the subject and verb",
+      "Match the tense and grammar to the context",
+      "Read the resulting sentence for natural meaning."
+    ]
+  },
+  "Averages & percentages": {
+    "principle": "$\\bar{x}=\\sum x_i/n$; $\\%=(\\text{part}/\\text{whole})\\times100$.",
+    "steps": [
+      "Write the base quantity",
+      "Calculate the requested change or weighted total",
+      "Divide by the correct base, not the new total unless asked."
+    ]
+  },
+  "Profit & loss": {
+    "principle": "$P=SP-CP$; $P\\%=100(SP-CP)/CP$.",
+    "steps": [
+      "Find total cost and total sale value",
+      "Subtract cost from sale",
+      "Use cost price as the percentage base."
+    ]
+  },
+  "Ratios & proportions": {
+    "principle": "$a:b=a/b$; share $=T\\times a/(a+b)$.",
+    "steps": [
+      "Convert the ratio to common units",
+      "Express actual values using one multiplier",
+      "Solve for the multiplier and requested share."
+    ]
+  },
+  "Series": {
+    "principle": "For AP, $a_n=a+(n-1)d$; for GP, $a_n=ar^{n-1}$.",
+    "steps": [
+      "Check consecutive differences then ratios",
+      "Look for alternating or second-difference patterns if needed",
+      "Verify the pattern against every given term."
+    ]
+  },
+  "Time & work": {
+    "principle": "Rate $=1/T$; combined rate $=\\sum r_i$; time $=1/r$.",
+    "steps": [
+      "Choose one unit of total work",
+      "Convert each worker's time into a rate",
+      "Add/subtract rates or multiply by elapsed time as required."
+    ]
+  },
+  "Combinations": {
+    "principle": "$\\binom nk=n!/[k!(n-k)!]$; permutations $P(n,k)=n!/(n-k)!$.",
+    "steps": [
+      "Decide whether ordering matters",
+      "Choose the count or arrangement formula",
+      "Adjust for repetition, restrictions or overcounting."
+    ]
+  },
+  "Probability": {
+    "principle": "$P(A\\mid B)=P(A\\cap B)/P(B)$; independent events multiply; complement $1-P(A)$.",
+    "steps": [
+      "Define the sample space and event",
+      "Count or multiply outcomes using independence only when justified",
+      "Sum mutually exclusive cases and check $0\\le P\\le1$."
+    ]
+  },
+  "Sets": {
+    "principle": "$\\lvert A\\cup B\\rvert=\\lvert A\\rvert+\\lvert B\\rvert-\\lvert A\\cap B\\rvert$.",
+    "steps": [
+      "Draw or list set membership",
+      "Compute intersections and unions without double counting",
+      "Use the complement for neither case."
+    ]
+  },
+  "Equations & functions": {
+    "principle": "Isolate unknowns with equivalent operations; retain the domain restrictions.",
+    "steps": [
+      "Write each constraint as an equation",
+      "Substitute or eliminate one unknown",
+      "Verify every solution in the original equation."
+    ]
+  },
+  "Logarithms": {
+    "principle": "$\\log_a(xy)=\\log_a x+\\log_a y$; $\\log_a x=\\ln x/\\ln a$.",
+    "steps": [
+      "Check positive arguments and valid bases",
+      "Use product, quotient and power rules",
+      "Solve and verify the domain."
+    ]
+  },
+  "Number properties": {
+    "principle": "Use divisibility, prime factors, residues and place value.",
+    "steps": [
+      "Factor the quantity or express it modulo the required number",
+      "Reduce the constraints",
+      "Check small boundary cases if needed."
+    ]
+  },
+  "Charts & statistics": {
+    "principle": "Weighted mean $=\\sum w_ix_i/\\sum w_i$; percentage change $=100(new-old)/old$.",
+    "steps": [
+      "Read axis labels, units and legends",
+      "Extract only the relevant observations",
+      "Compute the statistic using the correct denominator."
+    ]
+  },
+  "Angles & measurement": {
+    "principle": "Area and volume depend on shape; use Pythagoras $a^2+b^2=c^2$ for right triangles.",
+    "steps": [
+      "Sketch and label the known lengths/angles",
+      "Apply the relevant area, similarity or angle relation",
+      "Check dimensional units."
+    ]
+  },
+  "Direction & arrangement": {
+    "principle": "Represent positions explicitly in a line, grid or compass.",
+    "steps": [
+      "Fix one object as reference",
+      "Translate each clue into coordinates or ordered positions",
+      "Eliminate arrangements violating any clue."
+    ]
+  },
+  "Family relations": {
+    "principle": "Draw generations and edges rather than relying on names.",
+    "steps": [
+      "Mark gender only when specified",
+      "Add parent, sibling and spouse relations",
+      "Trace the exact relation from the asked person's perspective."
+    ]
+  },
+  "Grid puzzles": {
+    "principle": "Use constraint propagation, not a single unverified guess.",
+    "steps": [
+      "Mark fixed cells",
+      "Eliminate impossible cells row by row and column by column",
+      "Verify all totals/constraints in the final grid."
+    ]
+  },
+  "Logical inference": {
+    "principle": "$P\\Rightarrow Q$ is equivalent to $\\neg Q\\Rightarrow\\neg P$, not to its converse.",
+    "steps": [
+      "Translate each statement literally",
+      "Test necessary conclusions or build a counterexample",
+      "Choose only claims true in every valid case."
+    ]
+  },
+  "Maps & networks": {
+    "principle": "Represent places as vertices and connections as edges.",
+    "steps": [
+      "Draw the network from the clues",
+      "Trace valid walks or paths respecting constraints",
+      "Compare all alternatives, especially endpoints."
+    ]
+  },
+  "Codes & sequences": {
+    "principle": "Find a repeatable mapping or sequence relation.",
+    "steps": [
+      "Test differences, positions and transformations",
+      "Apply the same rule to the unknown",
+      "Confirm it fits the provided examples."
+    ]
+  },
+  "3D visualization": {
+    "principle": "Visible projections must agree in depth, height and orientation.",
+    "steps": [
+      "Choose a fixed viewing direction",
+      "Compare silhouettes or count visible/hidden faces",
+      "Rotate consistently and reject impossible views."
+    ]
+  },
+  "Paper folding": {
+    "principle": "Every fold reflects a region about the fold line.",
+    "steps": [
+      "Trace each fold in order",
+      "Reflect cut or punch positions while unfolding in reverse",
+      "Check symmetry and multiplicity."
+    ]
+  },
+  "Shapes & symmetry": {
+    "principle": "Reflection preserves distance to the mirror line; rotations preserve shape and angles.",
+    "steps": [
+      "Fix a reference corner or tile",
+      "Track transformation and orientation",
+      "Compare outlines and internal markings."
+    ]
+  },
+  "Determinants": {
+    "principle": "$\\det(AB)=\\det(A)\\det(B)$; triangular determinant = diagonal product.",
+    "steps": [
+      "Use row operations while tracking determinant changes",
+      "Reduce to triangular form or expand along zeros",
+      "Multiply diagonal entries and factors."
+    ]
+  },
+  "Eigenvalues & eigenvectors": {
+    "principle": "$Av=\\lambda v$; characteristic equation $\\det(A-\\lambda I)=0$.",
+    "steps": [
+      "Find the characteristic roots or exploit triangular structure",
+      "For eigenvectors solve $(A-\\lambda I)v=0$",
+      "Verify multiplicity and trace/determinant checks."
+    ]
+  },
+  "Linear systems": {
+    "principle": "Solve $Ax=b$; consistency requires $\\operatorname{rank}(A)=\\operatorname{rank}([A\\mid b])$.",
+    "steps": [
+      "Write the augmented matrix",
+      "Eliminate or apply LU factors as appropriate",
+      "Compare ranks and solve the remaining equations."
+    ]
+  },
+  "Matrix properties": {
+    "principle": "Rank counts pivots; invertibility is equivalent to full rank for a square matrix.",
+    "steps": [
+      "Use the given structure such as triangular, symmetric or orthogonal",
+      "Apply identity/rank rules",
+      "Test a counterexample for universal claims."
+    ]
+  },
+  "Continuity & differentiation": {
+    "principle": "Continuity at $a$: $\\lim_{x\\to a}f(x)=f(a)$; extrema candidates satisfy $f'(x)=0$ or boundary/non-differentiable points.",
+    "steps": [
+      "Check left/right limits or derivatives separately",
+      "Solve the resulting equality",
+      "Use sign changes/second derivative and endpoints when finding extrema."
+    ]
+  },
+  "Differential equations": {
+    "principle": "Identify equation order and initial/boundary conditions.",
+    "steps": [
+      "Rearrange or use the appropriate characteristic equation",
+      "Obtain the general solution",
+      "Apply the conditions to solve constants."
+    ]
+  },
+  "Integration": {
+    "principle": "$\\int_a^b f(x)dx=F(b)-F(a)$; check substitutions and symmetry.",
+    "steps": [
+      "Identify the integrand and interval",
+      "Substitute or use standard antiderivatives",
+      "Evaluate limits and check signs/units."
+    ]
+  },
+  "Laplace transforms": {
+    "principle": "$\\mathcal L\\{f\\}(s)=\\int_0^\\infty e^{-st}f(t)dt$. For period T, divide the one-period transform by $1-e^{-sT}$.",
+    "steps": [
+      "Write the correct transform integral",
+      "Split piecewise or period intervals",
+      "Simplify under the convergence conditions."
+    ]
+  },
+  "Limits": {
+    "principle": "Use algebraic cancellation, standard limits or L'Hôpital's rule only for valid indeterminate forms.",
+    "steps": [
+      "Substitute the approach value first",
+      "Simplify the indeterminate expression",
+      "Re-evaluate the limit from the relevant sides."
+    ]
+  },
+  "Approximation & roots": {
+    "principle": "Newton: $x_{n+1}=x_n-f(x_n)/f'(x_n)$; bisection halves a sign-changing interval.",
+    "steps": [
+      "Identify the requested numerical method",
+      "Perform the stated iteration or error bound",
+      "Round only at the requested precision."
+    ]
+  },
+  "Assignment problems": {
+    "principle": "Minimize total assigned cost with each job and machine matched once.",
+    "steps": [
+      "Build the cost matrix",
+      "Compare feasible assignments or apply the Hungarian reductions",
+      "Verify one assignment per row and column."
+    ]
+  },
+  "Linear programming": {
+    "principle": "Optimize a linear objective over a feasible region; a bounded optimum occurs at a feasible vertex.",
+    "steps": [
+      "Write all inequalities",
+      "Find feasible intersections or applicable simplex basis",
+      "Evaluate the objective at candidates."
+    ]
+  },
+  "Random variables": {
+    "principle": "$E[X]=\\sum xP(X=x)$ or $\\int xf(x)dx$; $\\mathrm{Var}(X)=E[X^2]-E[X]^2$.",
+    "steps": [
+      "Identify the distribution/support and normalize if needed",
+      "Compute the requested probability or moment",
+      "Check bounds and rounding."
+    ]
+  },
+  "Lines & curves": {
+    "principle": "Slope, intersection equations and derivatives characterize lines/curves.",
+    "steps": [
+      "Write each equation in a comparable form",
+      "Solve intersections or slopes",
+      "Use the indicated geometric condition to select the result."
+    ]
+  },
+  "Polynomials": {
+    "principle": "Roots satisfy $p(x)=0$; factorization and Vieta relate coefficients to roots.",
+    "steps": [
+      "Use the given algebraic property to form constraints",
+      "Factor or compare coefficients",
+      "Verify each candidate root/set."
+    ]
+  },
+  "Functions": {
+    "principle": "Injective: distinct inputs give distinct outputs; surjective: every codomain value is reached.",
+    "steps": [
+      "Determine domain and codomain",
+      "Apply the composition or mapping rule",
+      "Test injectivity/surjectivity with a proof or counterexample."
+    ]
+  },
+  "Groups & operations": {
+    "principle": "A group requires closure, associativity, identity and inverses; a monoid needs closure, associativity and identity.",
+    "steps": [
+      "Test the operation on arbitrary members",
+      "Find identity and inverses if required",
+      "Check commutativity separately from group axioms."
+    ]
+  },
+  "Relations & partial orders": {
+    "principle": "Equivalence = reflexive, symmetric, transitive; partial order = reflexive, antisymmetric, transitive.",
+    "steps": [
+      "Translate the relation into pairs",
+      "Test each property separately",
+      "For lattices find a meet and join for every pair."
+    ]
+  },
+  "Set operations": {
+    "principle": "De Morgan: $(A\\cup B)^c=A^c\\cap B^c$; symmetric difference consists of elements in exactly one set.",
+    "steps": [
+      "Write membership conditions",
+      "Simplify using set identities or truth tables",
+      "Check each relation by element membership."
+    ]
+  },
+  "Graph coloring": {
+    "principle": "Adjacent vertices need distinct colors; a clique gives a lower bound, a valid coloring an upper bound.",
+    "steps": [
+      "Find cliques/odd cycles or structural constraints",
+      "Construct a valid coloring",
+      "Match lower and upper bounds to prove the number."
+    ]
+  },
+  "Graph properties": {
+    "principle": "Undirected handshake lemma: $\\sum_v\\deg v=2\\lvert E\\rvert$; tree with n vertices has n−1 edges.",
+    "steps": [
+      "Identify directed/undirected, simple and connected constraints",
+      "Use degree sums, components or counterexamples",
+      "Verify the exact claimed property."
+    ]
+  },
+  "Matchings": {
+    "principle": "A matching consists of edges with no shared endpoint; a perfect matching covers every vertex.",
+    "steps": [
+      "Mark candidate edges",
+      "Build a disjoint set or use the bipartite matching condition",
+      "Prove maximality/maximum size rather than only finding one set."
+    ]
+  },
+  "Spanning trees": {
+    "principle": "A spanning tree connects all n vertices with n−1 edges and no cycle.",
+    "steps": [
+      "Check connectivity",
+      "Add or remove edges while avoiding cycles",
+      "For counting use suitable combinatorial argument or matrix-tree theorem."
+    ]
+  },
+  "Counting principles": {
+    "principle": "Sum disjoint cases; multiply independent choices; use inclusion–exclusion for overlaps.",
+    "steps": [
+      "Define what is counted and whether order matters",
+      "Split into non-overlapping cases",
+      "Correct for double counts and restrictions."
+    ]
+  },
+  "Completeness & consistency": {
+    "principle": "Consistency means no contradiction is derivable; completeness depends on the given language/proof system.",
+    "steps": [
+      "Identify the meaning of completeness in the question",
+      "Distinguish satisfiability from provability",
+      "Construct a model or counterexample."
+    ]
+  },
+  "Predicate logic": {
+    "principle": "Negation swaps quantifiers: $\\neg\\forall x P=\\exists x\\neg P$ and vice versa.",
+    "steps": [
+      "Read quantifier order and domain",
+      "Translate the condition before negating",
+      "Test with a small domain or witness/counterexample."
+    ]
+  },
+  "Propositional logic": {
+    "principle": "$P\\Rightarrow Q\\equiv\\neg P\\lor Q$; use truth tables for validity and equivalence.",
+    "steps": [
+      "Rewrite implications",
+      "Evaluate cases or simplify formulas",
+      "Identify tautology, contradiction or satisfiable assignments."
+    ]
+  },
+  "Integer arithmetic": {
+    "principle": "Use prime factors, gcd/lcm and modular arithmetic; $ab=\\gcd(a,b)\\operatorname{lcm}(a,b)$ for positive integers.",
+    "steps": [
+      "Express integers in factors or residues",
+      "Apply the requested divisibility property",
+      "Check integer restrictions and boundary values."
+    ]
+  },
+  "Electrical circuits": {
+    "principle": "Ohm's law $V=IR$; KCL/KVL can express circuit constraints.",
+    "steps": [
+      "Identify the passive components and source",
+      "Write the appropriate current/voltage equations",
+      "Solve with units and initial conditions."
+    ]
+  },
+  "Logic gates": {
+    "principle": "Use gate truth tables: AND, OR, NOT, XOR; NAND/NOR are universal.",
+    "steps": [
+      "Trace input combinations through gates",
+      "Express outputs as a Boolean function",
+      "Compare the truth table or simplify to match options."
+    ]
+  },
+  "Multiplexers": {
+    "principle": "A $2^n$:1 multiplexer selects one input using n select bits.",
+    "steps": [
+      "Write the selection table",
+      "Substitute the relevant data input for each select combination",
+      "Determine the resulting Boolean function or circuit."
+    ]
+  },
+  "Programmable logic": {
+    "principle": "PLA implements programmable AND-OR structure; inspect its programmed terms.",
+    "steps": [
+      "List product terms",
+      "Connect the required products to output sums",
+      "Verify the output for all inputs."
+    ]
+  },
+  "Sequential circuits": {
+    "principle": "Next state depends on current state and input; for D flip-flop $Q^+=D$.",
+    "steps": [
+      "Build the next-state table from the circuit",
+      "Iterate from the specified initial state",
+      "Check cycle length or outputs as asked."
+    ]
+  },
+  "Identities & expressions": {
+    "principle": "De Morgan, absorption and distributive laws; $A+AB=A$, $A(A+B)=A$.",
+    "steps": [
+      "Replace gates by Boolean expressions",
+      "Apply identities step by step",
+      "Verify with truth table if needed."
+    ]
+  },
+  "Minimization": {
+    "principle": "Group adjacent K-map cells in powers of two, including valid don't-cares; alternatively combine minterms in tabular minimization.",
+    "steps": [
+      "Write the minterms/maxterms and don't-cares",
+      "Group or combine terms, selecting essential prime implicants",
+      "Verify all required 1s/0s are covered."
+    ]
+  },
+  "Base conversion": {
+    "principle": "Place-value rule $N=\\sum d_i b^i$; fractional digits use negative powers.",
+    "steps": [
+      "Convert each position using its base",
+      "For decimal-to-base repeatedly divide/multiply",
+      "Reconstruct to verify the result."
+    ]
+  },
+  "Floating point": {
+    "principle": "Value $=(-1)^s\\times significand\\times b^{exponent}$; biased exponent = stored minus bias.",
+    "steps": [
+      "Decode sign, exponent and mantissa according to the stated format",
+      "Normalize and apply rounding if needed",
+      "Check special values/overflow only where relevant."
+    ]
+  },
+  "Signed arithmetic": {
+    "principle": "n-bit two's-complement range $[-2^{n-1},2^{n-1}-1]$; negative x by invert+1.",
+    "steps": [
+      "Convert operands to the same width",
+      "Perform binary arithmetic and discard carry outside width",
+      "Distinguish overflow from carry."
+    ]
+  },
+  "Addressing modes": {
+    "principle": "Effective address may equal register, immediate, base+offset or indirection depending on instruction.",
+    "steps": [
+      "Decode the indicated addressing mode",
+      "Compute effective address before accessing memory",
+      "Count each register/memory operation as required."
+    ]
+  },
+  "Assembly": {
+    "principle": "Use the exact instruction semantics and number of bits supplied.",
+    "steps": [
+      "Record initial registers and flags",
+      "Execute one instruction at a time",
+      "Check branches and final contents."
+    ]
+  },
+  "Instructions & encoding": {
+    "principle": "Opcode bits for N instructions $=\\lceil\\log_2N\\rceil$; register/address fields depend on counts.",
+    "steps": [
+      "Draw instruction fields and total bit budget",
+      "Reserve bits for each required operand",
+      "Use leftover opcode/address bits to calculate capacity."
+    ]
+  },
+  "Microprocessors": {
+    "principle": "Use the actual processor architecture described; pin and opcode specifics are legacy material.",
+    "steps": [
+      "Identify register/interrupt/memory timing requirements",
+      "Trace the documented instruction behavior",
+      "Compute only from known architecture facts."
+    ]
+  },
+  "Performance": {
+    "principle": "$T_{CPU}=IC\\times CPI\\times T_{clock}$; Amdahl speedup $=1/[(1-f)+f/s]$.",
+    "steps": [
+      "Compute original work and clock cycles",
+      "Apply the stated improvement to the affected fraction",
+      "Compare times or speedup."
+    ]
+  },
+  "Pipelining": {
+    "principle": "Ideal k-stage time for n instructions $=(k+n-1)T$ plus stalls; clock set by slowest stage.",
+    "steps": [
+      "Draw stage occupancy for each instruction",
+      "Insert hazards, forwarding or stalls according to rules",
+      "Read final cycle/time and compare baseline."
+    ]
+  },
+  "Interfaces": {
+    "principle": "Use address/data widths, control signals and sequencing in the stated interface.",
+    "steps": [
+      "Identify how data and addresses travel",
+      "Count transfers and timings",
+      "Check active signals and required hardware."
+    ]
+  },
+  "Interrupts & DMA": {
+    "principle": "DMA transfers blocks independently; interrupts signal CPU service; polling repeatedly checks status.",
+    "steps": [
+      "Identify CPU/device interaction and transfer size",
+      "Count CPU cycles or interrupts including overhead",
+      "Compute effective rate/time."
+    ]
+  },
+  "Cache memory": {
+    "principle": "Sets $=C/(B\\times A)$; offset bits $=\\log_2B$; set bits $=\\log_2S$; $AMAT=T_h+mP$.",
+    "steps": [
+      "Split each address into tag, index and offset",
+      "Simulate accesses and replacement per set",
+      "Count hits/misses or average latency."
+    ]
+  },
+  "Main memory": {
+    "principle": "Capacity $=\\text{words}\\times\\text{bits per word}$; address width $=\\lceil\\log_2\\text{addressable units}\\rceil$.",
+    "steps": [
+      "Convert units and decide byte/word addressing",
+      "Determine chips, banks or decoding",
+      "Map each address/offset and check total capacity."
+    ]
+  },
+  "Lexical analysis": {
+    "principle": "A lexer produces tokens; maximal munch consumes the longest valid token.",
+    "steps": [
+      "Identify token definitions and whitespace rules",
+      "Scan left-to-right choosing longest matching lexeme",
+      "Count tokens or select the correct regular expression."
+    ]
+  },
+  "Compiler phases & symbols": {
+    "principle": "Lexer→parser→semantic analysis→IR→optimization→code generation; symbol table tracks declarations.",
+    "steps": [
+      "Identify the artifact or error stage",
+      "Map each transformation to its compiler phase",
+      "Eliminate stages that cannot see the required information."
+    ]
+  },
+  "LR parsing": {
+    "principle": "LR items use a lookahead or FOLLOW set depending on parser; shift/reduce and reduce/reduce conflicts matter.",
+    "steps": [
+      "Construct closure and goto item sets",
+      "Fill action/goto entries",
+      "Identify conflicts or trace the parser stack."
+    ]
+  },
+  "Parsing techniques": {
+    "principle": "FIRST, FOLLOW and nullable determine predictive parsing; LR parses bottom-up.",
+    "steps": [
+      "Write productions and remove left recursion/factor if required",
+      "Compute sets or parsing table",
+      "Trace lookahead and identify conflicts/acceptance."
+    ]
+  },
+  "Assemblers": {
+    "principle": "Assemblers translate mnemonic assembly into machine instructions and resolve symbols.",
+    "steps": [
+      "Identify which pass defines symbols and which generates object code",
+      "Trace location counter/relocations",
+      "Verify the given address or action."
+    ]
+  },
+  "Intermediate code": {
+    "principle": "Three-address code represents elementary operations with temporaries and branches.",
+    "steps": [
+      "Parse operator precedence and dependencies",
+      "Assign one temporary per needed computation",
+      "Construct valid IR and count instructions/liveness."
+    ]
+  },
+  "Macros & linking": {
+    "principle": "Macros expand source text; linking resolves external object references.",
+    "steps": [
+      "Determine whether expansion or linking is requested",
+      "Trace symbol arguments/addresses",
+      "Verify order and final reference."
+    ]
+  },
+  "Runtime environment": {
+    "principle": "Activation records store locals, parameters, return info; static links follow lexical nesting, dynamic links follow calls.",
+    "steps": [
+      "Draw call stack",
+      "Identify lexical vs dynamic scope and parameter mode",
+      "Trace accesses and allocated variables."
+    ]
+  },
+  "Syntax-directed translation": {
+    "principle": "Attributes may be synthesized from children or inherited from parent/siblings.",
+    "steps": [
+      "Construct annotated parse tree",
+      "Follow attribute dependencies in valid evaluation order",
+      "Compute requested result or code."
+    ]
+  },
+  "Code optimization": {
+    "principle": "An optimization must preserve semantics; dead code/liveness, constant folding/propagation and CSE use different information.",
+    "steps": [
+      "Identify the optimization target",
+      "Trace definitions, uses and available expressions",
+      "Apply only transformations valid on every execution path."
+    ]
+  },
+  "Control flow & data flow": {
+    "principle": "Liveness: $IN=USE\\cup(OUT-DEF)$; $OUT=\\bigcup IN_{succ}$.",
+    "steps": [
+      "Build basic blocks and control-flow edges",
+      "Initialize and iterate the appropriate in/out sets to a fixed point",
+      "Read the requested block's property."
+    ]
+  },
+  "Grammars & ambiguity": {
+    "principle": "A CFG is ambiguous when a string has two distinct parse trees/leftmost derivations.",
+    "steps": [
+      "Derive representative strings from the productions",
+      "Look for alternative parse structures",
+      "Prove ambiguity via one witness or use grammar structure."
+    ]
+  },
+  "Languages & pushdown automata": {
+    "principle": "A PDA has a stack; independently nested counts often distinguish CFLs from regular languages.",
+    "steps": [
+      "Identify required memory and count relationships",
+      "Build a grammar/PDA or apply CFL closure/pumping",
+      "Test edge cases and language membership."
+    ]
+  },
+  "Language classification": {
+    "principle": "Regular ⊂ context-free ⊂ context-sensitive ⊂ recognizable; class containment is strict.",
+    "steps": [
+      "Identify the language constraint and computational model",
+      "Construct a recognizer or prove a limitation",
+      "Check whether the question asks membership or closure."
+    ]
+  },
+  "Closure properties": {
+    "principle": "Regular languages closed under union, intersection, complement; CFLs closed under union, concatenation and star, not general intersection/complement.",
+    "steps": [
+      "Identify each language class",
+      "Apply the exact closure property",
+      "Use a standard counterexample if no closure guarantee exists."
+    ]
+  },
+  "Finite automata": {
+    "principle": "DFA transition function has one target per state/symbol; NFA accepts if any path reaches final state.",
+    "steps": [
+      "Mark start and accepting states",
+      "Trace inputs or construct product/subset states",
+      "Minimize/equivalence-test if required."
+    ]
+  },
+  "Regular expressions": {
+    "principle": "Union means choice, concatenation means sequence, Kleene star means zero or more repetitions.",
+    "steps": [
+      "Interpret grouping and precedence",
+      "Match sample strings or build automata",
+      "Check empty string and boundary cases."
+    ]
+  },
+  "Decidability": {
+    "principle": "A decider halts on all inputs; a recognizer may loop on nonmembers.",
+    "steps": [
+      "Identify the decision problem",
+      "Use known decidable/undecidable cases, construction or reduction",
+      "Distinguish recognizability from decidability."
+    ]
+  },
+  "Turing machines": {
+    "principle": "A TM applies state-symbol rules, writes a symbol and moves its head.",
+    "steps": [
+      "Trace configurations from the initial tape",
+      "Apply exactly one transition per step",
+      "Identify halting status or language recognized."
+    ]
+  },
+  "Abstract data types": {
+    "principle": "ADT specifies behavior and operations independently of the representation.",
+    "steps": [
+      "Write operation semantics",
+      "Select implementation based on required operations and complexity",
+      "Verify edge cases and invariants."
+    ]
+  },
+  "Linked lists": {
+    "principle": "Link changes update neighboring pointers; access cost depends on whether node pointers are given.",
+    "steps": [
+      "Draw nodes and pointers",
+      "Update links in operation order without losing references",
+      "Count traversals or check resulting list."
+    ]
+  },
+  "Stacks & queues": {
+    "principle": "Stack LIFO; queue FIFO; for array circular queue use modular indices.",
+    "steps": [
+      "Write the starting data structure",
+      "Execute operations one at a time",
+      "Track top/front/rear and overflow/underflow."
+    ]
+  },
+  "Binary search trees": {
+    "principle": "BST invariant: left keys smaller, right keys larger (given duplicate rule).",
+    "steps": [
+      "Insert/search/delete according to comparisons",
+      "Draw resulting tree",
+      "Read traversal or complexity using actual shape."
+    ]
+  },
+  "Binary trees": {
+    "principle": "For full binary tree, leaves = internal nodes+1; traversals differ by node position.",
+    "steps": [
+      "Draw or reconstruct tree from given order/constraints",
+      "Apply preorder, inorder, postorder or level order",
+      "Verify node-count/height conditions."
+    ]
+  },
+  "Heaps & priority queues": {
+    "principle": "Binary heap in array: children of index i (0-based) are 2i+1, 2i+2; parent $\\lfloor(i-1)/2\\rfloor$.",
+    "steps": [
+      "Identify min/max heap and indexing convention",
+      "Sift up/down after operation",
+      "Check every parent-child relation and count comparisons."
+    ]
+  },
+  "Young tableaux": {
+    "principle": "Rows and columns are nondecreasing; unfilled slots behave as infinity.",
+    "steps": [
+      "Place or remove the requested element",
+      "Move it along violating row/column directions",
+      "Verify both ordering invariants."
+    ]
+  },
+  "Hash tables": {
+    "principle": "Compute hash index, then apply the specified collision rule; linear probing uses $(h(k)+i)\\bmod m$.",
+    "steps": [
+      "Initialize table with given size",
+      "Insert/search in the stated order using the exact probe rule",
+      "Count probes or inspect target cells."
+    ]
+  },
+  "Deadlocks": {
+    "principle": "Deadlock requires mutual exclusion, hold-and-wait, no preemption, circular wait; Banker's checks for safe sequence.",
+    "steps": [
+      "Compute Need=Max−Allocation and available resources",
+      "Choose a feasible process and release its allocation",
+      "Repeat or identify blocked cycles."
+    ]
+  },
+  "Synchronization": {
+    "principle": "Semaphores/mutexes protect critical sections; P/wait may block, V/signal releases.",
+    "steps": [
+      "Record initial shared values and semaphore counts",
+      "Trace permitted interleavings step by step",
+      "Check mutual exclusion, deadlock and final values."
+    ]
+  },
+  "CPU scheduling": {
+    "principle": "Turnaround=completion−arrival; waiting=turnaround−burst; response=first start−arrival.",
+    "steps": [
+      "List arrivals and bursts",
+      "Build Gantt chart using the exact preemptive/nonpreemptive rule",
+      "Compute requested times and averages."
+    ]
+  },
+  "Process creation": {
+    "principle": "fork duplicates process execution from the return point; total processes depends on loops and branches.",
+    "steps": [
+      "Draw a process tree",
+      "Evaluate parent/child paths separately",
+      "Count only reachable processes or printed outputs."
+    ]
+  },
+  "System calls & protection": {
+    "principle": "User/kernel modes restrict privileged operations; system calls transition into OS services.",
+    "steps": [
+      "Identify which operation needs kernel privilege",
+      "Trace process/resource boundary",
+      "Distinguish interrupt, trap and regular function call."
+    ]
+  },
+  "Threads & context switching": {
+    "principle": "Threads share process address space/resources but have their own registers and stack; context switch saves execution state.",
+    "steps": [
+      "List process-shared and per-thread data",
+      "Identify event causing block/preemption",
+      "Count switches or analyze thread state."
+    ]
+  },
+  "Allocation": {
+    "principle": "Memory allocation choices include first/best/worst fit; fragmentation depends on available blocks.",
+    "steps": [
+      "List free holes in order",
+      "Apply the stated allocation strategy to each request",
+      "Update holes and compute remaining/internal/external fragmentation."
+    ]
+  },
+  "Page replacement": {
+    "principle": "Page fault occurs when requested page is absent; FIFO, LRU and Optimal choose different victims.",
+    "steps": [
+      "Set frame count and initial contents",
+      "Walk page reference string updating according to algorithm",
+      "Count faults and check ties."
+    ]
+  },
+  "Paging & TLB": {
+    "principle": "Page/offset split; $EAT=h\\,T_{hit}+(1-h)T_{miss}$ with miss path as specified.",
+    "steps": [
+      "Compute page number and offset",
+      "Translate through TLB/page table, accounting for misses",
+      "Calculate physical address or average access time."
+    ]
+  },
+  "Disk access": {
+    "principle": "Access time = seek + rotational latency + transfer; average rotational latency is half rotation time.",
+    "steps": [
+      "Convert RPM and sector sizes into time/bytes",
+      "Trace disk request order or scheduling",
+      "Add seek, rotation and transfer times."
+    ]
+  },
+  "File systems": {
+    "principle": "Files map logical blocks to physical blocks via allocation and indexes.",
+    "steps": [
+      "Determine block and pointer sizes",
+      "Count direct/indirect levels or data accesses",
+      "Compute capacity or number of disk I/Os."
+    ]
+  },
+  "Merge sort": {
+    "principle": "Merge sort splits and merges; $T(n)=2T(n/2)+O(n)=O(n\\log n)$.",
+    "steps": [
+      "Split arrays as specified",
+      "Merge sorted halves while tracking comparisons/inversions",
+      "Count operations at each level or sum recurrence."
+    ]
+  },
+  "Quicksort": {
+    "principle": "Partition by pivot; best/average $O(n\\log n)$, worst $O(n^2)$.",
+    "steps": [
+      "Follow stated pivot and partition procedure",
+      "Trace recursive subarrays",
+      "Count comparisons or derive recurrence."
+    ]
+  },
+  "Searching": {
+    "principle": "Binary search uses a sorted/monotone predicate, reducing interval by half each step.",
+    "steps": [
+      "Identify ordered structure and search target",
+      "Update low/high according to comparisons",
+      "Count worst-case comparisons or prove bound."
+    ]
+  },
+  "Sorting techniques": {
+    "principle": "Compare insertion, selection, bubble, heap, quick, merge and noncomparison sorts by their invariants.",
+    "steps": [
+      "Recognize the algorithm from its operations",
+      "Trace passes/comparisons on given input",
+      "Compare stability, space and worst-case time."
+    ]
+  },
+  "Algorithm tracing": {
+    "principle": "Trace variable values and loop bounds rather than relying on algorithm name.",
+    "steps": [
+      "Write initial state",
+      "Execute each branch/iteration and record changed variables",
+      "Derive final output or operation count."
+    ]
+  },
+  "Asymptotic bounds": {
+    "principle": "Ignore constant factors and lower-order terms; compare worst-case growth and quantify O, Ω, Θ.",
+    "steps": [
+      "Express dominant terms",
+      "Compare growth for large n or construct tight upper/lower bounds",
+      "Reject claims based only on small n."
+    ]
+  },
+  "Complexity classes": {
+    "principle": "P means polynomial-time decision; NP means polynomial verifiability; NP-completeness combines NP membership and hardness.",
+    "steps": [
+      "Identify decision problem and reduction direction",
+      "Apply correct implication",
+      "Distinguish NP-hard from NP-complete."
+    ]
+  },
+  "Recurrence relations": {
+    "principle": "Master theorem applies to $T(n)=aT(n/b)+f(n)$ under its conditions.",
+    "steps": [
+      "Identify base case and recurrence shape",
+      "Expand or compare $f(n)$ with $n^{\\log_b a}$",
+      "Solve and verify initial conditions when exact values needed."
+    ]
+  },
+  "Breadth-first search": {
+    "principle": "BFS uses a queue and finds shortest edge-count distances in unweighted graphs.",
+    "steps": [
+      "Initialize source and queue",
+      "Process neighbors level by level marking visits",
+      "Read BFS tree, distances or connected components."
+    ]
+  },
+  "Depth-first search": {
+    "principle": "DFS uses recursion/stack; discovery and finish times describe edge classes.",
+    "steps": [
+      "Start at specified vertex and order",
+      "Explore one branch fully before backtracking",
+      "Record timestamps/edges and check traversal constraints."
+    ]
+  },
+  "Graph traversal": {
+    "principle": "BFS explores levels, DFS explores depth; both O(V+E) with adjacency lists.",
+    "steps": [
+      "Build the adjacency relation",
+      "Apply the specified traversal with visited marking and tie order",
+      "Count operations or analyze reachability."
+    ]
+  },
+  "Minimum spanning trees": {
+    "principle": "Kruskal adds cheapest noncycle edge; Prim grows tree by cheapest crossing edge; MST has n−1 edges.",
+    "steps": [
+      "Sort or choose edges by the specified algorithm",
+      "Reject cycle-forming edges",
+      "Sum chosen weights and consider ties for uniqueness."
+    ]
+  },
+  "Shortest paths": {
+    "principle": "Dijkstra needs nonnegative weights; Bellman-Ford relaxes all edges; DAG shortest paths use topological order.",
+    "steps": [
+      "Set source distance zero and others infinity",
+      "Relax edges in appropriate order",
+      "Verify final distances and path predecessors."
+    ]
+  },
+  "Algorithm design": {
+    "principle": "Choose design technique based on structure and resource constraints.",
+    "steps": [
+      "Identify subproblem, invariant or greedy choice",
+      "Derive procedure and show it meets constraints",
+      "Analyze worst-case time/space."
+    ]
+  },
+  "Branch & bound": {
+    "principle": "Branch into subproblems; prune only using a valid bound relative to current best.",
+    "steps": [
+      "Construct state tree and bound",
+      "Expand eligible states and update incumbent",
+      "Check that pruned states cannot improve optimum."
+    ]
+  },
+  "Dynamic programming": {
+    "principle": "Define state and recurrence; solve overlapping subproblems once.",
+    "steps": [
+      "Write meaning of DP state and base cases",
+      "Derive transition from smaller states",
+      "Fill table in dependency order and read target state."
+    ]
+  },
+  "Greedy algorithms": {
+    "principle": "Greedy selects a locally best admissible choice; correctness needs an exchange argument or appropriate property.",
+    "steps": [
+      "Identify objective and ordering rule",
+      "Apply choices while maintaining feasibility",
+      "Establish optimality or give counterexample."
+    ]
+  },
+  "Functional dependencies": {
+    "principle": "Attribute closure: start with X and repeatedly apply FDs whose left side is contained.",
+    "steps": [
+      "Compute closures and minimal determinants",
+      "Check keys/implications by closure",
+      "Apply minimal cover or normalization if asked."
+    ]
+  },
+  "Normal forms": {
+    "principle": "2NF excludes partial dependencies of nonprime attributes; 3NF allows prime RHS or superkey determinant; BCNF requires every nontrivial determinant be superkey.",
+    "steps": [
+      "Find candidate keys and prime attributes",
+      "Test each nontrivial FD",
+      "Determine highest normal form or decomposition properties."
+    ]
+  },
+  "Joins": {
+    "principle": "Join matches tuples by specified predicate; outer joins preserve unmatched rows with NULL.",
+    "steps": [
+      "List tuples and join condition",
+      "Form matches and account for unmatched rows if needed",
+      "Apply grouping/projection and SQL NULL semantics."
+    ]
+  },
+  "Relational algebra & calculus": {
+    "principle": "Selection filters rows, projection picks attributes; natural join matches shared names; division expresses \"for all\".",
+    "steps": [
+      "Translate each operator/quantifier into tuple conditions",
+      "Apply operations in order with duplicate semantics",
+      "Compare output schema and rows."
+    ]
+  },
+  "SQL": {
+    "principle": "Logical evaluation of SELECT: FROM/JOIN→WHERE→GROUP BY→HAVING→SELECT→ORDER BY.",
+    "steps": [
+      "Construct relevant rows from joins and filters",
+      "Group and evaluate aggregates, respecting NULL and duplicates",
+      "Compare returned rows/values."
+    ]
+  },
+  "B+ trees": {
+    "principle": "Internal keys guide searches, leaf records/data pointers are ordered; occupancy and split rules depend on stated order.",
+    "steps": [
+      "Derive min/max key or child counts from definition",
+      "Trace insertion/search/deletion and splits/merges",
+      "Verify heights, keys and leaf occupancy."
+    ]
+  },
+  "File organization & indexes": {
+    "principle": "Index entry size and block capacity determine fanout and I/O; dense vs sparse depends on indexing scheme.",
+    "steps": [
+      "Compute blocking factor or index fanout",
+      "Determine levels/data blocks or access pattern",
+      "Add required index/data accesses."
+    ]
+  },
+  "ER model": {
+    "principle": "Entities, attributes and relationships have cardinality and participation constraints.",
+    "steps": [
+      "Identify entity keys and relationship multiplicities",
+      "Convert to relational schema or count allowed tuples",
+      "Check weak entities/participation and constraints."
+    ]
+  },
+  "Keys & constraints": {
+    "principle": "Candidate key is a minimal superkey; foreign keys reference valid key values or allowable NULL.",
+    "steps": [
+      "Use dependencies/constraints to compute closure",
+      "Remove redundant attributes to check minimality",
+      "Test integrity violations with actual tuples."
+    ]
+  },
+  "Relational schema": {
+    "principle": "Relation attribute domains and integrity constraints define valid instances.",
+    "steps": [
+      "Identify relation names, attributes and constraints",
+      "Distinguish logical/physical/external levels if asked",
+      "Check compatibility of tuples and keys."
+    ]
+  },
+  "Concurrency & recovery": {
+    "principle": "Conflicting operations access same item, one is write; conflict-serializable iff precedence graph acyclic.",
+    "steps": [
+      "Build edges from conflicting ordered operations",
+      "Check cycles/topological order or apply locking rules",
+      "Distinguish recoverability, cascadelessness and strictness."
+    ]
+  },
+  "Network protocols": {
+    "principle": "Match protocol to its layer and defined responsibility; distinguish routing, transport and application services.",
+    "steps": [
+      "Identify the packet/unit or operation requested",
+      "Apply only the relevant protocol mechanism",
+      "Check alternatives and layer boundaries."
+    ]
+  },
+  "OSI layers": {
+    "principle": "Physical bits, data-link frames, network packets, transport segments, upper application services.",
+    "steps": [
+      "Identify the functionality",
+      "Assign it to the correct layer",
+      "Check encapsulation and end-to-end versus hop-by-hop responsibility."
+    ]
+  },
+  "Serial communication": {
+    "principle": "Calculate bits including start/stop/parity; baud relates to symbols per second.",
+    "steps": [
+      "Count transmitted symbols per character",
+      "Apply the specified baud/bit rate",
+      "Convert to time or useful data rate."
+    ]
+  },
+  "Transmission delay": {
+    "principle": "$T_{tx}=L/R$; $T_{prop}=d/v$; end-to-end adds relevant link, processing and queue delays.",
+    "steps": [
+      "Convert size to bits and rate to bps",
+      "Compute transmission and propagation separately",
+      "Use pipelining/store-forward timing if multiple packets."
+    ]
+  },
+  "Error control & framing": {
+    "principle": "CRC uses polynomial division over GF(2); framing/bit stuffing keep boundaries unambiguous.",
+    "steps": [
+      "Append the required zero bits or apply framing rule",
+      "Perform XOR division/check bits or error calculation",
+      "Verify final remainder and transmitted bits."
+    ]
+  },
+  "Ethernet": {
+    "principle": "For collision detection, minimum frame transmission must cover round-trip propagation: $L/R\\ge2d/v$.",
+    "steps": [
+      "Identify frame/header and collision-domain constraints",
+      "Calculate propagation or MAC addresses/frame length",
+      "Check minimum size and relevant Ethernet rules."
+    ]
+  },
+  "Flow control": {
+    "principle": "Sliding window utilization often $\\min(1,W/(1+2a))$ with $a=T_{prop}/T_{tx}$ when ACK negligible.",
+    "steps": [
+      "Compute transmission and round trip timing",
+      "Determine in-flight capacity or window size",
+      "Apply loss/retransmit conditions only if specified."
+    ]
+  },
+  "IPv4 & fragmentation": {
+    "principle": "Fragment payload ≤ MTU−header; nonfinal payload multiple of 8 bytes; offset in 8-byte units.",
+    "steps": [
+      "Calculate original IP payload and header overhead",
+      "Split into valid fragment sizes",
+      "Compute offsets, MF flags and final length."
+    ]
+  },
+  "Routing & forwarding": {
+    "principle": "Distance-vector updates $D_x(y)=\\min_v[c(x,v)+D_v(y)]$; link-state runs shortest paths.",
+    "steps": [
+      "Build network edge costs or forwarding entries",
+      "Apply updates/longest-prefix match",
+      "Verify next hop, distances and convergence assumptions."
+    ]
+  },
+  "Subnetting & CIDR": {
+    "principle": "IPv4 /p block has $2^{32-p}$ addresses; longest prefix determines forwarding.",
+    "steps": [
+      "Convert prefix to mask/block size",
+      "Compute network and broadcast range",
+      "Compare membership or longest matching prefix."
+    ]
+  },
+  "TCP": {
+    "principle": "Sequence counts bytes; congestion window and receiver window bound outstanding data; effective window=min(cwnd,rwnd).",
+    "steps": [
+      "Track acknowledged/next sequence bytes or TCP phase",
+      "Apply indicated window growth/ACK timing",
+      "Compute segments, RTTs or throughput."
+    ]
+  },
+  "UDP & sockets": {
+    "principle": "TCP is connection-oriented; UDP datagrams are connectionless; socket API operations have defined meanings.",
+    "steps": [
+      "Identify protocol/socket state",
+      "Trace socket/bind/listen/connect/accept where applicable",
+      "Check order, addressing and data delivery."
+    ]
+  },
+  "DNS": {
+    "principle": "DNS maps names via recursive/iterative queries and caching; count network round trips per lookup.",
+    "steps": [
+      "Identify required hostname and existing cache",
+      "Follow resolver/authoritative query sequence",
+      "Count relevant requests/RTTs."
+    ]
+  },
+  "HTTP": {
+    "principle": "Persistent connections can reuse TCP; request/response timing depends on connection establishment and pipelining.",
+    "steps": [
+      "Count objects and whether connections already exist",
+      "Add required handshake/request RTTs and transfer times",
+      "Apply persistent/parallel behavior as stated."
+    ]
+  },
+  "Web technologies": {
+    "principle": "HTML describes structure; HTTP transfers resources; separate markup behavior from network protocol.",
+    "steps": [
+      "Read the relevant markup or protocol interaction",
+      "Identify layout/URL/HTTP rules",
+      "Trace the result or compare alternatives."
+    ]
+  },
+  "Protocol concepts": {
+    "principle": "Cryptography uses explicit key roles, signatures and hashes; network security is legacy syllabus material here.",
+    "steps": [
+      "Identify security goal and key ownership",
+      "Apply encryption, signing, verification or hash rules",
+      "Check what attacker can and cannot observe."
+    ]
+  },
+  "Expressions & control flow": {
+    "principle": "Use C operator precedence/associativity and sequencing, not just left-to-right evaluation.",
+    "steps": [
+      "Record values and evaluate the next operation",
+      "Follow branch/loop condition and updates",
+      "Check undefined behavior rather than assuming an output."
+    ]
+  },
+  "Recursion": {
+    "principle": "A recursive function must progress to a base case; stack frames keep call-local values.",
+    "steps": [
+      "Write base case",
+      "Expand call arguments and return values in a tree or stack",
+      "Count calls/operations or compute output on unwinding."
+    ]
+  },
+  "Scope & storage": {
+    "principle": "Local, static and global objects differ in visibility and storage duration; C uses lexical scope.",
+    "steps": [
+      "Mark each variable's declaration and lifetime",
+      "Trace call/assignment using correct scope",
+      "Check aliasing and static persistence."
+    ]
+  },
+  "Array storage": {
+    "principle": "Row-major address = base + $(i\\cdot columns+j)\\cdot elementSize$ for zero-based 2D array.",
+    "steps": [
+      "Determine dimensions and index base",
+      "Compute offset in elements",
+      "Multiply by size and add base address."
+    ]
+  },
+  "Pointers & strings": {
+    "principle": "Pointer arithmetic advances by pointed-to type size; C strings terminate at '\\0'.",
+    "steps": [
+      "Draw object addresses and aliases",
+      "Trace pointer offsets/dereferences and string length",
+      "Check allocation bounds and undefined behavior."
+    ]
+  },
+  "Programming paradigms": {
+    "principle": "Identify language paradigm by evaluation/state/abstraction semantics, not syntax alone.",
+    "steps": [
+      "List the behavior of each language or paradigm",
+      "Match to procedural, functional, logic or object-oriented principles",
+      "Check exceptions."
+    ]
+  },
+  "Control flow": {
+    "principle": "Follow the stated language's loop and conditional semantics.",
+    "steps": [
+      "Write initial variables",
+      "Evaluate the condition and update for each iteration",
+      "Verify final state."
+    ]
+  },
+  "Parameter passing": {
+    "principle": "By value copies input; by reference aliases caller storage; other modes depend on language rules.",
+    "steps": [
+      "Draw caller variables and formal parameter bindings",
+      "Execute procedure updates",
+      "Trace which changes reach the caller."
+    ]
+  },
+  "Pointers": {
+    "principle": "A pointer refers to an object; dereference accesses it; allocation and lifetime determine validity.",
+    "steps": [
+      "Map pointers to objects",
+      "Follow assignments and deallocation",
+      "Check dangling references and output."
+    ]
+  },
+  "Program execution": {
+    "principle": "Use the exact source language's semantics, including integer arithmetic and scope.",
+    "steps": [
+      "Write initial state and evaluation order",
+      "Trace statements and calls",
+      "Verify final output."
+    ]
+  },
+  "Scope": {
+    "principle": "Lexical scope follows program nesting; dynamic scope follows active calls.",
+    "steps": [
+      "List declarations and nesting/call sequence",
+      "Resolve each identifier using the specified rule",
+      "Track assignment/output."
+    ]
+  },
+  "Cyclomatic complexity": {
+    "principle": "For a connected control-flow graph, $V(G)=E-N+2$, or number of binary decisions+1 under standard structured assumptions.",
+    "steps": [
+      "Construct the flow graph",
+      "Count vertices/edges or decisions",
+      "Compute the requested complexity and check components."
+    ]
+  },
+  "Development methods": {
+    "principle": "Software development, design and testing methods have different purposes and tradeoffs.",
+    "steps": [
+      "Identify the phase, model or metric asked",
+      "Apply its precise definition",
+      "Compare statements against that definition."
+    ]
+  }
+}

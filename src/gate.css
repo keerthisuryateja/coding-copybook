@@ -563,3 +563,36 @@
 .gate .g-exclusion-note a {
   color: var(--blue);
 }
+
+/* Study mode only; practice mode keeps the original controls. */
+.g-study-layout { min-width: 0; }
+.g-study-layout.has-explanation {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 340px);
+  gap: var(--gap);
+  align-items: start;
+}
+.g-study-layout.has-explanation .g-panels { grid-template-columns: minmax(0, 1fr); }
+.g-explanation { position: sticky; top: 0; max-height: calc(100dvh - var(--top) - 30px); overflow: auto; gap: 0.8em; }
+.g-explanation h2 { font-size: 1.06em; margin: 0.4em 0 0; }
+.g-explanation-toggle { padding: 0.5em 0.7em; border: 1px solid var(--border); border-radius: 8px; }
+.g-study-status { background: var(--raised); border: 1px solid var(--border); border-radius: 10px; padding: 0.9em; display: grid; gap: 0.5em; }
+.g-study-label, .g-guide-note { color: var(--muted); font-size: 0.88em; line-height: 1.5; }
+.g-study-status strong { font-size: 1.15em; overflow-wrap: anywhere; }
+.g-explanation a { color: var(--blue); display: inline-flex; align-items: center; gap: 0.35em; font-size: 0.88em; }
+.g-explanation a svg { width: 1em; height: 1em; }
+.g-formula { overflow-x: auto; background: var(--raised); border-radius: 8px; padding: 0.8em; line-height: 1.6; }
+.g-study-steps { padding-left: 1.35em; line-height: 1.65; list-style: decimal; }
+.g-study-steps li { margin-bottom: 0.65em; padding-left: 0.25em; overflow-wrap: anywhere; }
+.g-answer-summary { padding: 0.75em 0.9em; margin-bottom: 0.85em; border-radius: 8px; border: 1px solid var(--border); background: var(--raised); font-weight: 600; overflow-wrap: anywhere; }
+.g-option.g-study-correct { border-color: #3ea774; background: color-mix(in srgb, #3ea774 13%, var(--panel)); }
+.g-option.g-study-correct b { color: #071f13; background: #62c992; border-color: #62c992; }
+.g-option[aria-disabled='true'] { cursor: default; }
+.g-correct-check { color: #3ea774; margin-left: auto; flex: none; width: 1.35em; }
+@container (min-width: 1430px) {
+  .g-study-layout.has-explanation .g-panels { grid-template-columns: minmax(0,1.25fr) minmax(0,1fr); }
+}
+@container (max-width: 760px) {
+  .g-study-layout.has-explanation { grid-template-columns: minmax(0,1fr); }
+  .g-explanation { position: static; max-height: none; }
+}

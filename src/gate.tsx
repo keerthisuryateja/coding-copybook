@@ -16,6 +16,9 @@ import {
   Moon,
   PanelLeftClose,
   PanelLeftOpen,
+  PanelRightClose,
+  PanelRightOpen,
+  Check,
 } from 'lucide-react'
 import '@fontsource-variable/geist'
 import './style.css'
@@ -24,6 +27,50 @@ import data from './gate.json'
 import archive from './history.json'
 import { ArchiveText } from './ArchiveText'
 import excluded2027 from './gate-2027-excluded.json'
+import keyData from './gate-study-keys.json'
+import guideData from './gate-study-guides.json'
+import workedData from './gate-study-solutions.json'
+
+type StudyKey = {kind: string; level: string; display: string; source?: string; discussion?: string; choices?: string[]; alternatives?: boolean; choiceSets?: string[][]}
+type StudyGuide = {principle: string; steps: string[]}
+const officialKeySources = keyData.official as Record<string,string>
+const studyKeys = Object.fromEntries(Object.entries(keyData.items).map(([id,row]) => {
+  const [kind, destination, display, choices, choiceSets] = row as [string,string,string,string[],string[][]]
+  const discussion = destination.startsWith('https://') ? destination : 'https://gateoverflow.in/' + destination
+  const official = officialKeySources[id.split('/')[0]]
+  const level = official ? 'official' : ['choices','numeric','disputed'].includes(kind) ? 'archive' : 'none'
+  return [id, {kind, discussion, display, choices, choiceSets, level, source: official || (level === 'archive' ? discussion : undefined)}]
+})) as Record<string,StudyKey>
+const topicGuides = guideData as Record<string, StudyGuide>
+const workedSolutions = workedData as Record<string, StudyGuide>
+const explanationStorage = 'gate-explanation-hidden-v1'
+function keyLabel(entry?: StudyKey) {
+  if (!entry || entry.kind === 'unverified' || entry.kind === 'written') return 'No verified answer'
+  if (entry.kind === 'disputed') return 'Disputed archive answer'
+  return entry.level === 'official' ? 'Official answer key' : 'Archive answer key (unofficial)'
+}
+function Explanation({ item }: { item: Item }) {
+  const entry = studyKeys[item.id]
+  const worked = workedSolutions[item.id]
+  const guide = worked || topicGuides[item.path[item.path.length - 1]]
+  return (
+    <aside className="g-card g-explanation" aria-label="Explanation">
+      <div className="g-title"><BookOpen /><h1>Explanation</h1></div>
+      <div className="g-study-status">
+        <span className="g-study-label">{keyLabel(entry)}</span>
+        <strong>{entry?.display || 'Answer unavailable'}</strong>
+        {entry?.source && <a href={entry.source} target="_blank" rel="noreferrer">View answer source <ExternalLink /></a>}
+      </div>
+      {worked ? <h2>Worked solution</h2> : <><h2>Topic guide</h2><p className="g-guide-note">General method, not a worked solution for this question.</p></>}
+      {guide && <>
+        <div className="g-formula"><ArchiveText text={guide.principle} /></div>
+        <ol className="g-study-steps">{guide.steps.map((step,i) => <li key={i}><ArchiveText text={step} /></li>)}</ol>
+      </>}
+      {!worked && <p className="g-guide-note">A question-specific explanation is pending verification.</p>}
+      {entry?.discussion && <a className="g-discussion" href={entry.discussion} target="_blank" rel="noreferrer">Open question discussion <ExternalLink /></a>}
+    </aside>
+  )
+}
 
 type Block =
   | string
@@ -268,6 +315,10 @@ function Gate() {
   const [query, search] = useState('')
   const [light, theme] = useState(false)
   const [sidebar, setSidebar] = useState(readSidebar)
+  const [explanationHidden, setExplanationHidden] = useState(() => {
+    try { return localStorage.getItem(explanationStorage) === '1' } catch { return false }
+  })
+  useEffect(() => { try { localStorage.setItem(explanationStorage, explanationHidden ? '1' : '0') } catch {} }, [explanationHidden])
   const [viewport, setViewport] = useState(window.innerWidth)
   const drag = useRef<{ pointer: number; x: number; width: number } | null>(
     null,
@@ -302,6 +353,8 @@ function Gate() {
   const { id, no, paper } = q
   const value = answers[id] || ''
   const byPaper = mode === 'paper'
+  const studyEntry = studyKeys[id]
+  const studySelection = studyEntry?.kind === 'choices' ? studyEntry.choices ?? [] : []
   const list = byPaper
     ? questions.filter((item) => item.paper === paper)
     : sorted
@@ -665,7 +718,11 @@ function Gate() {
           >
             {q.ref ? 'Source' : 'Paper'} <ExternalLink />
           </a>
+          {!byPaper && <button className="g-explanation-toggle" aria-label={explanationHidden ? 'Show explanation' : 'Hide explanation'} aria-expanded={!explanationHidden} onClick={() => setExplanationHidden(!explanationHidden)}>
+            {explanationHidden ? <PanelRightOpen /> : <PanelRightClose />} Explanation
+          </button>}
         </div>
+        <div className={'g-study-layout' + (!byPaper && !explanationHidden ? ' has-explanation' : '')}>
         <div className="g-panels">
           <section className="g-card">
             <div className="g-title">
@@ -707,10 +764,10 @@ function Gate() {
           <section className="g-card">
             <div className="g-title">
               <ListChecks />
-              <h1>{q.parts.length === 1 ? 'Your answer' : 'Options'}</h1>
+              <h1>{q.parts.length === 1 ? (byPaper ? 'Your answer' : 'Answer') : 'Options'}</h1>
             </div>
             <div className="g-meta">
-              {q.type === 'Written'
+              {!byPaper ? keyLabel(studyEntry) : q.type === 'Written'
                 ? 'Write your response below'
                 : q.type === 'NAT'
                   ? 'Enter a numerical answer'
@@ -719,7 +776,8 @@ function Gate() {
                     : 'Select one option'}
             </div>
             <div className="g-body">
-              {q.type === 'Written' ? (
+              {!byPaper && <div className="g-answer-summary">{studyEntry?.display || 'No verified answer available'}</div>}
+              {!byPaper && (q.type === 'Written' || q.type === 'NAT') ? null : q.type === 'Written' ? (
                 <textarea
                   className="archive-answer"
                   aria-label="Written answer"
@@ -743,13 +801,15 @@ function Gate() {
                   .slice(0, q.parts.length - 1)
                   .split('')
                   .map((letter, i) => {
-                    const on = value.includes(letter)
+                    const on = byPaper ? value.includes(letter) : studySelection.includes(letter)
                     return (
                       <button
                         key={letter}
-                        className="g-option"
+                        className={'g-option'+(!byPaper && on ? ' g-study-correct' : '')}
                         aria-pressed={on}
+                        aria-disabled={!byPaper}
                         onClick={(event) => {
+                          if (!byPaper) return
                           const selection = window.getSelection()
                           if (
                             selection &&
@@ -768,16 +828,17 @@ function Gate() {
                       >
                         <b>{letter}</b>
                         {part(i + 1)}
+                        {!byPaper && on && <Check className="g-correct-check" aria-label="Accepted option" />}
                       </button>
                     )
                   })
               )}
             </div>
             <div className="g-actions">
-              <button disabled={!value} onClick={() => answer('')}>
+              {byPaper && <button disabled={!value} onClick={() => answer('')}>
                 <RotateCcw />
                 Clear
-              </button>
+              </button>}
               <button
                 aria-label="Previous question"
                 disabled={position === 0}
@@ -793,6 +854,8 @@ function Gate() {
               </button>
             </div>
           </section>
+        </div>
+        {!byPaper && !explanationHidden && <Explanation item={q} />}
         </div>
       </div>
     </div>
