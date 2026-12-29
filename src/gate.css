@@ -388,3 +388,74 @@
     width: min(350px, 94vw);
   }
 }
+.archive-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.archive-grid a {
+  aspect-ratio: auto;
+  min-height: 2.9em;
+  text-align: center;
+  font-size: 0.78em;
+  overflow-wrap: anywhere;
+}
+.gate .archive-answer {
+  width: 100%;
+  min-height: 12em;
+  padding: 1em;
+  background: var(--raised);
+  border: 1px solid var(--edge);
+  border-radius: 9px;
+  font: inherit;
+  color: inherit;
+  resize: vertical;
+  position: static;
+  white-space: pre-wrap;
+}
+.archive-diagram {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  background: white;
+  border-radius: 5px;
+  padding: 5px;
+  margin: 0.65em auto;
+}
+.archive-code {
+  display: block;
+  max-width: 100%;
+  overflow: auto;
+  white-space: pre;
+  line-height: 1.55;
+  font:
+    0.93em/1.55 Consolas,
+    monospace;
+  background: var(--raised);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.9em;
+}
+.archive-formula .katex {
+  font-size: 1.07em;
+  white-space: normal;
+  user-select: text;
+}
+.archive-formula .katex-display {
+  max-width: 100%;
+  overflow: auto;
+  padding: 0.3em 0;
+}
+.archive-formula .katex svg {
+  height: inherit;
+  stroke: none;
+  fill: currentColor;
+}
+.g-option .archive-diagram {
+  max-height: 24em;
+  object-fit: contain;
+}
+.g-content:has(.archive-formula) {
+  overflow-x: auto;
+}
+.g-tree a {
+  overflow-wrap: anywhere;
+}

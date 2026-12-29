@@ -19,6 +19,8 @@ import '@fontsource-variable/geist'
 import './style.css'
 import './gate.css'
 import data from './gate.json'
+import archive from './history.json'
+import { ArchiveText } from './ArchiveText'
 
 type Block =
   | string
@@ -29,15 +31,24 @@ type Block =
       art: [number, number, number, number] | null
       runs: [number, number, number, number, string, number][]
     }
-type Question = { type: string; page: number; parts: Block[][]; path: string[] }
-const bank = data as unknown as Record<string, Question[]>
+type Question = {
+  type: string
+  page?: number
+  ref?: string
+  textNote?: string
+  label?: string
+  parts: Block[][]
+  path: string[]
+}
+const bank = { ...data, ...archive } as unknown as Record<string, Question[]>
 const papers = Object.keys(bank).sort().reverse()
 const questions = Object.entries(bank).flatMap(([paper, qs]) =>
   qs.map((q, i) => ({
     ...q,
     paper,
     no: i + 1,
-    id: paper + '/' + (i + 1),
+    number: q.label || String(i + 1),
+    id: paper + '/' + (q.label || i + 1),
     text: q.parts[0]
       .map((part) =>
         typeof part === 'string' ? part : part.runs.map((r) => r[4]).join(' '),
@@ -63,6 +74,8 @@ const order = [
   'Operating Systems',
   'Databases',
   'Computer Networks',
+  'Programming Languages',
+  'Software Engineering',
 ]
 const sorted = [...questions].sort((a, b) => {
   const subject = order.indexOf(a.path[0]) - order.indexOf(b.path[0])
@@ -79,6 +92,28 @@ const sorted = [...questions].sort((a, b) => {
     a.no - b.no
   )
 })
+function Branch({
+  label,
+  expanded,
+  group,
+  children,
+}: {
+  label: string
+  expanded: boolean
+  group: Item[]
+  children: React.ReactNode
+}) {
+  const [visible, set] = useState(expanded)
+  return (
+    <details open={visible} onToggle={(e) => set(e.currentTarget.open)}>
+      <summary>
+        <span>{label}</span>
+        <small>{group.length}</small>
+      </summary>
+      {visible && children}
+    </details>
+  )
+}
 function Tree({
   items,
   depth = 0,
@@ -102,10 +137,11 @@ function Tree({
             key={item.id}
             href={'#/' + item.id}
             aria-current={current === item ? 'page' : undefined}
-            title={item.text}
+            title={item.text.slice(0, 180)}
             onClick={close}
           >
-            {paperTitle(item.paper)} · Q{item.no}
+            {paperTitle(item.paper)} ·{' '}
+            {item.number.startsWith('GA-') ? item.number : 'Q' + item.number}
             {answers[item.id] && <span>✓</span>}
           </a>
         ))}
@@ -120,11 +156,12 @@ function Tree({
   return (
     <>
       {Array.from(groups, ([label, group]) => (
-        <details key={label} open={all || group.includes(current)}>
-          <summary>
-            <span>{label}</span>
-            <small>{group.length}</small>
-          </summary>
+        <Branch
+          key={label}
+          label={label}
+          group={group}
+          expanded={all || group.includes(current)}
+        >
           <Tree
             items={group}
             depth={depth + 1}
@@ -133,7 +170,7 @@ function Tree({
             answers={answers}
             close={close}
           />
-        </details>
+        </Branch>
       ))}
     </>
   )
@@ -152,7 +189,10 @@ function read() {
 }
 function paperTitle(id: string) {
   return (
-    id.slice(0, 4) + (Number(id.slice(0, 4)) >= 2024 ? ' · Set ' + id[5] : '')
+    id.slice(0, 4) +
+    (papers.some((p) => p.slice(0, 4) === id.slice(0, 4) && p.endsWith('-2'))
+      ? ' · Set ' + id[5]
+      : '')
   )
 }
 function source(id: string) {
@@ -179,7 +219,7 @@ function Gate() {
 
   const [, slug, num, mode] = hash.split('/')
   const q =
-    questions.find((item) => item.id === slug + '/' + num) ||
+    questions.find((item) => encodeURI(item.id) === slug + '/' + num) ||
     questions.find((item) => item.id === '2026-1/1')!
   const { id, no, paper } = q
   const value = answers[id] || ''
@@ -189,12 +229,14 @@ function Gate() {
     : sorted
   const count = list.filter((item) => answers[item.id]).length
   const term = query.toLowerCase().trim()
-  const matches = list.filter((item) =>
-    [...item.path, item.paper, 'Q' + item.no, item.type, item.text]
-      .join(' ')
-      .toLowerCase()
-      .includes(term),
-  )
+  const matches = !term
+    ? list
+    : list.filter((item) =>
+        [...item.path, item.paper, 'Q' + item.number, item.type, item.text]
+          .join(' ')
+          .toLowerCase()
+          .includes(term),
+      )
   const sequence = matches.includes(q) ? matches : list
   const position = sequence.indexOf(q)
   function go(item: Item) {
@@ -228,7 +270,11 @@ function Gate() {
   }, [])
   useEffect(() => {
     document.title =
-      'GATE CSE ' + paperTitle(paper) + ' · Q' + no + ' | CodeCopy'
+      'GATE CSE ' +
+      paperTitle(paper) +
+      ' · ' +
+      (q.number.startsWith('GA-') ? q.number : 'Q' + q.number) +
+      ' | CodeCopy'
   }, [id])
   function answer(v: string) {
     const next = { ...answers, [id]: v }
@@ -252,7 +298,7 @@ function Gate() {
                     : ''
                 }
               >
-                {block}
+                {q.ref ? <ArchiveText text={block} /> : block}
               </span>
             )
           const { width, top, height, runs, art } = block
@@ -384,7 +430,7 @@ function Gate() {
         <progress max={list.length} value={count} />
 
         {byPaper ? (
-          <div className="g-grid">
+          <div className={'g-grid' + (q.ref ? ' archive-grid' : '')}>
             {matches.map((item) => (
               <a
                 key={item.id}
@@ -392,14 +438,14 @@ function Gate() {
                 onClick={() => toggle(false)}
                 aria-current={item === q ? 'page' : undefined}
                 className={answers[item.id] ? 'done' : ''}
-                title={item.text}
+                title={item.text.slice(0, 180)}
               >
-                {item.no}
+                {item.number}
               </a>
             ))}
           </div>
         ) : (
-          <div className="g-tree" key={id + !!term}>
+          <div className="g-tree" key={id + term}>
             <Tree
               items={matches}
               current={q}
@@ -416,46 +462,69 @@ function Gate() {
           target="_blank"
           rel="noreferrer"
         >
-          Older papers <ExternalLink />
+          Official papers <ExternalLink />
         </a>
       </div>
       <div className="g-main" key={id}>
         <div className="g-crumb">
           {q.path.join('  /  ')}
           <a
-            href={source(paper) + '#page=' + q.page}
+            href={
+              q.ref
+                ? q.ref.startsWith('CS-')
+                  ? 'https://gate.nlplug.com/q/' + q.ref + '/'
+                  : 'https://gateoverflow.in/' + q.ref
+                : source(paper) + '#page=' + q.page
+            }
             target="_blank"
             rel="noreferrer"
           >
-            Paper <ExternalLink />
+            {q.ref ? 'Source' : 'Paper'} <ExternalLink />
           </a>
         </div>
         <div className="g-panels">
           <section className="g-card">
             <div className="g-title">
               <BookOpen />
-              <h1>Question {no}</h1>
+              <h1>Question {q.number}</h1>
             </div>
             <div className="g-meta">
-              {paperTitle(paper)} · {q.type} ·{' '}
-              {no <= 5 || (no >= 11 && no <= 35) ? '1 mark' : '2 marks'}
+              {paperTitle(paper)} · {q.type}
+              {!q.ref &&
+                (no <= 5 || (no >= 11 && no <= 35)
+                  ? ' · 1 mark'
+                  : ' · 2 marks')}
             </div>
-            <div className="g-body">{part(0)}</div>
+            <div className="g-body">
+              {part(0)}
+              {q.textNote && <p className="g-meta">{q.textNote}</p>}
+            </div>
           </section>
           <section className="g-card">
             <div className="g-title">
               <ListChecks />
-              <h1>{q.type === 'NAT' ? 'Your answer' : 'Options'}</h1>
+              <h1>{q.parts.length === 1 ? 'Your answer' : 'Options'}</h1>
             </div>
             <div className="g-meta">
-              {q.type === 'NAT'
-                ? 'Enter a numerical answer'
-                : q.type === 'MSQ'
-                  ? 'Select one or more options'
-                  : 'Select one option'}
+              {q.type === 'Written'
+                ? 'Write your response below'
+                : q.type === 'NAT'
+                  ? 'Enter a numerical answer'
+                  : q.type === 'MSQ'
+                    ? 'Select one or more options'
+                    : 'Select one option'}
             </div>
             <div className="g-body">
-              {q.type === 'NAT' ? (
+              {q.type === 'Written' ? (
+                <textarea
+                  className="archive-answer"
+                  aria-label="Written answer"
+                  rows={10}
+                  placeholder="Write your answer…"
+                  value={value}
+                  onChange={(e) => answer(e.target.value)}
+                />
+              ) : q.type === 'NAT' ? (
                 <input
                   className="g-num"
                   type="number"
@@ -466,35 +535,38 @@ function Gate() {
                   onChange={(e) => answer(e.target.value)}
                 />
               ) : (
-                ['A', 'B', 'C', 'D'].map((letter, i) => {
-                  const on = value.includes(letter)
-                  return (
-                    <button
-                      key={letter}
-                      className="g-option"
-                      aria-pressed={on}
-                      onClick={(event) => {
-                        const selection = window.getSelection()
-                        if (
-                          selection &&
-                          !selection.isCollapsed &&
-                          event.currentTarget.contains(selection.anchorNode)
-                        )
-                          return
-                        answer(
-                          q.type === 'MCQ'
-                            ? letter
-                            : on
-                              ? value.replace(letter, '')
-                              : value + letter,
-                        )
-                      }}
-                    >
-                      <b>{letter}</b>
-                      {part(i + 1)}
-                    </button>
-                  )
-                })
+                'ABCDEFGH'
+                  .slice(0, q.parts.length - 1)
+                  .split('')
+                  .map((letter, i) => {
+                    const on = value.includes(letter)
+                    return (
+                      <button
+                        key={letter}
+                        className="g-option"
+                        aria-pressed={on}
+                        onClick={(event) => {
+                          const selection = window.getSelection()
+                          if (
+                            selection &&
+                            !selection.isCollapsed &&
+                            event.currentTarget.contains(selection.anchorNode)
+                          )
+                            return
+                          answer(
+                            q.type === 'MCQ'
+                              ? letter
+                              : on
+                                ? value.replace(letter, '')
+                                : value + letter,
+                          )
+                        }}
+                      >
+                        <b>{letter}</b>
+                        {part(i + 1)}
+                      </button>
+                    )
+                  })
               )}
             </div>
             <div className="g-actions">
