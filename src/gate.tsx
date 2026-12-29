@@ -79,6 +79,16 @@ const sorted = [...questions].sort((a, b) => {
     a.no - b.no
   )
 })
+// Number questions independently within their full topic path, keeping labels
+// stable even when the sidebar is filtered by a search.
+const topicNumbers = new Map<string, number>()
+const topicCounts = new Map<string, number>()
+for (const item of sorted) {
+  const path = JSON.stringify(item.path)
+  const number = (topicCounts.get(path) ?? 0) + 1
+  topicCounts.set(path, number)
+  topicNumbers.set(item.id, number)
+}
 function Tree({
   items,
   depth = 0,
@@ -94,20 +104,26 @@ function Tree({
 }) {
   if (depth === 3)
     return (
-      <>
-        {items.map((item) => (
-          <a
-            key={item.id}
-            href={'#/' + item.id}
-            aria-current={current === item ? 'page' : undefined}
-            title={item.text}
-            onClick={close}
-          >
-            {paperTitle(item.paper)} · Q{item.no}
-            {answers[item.id] && <span>✓</span>}
-          </a>
-        ))}
-      </>
+      <div className="g-grid g-topic-grid">
+        {items.map((item) => {
+          const number = topicNumbers.get(item.id)!
+          const sourceLabel = paperTitle(item.paper) + ' · Q' + item.no
+          const attempted = !!answers[item.id]
+          return (
+            <a
+              key={item.id}
+              href={'#/' + item.id}
+              aria-current={current === item ? 'page' : undefined}
+              aria-label={'Question ' + number + ', ' + sourceLabel + (attempted ? ', attempted' : '')}
+              title={sourceLabel + ' — ' + item.text}
+              className={attempted ? 'done' : ''}
+              onClick={close}
+            >
+              {number}
+            </a>
+          )
+        })}
+      </div>
     )
   const groups = new Map<string, Item[]>()
   for (const item of items) {
