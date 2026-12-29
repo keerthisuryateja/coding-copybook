@@ -83,14 +83,12 @@ function Tree({
   items,
   depth = 0,
   current,
-  all,
   answers,
   close,
 }: {
   items: Item[]
   depth?: number
   current: Item
-  all: boolean
   answers: Record<string, string>
   close: () => void
 }) {
@@ -120,7 +118,7 @@ function Tree({
   return (
     <>
       {Array.from(groups, ([label, group]) => (
-        <details key={label} open={all || group.includes(current)}>
+        <details key={label} open>
           <summary>
             <span>{label}</span>
             <small>{group.length}</small>
@@ -129,7 +127,6 @@ function Tree({
             items={group}
             depth={depth + 1}
             current={current}
-            all={all}
             answers={answers}
             close={close}
           />
@@ -202,10 +199,15 @@ function Gate() {
     toggle(false)
   }
   useEffect(() => {
-    if (!term)
-      document
-        .querySelector('.g-side [aria-current]')
-        ?.scrollIntoView({ block: 'nearest' })
+    if (!term) {
+      const active = document.querySelector('.g-side [aria-current]')
+      // Keep manually collapsed branches closed unless they hide the current question.
+      for (let parent = active?.parentElement; parent; parent = parent.parentElement) {
+        if (parent instanceof HTMLDetailsElement) parent.open = true
+        if (parent.classList.contains('g-side')) break
+      }
+      active?.scrollIntoView({ block: 'nearest' })
+    }
   }, [id, byPaper, open, term])
   useEffect(() => {
     const change = (event: HashChangeEvent) => {
@@ -399,11 +401,10 @@ function Gate() {
             ))}
           </div>
         ) : (
-          <div className="g-tree" key={id + !!term}>
+          <div className="g-tree" key={term}>
             <Tree
               items={matches}
               current={q}
-              all={!!term}
               answers={answers}
               close={() => toggle(false)}
             />
