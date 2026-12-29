@@ -23,6 +23,7 @@ import './gate.css'
 import data from './gate.json'
 import archive from './history.json'
 import { ArchiveText } from './ArchiveText'
+import excluded2027 from './gate-2027-excluded.json'
 
 type Block =
   | string
@@ -59,6 +60,22 @@ const questions = Object.entries(bank).flatMap(([paper, qs]) =>
   })),
 )
 type Item = (typeof questions)[number]
+const exclusions: Record<string, string> = excluded2027
+const excludedReason = (item: Item) => exclusions[item.id]
+const exclusionGroups = new Map<string, { total: number; excluded: number }>()
+for (const item of questions) {
+  for (let depth = 1; depth <= item.path.length; depth++) {
+    const key = JSON.stringify(item.path.slice(0, depth))
+    const group = exclusionGroups.get(key) ?? { total: 0, excluded: 0 }
+    group.total++
+    if (excludedReason(item)) group.excluded++
+    exclusionGroups.set(key, group)
+  }
+}
+function groupExclusion(path: string[]) {
+  const group = exclusionGroups.get(JSON.stringify(path))
+  return group && group.excluded === group.total ? group.excluded : 0
+}
 const order = [
   'Verbal Aptitude',
   'Quantitative Aptitude',
@@ -127,6 +144,8 @@ function Tree({
             ' · ' +
             (item.number.startsWith('GA-') ? item.number : 'Q' + item.number)
           const attempted = !!answers[item.id]
+          const reason = excludedReason(item)
+          const showTag = !!reason && !groupExclusion(item.path)
           return (
             <a
               key={item.id}
@@ -137,13 +156,27 @@ function Tree({
                 number +
                 ', ' +
                 sourceLabel +
-                (attempted ? ', attempted' : '')
+                (attempted ? ', attempted' : '') +
+                (reason ? ', (excluded)' : '')
               }
-              title={sourceLabel + ' — ' + item.text.slice(0, 200)}
-              className={attempted ? 'done' : ''}
+              title={
+                sourceLabel +
+                (reason ? ' (excluded) — ' + reason + ' — ' : ' — ') +
+                item.text.slice(0, 200)
+              }
+              className={[
+                attempted ? 'done' : '',
+                reason ? 'g-excluded' : '',
+                showTag ? 'g-excluded-box' : '',
+              ]
+                .filter(Boolean)
+                .join(' ')}
               onClick={close}
             >
               {number}
+              {showTag && (
+                <span className="g-exclusion-box-label">(excluded)</span>
+              )}
             </a>
           )
         })}
@@ -160,7 +193,12 @@ function Tree({
       {Array.from(groups, ([label, group]) => (
         <details key={label} open>
           <summary>
-            <span>{label}</span>
+            <span>
+              {label}
+              {groupExclusion(group[0].path.slice(0, depth + 1)) > 0 && (
+                <span className="g-exclusion-tag"> (excluded)</span>
+              )}
+            </span>
             <small>{group.length}</small>
           </summary>
           <Tree
@@ -272,7 +310,14 @@ function Gate() {
   const matches = !term
     ? list
     : list.filter((item) =>
-        [...item.path, item.paper, 'Q' + item.number, item.type, item.text]
+        [
+          ...item.path,
+          item.paper,
+          'Q' + item.number,
+          item.type,
+          item.text,
+          excludedReason(item) ? '(excluded)' : '',
+        ]
           .join(' ')
           .toLowerCase()
           .includes(term),
@@ -510,10 +555,22 @@ function Gate() {
                 href={'#/' + item.id + '/paper'}
                 onClick={() => toggle(false)}
                 aria-current={item === q ? 'page' : undefined}
-                className={answers[item.id] ? 'done' : ''}
-                title={item.text.slice(0, 180)}
+                className={[
+                  answers[item.id] ? 'done' : '',
+                  excludedReason(item) ? 'g-excluded g-excluded-box' : '',
+                ]
+                  .filter(Boolean)
+                  .join(' ')}
+                title={
+                  (excludedReason(item)
+                    ? '(excluded) — ' + excludedReason(item) + ' — '
+                    : '') + item.text.slice(0, 180)
+                }
               >
                 {item.number}
+                {excludedReason(item) && (
+                  <span className="g-exclusion-box-label">(excluded)</span>
+                )}
               </a>
             ))}
           </div>
@@ -613,7 +670,15 @@ function Gate() {
           <section className="g-card">
             <div className="g-title">
               <BookOpen />
-              <h1>Question {q.number}</h1>
+              <h1>
+                Question {q.number}
+                {excludedReason(q) && (
+                  <span className="g-exclusion-tag" title={excludedReason(q)}>
+                    {' '}
+                    (excluded)
+                  </span>
+                )}
+              </h1>
             </div>
             <div className="g-meta">
               {paperTitle(paper)} · {q.type}
@@ -625,6 +690,18 @@ function Gate() {
             <div className="g-body">
               {part(0)}
               {q.textNote && <p className="g-meta">{q.textNote}</p>}
+              {excludedReason(q) && (
+                <p className="g-exclusion-note">
+                  {excludedReason(q)}{' '}
+                  <a
+                    href="https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/CS_GATE2027_Syllabus.pdf"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    2027 syllabus
+                  </a>
+                </p>
+              )}
             </div>
           </section>
           <section className="g-card">

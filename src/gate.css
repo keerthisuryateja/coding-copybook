@@ -389,10 +389,9 @@
 }
 @media (min-width: 1051px) {
   .gate {
-    grid-template-columns: var(
-        --g-side-width,
-        clamp(288px, 22vw, 360px)
-      ) minmax(0, 1fr);
+    grid-template-columns:
+      var(--g-side-width, clamp(288px, 22vw, 360px))
+      minmax(0, 1fr);
   }
   .gate.g-sidebar-hidden {
     grid-template-columns: minmax(0, 1fr);
@@ -526,4 +525,41 @@
 }
 .g-tree a {
   overflow-wrap: anywhere;
+}
+
+/* Historical questions remain available; mark explicit 2027 syllabus exclusions. */
+.gate .g-exclusion-tag {
+  color: #e6a95d;
+  font-size: 0.82em;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.gate.light .g-exclusion-tag {
+  color: #86520d;
+}
+.gate .g-grid a.g-excluded:not([aria-current]) {
+  border-color: #a77a43;
+}
+.gate .g-grid a.g-excluded-box {
+  grid-column: span 2;
+  aspect-ratio: auto;
+  min-height: 2.8em;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0;
+  line-height: 1.1;
+}
+.gate .g-exclusion-box-label {
+  font-size: 0.66em;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.gate .g-exclusion-note {
+  color: var(--muted);
+  font-size: 0.88em;
+  margin-top: 1em;
+}
+.gate .g-exclusion-note a {
+  color: var(--blue);
 }
