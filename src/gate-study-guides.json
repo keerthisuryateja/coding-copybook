@@ -1398,5 +1398,21 @@
       "Apply its precise definition",
       "Compare statements against that definition."
     ]
+  },
+  "Inequalities & constraints": {
+    "principle": "To maximize a remaining quantity, use the largest permitted total and the smallest permitted competing allocations.",
+    "steps": [
+      "Identify the upper and lower bounds.",
+      "Apply fixed allocations and minimum requirements.",
+      "Check that the resulting maximum satisfies every constraint."
+    ]
+  },
+  "Mixtures & replacement": {
+    "principle": "After $n$ equal-volume replacements, original quantity $=Q(1-v/V)^n$, where $v$ is replaced volume and $V$ is total volume.",
+    "steps": [
+      "Find the fraction remaining after one replacement.",
+      "Multiply the initial quantity by that fraction for every replacement.",
+      "Check that the final amount does not exceed the original amount."
+    ]
   }
 }

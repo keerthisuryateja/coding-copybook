@@ -30,6 +30,7 @@ import excluded2027 from './gate-2027-excluded.json'
 import keyData from './gate-study-keys.json'
 import guideData from './gate-study-guides.json'
 import workedData from './gate-study-solutions.json'
+import topicOverrideData from './gate-topic-overrides.json'
 
 type StudyKey = {kind: string; level: string; display: string; source?: string; discussion?: string; choices?: string[]; alternatives?: boolean; choiceSets?: string[][]}
 type StudyGuide = {principle: string; steps: string[]}
@@ -92,9 +93,11 @@ type Question = {
 }
 const bank = { ...data, ...archive } as unknown as Record<string, Question[]>
 const papers = Object.keys(bank).sort().reverse()
+const topicOverrides = topicOverrideData as Record<string, string[]>
 const questions = Object.entries(bank).flatMap(([paper, qs]) =>
   qs.map((q, i) => ({
     ...q,
+    path: topicOverrides[paper + '/' + (q.label || i + 1)] || q.path,
     paper,
     no: i + 1,
     number: q.label || String(i + 1),
