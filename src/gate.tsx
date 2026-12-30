@@ -172,13 +172,13 @@ function Tree({
   items,
   depth = 0,
   current,
-  answers,
+  readQuestions,
   close,
 }: {
   items: Item[]
   depth?: number
   current: Item
-  answers: Record<string, string>
+  readQuestions: Record<string, boolean>
   close: () => void
 }) {
   if (depth === 3)
@@ -190,7 +190,7 @@ function Tree({
             paperTitle(item.paper) +
             ' · ' +
             (item.number.startsWith('GA-') ? item.number : 'Q' + item.number)
-          const attempted = !!answers[item.id]
+          const isRead = readQuestions[item.id] === true
           const reason = excludedReason(item)
           const showTag = !!reason && !groupExclusion(item.path)
           return (
@@ -203,7 +203,7 @@ function Tree({
                 number +
                 ', ' +
                 sourceLabel +
-                (attempted ? ', attempted' : '') +
+                (isRead ? ', read' : ', unread') +
                 (reason ? ', (excluded)' : '')
               }
               title={
@@ -212,7 +212,7 @@ function Tree({
                 item.text.slice(0, 200)
               }
               className={[
-                attempted ? 'done' : '',
+                isRead ? 'g-read' : '',
                 reason ? 'g-excluded' : '',
                 showTag ? 'g-excluded-box' : '',
               ]
@@ -220,7 +220,7 @@ function Tree({
                 .join(' ')}
               onClick={close}
             >
-              {number}
+              <span className="g-topic-number">{number}{isRead && <Check className="g-read-check" aria-hidden="true" />}</span>
               {showTag && (
                 <span className="g-exclusion-box-label">(excluded)</span>
               )}
@@ -246,13 +246,13 @@ function Tree({
                 <span className="g-exclusion-tag"> (excluded)</span>
               )}
             </span>
-            <small>{group.length}</small>
+            <small title="Read / total">{group.filter((item) => readQuestions[item.id]).length}/{group.length}</small>
           </summary>
           <Tree
             items={group}
             depth={depth + 1}
             current={current}
-            answers={answers}
+            readQuestions={readQuestions}
             close={close}
           />
         </details>
@@ -262,6 +262,13 @@ function Tree({
 }
 const base = import.meta.env.BASE_URL
 const key = 'codecopy.gate.responses.v1'
+const readKey = 'codecopy.gate.read.v1'
+function readStudyProgress(): Record<string, boolean> {
+  try {
+    const value = JSON.parse(localStorage.getItem(readKey) || '{}')
+    return value && typeof value === 'object' && !Array.isArray(value) ? value : {}
+  } catch { return {} }
+}
 const sidebarKey = 'codecopy.gate.sidebar.v1'
 function readSidebar(): { width: number | null; hidden: boolean } {
   try {
@@ -311,6 +318,10 @@ function source(id: string) {
 function Gate() {
   const [hash, setHash] = useState(location.hash)
   const [answers, save] = useState(read)
+  const [readQuestions, setReadQuestions] = useState(readStudyProgress)
+  useEffect(() => {
+    try { localStorage.setItem(readKey, JSON.stringify(readQuestions)) } catch {}
+  }, [readQuestions])
   const [open, toggle] = useState(false)
   const [query, search] = useState('')
   const [light, theme] = useState(false)
@@ -358,7 +369,16 @@ function Gate() {
   const list = byPaper
     ? questions.filter((item) => item.paper === paper)
     : sorted
-  const count = list.filter((item) => answers[item.id]).length
+  const isRead = readQuestions[id] === true
+  const count = list.filter((item) => byPaper ? !!answers[item.id] : readQuestions[item.id] === true).length
+  function toggleRead() {
+    setReadQuestions(previous => {
+      const next = { ...previous }
+      if (next[id]) delete next[id]
+      else next[id] = true
+      return next
+    })
+  }
   const term = query.toLowerCase().trim()
   const matches = !term
     ? list
@@ -595,8 +615,8 @@ function Gate() {
             onChange={(e) => search(e.target.value)}
           />
         </div>
-        <div className="g-progress">
-          {count} of {list.length} attempted
+        <div className="g-progress" aria-live="polite">
+          {count} of {list.length} {byPaper ? 'attempted' : 'read'}
         </div>
         <progress max={list.length} value={count} />
 
@@ -632,7 +652,7 @@ function Gate() {
             <Tree
               items={matches}
               current={q}
-              answers={answers}
+              readQuestions={readQuestions}
               close={() => toggle(false)}
             />
           </div>
@@ -835,6 +855,9 @@ function Gate() {
               )}
             </div>
             <div className="g-actions">
+              {!byPaper && <button type="button" className={'g-mark-read' + (isRead ? ' is-read' : '')} aria-pressed={isRead} title={isRead ? 'Click to mark as unread' : 'Mark this question as read'} onClick={toggleRead}>
+                <Check aria-hidden="true" /> {isRead ? 'Marked as read' : 'Mark as read'}
+              </button>}
               {byPaper && <button disabled={!value} onClick={() => answer('')}>
                 <RotateCcw />
                 Clear

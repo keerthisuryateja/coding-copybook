@@ -599,3 +599,10 @@
   .g-study-layout.has-explanation { grid-template-columns: minmax(0,1fr); }
   .g-explanation { position: static; max-height: none; }
 }
+
+/* Read progress is independent from practice responses. */
+.g-actions { flex-wrap: wrap; }
+.g-mark-read.is-read { color: var(--green); border-color: var(--green); }
+.g-topic-grid a.g-read:not([aria-current]) { color: var(--green); border-color: var(--green); }
+.g-topic-number { display: inline-flex; align-items: center; justify-content: center; gap: 0.2em; }
+.g-topic-number .g-read-check { width: 0.8em; height: 0.8em; flex: none; }
