@@ -108,5 +108,65 @@
     "Compiler Design",
     "Optimization",
     "Control flow & data flow"
+  ],
+  "2015-2/GA-2": [
+    "Verbal Aptitude",
+    "Vocabulary",
+    "Word usage"
+  ],
+  "2015-2/GA-3": [
+    "Quantitative Aptitude",
+    "Algebra",
+    "Equations & functions"
+  ],
+  "2015-2/8": [
+    "Computer Networks",
+    "Data Link Layer",
+    "Flow control"
+  ],
+  "2015-2/26": [
+    "Engineering Mathematics",
+    "Calculus",
+    "Continuity & differentiation"
+  ],
+  "2015-2/29": [
+    "Compiler Design",
+    "Optimization",
+    "Control flow & data flow"
+  ],
+  "2015-2/35": [
+    "Theory of Computation",
+    "Regular Languages",
+    "Regular expressions"
+  ],
+  "2015-3/GA-1": [
+    "Analytical Aptitude",
+    "Patterns",
+    "Codes & sequences"
+  ],
+  "2015-3/6": [
+    "Computer Networks",
+    "Data Link Layer",
+    "Ethernet"
+  ],
+  "2015-3/20": [
+    "Databases",
+    "Database Design",
+    "Functional dependencies"
+  ],
+  "2015-3/35": [
+    "Digital Logic",
+    "Number Representation",
+    "Base conversion"
+  ],
+  "2015-3/36": [
+    "Computer Networks",
+    "Network Fundamentals",
+    "Transmission delay"
+  ],
+  "2015-3/54": [
+    "C Programming",
+    "Program Execution",
+    "Scope & storage"
   ]
 }
