@@ -220,7 +220,7 @@ function Tree({
                 .join(' ')}
               onClick={close}
             >
-              <span className="g-topic-number">{number}{isRead && <Check className="g-read-check" aria-hidden="true" />}</span>
+              {number}
               {showTag && (
                 <span className="g-exclusion-box-label">(excluded)</span>
               )}
