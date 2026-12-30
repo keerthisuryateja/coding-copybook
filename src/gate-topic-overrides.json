@@ -168,5 +168,125 @@
     "C Programming",
     "Program Execution",
     "Scope & storage"
+  ],
+  "2014-1/GA-10": [
+    "Spatial Aptitude",
+    "Visual Reasoning",
+    "3D visualization"
+  ],
+  "2014-1/8": [
+    "Digital Logic",
+    "Number Representation",
+    "Base conversion"
+  ],
+  "2014-1/11": [
+    "Algorithms",
+    "Graph Algorithms",
+    "Depth-first search"
+  ],
+  "2014-1/21": [
+    "Databases",
+    "Data Models",
+    "Keys & constraints"
+  ],
+  "2014-1/25": [
+    "Computer Networks",
+    "Application Layer",
+    "HTTP"
+  ],
+  "2014-1/26": [
+    "Computer Networks",
+    "Network Fundamentals",
+    "Network protocols"
+  ],
+  "2014-1/37": [
+    "Digital Logic",
+    "Number Representation",
+    "Base conversion"
+  ],
+  "2014-2/GA-5": [
+    "Quantitative Aptitude",
+    "Algebra",
+    "Equations & functions"
+  ],
+  "2014-2/GA-10": [
+    "Quantitative Aptitude",
+    "Geometry",
+    "Angles & measurement"
+  ],
+  "2014-2/5": [
+    "Engineering Mathematics",
+    "Algebra",
+    "Polynomials"
+  ],
+  "2014-2/8": [
+    "Digital Logic",
+    "Number Representation",
+    "Base conversion"
+  ],
+  "2014-2/14": [
+    "Algorithms",
+    "Graph Algorithms",
+    "Breadth-first search"
+  ],
+  "2014-2/25": [
+    "Computer Networks",
+    "Network Layer",
+    "IPv4 & fragmentation"
+  ],
+  "2014-2/26": [
+    "Computer Networks",
+    "Network Fundamentals",
+    "Transmission delay"
+  ],
+  "2014-2/28": [
+    "Computer Networks",
+    "Application Layer",
+    "HTTP"
+  ],
+  "2014-2/55": [
+    "Computer Organization",
+    "Memory Hierarchy",
+    "Main memory"
+  ],
+  "2014-3/6": [
+    "Engineering Mathematics",
+    "Calculus",
+    "Integration"
+  ],
+  "2014-3/8": [
+    "Digital Logic",
+    "Circuit Design",
+    "Multiplexers"
+  ],
+  "2014-3/13": [
+    "Algorithms",
+    "Graph Algorithms",
+    "Depth-first search"
+  ],
+  "2014-3/26": [
+    "Computer Networks",
+    "Network Layer",
+    "Subnetting & CIDR"
+  ],
+  "2014-3/36": [
+    "Theory of Computation",
+    "Context-Free Languages",
+    "Languages & pushdown automata"
+  ],
+  "2014-3/42": [
+    "Algorithms",
+    "Searching & Sorting",
+    "Searching"
+  ],
+  "2014-3/45": [
+    "Digital Logic",
+    "Circuit Design",
+    "Sequential circuits"
+  ],
+  "2014-3/47": [
+    "Engineering Mathematics",
+    "Calculus",
+    "Integration"
   ]
 }
