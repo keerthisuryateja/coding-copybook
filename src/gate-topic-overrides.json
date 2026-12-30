@@ -33,5 +33,35 @@
     "Quantitative Aptitude",
     "Algebra",
     "Number properties"
+  ],
+  "2016-2/GA-4": [
+    "Analytical Aptitude",
+    "Patterns",
+    "Codes & sequences"
+  ],
+  "2016-2/GA-10": [
+    "Quantitative Aptitude",
+    "Algebra",
+    "Equations & functions"
+  ],
+  "2016-2/28": [
+    "Discrete Mathematics",
+    "Graph Theory",
+    "Graph properties"
+  ],
+  "2016-2/30": [
+    "Computer Organization",
+    "Processor Design",
+    "Pipelining"
+  ],
+  "2016-1/GA-4": [
+    "Analytical Aptitude",
+    "Patterns",
+    "Codes & sequences"
+  ],
+  "2016-1/GA-10": [
+    "Quantitative Aptitude",
+    "Algebra",
+    "Equations & functions"
   ]
 }
