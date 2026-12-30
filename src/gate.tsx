@@ -31,6 +31,7 @@ import keyData from './gate-study-keys.json'
 import guideData from './gate-study-guides.json'
 import workedData from './gate-study-solutions.json'
 import topicOverrideData from './gate-topic-overrides.json'
+import questionSupplementData from './gate-question-supplements.json'
 
 type StudyKey = {kind: string; level: string; display: string; source?: string; discussion?: string; choices?: string[]; alternatives?: boolean; choiceSets?: string[][]}
 type StudyGuide = {principle: string; steps: string[]}
@@ -94,20 +95,28 @@ type Question = {
 const bank = { ...data, ...archive } as unknown as Record<string, Question[]>
 const papers = Object.keys(bank).sort().reverse()
 const topicOverrides = topicOverrideData as Record<string, string[]>
+const questionSupplements = questionSupplementData as Record<string, string[]>
 const questions = Object.entries(bank).flatMap(([paper, qs]) =>
-  qs.map((q, i) => ({
-    ...q,
-    path: topicOverrides[paper + '/' + (q.label || i + 1)] || q.path,
-    paper,
-    no: i + 1,
-    number: q.label || String(i + 1),
-    id: paper + '/' + (q.label || i + 1),
-    text: q.parts[0]
-      .map((part) =>
-        typeof part === 'string' ? part : part.runs.map((r) => r[4]).join(' '),
-      )
-      .join(' '),
-  })),
+  qs.map((source, i) => {
+    const id = paper + '/' + (source.label || i + 1)
+    const supplement = questionSupplements[id]
+    const q = supplement
+      ? { ...source, parts: [[...source.parts[0], ...supplement], ...source.parts.slice(1)] }
+      : source
+    return {
+      ...q,
+      path: topicOverrides[id] || q.path,
+      paper,
+      no: i + 1,
+      number: q.label || String(i + 1),
+      id,
+      text: q.parts[0]
+        .map((part) =>
+          typeof part === 'string' ? part : part.runs.map((r) => r[4]).join(' '),
+        )
+        .join(' '),
+    }
+  }),
 )
 type Item = (typeof questions)[number]
 const exclusions: Record<string, string> = excluded2027

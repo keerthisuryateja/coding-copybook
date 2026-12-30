@@ -63,5 +63,25 @@
     "Quantitative Aptitude",
     "Algebra",
     "Equations & functions"
+  ],
+  "2016-1/36": [
+    "C Programming",
+    "Program Execution",
+    "Scope & storage"
+  ],
+  "2016-1/38": [
+    "Algorithms",
+    "Graph Algorithms",
+    "Shortest paths"
+  ],
+  "2026-2/9": [
+    "Analytical Aptitude",
+    "Logical Reasoning",
+    "Grid puzzles"
+  ],
+  "2025-2/59": [
+    "Algorithms",
+    "Graph Algorithms",
+    "Breadth-first search"
   ]
 }
