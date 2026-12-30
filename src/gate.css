@@ -574,6 +574,7 @@
 }
 .g-study-layout.has-explanation .g-panels { grid-template-columns: minmax(0, 1fr); }
 .g-explanation { position: sticky; top: 0; max-height: calc(100dvh - var(--top) - 30px); overflow: auto; gap: 0.8em; }
+.g-explanation > * { flex-shrink: 0; min-width: 0; }
 .g-explanation h2 { font-size: 1.06em; margin: 0.4em 0 0; }
 .g-explanation-toggle { padding: 0.5em 0.7em; border: 1px solid var(--border); border-radius: 8px; }
 .g-study-status { background: var(--raised); border: 1px solid var(--border); border-radius: 10px; padding: 0.9em; display: grid; gap: 0.5em; }
@@ -581,7 +582,9 @@
 .g-study-status strong { font-size: 1.15em; overflow-wrap: anywhere; }
 .g-explanation a { color: var(--blue); display: inline-flex; align-items: center; gap: 0.35em; font-size: 0.88em; }
 .g-explanation a svg { width: 1em; height: 1em; }
-.g-formula { overflow-x: auto; background: var(--raised); border-radius: 8px; padding: 0.8em; line-height: 1.6; }
+.g-formula { overflow: visible; overflow-wrap: anywhere; white-space: normal; background: var(--raised); border-radius: 8px; padding: 0.8em; line-height: 1.6; }
+.g-formula .archive-formula { white-space: normal; }
+.g-formula .archive-formula .katex-display { overflow: visible; white-space: normal; }
 .g-study-steps { padding-left: 1.35em; line-height: 1.65; list-style: decimal; }
 .g-study-steps li { margin-bottom: 0.65em; padding-left: 0.25em; overflow-wrap: anywhere; }
 .g-answer-summary { padding: 0.75em 0.9em; margin-bottom: 0.85em; border-radius: 8px; border: 1px solid var(--border); background: var(--raised); font-weight: 600; overflow-wrap: anywhere; }
