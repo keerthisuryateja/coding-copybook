@@ -83,5 +83,30 @@
     "Algorithms",
     "Graph Algorithms",
     "Breadth-first search"
+  ],
+  "2021-1/17": [
+    "Algorithms",
+    "Graph Algorithms",
+    "Minimum spanning trees"
+  ],
+  "2022-1/22": [
+    "Computer Networks",
+    "Network Layer",
+    "Subnetting & CIDR"
+  ],
+  "2023-1/44": [
+    "Digital Logic",
+    "Circuit Design",
+    "Multiplexers"
+  ],
+  "2015-1/8": [
+    "Computer Organization",
+    "Processor Design",
+    "Instructions & encoding"
+  ],
+  "2015-1/50": [
+    "Compiler Design",
+    "Optimization",
+    "Control flow & data flow"
   ]
 }
