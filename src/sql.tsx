@@ -107,12 +107,14 @@ function App() {
     [hidden, hide] = useState(false)
   const [term, search] = useState(''),
     [byType, groupByType] = useState(false)
+  const [examOnly, setExamOnly] = useState(false)
   const [filter, filterBy] = useState('')
   const [draft, type] = useState('')
   const result = answers[q.id],
     correct = result === q.key
   const matched = items.filter(
     (x) =>
+      (!examOnly || x.group === 'Exam practice') &&
       (!filter || filter === x.mode) &&
       [x.group, x.topic, x.mode, x.prompt, x.code]
         .join(' ')
@@ -128,6 +130,7 @@ function App() {
     function change() {
       const next = current()
       filterBy(old => old && old !== next.mode ? "" : old)
+      if (next.group !== 'Exam practice') setExamOnly(false)
       setQ(next)
       show(false)
     }
@@ -175,7 +178,7 @@ function App() {
     return [...new Set(xs.map((x) => x[field]))].map((name) => {
       const sub = xs.filter((x) => x[field] === name)
       return (
-        <details key={name} open={!!term || sub.includes(q)}>
+        <details key={name} open>
           <summary>
             {name}
             <small>
@@ -259,6 +262,13 @@ function App() {
             onChange={(e) => search(e.target.value)}
           />
         </div>
+        <button className="exam-toggle" aria-pressed={examOnly} onClick={() => {
+          setExamOnly(!examOnly)
+          search('')
+          if (!examOnly && q.group !== 'Exam practice') {
+            go(items.find(x => x.group === 'Exam practice' && (!filter || x.mode === filter))!)
+          }
+        }}>Exam practice only</button>
         <div className="g-progress">
           {tally(matched)} of {matched.length} solved
         </div>

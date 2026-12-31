@@ -66,3 +66,16 @@
     display: none;
   }
 }
+
+.sql .exam-toggle {
+  width: 100%;
+  padding: .6em;
+  margin-top: .85em;
+  border: 1px solid var(--border);
+  font-size: .92em;
+}
+.sql .exam-toggle[aria-pressed='true'] {
+  color: var(--blue);
+  border-color: currentColor;
+  background: var(--raised);
+}

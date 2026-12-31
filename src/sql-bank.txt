@@ -173,3 +173,74 @@ Name a reusable parameterized statement.~___ find_user(int) AS SELECT name FROM 
 Which predicate directly supports a range scan on a plain B-tree index on created_at?|created_at >= DATE '2025-01-01'|EXTRACT(YEAR FROM created_at)=2025|created_at::text LIKE '2025%'|TO_CHAR(created_at,'YYYY')='2025'|Comparing the indexed column directly makes a range scan possible. The planner still chooses by cost.
 SELECT COUNT(*) FROM generate_series(1,10) t(n) WHERE n>=3 AND n<7;|4|5|3|7|The half-open range includes 3, 4, 5 and 6.
 Refresh planner statistics for a table.~___ orders;|ANALYZE|EXPLAIN|REINDEX|DESCRIBE|ANALYZE gathers statistics that help estimate result sizes.
+#Exam practice
+@Join row counts
+A has 10 rows. B has 4 rows. Every A row has a non-null foreign key referencing the primary key of B. How many rows does an inner join on these keys return?|10|4|40|Between 0 and 10 depending on duplicates in A|Every A row matches exactly one B row. Several A rows may reference the same B row.
+SELECT COUNT(*) FROM (VALUES (1),(1),(2),(NULL)) a(k) FULL JOIN (VALUES (1),(1),(3),(NULL)) b(k) USING(k);|8|7|6|4|The two ones on each side produce four pairs. The 2, the 3 and both NULLs each contribute an unmatched row.
+Count customers who have no orders. Each order has a non-null id.~SELECT COUNT(*) FROM customers c LEFT JOIN orders o ON o.customer_id=c.id WHERE o.id ___;|IS NULL|IS NOT NULL|= NULL|<> NULL|An unmatched customer gets a NULL in every order column, including the normally required id.
+A left table has 5 rows and a right table has 8. With no key constraints, what is the minimum possible row count of a LEFT JOIN?|5|0|8|40|Each left row contributes at least one result. No matches gives exactly five.
+SELECT COUNT(*) FROM (VALUES (1),(2),(3)) a(k) LEFT JOIN (VALUES (2),(2)) b(k) ON a.k=b.k WHERE b.k=2;|2|4|3|1|The join produces four rows. WHERE drops both unmatched rows because their b.k is NULL.
+Preserve all customers and attach only paid orders. Complete the join condition.~SELECT c.id,o.id FROM customers c LEFT JOIN orders o ON c.id=o.customer_id ___ o.status='paid';|AND|WHERE|OR|HAVING|AND restricts qualifying matches inside ON. A later WHERE on o.status would remove customers without paid orders.
+@NULL and three-valued logic
+If x is NULL, which expression evaluates to TRUE?|x IS NOT DISTINCT FROM NULL|x = NULL|x <> NULL|NOT (x = NULL)|IS NOT DISTINCT FROM treats two NULLs as equal. Ordinary comparisons give UNKNOWN.
+SELECT CASE WHEN NULL OR FALSE THEN 1 WHEN NOT (NULL AND FALSE) THEN 2 ELSE 3 END;|2|1|3|NULL|UNKNOWN OR FALSE is UNKNOWN. UNKNOWN AND FALSE is FALSE, so its negation is TRUE.
+Treat two missing values as equal when comparing columns.~SELECT * FROM (VALUES (NULL::int,NULL::int)) t(a,b) WHERE a ___ b;|IS NOT DISTINCT FROM|=|<>|IS DISTINCT FROM|The null-safe equality test succeeds for two NULLs.
+A column contains 2, 4 and NULL. What is AVG(COALESCE(x,0))?|2|3|6|NULL|Replacing NULL with zero changes the denominator to three. The sum stays six.
+SELECT COUNT(*) FROM (VALUES (1),(2),(NULL)) t(x) WHERE x=1 OR x<>1;|2|3|1|0|The predicate passes 1 and 2. Both comparisons are UNKNOWN for NULL.
+Prevent division by zero by turning a zero denominator into NULL.~SELECT 100 / ___(n,0) FROM (VALUES (0),(5)) t(n);|NULLIF|COALESCE|GREATEST|LEAST|NULLIF returns NULL for zero, so the division yields NULL for that row.
+@Grouping and execution order
+Which logical order is correct for these clauses?|FROM, WHERE, GROUP BY, HAVING, SELECT|SELECT, FROM, WHERE, HAVING, GROUP BY|FROM, HAVING, WHERE, SELECT, GROUP BY|WHERE, FROM, GROUP BY, SELECT, HAVING|Rows are sourced and filtered before groups form. HAVING filters groups before final projection.
+SELECT COUNT(*) FROM (SELECT k FROM (VALUES (NULL),(NULL),(2),(3),(3)) t(k) GROUP BY k HAVING COUNT(*)>1) g;|2|1|3|4|Both NULLs belong to one group. That group and the group for 3 pass the count test.
+Keep teams with an average above 50 after ignoring nonpositive scores.~SELECT team FROM games WHERE points>0 GROUP BY team ___ AVG(points)>50;|HAVING|WHERE|AND|ORDER BY|WHERE removes individual scores. HAVING then tests the mean of each remaining group.
+Why does SELECT city, name, COUNT(*) FROM users GROUP BY city fail when city is not a key and name is ungrouped?|A group may contain several names|COUNT requires a column|GROUP BY requires ORDER BY|City must be numeric|There is no single name to display for each city. Group by name as well or aggregate it.
+SELECT COUNT(*) FROM (SELECT COUNT(*) FROM (VALUES (1)) t(x) WHERE x<0) s;|1|0|NULL|Error|The inner aggregate returns one row containing zero even on empty input. The outer COUNT counts that row.
+Count cities with at least two distinct known user IDs.~SELECT city FROM users GROUP BY city HAVING COUNT(___ id)>=2;|DISTINCT|ALL|UNIQUE|ONLY|DISTINCT removes repeated IDs inside each city before the count.
+@Subquery traps
+What does x > ALL (empty subquery) evaluate to for x=5?|TRUE|FALSE|NULL|Error|There is no row that violates the comparison, so ALL holds on an empty set.
+SELECT 5 > ANY (SELECT x FROM (VALUES (6),(NULL)) t(x));|NULL|true|false|Error|The comparisons yield FALSE and UNKNOWN. ANY finds no TRUE but cannot establish FALSE for every row.
+Find employees paid more than every employee in team 2. Assume non-null pay.~SELECT id FROM staff WHERE pay > ___ (SELECT pay FROM staff WHERE team_id=2);|ALL|ANY|EXISTS|IN|ALL requires the comparison to hold for each returned salary.
+Which condition is sufficient for EXISTS to return TRUE?|The subquery returns at least one row|Its first value must be non-null|Its count must exceed one|It returns exactly one column|EXISTS checks row presence, irrespective of the projected values.
+SELECT EXISTS (SELECT COUNT(*) FROM (VALUES (1)) t(x) WHERE x=9);|true|false|NULL|Error|COUNT returns one row containing 0. EXISTS sees that row.
+Find products priced above the average within their own category.~SELECT p.id FROM products p WHERE p.price > (SELECT AVG(q.price) FROM products q WHERE q.category=___);|p.category|q.category|q.id|p.id|Referencing the outer category limits the average to the current product's peers.
+@Duplicates and set arithmetic
+A result contains four copies of 7 and another contains two. How many copies does INTERSECT ALL retain?|2|1|4|6|The smaller multiplicity is two. Without ALL only one distinct 7 would remain.
+SELECT COUNT(*) FROM (VALUES (1),(1),(1),(2) EXCEPT ALL VALUES (1),(2),(2)) t;|2|0|1|3|One copy of 1 is subtracted from three. The single 2 is exhausted.
+Keep repeated rows after subtracting matching copies from the right side.~SELECT id FROM a ___ SELECT id FROM b;|EXCEPT ALL|EXCEPT|INTERSECT ALL|UNION ALL|EXCEPT ALL subtracts row frequencies with a lower bound of zero.
+Two single-column queries each return one NULL. How many rows does UNION return?|1|2|0|Error|Duplicate elimination treats the two NULL results as duplicates.
+SELECT COUNT(*) FROM (SELECT 1 UNION SELECT 2 INTERSECT SELECT 2) t;|2|1|0|3|INTERSECT binds more tightly. Its result is 2, which is combined with 1.
+Return all transactions from both tables, even when identical.~SELECT amount FROM sales ___ SELECT amount FROM refunds;|UNION ALL|UNION|INTERSECT|EXCEPT|UNION ALL preserves every occurrence, including equal amounts.
+@Top N and ties
+Scores are 100, 100, 90, 80 in descending order. What are the ranks of 80 under RANK and DENSE_RANK respectively?|4 and 3|3 and 4|4 and 4|3 and 3|RANK counts three rows ahead. DENSE_RANK counts two distinct higher scores.
+WITH r AS (SELECT DENSE_RANK() OVER (ORDER BY x DESC) AS k FROM (VALUES (8),(8),(6),(6),(4)) t(x)) SELECT COUNT(*) FROM r WHERE k<=2;|4|2|3|5|Both 8s and both 6s are in the top two distinct score levels.
+Select exactly one highest-paid employee per nonempty team. IDs are unique and salaries non-null.~WITH r AS (SELECT id,ROW_NUMBER() OVER (PARTITION BY team_id ORDER BY pay ___,id) AS n FROM staff) SELECT id FROM r WHERE n=1;|DESC|ASC|NULLS FIRST|NULLS LAST|The descending sort puts the maximum salary first. The smaller ID resolves ties.
+Which window frame gives a running total one physical row at a time for a unique ordering?|ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW|ROWS BETWEEN CURRENT ROW AND CURRENT ROW|ROWS BETWEEN CURRENT ROW AND UNBOUNDED FOLLOWING|ROWS BETWEEN 1 PRECEDING AND CURRENT ROW|The frame starts at the first row and ends at the current one.
+SELECT SUM(x) OVER (ORDER BY x) FROM (VALUES (2),(2),(5)) t(x) ORDER BY x LIMIT 1;|4|2|9|5|The default ordered frame includes all peers of the current row, so both 2s contribute immediately.
+Compare each salary with its team's mean without reducing the number of rows.~SELECT id,pay-AVG(pay) OVER (___ team_id) FROM staff;|PARTITION BY|GROUP BY|HAVING|DISTINCT|PARTITION BY computes a separate mean for each team and keeps every employee.
+@Candidate keys and dependencies
+R(A,B,C,D) has only A to B and B to C as functional dependencies. Which is a candidate key?|AD|A|BD|ABC|A and D cannot be derived from other attributes. Together they also determine B and C.
+CREATE TEMP TABLE marks(s INT,p INT,PRIMARY KEY(s,p)); INSERT INTO marks VALUES(1,2),(2,1),(1,2) ON CONFLICT DO NOTHING; SELECT COUNT(*) FROM marks;|2|1|3|Error|The reversed pair is distinct. Only the final duplicate pair is skipped.
+Allow several courses per student and several students per course while preventing duplicate pairs.~CREATE TABLE registrations(s INT,c INT,___ (s,c));|PRIMARY KEY|FOREIGN KEY|CHECK|DEFAULT|A composite primary key uniquely identifies the pair and forbids missing components.
+R(A,B,C) has A to B, B to A and B to C. Which are all its candidate keys?|A and B individually|AB only|C only|AC and BC only|Either A or B determines all attributes. Adding another attribute makes a nonminimal superkey.
+CREATE TEMP TABLE emails(x TEXT UNIQUE); INSERT INTO emails VALUES(NULL),(NULL),('a'); SELECT COUNT(*) FROM emails;|3|2|1|Error|PostgreSQL UNIQUE treats NULLs as distinct by default, so both missing entries are accepted.
+Enforce uniqueness of each non-null email while allowing a separate primary key.~CREATE TABLE members(id INT PRIMARY KEY,email TEXT ___);|UNIQUE|PRIMARY KEY|NOT NULL|DEFAULT NULL|UNIQUE blocks repeated known addresses and can coexist with a primary key.
+@Normal forms and integrity
+Enrollment(student,course,student_name,grade) is in 1NF with key (student,course). The name depends on student alone. Which is the first normal form violated?|2NF|1NF|Only BCNF|Only 4NF|The non-key name depends on a proper subset of the composite key. Move it to a student table.
+CREATE TEMP TABLE parent(id INT PRIMARY KEY); CREATE TEMP TABLE child(pid INT REFERENCES parent(id) ON DELETE CASCADE); INSERT INTO parent VALUES(1),(2); INSERT INTO child VALUES(1),(1),(2); DELETE FROM parent WHERE id=1; SELECT COUNT(*) FROM child;|1|2|3|0|Both rows referencing parent 1 are deleted. The row referencing 2 remains.
+Keep child rows but clear the nullable reference when a parent disappears.~CREATE TABLE children(pid INT REFERENCES parents(id) ON DELETE ___);|SET NULL|CASCADE|RESTRICT|NO ACTION|SET NULL clears the reference and retains the row.
+R(A,B,C) has only A to B and B to C as given dependencies. All attributes are atomic. What is its highest normal form among these?|2NF|1NF only|3NF|BCNF|A is the sole candidate key. There is no partial dependency, but B determines non-prime C without being a superkey.
+CREATE TEMP TABLE p(id INT PRIMARY KEY); CREATE TEMP TABLE c(pid INT REFERENCES p(id)); INSERT INTO c VALUES(NULL); SELECT COUNT(*) FROM c;|1|0|NULL|Error|A nullable single-column foreign key accepts NULL even if the parent table is empty.
+Reject zero, negative and missing quantities.~CREATE TABLE cart(q INT ___ CHECK(q>0));|NOT NULL|UNIQUE|DEFAULT 1|DEFAULT NULL|CHECK rejects zero and negative numbers. NOT NULL separately rejects missing quantities.
+@Transactions and schedules
+T1 reads X, T2 updates X and commits, then T1 reads the same row and sees a different value. What occurred?|Non-repeatable read|Dirty read|Deadlock|Cascading rollback|The second read sees another committed value for the same row.
+BEGIN; CREATE TEMP TABLE wallet(n INT); INSERT INTO wallet VALUES(10); SAVEPOINT a; UPDATE wallet SET n=n+5; SAVEPOINT b; UPDATE wallet SET n=n*2; ROLLBACK TO b; SELECT n FROM wallet;|15|10|30|20|The rollback undoes doubling but retains the addition made before b.
+Undo only work since the named savepoint.~BEGIN; SAVEPOINT s; UPDATE items SET price=0; ___ s; COMMIT;|ROLLBACK TO|RELEASE SAVEPOINT|SAVEPOINT|COMMIT|ROLLBACK TO undoes later work and keeps the transaction active.
+T1 holds a lock on A and waits for B. T2 holds a lock on B and waits for A. Neither lock can be shared. What is this?|Deadlock|Phantom read|Dirty write|Successful serial execution|Each transaction needs the other to release its lock. The wait cycle prevents progress.
+BEGIN; CREATE TEMP TABLE scores(x INT); INSERT INTO scores VALUES(1); SAVEPOINT s; INSERT INTO scores VALUES(2); RELEASE SAVEPOINT s; SELECT SUM(x) FROM scores;|3|1|2|Error|RELEASE removes the savepoint while retaining both inserts inside the transaction.
+Request the isolation level that ensures committed outcomes equivalent to a serial execution.~BEGIN TRANSACTION ISOLATION LEVEL ___; COMMIT;|SERIALIZABLE|READ COMMITTED|READ UNCOMMITTED|REPEATABLE READ|SERIALIZABLE can abort a conflicting transaction so that committed transactions admit a serial order.
+@Query errors and corrections
+Which clause can directly reference a SELECT output alias in PostgreSQL when there is no input column of that name?|ORDER BY|WHERE|HAVING|JOIN ON|ORDER BY can resolve an output name. The other listed clauses cannot use that alias directly.
+SELECT x,COUNT(*) FROM (VALUES (1),(2)) t(x);|Error|2|1|NULL|The ungrouped x is neither aggregated nor determined by a grouped key.
+Fix the query so it returns one count per city.~SELECT city,COUNT(*) FROM users ___ city;|GROUP BY|ORDER BY|WHERE|PARTITION BY|GROUP BY establishes the unit counted by COUNT(*).
+Which expression is valid for finding the largest department total using a derived table of totals named d(total)?|SELECT MAX(total) FROM d|SELECT MAX(SUM(total)) FROM d|SELECT total, MAX(total) FROM d|SELECT total FROM d WHERE total=MAX(total)|The inner query has already computed totals. The outer level needs a single MAX across those rows.
+SELECT 12 / NULLIF(3-3,0);|NULL|0|12|Error|NULLIF converts the zero denominator to NULL. Division with NULL returns NULL.
+Filter rows by their computed rank using an outer query.~SELECT id FROM (SELECT id,RANK() OVER (ORDER BY pay DESC) AS r FROM staff) ranked ___ r<=3;|WHERE|HAVING|ON|GROUP BY|The derived table exposes r as an ordinary column to the outer WHERE.
