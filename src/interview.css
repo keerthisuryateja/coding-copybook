@@ -1,0 +1,58 @@
+.interview .formats {
+  max-width: 22em;
+  margin-bottom: var(--gap);
+}
+.interview .g-body {
+  line-height: 1.55;
+  padding: 1.2em 0;
+}
+.interview h2 {
+  font-size: 1.26em;
+  font-weight: 580;
+  line-height: 1.35;
+  margin: 0 0 1em;
+}
+.interview .g-study-status {
+  padding: 1.1em;
+  gap: 0.6em;
+}
+.interview .g-study-status b {
+  margin-top: 0.55em;
+}
+.interview .g-study-status strong {
+  font-size: 1em;
+  color: var(--green);
+}
+.interview .g-option {
+  text-align: left;
+  padding: 0.8em;
+  gap: 0.7em;
+}
+.interview .miss {
+  border-color: var(--red);
+}
+.interview .retry {
+  color: var(--blue);
+  padding: 0.8em;
+}
+.interview .g-actions button {
+  padding: 0.6em 0.75em;
+}
+.interview .g-tree summary {
+  white-space: normal;
+}
+@media (max-width: 600px) {
+  .interview .caption {
+    display: none;
+  }
+  .interview .g-actions button {
+    padding: 0.45em;
+    font-size: 0.94em;
+  }
+  .interview header strong svg {
+    display: none;
+  }
+  .interview header .brand {
+    font-size: 1.1em;
+  }
+}

@@ -2,7 +2,12 @@ import { defineConfig } from 'vite'
 export default defineConfig({
   build: {
     rollupOptions: {
-      input: ['index.html', 'gate-pyqs/index.html', 'sql/index.html'],
+      input: [
+        'index.html',
+        'gate-pyqs/index.html',
+        'sql/index.html',
+        'interview-questions/index.html',
+      ],
     },
   },
 })
