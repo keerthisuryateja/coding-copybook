@@ -101,6 +101,7 @@ function App() {
   const [term, search] = useState('')
   const [study, setStudy] = useState(true)
   const [choice, pick] = useState('')
+  const creative = q.group === "Unexpected interview questions"
   const visible = study || !!choice
   const matched = items.filter((x) =>
     [x.group, x.topic, x.prompt]
@@ -286,7 +287,7 @@ function App() {
                     {choice && choice !== q.key
                       ? 'You chose ' + 'ABCD'[q.options.indexOf(choice)] + '. '
                       : ''}
-                    Recommended answer · {letter}
+                    {creative ? 'Sample answer' : 'Recommended answer'} · {letter}
                   </strong>
                   <div>{q.key}</div>
                   <b>Why this works</b>
@@ -330,7 +331,7 @@ function App() {
             </div>
             <div className="g-meta">
               {study
-                ? 'Recommended response highlighted'
+                ? (creative ? 'One possible response highlighted' : 'Recommended response highlighted')
                 : 'Choose one response'}
             </div>
             <div className="g-body">
@@ -353,7 +354,7 @@ function App() {
                   {visible && q.key === v && (
                     <Check
                       className="g-correct-check"
-                      aria-label="Recommended"
+                      aria-label={creative ? 'Sample answer' : 'Recommended'}
                     />
                   )}
                 </button>
