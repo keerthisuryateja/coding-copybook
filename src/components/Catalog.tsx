@@ -175,6 +175,7 @@ export function Catalog({
         <a className="gate-link" href="./gate-pyqs/">GATE CSE</a>
         <a className="gate-link" href="./sql/">SQL Quiz</a>
         <a className="gate-link" href="./interview-questions/">Interviews</a>
+        <a className="gate-link" href="./confidence/">Confidence</a>
         <button className="settings" aria-label="Settings" onClick={settings}>
           <Settings />
         </button>

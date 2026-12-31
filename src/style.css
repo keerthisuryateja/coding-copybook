@@ -861,10 +861,10 @@ output {
   .catalog-head .gate-link {font-size:12px;}
 }
 
-@media(max-width: 520px){
+@media(max-width: 720px){
   .catalog-head:has(a[href="./interview-questions/"]) {
     display:grid;
-    grid-template-columns:auto auto auto 1fr auto;
+    grid-template-columns:auto auto auto auto;
     grid-template-rows: 1fr 1fr;
     gap: 0 12px;
     padding: 0 12px;
@@ -872,7 +872,13 @@ output {
   }
   .catalog-head .brand {grid-row:1;grid-column:1/3;justify-self:start}
   .catalog-head .caption {display:none}
-  .catalog-head .roadmap-problems-link {grid-row:1;grid-column:3/5;padding:2px 5px}
-  .catalog-head .settings {grid-row:1;grid-column:5}
+  .catalog-head .roadmap-problems-link {grid-row:1;grid-column:3;padding:2px 5px}
+  .catalog-head .settings {grid-row:1;grid-column:4}
   .catalog-head .gate-link {grid-row:2}
+}
+
+@media(max-width: 380px){
+  .catalog-head:has(a[href="./confidence/"]) {gap:0 5px;padding:0 6px}
+  .catalog-head .gate-link {font-size:11px}
+  .catalog-head .roadmap-problems-link {font-size:10px;white-space:nowrap}
 }

@@ -7,6 +7,7 @@ export default defineConfig({
         'gate-pyqs/index.html',
         'sql/index.html',
         'interview-questions/index.html',
+        'confidence/index.html',
       ],
     },
   },

@@ -56,3 +56,12 @@
     font-size: 1.1em;
   }
 }
+
+.interview .starter {
+  color:var(--blue);
+  border-left:2px solid currentColor;
+  padding-left:.8em;
+}
+@media(min-width:1051px){
+  .interview .g-tree summary {white-space:normal}
+}
