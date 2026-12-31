@@ -1,0 +1,68 @@
+.sql .formats {
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 0 var(--gap);
+  flex-wrap: wrap;
+  display: flex;
+}
+.sql .formats button {
+  padding: 0.6em 1em;
+  flex: auto;
+}
+.sql pre {
+  padding: 1em;
+  background: var(--raised);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.7;
+  color: var(--blue);
+  font-size: 0.94em;
+}
+.sql form {
+  display: flex;
+  gap: 0.5em;
+}
+.sql form input {
+  min-width: 0;
+  flex: 1;
+}
+.sql form button {
+  border: 1px solid var(--edge);
+  padding: 0.5em 0.8em;
+}
+.sql .g-study-status {
+  margin-top: 1.4em;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.sql .g-option {
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.sql .miss {
+  color: var(--red);
+  border-color: var(--red);
+}
+.sql .g-body {
+  line-height: 1.6;
+}
+.sql .g-tree summary {
+  white-space: normal;
+}
+.sql .g-actions button {
+  padding: 0.65em 0.85em;
+}
+@media (max-width: 600px) {
+  .sql .formats button {
+    font-size: 0.86em;
+    padding: 0.65em 0.4em;
+  }
+  .sql .g-actions button {
+    padding: 0.55em;
+  }
+  .sql .caption {
+    display: none;
+  }
+}

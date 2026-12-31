@@ -853,3 +853,10 @@ output {
   .catalog-head .roadmap-problems-link svg {display:none;}
   .catalog-head {gap:2vw;font-size:13px;}
 }
+
+@media(max-width: 450px){
+  .catalog-head .brand {font-size: 15px;}
+  .catalog-head .brand svg {display:none;}
+  .catalog-head {padding-inline:8px;gap:6px;}
+  .catalog-head .gate-link {font-size:12px;}
+}

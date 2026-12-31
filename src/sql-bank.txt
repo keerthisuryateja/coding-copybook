@@ -1,0 +1,175 @@
+#Query basics
+@SELECT and aliases
+What does SELECT name FROM students return?|One name per row, including repeats|Only unique names|The first name only|Every column|SELECT chooses columns. Without DISTINCT or a filter, all rows contribute.
+SELECT COUNT(*) FROM (VALUES ('A'),('A'),('B')) s(name);|3|1|2|0|Each of the three rows counts, even when two names match.
+Label the result as total.~SELECT 6 * 7 ___ total;|AS|IN|ON|BY|AS assigns a result column a temporary name.
+Which object groups related tables under a namespace?|Schema|Row|Constraint|Tuple|A schema qualifies names, as in sales.orders.
+SELECT 8 + 3 * 2 AS result;|14|22|16|13|Multiplication gives 6 before addition.
+Read every column.~SELECT ___ FROM books;|*|ALL|%|COUNT(*)|The star expands to all visible columns.
+@DISTINCT and sorting
+Which clause guarantees a requested result order?|ORDER BY|GROUP BY|DISTINCT|WHERE|Only an explicit sort guarantees the requested ordering. Break ties with a unique key.
+SELECT DISTINCT n FROM (VALUES (4),(2),(4)) t(n) ORDER BY n DESC LIMIT 1;|4|2|3|1|The distinct values are 2 and 4. Descending order puts 4 first.
+Return each city once.~SELECT ___ city FROM users;|DISTINCT|UNIQUE|ALL|ONLY|DISTINCT removes duplicate result rows.
+What does OFFSET 2 do?|Skips two rows|Keeps only two rows|Skips two columns|Starts at row two|OFFSET discards the specified number of leading rows.
+SELECT n FROM (VALUES (9),(3),(5)) t(n) ORDER BY n LIMIT 1 OFFSET 1;|5|3|9|No rows|Sort to 3, 5, 9 and skip 3.
+Put the highest prices first. Prices are non-null.~SELECT price FROM items ORDER BY price ___;|DESC|ASC|FIRST|HIGH|DESC sorts larger values before smaller ones.
+@WHERE and logic
+Which clause filters input rows before grouping?|WHERE|HAVING|LIMIT|ORDER BY|WHERE tests individual rows before aggregates are calculated.
+SELECT COUNT(*) FROM generate_series(1,6) t(n) WHERE n BETWEEN 2 AND 4;|3|1|2|4|BETWEEN includes both endpoints, so 2, 3 and 4 pass.
+Match either of two exact values.~SELECT id FROM orders WHERE status ___ ('open','paid');|IN|IS|LIKE|BETWEEN|IN tests membership in a list.
+Which logical operator binds most tightly among these?|NOT|AND|OR|AND and OR tie|NOT binds before AND, which binds before OR.
+SELECT 1 = 1 OR 2 = 3 AND 4 = 5;|true|false|NULL|Error|The AND expression is false. True OR false is true.
+Exclude prices from 5 through 9 inclusive.~SELECT id FROM items WHERE price ___ 5 AND 9;|NOT BETWEEN|BETWEEN|NOT IN|OUTSIDE|NOT BETWEEN accepts values below 5 or above 9.
+@Patterns and NULL
+In a LIKE pattern, what does _ match?|Exactly one character|Zero or more characters|Only a digit|Any number of spaces|An underscore consumes one character. Percent consumes any number.
+SELECT COUNT(*) FROM (VALUES ('ab'),('acb'),('axxb')) t(s) WHERE s LIKE 'a_b';|1|0|2|3|Only acb has exactly one character between a and b.
+Find names beginning with S, ignoring case.~SELECT name FROM users WHERE name ___ 'S%';|ILIKE|IN|=|SIMILAR|PostgreSQL ILIKE performs case-insensitive pattern matching.
+Which truth values survive a WHERE filter?|TRUE only|TRUE and UNKNOWN|FALSE only|All three|A NULL comparison can yield UNKNOWN, which WHERE discards.
+SELECT COUNT(*) FROM (VALUES (1),(2),(3)) t(n) WHERE n NOT IN (1,NULL);|0|1|2|3|1 fails directly. For 2 and 3 the comparison with NULL leaves UNKNOWN.
+Find missing phone numbers.~SELECT id FROM users WHERE phone ___;|IS NULL|= NULL|IS NOT NULL|<> NULL|IS NULL tests for a missing value directly.
+#Expressions and functions
+@CASE and defaults
+What does CASE return if several WHEN conditions are true?|First matching result|Last matching result|All matching results|NULL|CASE checks branches in order and uses the first match.
+SELECT CASE WHEN 8 > 5 THEN 'A' WHEN 8 > 7 THEN 'B' END;|A|B|NULL|Error|The first condition succeeds, so the second branch is skipped.
+Complete the fallback branch.~SELECT CASE WHEN active THEN 1 ___ 0 END FROM users;|ELSE|WHEN|THEN|OTHER|ELSE supplies the value when no branch matches.
+Which function returns NULL when its two inputs are equal?|NULLIF|COALESCE|GREATEST|ABS|NULLIF(a,b) returns a unless a equals b.
+SELECT COALESCE(NULLIF(5,5),0,7);|0|5|7|NULL|NULLIF produces NULL. The first remaining non-null value is zero.
+Use 10 only when score is missing.~SELECT ___(score,10) FROM games;|COALESCE|NULLIF|LEAST|GREATEST|COALESCE preserves every non-null score, including zero.
+@Text and numbers
+Which function strips ordinary spaces at both ends by default?|TRIM|LOWER|LENGTH|REPLACE|TRIM removes leading and trailing spaces while keeping internal spaces.
+SELECT UPPER(SUBSTRING('database' FROM 2 FOR 3));|ATA|DAT|TAB|ata|Positions start at 1. Characters 2 through 4 are ata.
+Convert email addresses to lowercase.~SELECT ___(email) FROM contacts;|LOWER|UPPER|TRIM|INITCAP|LOWER normalizes letter case.
+Which type stores exact fractional amounts with a specified scale?|NUMERIC(10,2)|REAL|DOUBLE PRECISION|INTEGER|NUMERIC stores decimal digits exactly up to its precision and scale.
+SELECT 7 / 2;|3|3.5|4|Error|Two integer operands give integer division, truncating toward zero.
+Round to two decimal places.~SELECT ___(12.345,2);|ROUND|CEIL|FLOOR|ABS|ROUND with a scale of 2 gives 12.35.
+@Dates and conversion
+Which type represents a calendar day without a time?|DATE|TIME|INTERVAL|TIMESTAMP|DATE contains year, month and day.
+SELECT DATE '2024-03-01' - DATE '2024-02-28';|2|1|3|0|2024 includes February 29. Date subtraction counts elapsed days.
+Read the month number.~SELECT ___(MONTH FROM created_at) FROM orders;|EXTRACT|DATE_TRUNC|MONTH|CAST|EXTRACT selects one field from a date or timestamp.
+Which expression denotes a duration?|INTERVAL '2 days'|CURRENT_DATE|CURRENT_TIME|DATE '2025-01-01'|An interval measures an amount of time.
+SELECT CAST('007' AS INTEGER) + 1;|8|0071|71|Error|Converting text to an integer drops leading zeros before addition.
+Convert text to a date.~SELECT CAST('2025-01-01' ___ DATE);|AS|TO|IN|ON|CAST uses AS followed by the target type.
+#Aggregation
+@COUNT and totals
+Which expression counts rows even if score is NULL?|COUNT(*)|COUNT(score)|SUM(score)|COUNT(DISTINCT score)|COUNT(*) counts rows independently of their column values.
+SELECT COUNT(DISTINCT v) FROM (VALUES (2),(2),(NULL),(5)) t(v);|2|3|4|1|NULL is ignored and only 2 and 5 remain distinct.
+Add all non-null amounts.~SELECT ___(amount) FROM sales;|SUM|COUNT|MAX|AVG|SUM adds the values instead of counting them.
+What does SUM return over an empty input without GROUP BY?|NULL|0|No result row|Error|Most aggregates return NULL on empty input. COUNT returns zero.
+SELECT AVG(x)::int FROM (VALUES (2),(NULL),(8)) t(x);|5|3|10|NULL|The denominator is two because NULL contributes neither value nor count.
+Get the smallest value.~SELECT ___(price) FROM items;|MIN|MAX|LEAST|SUM|MIN compares values across rows.
+@GROUP BY and HAVING
+Which clause filters aggregate groups?|HAVING|WHERE|FROM|OFFSET|HAVING can test a completed aggregate such as COUNT(*).
+SELECT COUNT(*) FROM (VALUES (1),(1),(2)) t(n) GROUP BY n HAVING SUM(n)>1 ORDER BY n LIMIT 1;|2|1|3|0|Both groups sum to 2. The first group has two rows.
+Compute totals separately per team.~SELECT team, SUM(points) FROM games ___ team;|GROUP BY|ORDER BY|PARTITION BY|HAVING|GROUP BY produces one result per team.
+Which syntax limits input to one aggregate while preserving other aggregates?|FILTER|LIMIT|HAVING|DISTINCT ON|FILTER attaches a predicate to a single aggregate.
+SELECT SUM(n) FILTER (WHERE n%2=0) FROM generate_series(1,5) t(n);|6|9|15|2|Only 2 and 4 are even.
+Keep groups containing at least three rows.~SELECT city FROM users GROUP BY city ___ COUNT(*) >= 3;|HAVING|WHERE|ON|FILTER|The count is available after grouping.
+#Combining tables
+@Inner and outer joins
+One left row matches three right rows. How many rows does an inner join produce for it?|3|1|0|2|An inner join emits one row for each matching pair.
+SELECT COUNT(*) FROM (VALUES (1),(1),(2)) a(k) JOIN (VALUES (1),(1)) b(k) USING(k);|4|2|3|6|Each of the two left ones matches both right ones. The 2 has no match.
+Keep only matching pairs.~SELECT * FROM orders o ___ customers c ON o.customer_id=c.id;|INNER JOIN|LEFT JOIN|RIGHT JOIN|FULL JOIN|An inner join discards unmatched rows on both sides.
+Which join preserves unmatched rows from both tables?|FULL OUTER JOIN|LEFT JOIN|RIGHT JOIN|INNER JOIN|A full join fills missing columns with NULL on either side.
+SELECT COUNT(b.id) FROM (VALUES (1),(2)) a(id) LEFT JOIN (VALUES (2)) b(id) ON a.id=b.id;|1|2|0|3|The left join emits two rows, but only one has a non-null b.id.
+Preserve every customer even without orders, excluding unmatched orders.~SELECT * FROM customers c ___ orders o ON c.id=o.customer_id;|LEFT JOIN|RIGHT JOIN|INNER JOIN|CROSS JOIN|The preserved table appears to the left of LEFT JOIN.
+@Cross and self joins
+How many rows are in a Cartesian product of tables with m and n rows?|m times n|m plus n|The larger count|The smaller count|Every row from the first table pairs with every row from the second.
+SELECT COUNT(*) FROM generate_series(1,3) a CROSS JOIN generate_series(1,4) b;|12|7|3|4|Three choices each pair with four choices.
+Generate every size and color combination.~SELECT * FROM sizes ___ colors;|CROSS JOIN|LEFT JOIN|FULL JOIN|UNION|CROSS JOIN needs no join condition.
+What makes a join a self join?|The same table is referenced twice|It uses no condition|All columns are unique|It excludes NULL automatically|Aliases allow two references to serve different roles, such as employee and manager.
+WITH t AS (SELECT generate_series(1,4) AS n) SELECT COUNT(*) FROM t a JOIN t b ON a.n < b.n;|6|4|12|16|Each unordered pair occurs once. The smaller member has 3, 2, 1 or 0 partners.
+Match each employee to their manager by ID.~SELECT e.name,m.name FROM staff e JOIN staff m ON e.manager_id=___;|m.id|e.id|m.manager_id|e.manager_id|The employee holds the reference to the manager row.
+@Set operations
+Which operation combines compatible results and retains duplicates?|UNION ALL|UNION|INTERSECT|EXCEPT|UNION ALL appends rows without duplicate elimination.
+SELECT COUNT(*) FROM (SELECT 1 UNION SELECT 1 UNION ALL SELECT 1) t;|2|1|3|0|The first UNION leaves one row. UNION ALL appends another.
+Return distinct IDs common to both lists.~SELECT id FROM a ___ SELECT id FROM b;|INTERSECT|UNION|EXCEPT|UNION ALL|INTERSECT keeps rows present on both sides.
+What must corresponding columns of UNION have?|Compatible data types|Identical names|Identical indexes|Equal row counts|Set operators match columns by position and require the same number of columns.
+SELECT * FROM (VALUES (1),(2),(2)) a EXCEPT SELECT 1;|2|1|Two rows of 2|No rows|EXCEPT removes the 1 and collapses duplicate 2s.
+Find distinct former IDs absent from the current list.~SELECT id FROM former ___ SELECT id FROM current_users;|EXCEPT|INTERSECT|UNION|UNION ALL|EXCEPT subtracts the second result from the first.
+#Advanced queries
+@Subqueries and EXISTS
+What happens if a scalar subquery returns multiple rows?|An error|Only the first is used|NULL|The rows are summed|A scalar context accepts at most one row and one column.
+SELECT (SELECT 8 WHERE FALSE) IS NULL;|true|false|Error|No rows|An empty scalar subquery evaluates to NULL.
+Find salaries above the overall average.~SELECT id FROM staff WHERE pay > (SELECT ___(pay) FROM staff);|AVG|MIN|MAX|COUNT|The inner query computes one mean for comparison.
+What makes a subquery correlated?|It references an outer query column|It returns one row|It includes ORDER BY|It uses DISTINCT|An outer reference makes the result depend on the current outer row.
+SELECT EXISTS (SELECT NULL);|true|false|NULL|Error|EXISTS tests row presence. A row containing NULL still exists.
+Find customers without purchases.~SELECT id FROM customers c WHERE ___ (SELECT 1 FROM sales s WHERE s.cid=c.id);|NOT EXISTS|EXISTS|NOT IN|ALL|NOT EXISTS succeeds when the correlated query returns no rows.
+@CTEs and recursion
+How long is a common table expression name in scope?|One statement|Entire session|Until DROP TABLE|Entire transaction|WITH assigns a name to a query for use within its enclosing statement.
+WITH t AS (SELECT 3 AS x), u AS (SELECT x*2 AS y FROM t) SELECT y+1 FROM u;|7|6|4|9|The second CTE doubles 3, then the outer query adds 1.
+Define a named query.~___ active AS (SELECT * FROM users WHERE enabled) SELECT * FROM active;|WITH|VIEW|FROM|LET|WITH introduces a list of common table expressions.
+Which part supplies initial rows to a recursive CTE?|Anchor query|Recursive reference|Final ORDER BY|Outer LIMIT|The non-recursive term seeds the iteration.
+WITH RECURSIVE t(n) AS (VALUES (1) UNION ALL SELECT n+1 FROM t WHERE n<4) SELECT SUM(n) FROM t;|10|6|4|15|Iterations produce 1, 2, 3 and 4. The guard prevents a fifth row.
+Enable a CTE to reference itself.~WITH ___ t(n) AS (VALUES (1) UNION ALL SELECT n+1 FROM t WHERE n<3) SELECT * FROM t;|RECURSIVE|REPEAT|LOOP|SELF|RECURSIVE permits the self-reference.
+@Ranking and windows
+Which ranking function assigns ties the same rank without gaps?|DENSE_RANK|RANK|ROW_NUMBER|NTILE|DENSE_RANK counts distinct ordering groups.
+SELECT RANK() OVER (ORDER BY x DESC) FROM (VALUES (9),(9),(7)) t(x) ORDER BY x LIMIT 1;|3|2|1|0|The two 9s tie at rank 1. The 7 is third and appears first in the final ascending sort.
+Number each row uniquely by id.~SELECT ___() OVER (ORDER BY id) FROM users;|ROW_NUMBER|LAG|NTILE|COUNT|ROW_NUMBER starts at one and increments for every row.
+What separates independent groups within a window?|PARTITION BY|HAVING|LIMIT|DISTINCT|A window starts fresh in each partition while retaining individual rows.
+SELECT SUM(n) OVER (ORDER BY n ROWS UNBOUNDED PRECEDING) FROM generate_series(1,4) t(n) ORDER BY n OFFSET 2 LIMIT 1;|6|3|10|4|The third frame contains 1, 2 and 3.
+Access the previous amount in date order.~SELECT ___(amount) OVER (ORDER BY day,id) FROM sales;|LAG|LEAD|RANK|SUM|LAG looks backward by one row by default. LEAD looks forward.
+@Interview patterns
+Which method returns every employee tied for second-highest distinct pay?|Filter DENSE_RANK by 2 after ranking pay descending|Take row number 2|Select MAX(pay)|Use LIMIT 2|Dense ranks represent distinct salaries. Filtering in an outer query retains ties.
+WITH s AS (SELECT DISTINCT pay FROM (VALUES (90),(90),(80),(70)) t(pay)) SELECT pay FROM s ORDER BY pay DESC OFFSET 1 LIMIT 1;|80|90|70|NULL|Removing duplicates first makes the second row the second distinct salary.
+Find repeated email addresses.~SELECT email FROM users GROUP BY email HAVING COUNT(*) ___ 1;|>|=|<|<=|A duplicate group contains at least two rows.
+How can you pick one latest row per customer deterministically when timestamps tie?|Order by timestamp and a unique ID inside each partition|Use DISTINCT on timestamp alone|Use LIMIT 1 globally|Group only by timestamp|A unique tie-breaker makes ROW_NUMBER deterministic within each customer.
+WITH s AS (SELECT n,LAG(n) OVER (ORDER BY n) AS prev FROM (VALUES (3),(8),(10)) t(n)) SELECT MAX(n-prev) FROM s;|5|7|2|10|The successive gaps are NULL, 5 and 2. MAX ignores NULL.
+Calculate a rolling total over this row and the preceding two rows.~SELECT SUM(v) OVER (ORDER BY id ROWS BETWEEN ___ AND CURRENT ROW) FROM t;|2 PRECEDING|3 PRECEDING|2 FOLLOWING|UNBOUNDED PRECEDING|Two earlier rows plus the current row give a frame of at most three.
+#Database design
+@Keys and constraints
+What does a primary key guarantee?|Unique, non-null key values|Automatic sorting|Gapless numbering|Only one column per key|A primary key may span columns. Each component is non-null and the combination is unique.
+CREATE TEMP TABLE t(id INT PRIMARY KEY); INSERT INTO t VALUES(1),(1);|Error|Two rows inserted|One row inserted|Zero rows without error|The duplicate key violates uniqueness. The statement fails as a unit.
+Require a valid parent for every non-null team ID.~CREATE TABLE staff(team_id INT ___ teams(id));|REFERENCES|UNIQUE|CHECK|DEFAULT|REFERENCES declares a foreign key to the parent key.
+Which constraint specifically prevents missing values?|NOT NULL|UNIQUE|DEFAULT|CHECK (x>0)|A CHECK accepts UNKNOWN. NOT NULL explicitly disallows missing values.
+CREATE TEMP TABLE t(x INT CHECK(x>0)); INSERT INTO t VALUES(NULL); SELECT COUNT(*) FROM t;|1|0|NULL|Error|The check is UNKNOWN for NULL, so it passes.
+Reject any negative price.~CREATE TABLE items(price NUMERIC ___ (price>=0));|CHECK|DEFAULT|UNIQUE|KEY|CHECK rejects rows for which the condition is false.
+@Normalization and DDL
+Which design best models many students taking many courses?|Enrollment table with student and course keys|Comma-separated student IDs|One column per course|One course per student|A junction table stores one row per relationship and avoids repeating groups.
+CREATE TEMP TABLE enrollment(s INT,c INT,PRIMARY KEY(s,c)); INSERT INTO enrollment VALUES(1,1),(1,2); SELECT COUNT(*) FROM enrollment;|2|1|0|Error|The key pairs differ even though the student ID repeats.
+Add a column to an existing table.~___ books ADD COLUMN isbn TEXT;|ALTER TABLE|CREATE TABLE|DROP TABLE|UPDATE|ALTER TABLE changes the structure of an existing table.
+Which normal form removes partial dependencies of non-prime attributes on candidate keys after 1NF?|2NF|1NF|Unnormalized form|Only 5NF|2NF requires full dependency on each candidate key. 3NF further addresses transitive dependencies.
+CREATE TEMP TABLE t(id INT); INSERT INTO t VALUES(1); TRUNCATE t; SELECT COUNT(*) FROM t;|0|1|NULL|Error|TRUNCATE empties the table while leaving the definition available.
+Remove the entire table definition.~___ TABLE old_logs;|DROP|DELETE|TRUNCATE|REMOVE|DROP removes the object itself.
+@INSERT and UPDATE
+What does RETURNING expose after an INSERT?|Values from inserted rows|The query plan|All existing rows|Only index names|RETURNING can report generated keys and defaults directly.
+CREATE TEMP TABLE t(x INT DEFAULT 7); INSERT INTO t DEFAULT VALUES RETURNING x;|7|0|NULL|Error|DEFAULT VALUES uses the declared default.
+Supply a row of literal values.~INSERT INTO books(id,title) ___ (1,'SQL');|VALUES|SET|FROM|INTO|VALUES supplies entries in the target column order.
+What happens when an UPDATE has no WHERE clause on an ordinary writable table?|All rows are targeted|Only the first row changes|Only NULL rows change|Syntax error|WHERE restricts the affected rows. Omitting it targets every row.
+CREATE TEMP TABLE t(id INT PRIMARY KEY,n INT); INSERT INTO t VALUES(1,4); INSERT INTO t VALUES(1,3) ON CONFLICT(id) DO UPDATE SET n=t.n+EXCLUDED.n RETURNING n;|7|4|3|Error|The existing value is 4. EXCLUDED holds the proposed 3.
+Remove only cancelled orders.~___ FROM orders WHERE status='cancelled';|DELETE|DROP|TRUNCATE|REMOVE|DELETE supports a row predicate.
+#Production SQL
+@Views and indexes
+What is stored by a regular view?|A query definition|A permanent snapshot of result rows|A second database|A unique index|A regular view evaluates its defining query when read.
+CREATE TEMP TABLE t(n INT); CREATE TEMP VIEW v AS SELECT * FROM t; INSERT INTO t VALUES(3); SELECT COUNT(*) FROM v;|1|0|3|Error|The new row is visible through the regular view.
+Recompute a stored view snapshot.~___ MATERIALIZED VIEW totals;|REFRESH|UPDATE|RELOAD|ALTER|REFRESH replaces materialized results with a fresh query result.
+What is a common cost of extra indexes?|More storage and write work|Loss of all constraints|Queries cannot sort|Automatic duplicate removal|Changes to indexed data require index maintenance.
+CREATE TEMP TABLE t(email TEXT); CREATE UNIQUE INDEX ux ON t(LOWER(email)); INSERT INTO t VALUES('Hi'),('hi');|Error|Two rows inserted|One row inserted|No effect|Both expressions evaluate to hi and conflict in the unique index.
+Inspect a query plan without executing the SELECT.~___ SELECT * FROM users WHERE id=5;|EXPLAIN|EXPLAIN ANALYZE|EXECUTE|ANALYZE|Plain EXPLAIN shows the planned operations. ANALYZE on EXPLAIN runs the statement.
+@Transactions and isolation
+Which ACID property makes a transaction all or nothing?|Atomicity|Consistency|Isolation|Durability|Atomicity prevents partial transaction results from being committed.
+BEGIN; CREATE TEMP TABLE t(x INT); COMMIT; BEGIN; INSERT INTO t VALUES(1); ROLLBACK; SELECT COUNT(*) FROM t;|0|1|NULL|Error|The table predates BEGIN. The inserted row is undone.
+Make changes permanent.~BEGIN; UPDATE items SET price=5 WHERE id=1; ___;|COMMIT|ROLLBACK|BEGIN|ABORT|COMMIT successfully ends the transaction and retains changes.
+What is a dirty read?|Reading another transaction's uncommitted data|Reading a row twice|Reading an index|Waiting on a lock|PostgreSQL prevents dirty reads even at its lowest isolation level.
+BEGIN; CREATE TEMP TABLE t(n INT); INSERT INTO t VALUES(1); SAVEPOINT s; INSERT INTO t VALUES(2); ROLLBACK TO s; SELECT COUNT(*) FROM t;|1|0|2|Error|Rolling back to s undoes only the second insert.
+Lock selected rows for a later update in this transaction.~SELECT * FROM accounts WHERE id=1 ___;|FOR UPDATE|WITH LOCKS|UPDATE|LOCK ROW|FOR UPDATE takes a row lock until the transaction ends.
+@Privileges and routines
+Which command removes an explicit privilege grant?|REVOKE|GRANT|DROP|DENY|REVOKE withdraws a grant. Other roles may still confer access.
+SELECT has_table_privilege(current_user,'pg_catalog.pg_class','SELECT');|true|false|NULL|Error|In a default PostgreSQL installation the catalog is readable by PUBLIC.
+Give a role read access only to this table, assuming no prior grants.~GRANT ___ ON books TO reader;|SELECT|ALL|INSERT|UPDATE|SELECT grants permission to read rows.
+Which object can automatically run a function after a row changes?|Trigger|View|Schema|Cursor|A trigger connects a table event to a function.
+CREATE FUNCTION pg_temp.twice(n int) RETURNS int LANGUAGE SQL AS 'SELECT n*2'; SELECT pg_temp.twice(6);|12|6|36|Error|The SQL function doubles its integer argument.
+Invoke a stored procedure.~___ refresh_sales();|CALL|SELECT|FUNCTION|RUN|PostgreSQL uses CALL for procedures and SELECT for scalar functions.
+@JSON and arrays
+Which PostgreSQL JSON operator extracts a field as text?|->>|->|@>|?|The double arrow returns SQL text. The single arrow preserves JSON.
+SELECT ('{"points":12}'::jsonb ->> 'points')::int + 3;|15|123|12|Error|The extracted text becomes an integer before addition.
+Expand an array into rows.~SELECT ___(ARRAY[2,4,6]);|UNNEST|ARRAY_AGG|LOWER|CARDINALITY|UNNEST emits one row for each element.
+What is the default lower bound of an array created with ARRAY[...]?|1|0|-1|Its length|PostgreSQL array constructors use one-based positions by default.
+SELECT (ARRAY[10,20,30])[2];|20|10|30|NULL|The second position contains 20.
+Test whether 4 matches at least one element.~SELECT 4 = ___(ARRAY[2,4,6]);|ANY|ALL|IN|EXISTS|ANY succeeds if at least one equality comparison is true.
+@Performance and safety
+Which approach keeps input values separate from SQL syntax?|Bound parameters|String concatenation|Removing spaces|Uppercasing input|A parameterized statement treats supplied values as data.
+PREPARE add_one(int) AS SELECT $1+1; EXECUTE add_one(4);|5|4|1|Error|EXECUTE supplies 4 for the first parameter.
+Name a reusable parameterized statement.~___ find_user(int) AS SELECT name FROM users WHERE id=$1;|PREPARE|EXECUTE|GRANT|DECLARE|PREPARE defines the statement and its parameter types.
+Which predicate directly supports a range scan on a plain B-tree index on created_at?|created_at >= DATE '2025-01-01'|EXTRACT(YEAR FROM created_at)=2025|created_at::text LIKE '2025%'|TO_CHAR(created_at,'YYYY')='2025'|Comparing the indexed column directly makes a range scan possible. The planner still chooses by cost.
+SELECT COUNT(*) FROM generate_series(1,10) t(n) WHERE n>=3 AND n<7;|4|5|3|7|The half-open range includes 3, 4, 5 and 6.
+Refresh planner statistics for a table.~___ orders;|ANALYZE|EXPLAIN|REINDEX|DESCRIBE|ANALYZE gathers statistics that help estimate result sizes.

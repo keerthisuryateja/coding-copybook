@@ -133,6 +133,7 @@ export function Header({
         CodeCopy
       </a>
       <a className="caption gate-link" href="./gate-pyqs/">GATE CSE</a>
+      <a className="caption gate-link" href="./sql/">SQL Quiz</a>
       <div className="popup language">
         <button
           aria-expanded={popup === 'language'}
