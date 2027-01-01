@@ -173,6 +173,7 @@ export function Catalog({
         </a>
         <span className="caption">{companyPractice ? cognizant : "All problems"}</span>
         <a className="gate-link" href="./gate-pyqs/">GATE CSE</a>
+        <a className="gate-link" href="./tg-eapcet/">TG EAPCET</a>
         <a className="gate-link" href="./sql/">SQL Quiz</a>
         <a className="gate-link" href="./interview-questions/">Interviews</a>
         <a className="gate-link" href="./confidence/">Confidence</a>

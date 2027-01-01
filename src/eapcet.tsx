@@ -1,0 +1,76 @@
+import { useEffect, useState, useMemo, useRef, type CSSProperties } from 'react'
+import { createRoot } from 'react-dom/client'
+import { BookOpen, CodeXml, ExternalLink, Menu, PanelLeftClose, PanelLeftOpen, PanelRightClose, PanelRightOpen, Search, ChevronLeft, ChevronRight, Sun, Moon } from 'lucide-react'
+import '@fontsource-variable/geist'
+import { ArchiveText } from './ArchiveText'
+import bank from './eapcet-questions.json'
+import paperList from './eapcet-papers.json'
+import './eapcet.css'
+type Q={id:string; paper:string; number:number; sourceId:string; page:number; subject:string; chapter:string; topic:string; stem:string; options:string[]; answer:number; principle:string; steps:string[]; disputed?:boolean}
+type Paper={id:string; label:string; year:number; total:number; source?:string; reader:string}
+const questions=bank as Q[], papers=paperList as Paper[]
+const topics=['Mathematics','Physics','Chemistry']
+const base=import.meta.env.BASE_URL
+const readLS=<T,>(k:string,d:T):T=>{try{return JSON.parse(localStorage.getItem('eapcet-'+k)||'null')??d}catch{return d}}
+const useLocal=<T,>(k:string,d:T)=>{const [v,set]=useState<T>(()=>readLS(k,d));useEffect(()=>{try{localStorage.setItem('eapcet-'+k,JSON.stringify(v))}catch{}},[k,v]);return [v,set] as const}
+function App(){
+ const [mode,setMode]=useLocal<'topic'|'paper'>('mode','topic')
+ const [read,setRead]=useLocal<string[]>('read',[])
+ const [answers,setAnswers]=useLocal<Record<string,number>>('answers',{})
+ const [light,setLight]=useLocal('light',false)
+ const [hidden,setHidden]=useLocal('sidebar',false)
+ const [exHidden,setExHidden]=useLocal('explanation',false)
+ const [width,setWidth]=useLocal('width',310)
+ const [mobile,setMobile]=useState(false)
+ const [paperId,setPaperId]=useLocal('paper',papers[0].id)
+ const [query,setQuery]=useState('')
+ const [showScore,setShowScore]=useState(false)
+ const [id,setId]=useState(location.hash.replace('#/','')||questions[0]?.id)
+ const [closed,setClosed]=useState<string[]>([])
+ const mainRef=useRef<HTMLElement>(null)
+ const p=papers.find(p=>p.id===paperId)||papers[0]
+ const filtered=useMemo(()=>questions.filter(q=>(mode==='topic'||q.paper===p.id)&&[q.subject,q.chapter,q.topic,q.stem,q.number.toString(),papers.find(p=>p.id===q.paper)?.label].join(' ').toLowerCase().includes(query.toLowerCase())),[mode,p.id,query])
+ const ordered=useMemo(()=>mode==='paper'?[...filtered].sort((a,b)=>a.number-b.number):[...filtered].sort((a,b)=>topics.indexOf(a.subject)-topics.indexOf(b.subject)||a.chapter.localeCompare(b.chapter)||a.topic.localeCompare(b.topic)||b.paper.localeCompare(a.paper)||a.number-b.number),[filtered,mode])
+ const item=ordered.find(q=>q.id===id)||ordered[0]
+ const pos=item?ordered.indexOf(item):-1
+ const paper=papers.find(p=>p.id===item?.paper)
+ const paperCount=questions.filter(q=>q.paper===p.id).length
+ const nAttempt=ordered.filter(q=>answers[q.id]!==undefined).length
+ const nRight=ordered.filter(q=>!q.disputed&&answers[q.id]===q.answer).length
+ const totalScorable=ordered.filter(q=>!q.disputed).length
+ const allRead=questions.filter(q=>read.includes(q.id)).length
+ function go(q:Q){setId(q.id);location.hash='/'+q.id;setMobile(false);mainRef.current?.scrollTo({top:0})}
+ useEffect(()=>{const f=()=>setId(location.hash.replace('#/',''));window.addEventListener('hashchange',f);return()=>window.removeEventListener('hashchange',f)},[])
+ function toggle(key:string){setClosed(v=>v.includes(key)?v.filter(x=>x!==key):[...v,key])}
+ function switchMode(v:'topic'|'paper'){setMode(v);setQuery('');setShowScore(false);if(v==='paper'&&item)setPaperId(item.paper)}
+ function box(q:Q,n:number){return <button key={q.id} title={`${papers.find(p=>p.id===q.paper)?.label} · Q${q.number}`} aria-label={`Question ${n}`} aria-current={item?.id===q.id?'true':undefined} className={'ep-box '+((mode==='topic'?read.includes(q.id):answers[q.id]!==undefined)?'done':'')} onClick={()=>go(q)}>{n}</button>}
+ function tree(title:string,qs:Q[],level=0,key=title){return <section className={'ep-tree ep-level'+level} key={key}><button className="ep-branch" aria-expanded={!closed.includes(key)} onClick={()=>toggle(key)}><span className="ep-arrow">{closed.includes(key)?'›':'⌄'}</span><strong>{title}</strong><small>{mode==='topic'&&qs.some(q=>read.includes(q.id))?`${qs.filter(q=>read.includes(q.id)).length}/`:''}{qs.length}</small></button>{!closed.includes(key)&&<div className="ep-children">{level<2?Array.from(new Set(qs.map(q=>level===0?q.chapter:q.topic))).sort().map(t=>tree(t,qs.filter(q=>(level===0?q.chapter:q.topic)===t),level+1,key+'/'+t)):<div className="ep-grid">{qs.map((q,i)=>box(q,i+1))}</div>}</div>}</section>}
+ const paperUrl=paper?.source?paper.source+'#page='+item?.page:paper?.reader
+ return <div className={'ep-app'+(light?' light':'')} style={{'--ep-side':width+'px'} as CSSProperties}>
+ <header><button className="ep-mobile" aria-label="Open navigation" onClick={()=>setMobile(!mobile)}><Menu/></button><a className="ep-brand" href={base}><CodeXml/> CodeCopy</a><button className="ep-desktop" title={hidden?'Show question sidebar':'Hide question sidebar'} onClick={()=>setHidden(!hidden)}>{hidden?<PanelLeftOpen/>:<PanelLeftClose/>}</button><div className="ep-appname">TG EAPCET <span>Engineering</span></div><button aria-label="Toggle theme" title="Toggle theme" onClick={()=>setLight(!light)}>{light?<Moon/>:<Sun/>}</button></header>
+ <div className={'ep-layout'+(hidden?' ep-hide':'')}>
+ {mobile&&<button className="ep-overlay" aria-label="Close navigation" onClick={()=>setMobile(false)}/>}
+ <aside className={'ep-sidebar'+(mobile?' ep-open':'')}>
+ <div className="ep-tabs"><button className={mode==='topic'?'active':''} onClick={()=>switchMode('topic')}>By topic</button><button className={mode==='paper'?'active':''} onClick={()=>switchMode('paper')}>By paper</button></div>
+ <label className="ep-search"><Search size={17}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search topics or questions" aria-label="Search topics or questions"/></label>
+ {mode==='topic'?<><p className="ep-muted">{allRead} of {questions.length} read</p><progress max={questions.length||1} value={allRead}/></>:<><select value={p.id} aria-label="Select exam paper" onChange={e=>{setPaperId(e.target.value);setShowScore(false);setQuery('')}}>{papers.map(p=><option key={p.id} value={p.id}>{p.label} ({questions.filter(q=>q.paper===p.id).length}/{p.total})</option>)}</select><p className="ep-muted">{nAttempt} of {paperCount} available attempted · {p.total} in original</p><progress max={paperCount||1} value={nAttempt}/><button className="ep-score" onClick={()=>setShowScore(v=>!v)}>{showScore?'Hide score':'Check score'}</button>{showScore&&<p className="ep-muted" role="status">{nRight} correct / {totalScorable} available scorable questions. Unverified/disputed excluded.</p>}<a className="ep-source" href={p.reader} target="_blank" rel="noreferrer">Original paper (contains key) ↗</a></>}
+ <div className="ep-nav">{mode==='topic'?topics.filter(s=>ordered.some(q=>q.subject===s)).map(s=>tree(s,ordered.filter(q=>q.subject===s))):topics.map(s=>{const arr=ordered.filter(q=>q.subject===s);return arr.length?<section key={s}><h3>{s} <small>{arr.length}</small></h3><div className="ep-grid">{arr.map(q=>box(q,q.number))}</div></section>:null})}</div>
+ <details className="ep-archive"><summary>Previous paper archive</summary>{papers.map(p=><a key={p.id} href={p.reader} target="_blank" rel="noreferrer">{p.label} ↗</a>)}<a href="https://admission.aglasem.com/tg-eamcet-previous-year-question-paper/" target="_blank" rel="noreferrer">2018–2026 paper archive ↗</a></details>
+ <a className="ep-source" href="https://eapcet.tgche.ac.in/" target="_blank" rel="noreferrer">Official TG EAPCET portal ↗</a>
+ <div className="ep-resizer" title="Drag to resize; double click to reset" onDoubleClick={()=>setWidth(310)} onPointerDown={e=>{e.currentTarget.setPointerCapture(e.pointerId);const el=e.currentTarget;const f=(ev:PointerEvent)=>setWidth(Math.max(220,Math.min(540,ev.clientX)));const done=()=>{el.removeEventListener('pointermove',f);el.removeEventListener('pointerup',done);el.removeEventListener('pointercancel',done)};el.addEventListener('pointermove',f);el.addEventListener('pointerup',done);el.addEventListener('pointercancel',done)}}/>
+ </aside>
+ <main ref={mainRef} className="ep-main">
+ <div className="ep-top"><span>{mode==='topic'?'Topic study':'Paper practice'} · {questions.length} worked PYQs available</span><span>2026 pattern: 160 Q · 180 min · +1 / 0</span></div>
+ {!item?<section className="ep-card"><h1>{query?'No matching questions':'Paper not yet indexed'}</h1><p>{query?'Try another search.':'Use the original PDF while the question-by-question bank is being prepared. Its answer markers are visible.'}</p><a href={p.reader} target="_blank" rel="noreferrer">Open original paper ↗</a></section>:<>
+ <div className="ep-crumb">{item.subject} / {item.chapter} / {item.topic}<div>{mode==='topic'&&<button aria-label={exHidden?'Show explanation':'Hide explanation'} onClick={()=>setExHidden(!exHidden)}>{exHidden?<PanelRightOpen/>:<PanelRightClose/>} Explanation</button>}</div></div>
+ <div className={'ep-panels'+(mode==='paper'||exHidden?' one':'')}>
+ <article className="ep-card"><h1>Question {item.number}</h1><p className="ep-muted">{paper?.label} · MCQ · 1 mark</p><div className="ep-stem"><ArchiveText text={item.stem}/></div><div className="ep-options">{item.options.map((o,i)=>{const correct=mode==='topic'&&!item.disputed&&item.answer===i;const selected=mode==='paper'&&answers[item.id]===i;return <button key={i} className={'ep-option'+(correct?' correct':'')+(selected?' selected':'')} disabled={mode==='topic'} onClick={()=>setAnswers(a=>({...a,[item.id]:i}))}><span className="ep-letter">{'ABCD'[i]}</span><span><ArchiveText text={o}/></span>{correct&&<small>Correct</small>}</button>})}</div>
+ <div className="ep-actions">{mode==='topic'?<button className={read.includes(item.id)?'ep-read on':'ep-read'} onClick={()=>setRead(a=>a.includes(item.id)?a.filter(x=>x!==item.id):[...a,item.id])}>{read.includes(item.id)?'Marked as read':'Mark as read'}</button>:<button onClick={()=>setAnswers(a=>{const b={...a};delete b[item.id];return b})}>Clear answer</button>}<button disabled={pos<=0} onClick={()=>go(ordered[pos-1])}><ChevronLeft size={16}/> Previous</button><button disabled={pos>=ordered.length-1} onClick={()=>go(ordered[pos+1])}>Next <ChevronRight size={16}/></button></div>
+ <p className="ep-origin">Question wording independently restated from source paper. <span>ID {item.sourceId}</span>{mode==='topic'&&paperUrl&&<a href={paperUrl} target="_blank" rel="noreferrer">View source <ExternalLink size={13}/></a>}</p>
+ </article>
+ {mode==='topic'&&!exHidden&&<aside className="ep-card ep-solution"><h2><BookOpen size={20}/> Explanation</h2><div className="ep-key"><span>{item.disputed?'Disputed master-paper answer':'Master-paper key · independently checked'}</span><strong>{item.disputed?'See caveat below':`${'ABCD'[item.answer]}. `} {!item.disputed&&<ArchiveText text={item.options[item.answer]}/>}</strong></div><h3>Formula / concept</h3><div className="ep-formula"><ArchiveText text={item.principle}/></div><h3>Worked solution</h3><ol>{item.steps.map((s,i)=><li key={i}><ArchiveText text={s}/></li>)}</ol>{paperUrl&&<a className="ep-source" href={paperUrl} target="_blank" rel="noreferrer">View marked original PDF ↗</a>}</aside>}
+ </div></>}
+ <footer>Independent learning resource · Engineering (MPC) · Coverage grows by verified batches. Not affiliated with TGCHE. Questions and formulas are organized by 2026 syllabus topics; 2027 changes await official publication.</footer>
+ </main></div></div>
+}
+createRoot(document.getElementById('root')!).render(<App/>)

@@ -1,0 +1,777 @@
+[
+  {
+    "id": "2026-05-11-s2/1",
+    "paper": "2026-05-11-s2",
+    "number": 1,
+    "sourceId": "1051311761",
+    "page": 1,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Functions and domains",
+    "stem": "Find the sum of the integer values of x for which $f(x)=\\sqrt{\\log_{1/3}((9x-30)/(x-26))}$ is real.",
+    "options": [
+      "6",
+      "9",
+      "12",
+      "10"
+    ],
+    "answer": 0,
+    "principle": "For a logarithm with base between 0 and 1, log is nonnegative exactly when its argument lies in (0,1].",
+    "steps": [
+      "Require $0<(9x-30)/(x-26)\\leq1$.",
+      "Positive ratio gives x<10/3 or x>26.",
+      "Ratio ≤1 gives $(8x-4)/(x-26)\\leq0$, so 1/2≤x<26.",
+      "Intersection: [1/2,10/3). Integers 1, 2, 3; sum=6."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/2",
+    "paper": "2026-05-11-s2",
+    "number": 2,
+    "sourceId": "1051311762",
+    "page": 2,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Functions and domains",
+    "stem": "A linear polynomial f satisfies $f(ax+by)=af(x)+bf(y)$ for every real x,y. Given f(0)=7 and f′(0)=5, compute $(f(1)+f(-1))/(a+b)$.",
+    "options": [
+      "10",
+      "12",
+      "2",
+      "14"
+    ],
+    "answer": 3,
+    "principle": "Substitute x=y=0 and use the form f(x)=px+q.",
+    "steps": [
+      "f(0)=(a+b)f(0). Since f(0)=7, a+b=1.",
+      "f(x)=5x+7. So f(1)=12 and f(-1)=2.",
+      "The quotient is (12+2)/1=14."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/3",
+    "paper": "2026-05-11-s2",
+    "number": 3,
+    "sourceId": "1051311763",
+    "page": 2,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Sequences and series",
+    "stem": "Evaluate the first n terms of $\\frac1{1\\cdot6}+\\frac1{6\\cdot11}+\\frac1{11\\cdot16}+\\cdots$.",
+    "options": [
+      "$\\frac{n}{5n+1}$",
+      "$\\frac{5}{5n+1}$",
+      "$\\frac{5n}{5n+1}$",
+      "$\\frac{n}{5(5n+1)}$"
+    ],
+    "answer": 0,
+    "principle": "Partial fractions: $1/[t(t+5)]=(1/5)(1/t-1/(t+5))$.",
+    "steps": [
+      "The kth term is $\\frac15(\\frac1{5k-4}-\\frac1{5k+1})$.",
+      "Adjacent terms cancel. Sum = $\\frac15(1-\\frac1{5n+1})$.",
+      "Simplify to $n/(5n+1)$."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/4",
+    "paper": "2026-05-11-s2",
+    "number": 4,
+    "sourceId": "1051311764",
+    "page": 3,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Matrices and determinants",
+    "stem": "For $P=\\begin{pmatrix}1&2&1\\\\1&0&1\\\\0&1&2\\end{pmatrix}$ and $A=\\operatorname{adj}(-2\\operatorname{adj}(P^{-1}))$, determine det A.",
+    "options": [
+      "−1/4",
+      "1/4",
+      "3/4",
+      "2/3"
+    ],
+    "answer": 1,
+    "principle": "For a 3×3 invertible matrix M, det(adj M)=(det M)² and det(kM)=k³ det M.",
+    "steps": [
+      "Expand det P=−1−4+1=−4.",
+      "det(P⁻¹)=−1/4, so det(adj P⁻¹)=1/16.",
+      "det(−2 adj(P⁻¹))=−8/16=−1/2.",
+      "Square this determinant: det A=1/4."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/5",
+    "paper": "2026-05-11-s2",
+    "number": 5,
+    "sourceId": "1051311765",
+    "page": 3,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Matrices and determinants",
+    "stem": "Let $A=\\begin{pmatrix}0&0&1\\\\0&1&0\\\\1&0&0\\end{pmatrix}$ and $B=\\begin{pmatrix}x&y&z\\\\l&m&n\\\\p&q&r\\end{pmatrix}$. If $(A^2B+A^4B)^{-1}=\\frac12\\begin{pmatrix}1&2&-1\\\\0&1&2\\\\1&0&1\\end{pmatrix}$, find xyz−lmn−pqr.",
+    "options": [
+      "37/216",
+      "45/8",
+      "1",
+      "0"
+    ],
+    "answer": 3,
+    "principle": "A reverses the first and third rows, so A²=A⁴=I. The equation reduces to B⁻¹=M.",
+    "steps": [
+      "Let M be the 3×3 matrix shown. Then (2B)⁻¹=M/2, hence B=M⁻¹.",
+      "Using cofactors or row reduction, $B=\\frac16\\begin{pmatrix}1&-2&5\\\\2&2&-2\\\\-1&2&1\\end{pmatrix}$.",
+      "xyz=−10/216, lmn=−8/216, pqr=−2/216.",
+      "Difference=(−10+8+2)/216=0."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/6",
+    "paper": "2026-05-11-s2",
+    "number": 6,
+    "sourceId": "1051311766",
+    "page": 4,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Matrices and determinants",
+    "stem": "Nonsingular A and P obey det A=det P=4 and det(A+4I)=14. Evaluate $\\frac{\\det(P^{-1}AP+\\det(A)I)}{\\det A+\\det P-1}$.",
+    "options": [
+      "7/2",
+      "2",
+      "14",
+      "29/7"
+    ],
+    "answer": 1,
+    "principle": "Similar matrices have the same determinant: $P^{-1}(A+4I)P=P^{-1}AP+4I$.",
+    "steps": [
+      "The numerator is det(A+4I)=14 because det P cancels det(P⁻¹).",
+      "The denominator is 4+4−1=7.",
+      "Result 14/7=2."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/7",
+    "paper": "2026-05-11-s2",
+    "number": 7,
+    "sourceId": "1051311767",
+    "page": 4,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Linear equations",
+    "stem": "The equations x−2y+z=−4, 6x+y+kz=15, and 39x−13y+hz=39 have infinitely many solutions. Find the h-axis intercept of the locus of (h,k).",
+    "options": [
+      "39",
+      "12",
+      "9",
+      "13"
+    ],
+    "answer": 2,
+    "principle": "A dependent third augmented row must be a linear combination of the independent first two rows.",
+    "steps": [
+      "Let row3=u row1+v row2. From x and y: u+6v=39 and −2u+v=−13.",
+      "Solving gives u=9,v=5. The RHS also agrees: −36+75=39.",
+      "Thus h=9+5k. At k=0 the h-coordinate is 9."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/8",
+    "paper": "2026-05-11-s2",
+    "number": 8,
+    "sourceId": "1051311768",
+    "page": 5,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "If z≠0 and $\\lvert9z+1/z\\rvert=8$, determine the largest attainable modulus of z.",
+    "options": [
+      "1/8",
+      "2/5",
+      "7/2",
+      "1"
+    ],
+    "answer": 3,
+    "principle": "Reverse triangle inequality gives $\\lvert9z+1/z\\rvert\\geq\\lvert9r-1/r\\rvert$, r=modulus of z.",
+    "steps": [
+      "Thus 9r−1/r≤8, or 9r²−8r−1≤0.",
+      "Positive root=(8+10)/18=1, hence r≤1.",
+      "Equality occurs at z=i: 9i+1/i=8i. Maximum r=1."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/9",
+    "paper": "2026-05-11-s2",
+    "number": 9,
+    "sourceId": "1051311769",
+    "page": 5,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "The source describes the locus $\\operatorname{Re}((z+4)/(2z-5))+\\operatorname{Re}((\\bar z+4)/(2\\bar z-5))=4$ as meeting the real axis at two points. What is the sum of their real coordinates according to the offered choices?",
+    "options": [
+      "0",
+      "5/4",
+      "43/6",
+      "53/7"
+    ],
+    "answer": 2,
+    "principle": "On the real axis z=x and the two fractions are equal. Exclude x=5/2 because the denominators vanish.",
+    "steps": [
+      "For real x, solve $2(x+4)/(2x-5)=4$. This gives 2x+8=8x−20, so x=14/3.",
+      "The algebraic circle obtained by clearing the denominator also includes x=5/2 as a limiting point, but this point is not in the original relation.",
+      "Adding 14/3+5/2 gives 43/6, the marked master-paper choice. Strictly, the relation has only one real-axis intersection because x=5/2 is undefined. Treat as disputed."
+    ],
+    "disputed": true
+  },
+  {
+    "id": "2026-05-11-s2/10",
+    "paper": "2026-05-11-s2",
+    "number": 10,
+    "sourceId": "1051311770",
+    "page": 6,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "Let α be a common root of $x^{2026}+x^{1964}+1=0$ and $x^3+2x^2+2x+1=0$. Find the sum of the non-real roots of $z^3=\\alpha^3$.",
+    "options": [
+      "2+3i",
+      "$-\\frac12+\\frac{\\sqrt3}{2}i$",
+      "1",
+      "−1"
+    ],
+    "answer": 3,
+    "principle": "Factor the cubic into $(x+1)(x^2+x+1)$. The non-real cube roots of unity satisfy 1+ω+ω²=0.",
+    "steps": [
+      "α=−1 fails the first equation (both exponents are even, giving 3). Thus α is ω or ω².",
+      "Both have α³=1; the two exponents reduce to 1 and 2 mod 3.",
+      "The non-real roots of z³=1 sum to ω+ω²=−1."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/11",
+    "paper": "2026-05-11-s2",
+    "number": 11,
+    "sourceId": "1051311771",
+    "page": 6,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "For the usual non-real cube root of unity $\\omega=\\cos(2\\pi/3)+i\\sin(2\\pi/3)$, which is a fifth root of ω?",
+    "options": [
+      "$\\operatorname{cis}(4\\pi/3)$",
+      "$\\operatorname{cis}(7\\pi/15)$",
+      "$\\operatorname{cis}(11\\pi/15)$",
+      "$\\operatorname{cis}(9\\pi/15)$"
+    ],
+    "answer": 0,
+    "principle": "De Moivre: cis(θ)⁵=cis(5θ). We need 5θ≡2π/3 mod 2π.",
+    "steps": [
+      "A gives 20π/3 = 2π/3 modulo 2π.",
+      "B gives 7π/3 ≡π/3; C gives 11π/3 ≡5π/3; D gives 3π≡π.",
+      "Only A works."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/12",
+    "paper": "2026-05-11-s2",
+    "number": 12,
+    "sourceId": "1051311772",
+    "page": 7,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Quadratic equations",
+    "stem": "The polynomials ax²+2bx+3c and 3x²+8x+15 share a root, where a,b,c are the sides of triangle ABC. Find cos 2A+cos 2B+cos 2C.",
+    "options": [
+      "2",
+      "1",
+      "−2",
+      "−1"
+    ],
+    "answer": 3,
+    "principle": "A real-coefficient quadratic sharing one non-real root must also share the conjugate root, hence be proportional.",
+    "steps": [
+      "The second polynomial has discriminant 64−180=−116<0.",
+      "Compare coefficients a:2b:3c=3:8:15, so a:b:c=3:4:5.",
+      "The triangle is right angled. The other two angles sum to 90°, so their double-angle cosines cancel. cos 180°=−1."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/13",
+    "paper": "2026-05-11-s2",
+    "number": 13,
+    "sourceId": "1051311773",
+    "page": 7,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Quadratic equations",
+    "stem": "The real roots of x²−ax+b=0 have sum smaller than their product, with a>0. Which interval contains all possible b?",
+    "options": [
+      "$(4,\\infty)$",
+      "$(-\\infty,0)\\cup(4,\\infty)$",
+      "$(-\\infty,1)\\cup(2,\\infty)$",
+      "$(1,3)$"
+    ],
+    "answer": 0,
+    "principle": "Vieta: sum=a, product=b. Real roots require a²−4b≥0.",
+    "steps": [
+      "Given a<b and a>0, we get a²≥4b>4a.",
+      "Divide by a>0: a>4, and b>a>4.",
+      "Every b>4 is attainable by choosing a between 2√b and b. Hence (4,∞)."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/14",
+    "paper": "2026-05-11-s2",
+    "number": 14,
+    "sourceId": "1051311774",
+    "page": 7,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Theory of equations",
+    "stem": "If α, β, 5 are roots of $x^3-ax+a=(\\sin^2x+\\cos^4x)/(\\cos^2x+\\sin^4x)$, obtain a(α+β).",
+    "options": [
+      "−150",
+      "−155",
+      "75",
+      "105"
+    ],
+    "answer": 1,
+    "principle": "The numerator and denominator of the trigonometric ratio are identical: each equals $1-\\sin^2x\\cos^2x$.",
+    "steps": [
+      "The denominator is positive, so the equation becomes x³−ax+a−1=0.",
+      "Use root 5: 125−5a+a−1=0, giving a=31.",
+      "By Vieta, α+β+5=0. Product a(α+β)=31(−5)=−155."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/15",
+    "paper": "2026-05-11-s2",
+    "number": 15,
+    "sourceId": "1051311775",
+    "page": 8,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Theory of equations",
+    "stem": "The roots of $x^3-ax^2+bx+1=0$ are each decreased by h. The transformed equation is $9x^3+(9+a^3/3)=0$. Find ah.",
+    "options": [
+      "b",
+      "1",
+      "$a^2+b$",
+      "$a^2/3$"
+    ],
+    "answer": 0,
+    "principle": "Diminishing roots by h means substitute x+h into the original polynomial. Match coefficients.",
+    "steps": [
+      "The x² coefficient after substitution is 3h−a. It vanishes, so h=a/3.",
+      "The x coefficient is 3h²−2ah+b. Set it to zero.",
+      "Using h=a/3 gives b=a²/3=ah."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/16",
+    "paper": "2026-05-11-s2",
+    "number": 16,
+    "sourceId": "1051311776",
+    "page": 8,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Counting and divisibility",
+    "stem": "Count the positive odd divisors of 24!.",
+    "options": [
+      "23450",
+      "23",
+      "10560",
+      "76954"
+    ],
+    "answer": 2,
+    "principle": "Prime factorization of n!: exponent of p is $\\sum_{k\\ge1}\\lfloor n/p^k\\rfloor$. Odd divisors use no factor 2.",
+    "steps": [
+      "The odd-prime exponents in 24! are 3:10, 5:4, 7:3, 11:2, 13:1, 17:1, 19:1, 23:1.",
+      "Multiply (exponent+1) for each odd prime: 11×5×4×3×2⁴.",
+      "Result 10560."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/81",
+    "paper": "2026-05-11-s2",
+    "number": 81,
+    "sourceId": "1051311841",
+    "page": 40,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Fundamental forces",
+    "stem": "Which of the four fundamental interactions acts universally between ordinary objects with mass-energy?",
+    "options": [
+      "Electromagnetic",
+      "Strong nuclear",
+      "Weak nuclear",
+      "Gravitational"
+    ],
+    "answer": 3,
+    "principle": "All mass-energy gravitates. The other interactions have specific charges or particle couplings.",
+    "steps": [
+      "A: electromagnetic force acts on electric charge and magnetic moments, not every object universally.",
+      "B: strong force binds quarks and nucleons, chiefly short range at nuclear scales.",
+      "C: weak interaction causes processes such as beta decay and is short range.",
+      "D: gravity couples to mass-energy and acts between macroscopic objects, correct."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/82",
+    "paper": "2026-05-11-s2",
+    "number": 82,
+    "sourceId": "1051311842",
+    "page": 40,
+    "subject": "Physics",
+    "chapter": "Units and measurement",
+    "topic": "Dimensional analysis",
+    "stem": "A force depends on distance x as $F=A/(B+x^{1.5})$. If [AB]=[MᵃLᵇTᶜ], find a+b+c.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "principle": "Terms added in an equation must have the same dimensions.",
+    "steps": [
+      "[B]=L^(3/2). [A]=[F][B]=ML^(5/2)T⁻².",
+      "[AB]=ML⁴T⁻². Therefore a=1,b=4,c=−2.",
+      "Sum=1+4−2=3."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/83",
+    "paper": "2026-05-11-s2",
+    "number": 83,
+    "sourceId": "1051311843",
+    "page": 41,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Relative motion",
+    "stem": "A swimmer moves at 18 km/h relative to still water. A river flows at 10.8 km/h. Find average speed for 120 m downstream followed by 90 m upstream.",
+    "options": [
+      "3 m/s",
+      "3.5 m/s",
+      "4 m/s",
+      "4.5 m/s"
+    ],
+    "answer": 1,
+    "principle": "Downstream speed=u+v; upstream speed=u−v. Average speed=total distance/total time.",
+    "steps": [
+      "Convert: u=5 m/s, v=3 m/s. Speeds 8 and 2 m/s.",
+      "Times: 120/8=15 s; 90/2=45 s.",
+      "Average=(120+90)/(15+45)=210/60=3.5 m/s."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/84",
+    "paper": "2026-05-11-s2",
+    "number": 84,
+    "sourceId": "1051311844",
+    "page": 41,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Projectile motion",
+    "stem": "A body is launched from 5 m above ground at 28 m/s and 30° above horizontal. With g=10 m/s², find horizontal travel when its height is 2 m.",
+    "options": [
+      "$126\\sqrt3$ m",
+      "$21\\sqrt3$ m",
+      "$42\\sqrt3$ m",
+      "$28\\sqrt3$ m"
+    ],
+    "answer": 2,
+    "principle": "Resolve velocity: $u_y=u\\sin\\theta$, $u_x=u\\cos\\theta$. Vertical displacement $s=u_yt-gt^2/2$.",
+    "steps": [
+      "u_y=14 m/s, u_x=14√3 m/s. Vertical displacement −3 m.",
+      "−3=14t−5t², so 5t²−14t−3=0. Positive root t=3 s.",
+      "Horizontal distance=(14√3)×3=42√3 m."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/85",
+    "paper": "2026-05-11-s2",
+    "number": 85,
+    "sourceId": "1051311845",
+    "page": 42,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Friction",
+    "stem": "A block starts from rest on a 45° incline. With kinetic friction coefficient 0.2 it takes 3 s to slide the full length. What is the time when coefficient becomes 0.8, all else unchanged?",
+    "options": [
+      "6 s",
+      "9 s",
+      "7.5 s",
+      "4.5 s"
+    ],
+    "answer": 0,
+    "principle": "Sliding acceleration $a=g(\\sin\\theta-\\mu_k\\cos\\theta)$. For fixed distance from rest, t∝1/√a.",
+    "steps": [
+      "At 45°, sin=cos. Acceleration is proportional to 1−μ.",
+      "Ratio a₁/a₂=0.8/0.2=4.",
+      "t₂=t₁√4=6 s (assuming sliding begins)."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/86",
+    "paper": "2026-05-11-s2",
+    "number": 86,
+    "sourceId": "1051311846",
+    "page": 42,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Work and energy",
+    "stem": "The work required to double speed from 15 m/s is K times that required to double speed from 10 m/s for the same body. What is K?",
+    "options": [
+      "2.75",
+      "2.25",
+      "3.25",
+      "3.75"
+    ],
+    "answer": 1,
+    "principle": "Work-energy theorem: $W=\\frac12m((2v)^2-v^2)=\\frac32mv^2$.",
+    "steps": [
+      "The mass and constant factor cancel in the ratio.",
+      "K=(15/10)²=2.25."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/87",
+    "paper": "2026-05-11-s2",
+    "number": 87,
+    "sourceId": "1051311847",
+    "page": 42,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Elastic collisions",
+    "stem": "A steel sphere of diameter 2 cm hits a stationary steel sphere of radius 2 cm head-on elastically. Find the fraction of the first sphere’s initial kinetic energy transferred to the larger sphere.",
+    "options": [
+      "16/27",
+      "16/9",
+      "8/9",
+      "32/81"
+    ],
+    "answer": 3,
+    "principle": "For a head-on elastic collision with m₂ initially at rest, transferred fraction $4m_1m_2/(m_1+m_2)^2$.",
+    "steps": [
+      "The smaller radius is 1 cm, larger 2 cm. Same density, volume∝r³, so m₂=8m₁.",
+      "Fraction=4×8/(1+8)²=32/81."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/88",
+    "paper": "2026-05-11-s2",
+    "number": 88,
+    "sourceId": "1051311848",
+    "page": 43,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Centre of mass",
+    "stem": "Two touching solid spheres have radii 10 cm and 5 cm. The smaller material has twice the density of the larger. Locate the centre of mass measured from the smaller sphere’s centre.",
+    "options": [
+      "6 cm",
+      "9 cm",
+      "12 cm",
+      "8 cm"
+    ],
+    "answer": 2,
+    "principle": "Mass∝density×radius³. For two point centres at 0 and d, COM distance from smaller is $m_Ld/(m_L+m_S)$.",
+    "steps": [
+      "Mass ratio large:small=10³:(2×5³)=4:1.",
+      "Centre separation=10+5=15 cm.",
+      "Distance from smaller=4×15/(4+1)=12 cm."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/121",
+    "paper": "2026-05-11-s2",
+    "number": 121,
+    "sourceId": "1051311881",
+    "page": 59,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Atomic structure",
+    "stem": "Three metals A,B,C have work functions 2.25, 2.42, 3.6 eV. Illuminate all with λ=330 nm (h=6.6×10⁻³⁴ J s, c=3×10⁸ m/s). Compare their emitted electrons’ maximum kinetic energies.",
+    "options": [
+      "$E_A>E_B>E_C$",
+      "$E_A=E_B=E_C$",
+      "$E_A<E_B<E_C$",
+      "$E_C>E_A>E_B$"
+    ],
+    "answer": 0,
+    "principle": "Photoelectric equation $K_{max}=hc/\\lambda-\\phi$. Photon energy is the same for all.",
+    "steps": [
+      "hc/λ=6.0×10⁻¹⁹ J≈3.75 eV, greater than all three work functions.",
+      "K_A≈1.50 eV, K_B≈1.33 eV, K_C≈0.15 eV.",
+      "Therefore E_A>E_B>E_C."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/122",
+    "paper": "2026-05-11-s2",
+    "number": 122,
+    "sourceId": "1051311882",
+    "page": 59,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Atomic structure",
+    "stem": "Assess two statements about Rutherford's atomic model: I. Atomic radius is approximately 10⁵ times nuclear radius. II. Most of an atom is empty space.",
+    "options": [
+      "Both true",
+      "I true, II false",
+      "I false, II true",
+      "Both false"
+    ],
+    "answer": 0,
+    "principle": "Rutherford scattering revealed a tiny dense nucleus within an atom of much larger radius.",
+    "steps": [
+      "I: Atomic scale ≈10⁻¹⁰ m and nuclear scale ≈10⁻¹⁵ m give a typical ratio 10⁵. True as an order of magnitude.",
+      "II: the small nucleus occupies a tiny volume, so the atom is largely empty in the nuclear model. True.",
+      "A both true; B and C omit a true statement; D rejects both."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/123",
+    "paper": "2026-05-11-s2",
+    "number": 123,
+    "sourceId": "1051311883",
+    "page": 60,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Periodicity",
+    "stem": "Which gaseous electron-attachment process is endothermic?",
+    "options": [
+      "Xe(g)+e⁻→Xe⁻(g)",
+      "O(g)+e⁻→O⁻(g)",
+      "Cl(g)+e⁻→Cl⁻(g)",
+      "I(g)+e⁻→I⁻(g)"
+    ],
+    "answer": 0,
+    "principle": "A favorable first electron attachment releases energy; adding an electron to a closed-shell noble gas costs energy.",
+    "steps": [
+      "A: xenon already has a filled valence shell. An extra electron is energetically unfavorable, endothermic.",
+      "B: oxygen first electron attachment is exothermic; the second electron attachment would be endothermic.",
+      "C: chlorine gains an electron to complete its valence shell, exothermic.",
+      "D: iodine, also a halogen, releases energy on first electron attachment."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/124",
+    "paper": "2026-05-11-s2",
+    "number": 124,
+    "sourceId": "1051311884",
+    "page": 60,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Oxidation states and ionic radii",
+    "stem": "In which compound is the manganese ion expected to have the largest size (using the oxidation-state trend)?",
+    "options": [
+      "KMnO₄",
+      "K₂MnO₄",
+      "Mn₂O₇",
+      "MnO₂"
+    ],
+    "answer": 3,
+    "principle": "For the same element, higher positive oxidation state generally contracts the ion because electrons are held more strongly.",
+    "steps": [
+      "A KMnO₄: Mn=+7.",
+      "B K₂MnO₄: Mn=+6.",
+      "C Mn₂O₇: Mn=+7.",
+      "D MnO₂: Mn=+4, lowest among these and thus largest expected size. Coordination also matters in actual solid-state radii."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/125",
+    "paper": "2026-05-11-s2",
+    "number": 125,
+    "sourceId": "1051311885",
+    "page": 61,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Chemical bonding and molecular polarity",
+    "stem": "Count polar molecules among HF, H₂O, BeCl₂, CO₂, BF₃, NF₃, CCl₄ and CHCl₃.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "principle": "Molecular polarity requires a nonzero vector sum of bond dipoles, not merely polar bonds.",
+    "steps": [
+      "HF polar (heteronuclear); H₂O polar (bent). BeCl₂ and CO₂ nonpolar (symmetric linear).",
+      "BF₃ nonpolar (trigonal planar); NF₃ polar (trigonal pyramidal).",
+      "CCl₄ nonpolar (symmetric tetrahedral); CHCl₃ polar because substituents differ.",
+      "Total four: HF,H₂O,NF₃,CHCl₃."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/126",
+    "paper": "2026-05-11-s2",
+    "number": 126,
+    "sourceId": "1051311886",
+    "page": 61,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Molecular orbital theory",
+    "stem": "How many are paramagnetic: N₂, O₂, F₂, NO, CO, O₂⁺, O₂⁻, O₂²⁻, N₂⁺, NO⁺, NO⁻, H₂?",
+    "options": [
+      "7",
+      "6",
+      "5",
+      "4"
+    ],
+    "answer": 1,
+    "principle": "Paramagnetic species have at least one unpaired electron in the molecular orbitals.",
+    "steps": [
+      "O₂ has two unpaired π* electrons; O₂⁺ and O₂⁻ have one each. NO has one unpaired electron.",
+      "N₂⁺ has one unpaired electron after removal from N₂. NO⁻ is isoelectronic with O₂ and has two unpaired electrons in the simple MO treatment.",
+      "N₂,F₂,CO,O₂²⁻,NO⁺,H₂ are closed-shell (diamagnetic).",
+      "There are six paramagnetic species."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/127",
+    "paper": "2026-05-11-s2",
+    "number": 127,
+    "sourceId": "1051311887",
+    "page": 61,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Gaseous state",
+    "stem": "At the same temperature, two ideal gases A and B have equal density but pressures in ratio 2:5. Find molar-mass ratio M_A:M_B.",
+    "options": [
+      "5:2",
+      "1:2",
+      "5:1",
+      "25:4"
+    ],
+    "answer": 0,
+    "principle": "Ideal gas density $\\rho=PM/(RT)$. At equal temperature and density, PM is constant.",
+    "steps": [
+      "P_A M_A=P_B M_B.",
+      "Thus M_A/M_B=P_B/P_A=5/2."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/128",
+    "paper": "2026-05-11-s2",
+    "number": 128,
+    "sourceId": "1051311888",
+    "page": 62,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Redox and stoichiometry",
+    "stem": "Mix 500 mL of 0.2 M KMnO₄ with 500 mL of 0.2 M KBr in basic medium. Assuming permanganate reduces to MnO₂ and bromide oxidizes to bromate, determine remaining KBr and formed KBrO₃ concentrations.",
+    "options": [
+      "0.025 M, 0.025 M",
+      "0.05 M, 0.025 M",
+      "0.05 M, 0.05 M",
+      "0.025 M, 0.05 M"
+    ],
+    "answer": 2,
+    "principle": "Balance the redox reaction: $2MnO_4^-+Br^-+H_2O\\to2MnO_2+BrO_3^-+2OH^-$.",
+    "steps": [
+      "Initially each solute is 0.5×0.2=0.10 mol.",
+      "2 mol permanganate consume 1 mol bromide. 0.10 mol permanganate consumes 0.05 mol bromide and forms 0.05 mol bromate.",
+      "Remaining bromide 0.05 mol and formed bromate 0.05 mol in total 1 L. Both 0.05 M.",
+      "The marked key assumes the MnO₂ pathway; strongly alkaline conditions can favor manganate, so this redox assumption is stated explicitly."
+    ]
+  }
+]

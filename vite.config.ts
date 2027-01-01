@@ -5,6 +5,7 @@ export default defineConfig({
       input: [
         'index.html',
         'gate-pyqs/index.html',
+        'tg-eapcet/index.html',
         'sql/index.html',
         'interview-questions/index.html',
         'confidence/index.html',

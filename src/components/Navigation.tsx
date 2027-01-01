@@ -133,6 +133,7 @@ export function Header({
         CodeCopy
       </a>
       <a className="caption gate-link" href="./gate-pyqs/">GATE CSE</a>
+        <a className="gate-link" href="./tg-eapcet/">TG EAPCET</a>
       <a className="caption gate-link" href="./sql/">SQL Quiz</a>
       <a className="caption gate-link" href="./interview-questions/">Interviews</a>
       <a className="caption gate-link" href="./confidence/">Confidence</a>
