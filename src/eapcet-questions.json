@@ -781,6 +781,393 @@
     ]
   },
   {
+    "id": "2026-05-11-s2/33",
+    "paper": "2026-05-11-s2",
+    "number": 33,
+    "sourceId": "1051311793",
+    "page": 16,
+    "subject": "Mathematics",
+    "chapter": "Vector algebra",
+    "topic": "Lines in three dimensions",
+    "stem": "Two parallel lines are $\\vec r=(1,2,0)+t(1,1,1)$ and $\\vec r=(2,0,1)+l(1,1,1)$. For A=(5,1,−3), let B and C be its perpendicular feet on the respective lines. Find $\\overrightarrow{BA}+\\overrightarrow{AC}$.",
+    "options": [
+      "$(1,-2,3)$",
+      "$(2,-1,3)$",
+      "$(1,1,1)$",
+      "$(1,-2,1)$"
+    ],
+    "answer": 3,
+    "principle": "The projection parameter for a line through P in direction d is $(A-P)\\cdot d/(d\\cdot d)$.",
+    "steps": [
+      "For the first line (A−P)=(4,−1,−3) has dot product 0 with d. Thus B=(1,2,0).",
+      "For the second line (A−P)=(3,1,−4) also has dot product 0. Thus C=(2,0,1).",
+      "BA+AC=BC=C−B=(1,−2,1)."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/34",
+    "paper": "2026-05-11-s2",
+    "number": 34,
+    "sourceId": "1051311794",
+    "page": 16,
+    "subject": "Mathematics",
+    "chapter": "Vector algebra",
+    "topic": "Scalar triple product",
+    "stem": "Let $\\alpha>\\beta>\\gamma$ be the roots of $x^3-x^2-4x+4=0$. Find the volume of the parallelepiped with common-vertex edges $(\\alpha,\\beta,\\gamma),(\\beta,\\gamma,\\alpha),(\\gamma,\\alpha,\\beta)$.",
+    "options": [
+      "13",
+      "3",
+      "$15/6$",
+      "$13/6$"
+    ],
+    "answer": 0,
+    "principle": "Volume is the absolute value of the scalar triple product (determinant of the edge vectors).",
+    "steps": [
+      "Factor $(x-1)(x^2-4)=0$, so the ordered roots are 2,1,−2.",
+      "The determinant is $\\begin{vmatrix}2&1&-2\\\\1&-2&2\\\\-2&2&1\\end{vmatrix}=-13$.",
+      "The volume is 13 cubic units; orientation does not change volume."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/35",
+    "paper": "2026-05-11-s2",
+    "number": 35,
+    "sourceId": "1051311795",
+    "page": 16,
+    "subject": "Mathematics",
+    "chapter": "Probability and statistics",
+    "topic": "Combined variance",
+    "stem": "Two data sets each contain 15 observations. Their respective (mean, variance) pairs are (12,14) and (14,10). Find the variance of the pooled 30 observations.",
+    "options": [
+      "12",
+      "16",
+      "13",
+      "15"
+    ],
+    "answer": 2,
+    "principle": "Combined variance is the weighted mean of within-group variances plus weighted squared mean deviations.",
+    "steps": [
+      "Combined mean=(12+14)/2=13.",
+      "First contribution: 14+(12−13)²=15. Second contribution: 10+(14−13)²=11.",
+      "Combined variance=(15+11)/2=13."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/36",
+    "paper": "2026-05-11-s2",
+    "number": 36,
+    "sourceId": "1051311796",
+    "page": 17,
+    "subject": "Mathematics",
+    "chapter": "Probability and statistics",
+    "topic": "Combinatorial probability",
+    "stem": "Choose three distinct numbers at random from {1,2,…,20}. Find the probability that in ascending order they form a geometric progression whose common ratio is rational but not an integer.",
+    "options": [
+      "$2/255$",
+      "$3/20$",
+      "$1/380$",
+      "$2/19$"
+    ],
+    "answer": 2,
+    "principle": "If the reduced ratio is m/n with m>n>1, an integer GP triple has form $(kn^2,kmn,km^2)$.",
+    "steps": [
+      "Since $km^2\\le20$, m can only be 3 or 4. With m=3, n=2 and k=1 or 2, yielding (4,6,9), (8,12,18).",
+      "With m=4, n=3 and k=1, yielding (9,12,16). No other reduced ratios qualify.",
+      "There are exactly 3 favorable unordered selections out of $\\binom{20}{3}=1140$. Probability=3/1140=1/380."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/37",
+    "paper": "2026-05-11-s2",
+    "number": 37,
+    "sourceId": "1051311797",
+    "page": 17,
+    "subject": "Mathematics",
+    "chapter": "Probability and statistics",
+    "topic": "Conditional probability",
+    "stem": "One uniformly random card is missing from a standard 52-card deck. Two cards drawn from the remaining deck are both spades. Given this observation, what is the probability that the missing card is not a spade?",
+    "options": [
+      "$39/50$",
+      "$52/867$",
+      "$3/4$",
+      "$22/425$"
+    ],
+    "answer": 0,
+    "principle": "Given the two observed cards, the missing card is uniformly distributed over the other 50 cards.",
+    "steps": [
+      "The original deck has 13 spades and 39 non-spades.",
+      "The two observed cards are both spades, so the remaining possibilities consist of 11 spades and 39 non-spades.",
+      "Conditional probability=39/50."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/38",
+    "paper": "2026-05-11-s2",
+    "number": 38,
+    "sourceId": "1051311798",
+    "page": 18,
+    "subject": "Mathematics",
+    "chapter": "Probability and statistics",
+    "topic": "Independent and mutually exclusive events",
+    "stem": "For events E and F, $P(\\bar E)=1/3$, $P(E\\cap F)=1/3$ and $P(\\overline{E\\cup F})=1/6$. Which description is true?",
+    "options": [
+      "Unequally likely and independent",
+      "Mutually exclusive and independent",
+      "Equally likely but not independent",
+      "Independent and equally likely"
+    ],
+    "answer": 0,
+    "principle": "Equal likelihood requires equal probabilities. Independence requires $P(E\\cap F)=P(E)P(F)$; mutual exclusion requires zero intersection probability.",
+    "steps": [
+      "P(E)=2/3 and P(E∪F)=5/6.",
+      "P(F)=5/6−2/3+1/3=1/2. Their product is (2/3)(1/2)=1/3.",
+      "A: Correct, probabilities differ but the product equals the intersection. B: False, the intersection is nonzero.",
+      "C: False, neither equal likelihood nor dependence holds. D: False, they are independent but their probabilities differ."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/39",
+    "paper": "2026-05-11-s2",
+    "number": 39,
+    "sourceId": "1051311799",
+    "page": 18,
+    "subject": "Mathematics",
+    "chapter": "Probability and statistics",
+    "topic": "Discrete random variables",
+    "stem": "A discrete variable X has $P(X=r)=\\frac37 a^r$ for $r=0,1,2,\\ldots$ and 0<a<1. Evaluate $aP(X=2)$.",
+    "options": [
+      "$P(X=1)$",
+      "$\\frac37P(X=2)$",
+      "$P(X=3)$",
+      "$\\frac47P(X=1)$"
+    ],
+    "answer": 2,
+    "principle": "Multiplication by a advances the exponent of the geometric probability mass function by one.",
+    "steps": [
+      "$aP(X=2)=a(3a^2/7)=3a^3/7$.",
+      "By definition this equals P(X=3). The normalization condition also gives a=4/7."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/40",
+    "paper": "2026-05-11-s2",
+    "number": 40,
+    "sourceId": "1051311800",
+    "page": 19,
+    "subject": "Mathematics",
+    "chapter": "Probability and statistics",
+    "topic": "Binomial distribution",
+    "stem": "Which (mean, variance) pair is impossible for a binomial distribution?",
+    "options": [
+      "Mean 6, variance 2",
+      "Mean 16, variance 12",
+      "Mean 20, variance 16",
+      "Mean 15, variance 5"
+    ],
+    "answer": 3,
+    "principle": "For Bin(n,p), mean μ=np and variance v=np(1−p). Therefore p=1−v/μ and n=μ/p must be a nonnegative integer.",
+    "steps": [
+      "A: p=2/3, n=9, possible.",
+      "B: p=1/4, n=64, possible.",
+      "C: p=1/5, n=100, possible.",
+      "D: p=2/3, n=22.5, impossible because trial count must be an integer."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/41",
+    "paper": "2026-05-11-s2",
+    "number": 41,
+    "sourceId": "1051311801",
+    "page": 19,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Locus and conics",
+    "stem": "A fixed point A=(a,0) is joined to a variable point P on $y=16-x^2$. What curve is traced by the midpoints of AP?",
+    "options": [
+      "Circle",
+      "Ellipse",
+      "Pair of lines",
+      "Parabola"
+    ],
+    "answer": 3,
+    "principle": "Use the midpoint formula to express P in terms of midpoint M=(x,y).",
+    "steps": [
+      "If M=(x,y), P=(2x−a,2y). Substituting gives 2y=16−(2x−a)².",
+      "Hence $y=8-2(x-a/2)^2$.",
+      "A circle has equal squared-coordinate terms; an ellipse has two same-sign quadratic terms; neither matches. A pair of lines would factor into two linear expressions; this curve does not. D is a downward-opening parabola."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/42",
+    "paper": "2026-05-11-s2",
+    "number": 42,
+    "sourceId": "1051311802",
+    "page": 20,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Rotation of axes",
+    "stem": "Rotating the axes positively by θ, with $0<\\theta<\\pi/4$, transforms $4x^2-4xy+7y^2-24=0$ into $x'^2/a^2+y'^2/b^2=1$. Express $1+b^2\\sin^2\\theta$ in terms of a and θ.",
+    "options": [
+      "$a^2\\cos^2\\theta$",
+      "$a^2+\\cos^2\\theta$",
+      "$a^2\\sin^2\\theta$",
+      "$a^2/\\sin^2\\theta$"
+    ],
+    "answer": 2,
+    "principle": "For $Ax^2+Bxy+Cy^2$, eliminating the mixed term requires $\\tan2\\theta=B/(A-C)$.",
+    "steps": [
+      "tan 2θ=4/3. Therefore cos 2θ=3/5 and sin²θ=(1−3/5)/2=1/5.",
+      "The quadratic-form matrix $\\begin{pmatrix}4&-2\\\\-2&7\\end{pmatrix}$ has eigenvalues 3 and 8. The lower-eigenvalue direction is proportional to (2,1), at θ=arctan(1/2).",
+      "The transformed ellipse is 3x'²+8y'²=24, so a²=8, b²=3.",
+      "1+b²sin²θ=1+3/5=8/5=a²sin²θ."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/43",
+    "paper": "2026-05-11-s2",
+    "number": 43,
+    "sourceId": "1051311803",
+    "page": 21,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Straight lines and distances",
+    "stem": "The line through A=(x₁,y₁) and B=(x₂,y₂) is ax+by=c. Their distance is $\\sqrt{a^2+b^2}$. Find c².",
+    "options": [
+      "$(x_1^2+y_1^2)/(x_2y_2)$",
+      "$(x_1+x_2)/(y_1+y_2)$",
+      "$(x_1y_2-x_2y_1)^2$",
+      "$(x_1x_2-y_1y_2)^2$"
+    ],
+    "answer": 2,
+    "principle": "The displacement B−A is perpendicular to normal vector (a,b) and has the same magnitude.",
+    "steps": [
+      "Thus $(x_2-x_1,y_2-y_1)=\\pm(-b,a)$.",
+      "Compute $x_1y_2-x_2y_1=x_1(y_2-y_1)-y_1(x_2-x_1)=\\pm(ax_1+by_1)=\\pm c$.",
+      "Squaring gives the third option."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/44",
+    "paper": "2026-05-11-s2",
+    "number": 44,
+    "sourceId": "1051311804",
+    "page": 21,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Straight lines and parallelograms",
+    "stem": "Adjacent sides of a parallelogram lie on x−y+1=0 and 3x−y=9. One diagonal is 7x−5y+3=0. Determine the other diagonal.",
+    "options": [
+      "x−3y+13=0",
+      "5x+7y=13",
+      "x+y−2=0",
+      "x+3y=4"
+    ],
+    "answer": 0,
+    "principle": "The two diagonals of a parallelogram bisect each other.",
+    "steps": [
+      "Intersect the two side lines: (5,6). This vertex does not lie on the given diagonal.",
+      "The given diagonal meets y=x+1 at (1,2) and y=3x−9 at (6,9).",
+      "Their midpoint is (7/2,11/2). The other diagonal passes through this point and (5,6).",
+      "Its slope is (6−11/2)/(5−7/2)=1/3, giving x−3y+13=0."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/45",
+    "paper": "2026-05-11-s2",
+    "number": 45,
+    "sourceId": "1051311805",
+    "page": 21,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Families of lines",
+    "stem": "The base line of a triangle belongs to both pencils $x+y+\\lambda(4x+3y-1)=0$ and $2x-3y+k(x+y-5)=0$. If its opposite vertex is (1,1), find the perpendicular distance to the base.",
+    "options": [
+      "$1/\\sqrt5$",
+      "$3/\\sqrt7$",
+      "$4/\\sqrt{13}$",
+      "$9/\\sqrt{11}$"
+    ],
+    "answer": 2,
+    "principle": "Every line in a pencil passes through the intersection of its two defining lines; the common line joins the two pencil centers.",
+    "steps": [
+      "First center solves x+y=0 and 4x+3y=1, giving (1,−1).",
+      "Second center solves 2x−3y=0 and x+y=5, giving (3,2).",
+      "The joining line is 3x−2y−5=0.",
+      "Distance from (1,1) is $\\lvert3-2-5\\rvert/\\sqrt{3^2+(-2)^2}=4/\\sqrt{13}$."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/46",
+    "paper": "2026-05-11-s2",
+    "number": 46,
+    "sourceId": "1051311806",
+    "page": 22,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Pair of straight lines",
+    "stem": "Find the reflected equation of $ax^2+2hxy+by^2=0$ across the x-axis (y=0).",
+    "options": [
+      "$ax^2-2hxy-by^2=0$",
+      "$ax^2-2hxy+by^2=0$",
+      "$ax^2+2hxy-by^2=0$",
+      "$bx^2-2hxy+ay^2=0$"
+    ],
+    "answer": 1,
+    "principle": "Reflection across y=0 maps (x,y) to (x,−y).",
+    "steps": [
+      "Replace y with −y in the original equation.",
+      "The y² term stays unchanged, while the mixed xy term changes sign. The reflected pair is $ax^2-2hxy+by^2=0$."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/47",
+    "paper": "2026-05-11-s2",
+    "number": 47,
+    "sourceId": "1051311807",
+    "page": 22,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Circle tangent to two lines",
+    "stem": "A circle touches both lines x+2y=0 and x−2y=0. Find the locus of its center (x,y).",
+    "options": [
+      "xy=0",
+      "x=0",
+      "y=0",
+      "x+y=0"
+    ],
+    "answer": 0,
+    "principle": "The center has equal perpendicular distances to both tangent lines; it lies on an angle bisector.",
+    "steps": [
+      "Equate distances: $\\lvert x+2y\\rvert/\\sqrt5=\\lvert x-2y\\rvert/\\sqrt5$.",
+      "Squaring yields $(x+2y)^2=(x-2y)^2$, so 8xy=0.",
+      "Both x=0 and y=0 qualify (with positive radius excluding their intersection). The combined locus is xy=0; B and C each give only one bisector."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/48",
+    "paper": "2026-05-11-s2",
+    "number": 48,
+    "sourceId": "1051311808",
+    "page": 23,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Circle chords and midpoints",
+    "stem": "Find the locus of midpoints of chords of $x^2+y^2-2x-2y+1=0$ parallel to x+y+2=0.",
+    "options": [
+      "x−y=2",
+      "2x−3y=4",
+      "3x+4y=2",
+      "x−y=0"
+    ],
+    "answer": 3,
+    "principle": "The perpendicular from a circle's center to a chord bisects the chord.",
+    "steps": [
+      "Complete squares: $(x-1)^2+(y-1)^2=1$, center (1,1).",
+      "The chords have slope −1, so their perpendicular bisector has slope 1.",
+      "Through (1,1), y−1=x−1, hence x−y=0. The actual locus is the diameter segment inside the circle (endpoints if tangents count)."
+    ]
+  },
+  {
     "id": "2026-05-11-s2/81",
     "paper": "2026-05-11-s2",
     "number": 81,
@@ -1161,6 +1548,192 @@
       "Remaining heat=1600 cal, enough to melt 1600/80=20 g ice.",
       "Ice remaining=60 g, water=100+20=120 g, both at 0°C.",
       "Ratio=60:120=1:2."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/97",
+    "paper": "2026-05-11-s2",
+    "number": 97,
+    "sourceId": "1051311857",
+    "page": 47,
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "topic": "Isobaric heat and internal energy",
+    "stem": "Four moles of an ideal monatomic gas expand at constant pressure $2\\times10^5$ Pa from 1000 cm³ to 1500 cm³. Find the internal-energy change.",
+    "options": [
+      "150 J",
+      "250 J",
+      "200 J",
+      "600 J"
+    ],
+    "answer": 0,
+    "principle": "For a monatomic ideal gas, $\\Delta U=\\frac32 nR\\Delta T=\\frac32P\\Delta V$ for an isobaric process.",
+    "steps": [
+      "Volume change=500 cm³=$5\\times10^{-4}$ m³.",
+      "PΔV=100 J. Thus ΔU=3×100/2=150 J."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/98",
+    "paper": "2026-05-11-s2",
+    "number": 98,
+    "sourceId": "1051311858",
+    "page": 48,
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "topic": "Molar heat capacities",
+    "stem": "A rigid ideal diatomic gas has molar heat capacity C at constant pressure. Express the molar heat capacity of an ideal monatomic gas at constant volume in terms of C.",
+    "options": [
+      "$2C/5$",
+      "$3C/5$",
+      "$5C/7$",
+      "$3C/7$"
+    ],
+    "answer": 3,
+    "principle": "Equipartition gives $C_V=fR/2$ and $C_P=C_V+R$ for an ideal gas.",
+    "steps": [
+      "A rigid diatomic molecule has 5 active degrees of freedom, so C=7R/2.",
+      "A monatomic gas has 3 degrees of freedom, giving CV=3R/2=3C/7."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/99",
+    "paper": "2026-05-11-s2",
+    "number": 99,
+    "sourceId": "1051311859",
+    "page": 48,
+    "subject": "Physics",
+    "chapter": "Waves",
+    "topic": "Wavelength and phase",
+    "stem": "A progressive transverse string wave moves at 18 m/s. Two points 3 cm apart have a phase difference of 90°. Find its frequency, using the usual principal phase separation.",
+    "options": [
+      "300 Hz",
+      "225 Hz",
+      "75 Hz",
+      "150 Hz"
+    ],
+    "answer": 3,
+    "principle": "Phase difference $\\Delta\\phi=2\\pi\\Delta x/\\lambda$ and wave speed v=fλ.",
+    "steps": [
+      "90°=π/2, so Δx=λ/4. Hence λ=4×0.03=0.12 m.",
+      "Frequency=18/0.12=150 Hz. This uses the smallest phase difference as conventionally intended."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/100",
+    "paper": "2026-05-11-s2",
+    "number": 100,
+    "sourceId": "1051311860",
+    "page": 49,
+    "subject": "Physics",
+    "chapter": "Waves",
+    "topic": "Doppler effect",
+    "stem": "A 990-Hz sound source and an observer start from rest and accelerate toward one another at 2 m/s² and 4 m/s² respectively. Using sound speed 340 m/s, find the apparent frequency at t=5 s under the standard instantaneous-velocity model.",
+    "options": [
+      "960 Hz",
+      "1080 Hz",
+      "1050 Hz",
+      "900 Hz"
+    ],
+    "answer": 1,
+    "principle": "For source and observer approaching each other, $f'=f(v+v_o)/(v-v_s)$.",
+    "steps": [
+      "After 5 s, source speed=10 m/s and observer speed=20 m/s.",
+      "Apparent frequency=990×(340+20)/(340−10)=990×360/330=1080 Hz.",
+      "The paper uses the standard instantaneous Doppler approximation. A fully retarded-time calculation for accelerating sources would also require separation/emission time."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/101",
+    "paper": "2026-05-11-s2",
+    "number": 101,
+    "sourceId": "1051311861",
+    "page": 49,
+    "subject": "Physics",
+    "chapter": "Ray optics",
+    "topic": "Prism and minimum deviation",
+    "stem": "A prism with apex angle 80° has minimum deviations 40° in air and 10° when immersed in a liquid. Determine the liquid's refractive index relative to air.",
+    "options": [
+      "$\\sqrt3$",
+      "$\\sqrt{3/2}$",
+      "$\\sqrt{2/3}$",
+      "$\\sqrt2$"
+    ],
+    "answer": 1,
+    "principle": "At minimum deviation, relative refractive index $n=\\sin((A+\\delta_m)/2)/\\sin(A/2)$.",
+    "steps": [
+      "Prism index in air is sin60°/sin40°. Relative prism index in liquid is sin45°/sin40°.",
+      "Divide the first by the second: liquid index=sin60°/sin45°=$\\sqrt{3/2}$."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/102",
+    "paper": "2026-05-11-s2",
+    "number": 102,
+    "sourceId": "1051311862",
+    "page": 50,
+    "subject": "Physics",
+    "chapter": "Ray optics",
+    "topic": "Simple microscope",
+    "stem": "A card with 1 mm² squares is examined using a magnifier of focal length 10 cm close to the eye. For maximum angular magnification with a normal eye (near point 25 cm), how far should the lens be from the card?",
+    "options": [
+      "20 cm",
+      "16.67 cm",
+      "10 cm",
+      "7.14 cm"
+    ],
+    "answer": 3,
+    "principle": "Maximum angular magnification occurs for a virtual image at the near point D. For a positive lens, $1/f=1/v-1/u$.",
+    "steps": [
+      "Use f=10 cm, v=−25 cm, and u=−d. Then 1/10=−1/25+1/d.",
+      "Thus 1/d=1/10+1/25=7/50, giving d=50/7=7.14 cm."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/103",
+    "paper": "2026-05-11-s2",
+    "number": 103,
+    "sourceId": "1051311863",
+    "page": 50,
+    "subject": "Physics",
+    "chapter": "Wave optics",
+    "topic": "Polarization and Malus law",
+    "stem": "Crossed ideal polarizers Q and R have a third polarizer P placed between them. Its orientation is chosen to maximize transmitted light. Find the ratio of polarized light intensity incident on P to the intensity leaving R.",
+    "options": [
+      "4:1",
+      "2:1",
+      "3:1",
+      "1:1"
+    ],
+    "answer": 0,
+    "principle": "Malus law gives $I=I_0\\cos^2\\theta$ after each analyzer.",
+    "steps": [
+      "Let the already polarized intensity entering P be I₁ and its angle to Q be θ. After P it is I₁cos²θ.",
+      "R is at 90°−θ to P, so output is I₁cos²θ sin²θ = I₁sin²(2θ)/4.",
+      "Maximum occurs at θ=45°, giving Iout=I₁/4. Ratio=4:1."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/104",
+    "paper": "2026-05-11-s2",
+    "number": 104,
+    "sourceId": "1051311864",
+    "page": 51,
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "topic": "Gauss law and cylindrical symmetry",
+    "stem": "A long charged cylinder with line charge density λ is enclosed by a hollow coaxial conductor. At radial distance R in the gap between them, what is the electric-field magnitude?",
+    "options": [
+      "$\\lambda/(4\\pi\\epsilon_0R)$",
+      "0",
+      "$\\lambda/(2\\pi\\epsilon_0R)$",
+      "$\\lambda/(\\pi\\epsilon_0R)$"
+    ],
+    "answer": 2,
+    "principle": "Gauss law: electric flux through a closed surface equals enclosed charge divided by ε₀.",
+    "steps": [
+      "Choose a coaxial Gaussian cylinder of radius R and length L wholly in the gap.",
+      "By symmetry E×2πRL=λL/ε₀. Therefore $E=\\lvert\\lambda\\rvert/(2\\pi\\epsilon_0R)$, with the listed option using positive λ."
     ]
   },
   {
@@ -1556,6 +2129,201 @@
       "D CH₂O: formaldehyde, a secondary oxidation product of hydrocarbons, yes.",
       "E vinyl chloride: industrial chlorinated monomer, not the standard secondary product in this context, no.",
       "So A,B,D only, option B."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/137",
+    "paper": "2026-05-11-s2",
+    "number": 137,
+    "sourceId": "1051311897",
+    "page": 66,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "IUPAC nomenclature",
+    "stem": "Name X = CH₃CH(Br)CH=C(CH₃)₂ and Y = a benzene ring bearing ethyl (−C₂H₅) and ethoxy (−OC₂H₅) groups in meta positions.",
+    "options": [
+      "2-Bromo-4-methylpent-3-ene and 3-ethoxy phenyl ethane",
+      "2-Bromo-4-methylpent-3-ene and 1-ethyl-3-ethoxybenzene",
+      "4-Bromo-2-methylpent-2-ene and 1-ethoxy-3-ethylbenzene",
+      "4-Bromo-2-methylpent-2-ene and 3-ethoxy phenyl ethane"
+    ],
+    "answer": 2,
+    "principle": "Give the C=C bond its lowest possible locant. For disubstituted benzene with a locant tie, alphabetical order determines position 1.",
+    "steps": [
+      "In X choose a 5-carbon chain and number from the end nearer C=C: alkene at 2, methyl at 2, bromo at 4.",
+      "X is 4-bromo-2-methylpent-2-ene. A and B are wrong because they number the double bond at 3.",
+      "Y has locants 1,3. Ethoxy precedes ethyl alphabetically, giving 1-ethoxy-3-ethylbenzene.",
+      "C has both correct names. D uses the wrong preferred benzene-parent name."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/138",
+    "paper": "2026-05-11-s2",
+    "number": 138,
+    "sourceId": "1051311898",
+    "page": 66,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "Alkenes and alkynes",
+    "stem": "An alkene X with formula C₅H₁₀ shows cis/trans isomerism. It is brominated and then treated with reagent(s) Y to give alkyne Z. Identify the pair Y and Z.",
+    "options": [
+      "NaNH₂ and (CH₃)₂CHC≡CH",
+      "Aqueous KOH and CH₃CH₂CH₂C≡CH",
+      "Alcoholic KOH then NaNH₂ and CH₃CH₂C≡CCH₃",
+      "Alcoholic KOH then NaNH₂ and CH₃CH₂CH₂C≡CH"
+    ],
+    "answer": 2,
+    "principle": "Cis/trans isomerism requires two different substituents on each double-bond carbon. Two eliminations from a vicinal dibromide produce an alkyne.",
+    "steps": [
+      "The acyclic C₅H₁₀ alkene satisfying this condition is pent-2-ene. Bromination yields 2,3-dibromopentane.",
+      "Alcoholic KOH promotes the first HBr elimination; strong base NaNH₂ promotes elimination from the vinyl bromide, giving pent-2-yne.",
+      "A: NaNH₂ can eliminate halides, but the branched terminal alkyne has the wrong carbon skeleton. B: Aqueous KOH favors substitution and the terminal product is wrong.",
+      "C: Both reagents and pent-2-yne are correct. D: Reagents fit, but pent-1-yne has the triple bond at the wrong position."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/139",
+    "paper": "2026-05-11-s2",
+    "number": 139,
+    "sourceId": "1051311899",
+    "page": 67,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "Alkene addition and ozonolysis",
+    "stem": "Alkene X (C₄H₈) reacts with HBr under ordinary ionic addition conditions to yield Y, whose hydrolysis readily follows SN1. What are the reductive ozonolysis products of X?",
+    "options": [
+      "CH₃CH₂CHO and CH₂O",
+      "CH₃CHO and CH₃CHO",
+      "CH₃CH₂OH and CH₃CHO",
+      "CH₃COCH₃ and CH₂O"
+    ],
+    "answer": 3,
+    "principle": "SN1 hydrolysis is favored by carbocation stability, especially tertiary alkyl halides. Reductive ozonolysis cleaves C=C to carbonyl groups.",
+    "steps": [
+      "The intended substrate is 2-methylpropene, (CH₃)₂C=CH₂. Markovnikov HBr addition gives tert-butyl bromide, a tertiary halide.",
+      "Cleavage gives acetone from the carbon with two methyl substituents and formaldehyde from the terminal CH₂.",
+      "A corresponds to cleavage of but-1-ene; B to but-2-ene. Both give secondary bromides rather than the tertiary halide preferentially associated with SN1 here. C includes an alcohol, not a direct reductive ozonolysis carbonyl product. D is the intended answer.",
+      "Secondary alkyl halides can also undergo SN1 under suitable conditions; the paper intends the textbook most-favorable tertiary substrate."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/140",
+    "paper": "2026-05-11-s2",
+    "number": 140,
+    "sourceId": "1051311900",
+    "page": 67,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "Hydrocarbons and aromatic reactions",
+    "stem": "Starting with propene C₃H₆, apply (i) HBr/benzoyl peroxide and (ii) Na/dry ether to obtain X. Then apply (i) V₂O₅ at 773 K and 10–20 atm and (ii) CH₃Cl/anhydrous AlCl₃ to obtain Y. Judge statements: I. Y with Br₂/UV yields an aryl bromide. II. Y with CrO₃/acetic anhydride followed by hydrolysis yields an acidic compound.",
+    "options": [
+      "Both I and II true",
+      "Both I and II false",
+      "I true, II false",
+      "I false, II true"
+    ],
+    "answer": 1,
+    "principle": "Track the carbon skeleton through radical addition, Wurtz coupling, aromatization and Friedel–Crafts alkylation.",
+    "steps": [
+      "Propene with HBr/peroxide gives 1-bromopropane by anti-Markovnikov addition. Wurtz coupling joins two propyl groups to yield n-hexane X.",
+      "Catalytic aromatization gives benzene; Friedel–Crafts methylation gives toluene Y.",
+      "I: False. Br₂/UV causes radical benzylic bromination (benzyl bromide, C₆H₅CH₂Br), not ring substitution (aryl bromide).",
+      "II: False. CrO₃ in acetic anhydride oxidizes the methyl group to a protected aldehyde; hydrolysis gives benzaldehyde, not benzoic acid under these specified conditions.",
+      "Both statements are false."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/141",
+    "paper": "2026-05-11-s2",
+    "number": 141,
+    "sourceId": "1051311901",
+    "page": 68,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Solid state and unit cells",
+    "stem": "A metal forms a cubic lattice with unit-cell side length 4 Å. How many unit cells occupy 128 cm³?",
+    "options": [
+      "$2\\times10^{24}$",
+      "$4\\times10^{24}$",
+      "$8\\times10^{24}$",
+      "$16\\times10^{24}$"
+    ],
+    "answer": 0,
+    "principle": "Number of unit cells equals bulk volume divided by volume of one cell.",
+    "steps": [
+      "4 Å=$4\\times10^{-8}$ cm. One unit-cell volume=$64\\times10^{-24}$ cm³.",
+      "128 divided by $64\\times10^{-24}$ equals $2\\times10^{24}$ unit cells."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/142",
+    "paper": "2026-05-11-s2",
+    "number": 142,
+    "sourceId": "1051311902",
+    "page": 69,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Raoult law and vapor composition",
+    "stem": "Two liquids A and B have pure saturation vapor pressures in ratio 1:2 and liquid-phase mole fractions in ratio 1:2. For an ideal solution, find the vapor-phase mole fraction of B.",
+    "options": [
+      "0.2",
+      "0.8",
+      "0.4",
+      "0.6"
+    ],
+    "answer": 1,
+    "principle": "Raoult law gives partial pressure $p_i=x_iP_i^\\circ$. Vapor mole fraction $y_i=p_i/(p_A+p_B)$.",
+    "steps": [
+      "Let pure saturation pressures be P and 2P. Liquid mole fractions are 1/3 and 2/3.",
+      "Partial pressures are P/3 and 4P/3. Thus yB=4/(1+4)=0.8."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/143",
+    "paper": "2026-05-11-s2",
+    "number": 143,
+    "sourceId": "1051311903",
+    "page": 69,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Electrochemistry and Gibbs energy",
+    "stem": "At 298 K, a cell reaction is Fe²⁺(aq)+Ag⁺(aq)→Fe³⁺(aq)+Ag(s). Given standard reduction potentials Ag⁺/Ag=0.80 V and Fe³⁺/Fe²⁺=0.77 V, F=96500 C/mol and R=8.3 J/(mol K), find ΔᵣG° in kJ/mol and log₁₀Kc respectively.",
+    "options": [
+      "−0.508 and 2.895",
+      "2.895 and 5.08",
+      "−2.895 and 0.508",
+      "2.895 and 0.508"
+    ],
+    "answer": 2,
+    "principle": "$E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$, $\\Delta G^\\circ=-nFE^\\circ$ and $\\log_{10}K=nFE^\\circ/(2.303RT)$.",
+    "steps": [
+      "One electron is transferred; E°=0.80−0.77=0.03 V.",
+      "ΔG°=−96500×0.03 J/mol=−2.895 kJ/mol.",
+      "log₁₀K=2895/(2.303×8.3×298)≈0.508."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/144",
+    "paper": "2026-05-11-s2",
+    "number": 144,
+    "sourceId": "1051311904",
+    "page": 69,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "First-order kinetics",
+    "stem": "At a fixed temperature and volume, initially pure A(g) decomposes by first-order kinetics: A(g)→B(g)+C(g). Total pressures measured at t=0, 100 s, and x are 0.50, 0.60, and 0.65 atm respectively. Find x, using log₁₀1.25=0.097 and log₁₀1.4285=0.1549.",
+    "options": [
+      "180 s",
+      "160 s",
+      "140 s",
+      "200 s"
+    ],
+    "answer": 1,
+    "principle": "At constant temperature and volume for A→B+C, $P_A=2P_0-P_t$. For first order, $kt=2.303\\log(P_0/P_A)$.",
+    "steps": [
+      "At t=100 s, PA=1.00−0.60=0.40 atm. At t=x, PA=1.00−0.65=0.35 atm.",
+      "Take the ratio of the two time equations: x/100=log(0.5/0.35)/log(0.5/0.40).",
+      "x=100×0.1549/0.097≈159.7 s, nearest 160 s."
     ]
   }
 ]
