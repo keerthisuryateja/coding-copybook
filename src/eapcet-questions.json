@@ -388,6 +388,399 @@
     ]
   },
   {
+    "id": "2026-05-11-s2/17",
+    "paper": "2026-05-11-s2",
+    "number": 17,
+    "sourceId": "1051311777",
+    "page": 9,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Permutations and combinations",
+    "stem": "How many integers strictly between 345 and 543 have digit sum 15?",
+    "options": [
+      "24",
+      "136",
+      "91",
+      "17"
+    ],
+    "answer": 3,
+    "principle": "Fix the hundreds digit and count admissible tens digits; the units digit follows from the sum.",
+    "steps": [
+      "Hundreds digit 3: tens+units=12, and the number exceeds 345. Tens values 4 to 9 give 6 possibilities.",
+      "Hundreds digit 4: tens+units=11. Tens values 2 to 9 give 8 possibilities.",
+      "Hundreds digit 5: tens+units=10 and the number is below 543. Tens values 1,2,3 give 3 possibilities.",
+      "Total=6+8+3=17."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/18",
+    "paper": "2026-05-11-s2",
+    "number": 18,
+    "sourceId": "1051311778",
+    "page": 9,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Matrices and determinants",
+    "stem": "Form 3×3 matrices whose entries are independently selected from −2,−1,0,1,2. Count those with trace zero.",
+    "options": [
+      "$19\\cdot5^6$",
+      "$16\\cdot5^9$",
+      "$15\\cdot5^6$",
+      "$14\\cdot5^8$"
+    ],
+    "answer": 0,
+    "principle": "Trace is the sum of the three diagonal entries; off-diagonal entries do not affect it.",
+    "steps": [
+      "For first diagonal entry −2,−1,0,1,2, the other two must sum to 2,1,0,−1,−2 respectively.",
+      "The counts of ordered pairs are 3,4,5,4,3, totaling 19 diagonal triples.",
+      "Six off-diagonal entries each have 5 choices. Total=19×5⁶."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/19",
+    "paper": "2026-05-11-s2",
+    "number": 19,
+    "sourceId": "1051311779",
+    "page": 9,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Binomial theorem",
+    "stem": "Find the constant term of $(5x+6/x)^4(1-2x)^{-1}$ in its expansion around x=0.",
+    "options": [
+      "$201\\cdot6^3$",
+      "$27\\cdot6^4$",
+      "$157\\cdot5^4$",
+      "$27\\cdot5^6$"
+    ],
+    "answer": 0,
+    "principle": "Expand $(1-2x)^{-1}=\\sum_{m\\ge0}(2x)^m$ and match exponents totaling zero.",
+    "steps": [
+      "From the first factor, the term choosing j copies of 6/x has power 4−2j. Only j=2,3,4 can pair with nonnegative m.",
+      "j=2: coefficient 6×5²×6²=5400. Multiply by 1.",
+      "j=3: coefficient 4×5×6³=4320. Multiply by 2²=4, giving 17280.",
+      "j=4: coefficient 6⁴=1296. Multiply by 2⁴=16, giving 20736.",
+      "Sum=43416=201×6³."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/20",
+    "paper": "2026-05-11-s2",
+    "number": 20,
+    "sourceId": "1051311780",
+    "page": 10,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Binomial theorem",
+    "stem": "In $(1+x)^n$, the coefficients at powers k−1,k,k+1 form an arithmetic progression, as do those at powers l−1,l,l+1, where k and l are the two distinct positions. For n=14 and x=2/3, identify a numerically greatest term of $(1+x)^{k+l}$.",
+    "options": [
+      "$\\binom{14}{5}(2/3)^5$",
+      "$\\binom{14}{4}(2/3)^4$",
+      "$\\binom{15}{7}(2/3)^8$",
+      "$\\binom{15}{6}(2/3)^9$"
+    ],
+    "answer": 0,
+    "principle": "For consecutive binomial coefficients in AP, $\\binom{n}{r-1}+\\binom{n}{r+1}=2\\binom nr$.",
+    "steps": [
+      "Divide by the middle coefficient: r/(n−r+1)+(n−r)/(r+1)=2.",
+      "With n=14, this becomes r/(15−r)+(14−r)/(r+1)=2. Simplifying gives r²−14r+45=0.",
+      "Roots are 5 and 9, so k+l=14.",
+      "For term at exponent r, ratio of next term to current=(14−r)/(r+1)×2/3. It equals 1 at r=5, decreases across that point.",
+      "Exponents 5 and 6 tie for maximum. Option A is the exponent-5 maximum; the other tied term is not listed."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/21",
+    "paper": "2026-05-11-s2",
+    "number": 21,
+    "sourceId": "1051311781",
+    "page": 10,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Partial fractions",
+    "stem": "Suppose $(x+3)/((1-x)^2(1+x^2))=A/(1-x)+B/(1-x)^2+(Cx+D)/(2(1+x^2))$. Evaluate B²+C²+D².",
+    "options": [
+      "3/4",
+      "4 1/2",
+      "14",
+      "4"
+    ],
+    "answer": 2,
+    "principle": "Multiply by the common denominator and compare polynomial coefficients.",
+    "steps": [
+      "Multiply by (1−x)²(1+x²): x+3=A(1−x)(1+x²)+B(1+x²)+(Cx+D)(1−x)²/2.",
+      "Put x=1: 4=2B, so B=2.",
+      "Compare x³: −A+C/2=0. Compare constant: 3=A+2+D/2.",
+      "Compare x²: A+2+(D−2C)/2=0. Solve with C=2A to obtain A=3/2, C=3, D=−1.",
+      "Result=4+9+1=14."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/22",
+    "paper": "2026-05-11-s2",
+    "number": 22,
+    "sourceId": "1051311782",
+    "page": 11,
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "topic": "Trigonometric equations",
+    "stem": "For 0<x<2π, suppose 2cos x+k=3sec x and cot x=−1. Find the sum of squares of the possible k values.",
+    "options": [
+      "0",
+      "$4\\sqrt2$",
+      "8",
+      "16"
+    ],
+    "answer": 3,
+    "principle": "cot x=−1 gives angles in quadrants II and IV, with absolute cos x=1/√2.",
+    "steps": [
+      "At x=3π/4, cos x=−1/√2 and sec x=−√2. Then k=−3√2+√2=−2√2.",
+      "At x=7π/4, the signs reverse, giving k=2√2.",
+      "Sum of squares=8+8=16."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/23",
+    "paper": "2026-05-11-s2",
+    "number": 23,
+    "sourceId": "1051311783",
+    "page": 11,
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "topic": "Trigonometric identities",
+    "stem": "Given $\\tan(60^\\circ+\\theta)\\tan(60^\\circ-\\theta)=(a\\cos^2\\theta-b)/(a\\cos^2\\theta-c)$, compute (a+c)/b.",
+    "options": [
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "answer": 2,
+    "principle": "Use $\\sin(u+v)\\sin(u-v)=\\sin^2u-\\sin^2v$ and the analogous cosine identity.",
+    "steps": [
+      "Product of tangents=(sin²60°−sin²θ)/(cos²60°−sin²θ).",
+      "Use sin²θ=1−cos²θ, sin²60°=3/4, cos²60°=1/4.",
+      "Result=(4cos²θ−1)/(4cos²θ−3). So a:b:c=4:1:3.",
+      "(a+c)/b=7."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/24",
+    "paper": "2026-05-11-s2",
+    "number": 24,
+    "sourceId": "1051311784",
+    "page": 12,
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "topic": "Trigonometric series",
+    "stem": "Three angles a₁,a₂,a₃ form an AP with first term 2 and difference 2. In the standard AP cosine-sum form cos a₁+cos a₂+cos a₃=(sin α/sin β)cos γ, identify α+β.",
+    "options": [
+      "2γ",
+      "γ",
+      "γ/2",
+      "γ+2"
+    ],
+    "answer": 1,
+    "principle": "For n terms with first angle a and increment d, sum of cosines = $\\frac{\\sin(nd/2)}{\\sin(d/2)}\\cos(a+(n-1)d/2)$.",
+    "steps": [
+      "Set n=3, a=2, d=2. The sine numerator angle is 3, denominator angle is 1.",
+      "The cosine centre angle is 4, hence α=3,β=1,γ=4.",
+      "α+β=4=γ. The intended standard-form representation is used; an arbitrary triple could be nonunique."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/25",
+    "paper": "2026-05-11-s2",
+    "number": 25,
+    "sourceId": "1051311785",
+    "page": 12,
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "topic": "Trigonometric inequalities",
+    "stem": "Within the first quadrant (0,π/2), let (α,β) be the solution interval of sin x+cos 2x>1. Find α+β.",
+    "options": [
+      "π/2",
+      "π/3",
+      "π/6",
+      "π/4"
+    ],
+    "answer": 2,
+    "principle": "Substitute cos 2x=1−2sin²x and factor.",
+    "steps": [
+      "sin x−2sin²x>0, or sin x(1−2sin x)>0.",
+      "In the first quadrant sin x>0, so require sin x<1/2.",
+      "Thus 0<x<π/6, and α+β=π/6."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/26",
+    "paper": "2026-05-11-s2",
+    "number": 26,
+    "sourceId": "1051311786",
+    "page": 13,
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "topic": "Inverse trigonometric functions",
+    "stem": "Let $\\alpha=\\tan(2\\sin^{-1}(2/3))$ and $\\beta=\\sin(2\\tan^{-1}(1/3))$. Determine the maximum of α sin θ+β cos θ.",
+    "options": [
+      "1",
+      "$\\sqrt{2009}/5$",
+      "$\\sqrt{2024}/3$",
+      "$4\\sqrt5+3/5$"
+    ],
+    "answer": 1,
+    "principle": "Maximum of A sin θ+B cos θ is √(A²+B²).",
+    "steps": [
+      "Let u=sin⁻¹(2/3). cos u=√5/3. sin 2u=4√5/9, cos 2u=1/9.",
+      "So α=4√5. For v=tan⁻¹(1/3), sin 2v=2 tan v/(1+tan²v)=3/5.",
+      "Maximum=√(80+9/25)=√2009/5."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/27",
+    "paper": "2026-05-11-s2",
+    "number": 27,
+    "sourceId": "1051311787",
+    "page": 13,
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "topic": "Hyperbolic functions",
+    "stem": "Simplify $\\log(\\sinh\\theta+\\sqrt{\\sinh^2\\theta+1})$ for real θ, using natural logarithm.",
+    "options": [
+      "cosh θ",
+      "sinh⁻¹ θ",
+      "θ",
+      "cosh⁻¹ θ"
+    ],
+    "answer": 2,
+    "principle": "The hyperbolic identity cosh²θ−sinh²θ=1 and coshθ>0 for real θ.",
+    "steps": [
+      "The square root is cosh θ. So the log argument is sinh θ+cosh θ=e^θ.",
+      "Natural log of e^θ is θ."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/28",
+    "paper": "2026-05-11-s2",
+    "number": 28,
+    "sourceId": "1051311788",
+    "page": 13,
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "topic": "Properties of triangles",
+    "stem": "A triangle has sides a=√3+1 and b=√3−1 enclosing C=60°. Find cos(A−B).",
+    "options": [
+      "$(\\sqrt3+1)/(2\\sqrt2)$",
+      "$2/\\sqrt3$",
+      "0",
+      "1"
+    ],
+    "answer": 2,
+    "principle": "Triangle half-angle identity: $\\tan((A-B)/2)=\\frac{a-b}{a+b}\\cot(C/2)$.",
+    "steps": [
+      "Here a−b=2 and a+b=2√3. Hence the ratio is 1/√3.",
+      "cot 30°=√3, giving tan((A−B)/2)=1.",
+      "Since a>b and A−B lies between −180° and 180°, A−B=90°. cos(A−B)=0."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/29",
+    "paper": "2026-05-11-s2",
+    "number": 29,
+    "sourceId": "1051311789",
+    "page": 14,
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "topic": "Properties of triangles",
+    "stem": "The three exradii of a triangle are 12,18,36. Calculate its area Δ.",
+    "options": [
+      "216",
+      "342",
+      "432",
+      "126"
+    ],
+    "answer": 0,
+    "principle": "Inradius r satisfies 1/r=1/r₁+1/r₂+1/r₃. Heron's formula gives Δ²=r·r₁r₂r₃.",
+    "steps": [
+      "1/r=1/12+1/18+1/36=1/6. So r=6.",
+      "Δ²=6×12×18×36=46656.",
+      "Positive square root Δ=216."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/30",
+    "paper": "2026-05-11-s2",
+    "number": 30,
+    "sourceId": "1051311790",
+    "page": 14,
+    "subject": "Mathematics",
+    "chapter": "Vector algebra",
+    "topic": "Scalar product",
+    "stem": "Given AB=(1,4,4−λ), AC=(λ−1,6,2−λ), and angle ABC=90°, find λ.",
+    "options": [
+      "0",
+      "−1/3",
+      "−3/4",
+      "2/3"
+    ],
+    "answer": 3,
+    "principle": "At vertex B, BA and BC are perpendicular, equivalent to AB·BC=0.",
+    "steps": [
+      "BC=AC−AB=(λ−2,2,−2).",
+      "Dot product=(λ−2)+4×2+(4−λ)(−2)=3λ−2.",
+      "Set to zero: λ=2/3."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/31",
+    "paper": "2026-05-11-s2",
+    "number": 31,
+    "sourceId": "1051311791",
+    "page": 15,
+    "subject": "Mathematics",
+    "chapter": "Vector algebra",
+    "topic": "Lines in three dimensions",
+    "stem": "Let P=(x,y,z) be the intersection of r=(2,−2,3)+t(1,−3,1) and r=(0,2,−1)+s(1,−1,3). Find x+y+z.",
+    "options": [
+      "2",
+      "5",
+      "3",
+      "4"
+    ],
+    "answer": 3,
+    "principle": "At an intersection, equate the three corresponding coordinate expressions.",
+    "steps": [
+      "x equation: s=2+t. y equation: −2−3t=2−s, so s=4+3t.",
+      "Equate: 2+t=4+3t, giving t=−1, s=1.",
+      "Point from first line is (1,1,2); the second yields the same point.",
+      "Sum=1+1+2=4."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/32",
+    "paper": "2026-05-11-s2",
+    "number": 32,
+    "sourceId": "1051311792",
+    "page": 15,
+    "subject": "Mathematics",
+    "chapter": "Vector algebra",
+    "topic": "Cross product and dot product",
+    "stem": "Let r=(2,−1,2), s=(3,−3,3), t=(1,2,1). Vector a obeys s×a=r×a and the magnitude of t×a is √128. Find the absolute value of t·a.",
+    "options": [
+      "3",
+      "6",
+      "4",
+      "8"
+    ],
+    "answer": 2,
+    "principle": "A zero cross product implies parallel vectors, provided the given vector difference is nonzero.",
+    "steps": [
+      "(s−r)×a=0, hence a=k(1,−2,1).",
+      "t×(1,−2,1)=(4,0,−4), with magnitude √32.",
+      "Therefore √32·abs(k)=√128, so abs(k)=2.",
+      "t·a=k(1−4+1)=−2k. Its magnitude is 4."
+    ]
+  },
+  {
     "id": "2026-05-11-s2/81",
     "paper": "2026-05-11-s2",
     "number": 81,
@@ -576,6 +969,198 @@
       "Mass ratio large:small=10³:(2×5³)=4:1.",
       "Centre separation=10+5=15 cm.",
       "Distance from smaller=4×15/(4+1)=12 cm."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/89",
+    "paper": "2026-05-11-s2",
+    "number": 89,
+    "sourceId": "1051311849",
+    "page": 43,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Rotational kinetic energy",
+    "stem": "A solid sphere of mass 2 kg rolls without slipping at 10 m/s. Find total kinetic energy.",
+    "options": [
+      "70 J",
+      "140 J",
+      "280 J",
+      "350 J"
+    ],
+    "answer": 1,
+    "principle": "Total rolling energy=mv²/2+Iω²/2. For a uniform solid sphere I=2mr²/5 and ω=v/r.",
+    "steps": [
+      "K=mv²/2+mv²/5=7mv²/10.",
+      "Substitute m=2, v=10. K=7×2×100/10=140 J."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/90",
+    "paper": "2026-05-11-s2",
+    "number": 90,
+    "sourceId": "1051311850",
+    "page": 44,
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "topic": "Damped oscillations",
+    "stem": "The amplitude of a damped oscillator falls to its initial value divided by 2√2 after 6 seconds. How much additional time is needed to reach initial amplitude divided by 4√2?",
+    "options": [
+      "4 s",
+      "6 s",
+      "8 s",
+      "10 s"
+    ],
+    "answer": 0,
+    "principle": "For exponential damping, A=A₀e^(−kt). Equal fractional reductions take equal time intervals.",
+    "steps": [
+      "1/(2√2)=2^(−3/2), so 6 seconds represents 1.5 amplitude half-lives.",
+      "One half-life=6/1.5=4 seconds.",
+      "To change from 1/(2√2) to 1/(4√2), amplitude must halve once more. Additional time=4 s."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/91",
+    "paper": "2026-05-11-s2",
+    "number": 91,
+    "sourceId": "1051311851",
+    "page": 44,
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "topic": "Escape velocity and energy",
+    "stem": "A 100 kg body starts vertically upward from Earth's surface at two-thirds of escape velocity. Ignoring drag, find maximum altitude above Earth of radius 6400 km.",
+    "options": [
+      "3200 km",
+      "5120 km",
+      "8000 km",
+      "12800 km"
+    ],
+    "answer": 1,
+    "principle": "Escape speed squared=2GM/R. At highest point, speed is zero; conserve mechanical energy.",
+    "steps": [
+      "Initial energy per kg=(1/2)(4/9)(2GM/R)−GM/R=−5GM/(9R).",
+      "At maximum distance R+h, energy per kg=−GM/(R+h).",
+      "Equate: R+h=9R/5. Thus h=4R/5=5120 km."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/92",
+    "paper": "2026-05-11-s2",
+    "number": 92,
+    "sourceId": "1051311852",
+    "page": 45,
+    "subject": "Physics",
+    "chapter": "Properties of matter",
+    "topic": "Elasticity",
+    "stem": "A uniform wire P of length L, density D and Young's modulus Y stretches 2 mm due to its own weight. Wire Q has density 2D/3 and modulus 3Y/4, stretching 1 mm from its own weight. Find its length.",
+    "options": [
+      "0.75L",
+      "0.50L",
+      "1.25L",
+      "1.75L"
+    ],
+    "answer": 0,
+    "principle": "Extension from self-weight is $\\Delta L=\\rho gL^2/(2Y)$ for a uniform vertical wire.",
+    "steps": [
+      "Let Q length=Lq. Extension ratio 1/2=(2/3)/(3/4)×(Lq/L)².",
+      "Simplify density/modulus ratio=8/9. Thus (Lq/L)²=9/16.",
+      "Positive length Lq=3L/4."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/93",
+    "paper": "2026-05-11-s2",
+    "number": 93,
+    "sourceId": "1051311853",
+    "page": 46,
+    "subject": "Physics",
+    "chapter": "Properties of matter",
+    "topic": "Fluid statics",
+    "stem": "An equal-bore U-tube initially contains water. Pour an immiscible liquid of density 800 kg/m³ into one arm to form a 25 cm column. By how much does water rise in the other arm?",
+    "options": [
+      "25 cm",
+      "20 cm",
+      "10 cm",
+      "40 cm"
+    ],
+    "answer": 2,
+    "principle": "At equal horizontal levels, pressures balance: ρ_liquid gh=ρ_water gΔh.",
+    "steps": [
+      "Equivalent water column height difference=800/1000×25=20 cm.",
+      "The uniform arms have equal cross-section, so one falls x while the other rises x. Difference=2x.",
+      "2x=20 cm, giving rise=10 cm."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/94",
+    "paper": "2026-05-11-s2",
+    "number": 94,
+    "sourceId": "1051311854",
+    "page": 46,
+    "subject": "Physics",
+    "chapter": "Properties of matter",
+    "topic": "Viscosity and Stokes law",
+    "stem": "A spherical raindrop has terminal velocity 0.2 m/s. If 27 identical drops merge into one sphere, find its terminal speed under the Stokes-law model.",
+    "options": [
+      "0.9 m/s",
+      "3.6 m/s",
+      "5.4 m/s",
+      "1.8 m/s"
+    ],
+    "answer": 3,
+    "principle": "At low Reynolds number, Stokes terminal velocity is proportional to radius squared, with fluid and density unchanged.",
+    "steps": [
+      "Volume grows by 27; radius grows by cube root of 27=3.",
+      "Terminal speed increases by 3²=9.",
+      "New speed=9×0.2=1.8 m/s. Larger real raindrops may not satisfy Stokes flow."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/95",
+    "paper": "2026-05-11-s2",
+    "number": 95,
+    "sourceId": "1051311855",
+    "page": 46,
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "topic": "Boyle's law",
+    "stem": "An air bubble rises from depth 20 m to 15 m in a lake of constant temperature. Atmospheric pressure is equivalent to 10 m of water. Find percentage volume increase.",
+    "options": [
+      "25%",
+      "10%",
+      "20%",
+      "30%"
+    ],
+    "answer": 2,
+    "principle": "At constant temperature for fixed gas, P₁V₁=P₂V₂. Absolute pressure is atmospheric plus water-column pressure.",
+    "steps": [
+      "At 20 m, pressure equivalent to 10+20=30 m water.",
+      "At 15 m, pressure equivalent to 25 m water.",
+      "Volume ratio=30/25=1.2. Percent increase=(1.2−1)×100=20%."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/96",
+    "paper": "2026-05-11-s2",
+    "number": 96,
+    "sourceId": "1051311856",
+    "page": 47,
+    "subject": "Physics",
+    "chapter": "Thermal properties",
+    "topic": "Calorimetry and phase change",
+    "stem": "Mix 80 g ice at −10°C with 100 g water at 20°C. Ice fusion heat=80 cal/g, heat capacities water=1 and ice=0.5 cal/(g·°C). Determine equilibrium ice:water mass ratio.",
+    "options": [
+      "4:5",
+      "1:2",
+      "2:3",
+      "3:4"
+    ],
+    "answer": 1,
+    "principle": "Heat lost by water cooling to 0°C first warms ice to 0°C, then melts some ice.",
+    "steps": [
+      "Water releases 100×1×20=2000 cal. Ice needs 80×0.5×10=400 cal to warm.",
+      "Remaining heat=1600 cal, enough to melt 1600/80=20 g ice.",
+      "Ice remaining=60 g, water=100+20=120 g, both at 0°C.",
+      "Ratio=60:120=1:2."
     ]
   },
   {
@@ -772,6 +1357,205 @@
       "2 mol permanganate consume 1 mol bromide. 0.10 mol permanganate consumes 0.05 mol bromide and forms 0.05 mol bromate.",
       "Remaining bromide 0.05 mol and formed bromate 0.05 mol in total 1 L. Both 0.05 M.",
       "The marked key assumes the MnO₂ pathway; strongly alkaline conditions can favor manganate, so this redox assumption is stated explicitly."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/129",
+    "paper": "2026-05-11-s2",
+    "number": 129,
+    "sourceId": "1051311889",
+    "page": 62,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Thermochemistry",
+    "stem": "Calculate the enthalpy for CH₄(g)→C(g)+4H(g). Given ΔfH°(CH₄)=−74.8 kJ/mol, H₂(g)→2H(g) requires 435 kJ/mol, and C(s)→C(g) requires 716.7 kJ/mol.",
+    "options": [
+      "396.67",
+      "1586.7",
+      "1661.5",
+      "415.37"
+    ],
+    "answer": 2,
+    "principle": "Hess's law: sum enthalpies along any path to the same final gaseous atoms.",
+    "steps": [
+      "Reverse methane formation: CH₄→C(s)+2H₂(g), ΔH=+74.8 kJ/mol.",
+      "Atomize carbon: +716.7 kJ/mol. Dissociate 2H₂: +2×435=870 kJ/mol.",
+      "Total=74.8+716.7+870=1661.5 kJ/mol."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/130",
+    "paper": "2026-05-11-s2",
+    "number": 130,
+    "sourceId": "1051311890",
+    "page": 63,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Ionic equilibrium",
+    "stem": "At 298 K, 0.01 M aqueous aniline has pH 8.3 and Kb=4×10⁻¹⁰. Estimate degree of dissociation α.",
+    "options": [
+      "$1\\times10^{-4}$",
+      "$4\\times10^{-4}$",
+      "$1.5\\times10^{-4}$",
+      "$2\\times10^{-4}$"
+    ],
+    "answer": 3,
+    "principle": "For weak monobasic base, degree α≈[OH⁻]/C. At 298 K, pH+pOH=14.",
+    "steps": [
+      "pOH=14−8.3=5.7. [OH⁻]=10⁻⁵·⁷=2×10⁻⁶ M.",
+      "α≈(2×10⁻⁶)/(0.01)=2×10⁻⁴.",
+      "Also √(Kb/C)=√(4×10⁻⁸)=2×10⁻⁴, confirming D."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/131",
+    "paper": "2026-05-11-s2",
+    "number": 131,
+    "sourceId": "1051311891",
+    "page": 63,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Hydrolysis and acid-base behavior",
+    "stem": "Add P₄O₁₀ to water in vessel A, SiCl₄ to water in B and Ca₃N₂ to water in C. Classify the resulting pH ranges (acidic or basic) in order.",
+    "options": [
+      "0–7, 0–7, 0–7",
+      "0–7, 0–7, 7–14",
+      "7–14, 7–14, 0–7",
+      "0–7, 7–14, 7–14"
+    ],
+    "answer": 1,
+    "principle": "Acidic oxides and hydrolyzable covalent chlorides form acids; ionic nitride hydrolysis forms hydroxide and ammonia.",
+    "steps": [
+      "A: P₄O₁₀+6H₂O→4H₃PO₄, phosphoric acid, pH below 7.",
+      "B: SiCl₄+2H₂O→SiO₂+4HCl, hydrochloric acid, pH below 7.",
+      "C: Ca₃N₂+6H₂O→3Ca(OH)₂+2NH₃, basic, pH above 7.",
+      "Option B matches acidic, acidic, basic. A misclassifies C; C reverses all; D misclassifies B."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/132",
+    "paper": "2026-05-11-s2",
+    "number": 132,
+    "sourceId": "1051311892",
+    "page": 63,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "s-block elements and industrial chemistry",
+    "stem": "Match the products X of the Solvay process and Y of the Castner–Kellner process.",
+    "options": [
+      "NaOH, NaCl",
+      "NaNO₃, NaOH",
+      "NaOH, Na₂CO₃",
+      "Na₂CO₃, NaOH"
+    ],
+    "answer": 3,
+    "principle": "Solvay produces soda ash from brine and limestone through sodium bicarbonate. Castner–Kellner electrolyzes brine using a mercury-cell process.",
+    "steps": [
+      "Solvay: precipitated NaHCO₃ is heated to yield Na₂CO₃ (sodium carbonate).",
+      "Castner–Kellner: sodium amalgam reacts with water to form NaOH (sodium hydroxide).",
+      "A: NaOH is caustic soda, not Solvay product; NaCl is common salt and brine feedstock.",
+      "B: NaNO₃ is sodium nitrate, not Solvay product, although NaOH is correct for Y.",
+      "C: reverses the two intended products.",
+      "D: Na₂CO₃ followed by NaOH, correct."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/133",
+    "paper": "2026-05-11-s2",
+    "number": 133,
+    "sourceId": "1051311893",
+    "page": 64,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "s-block elements",
+    "stem": "Assess statements I and II: I. CaCl₂ and MgCl₂ are more soluble in water than NaCl under ordinary room-temperature conditions. II. Thermal decomposition of Ca(NO₃)₂ gives three products.",
+    "options": [
+      "Both statements true",
+      "I true, II false",
+      "I false, II true",
+      "Both false"
+    ],
+    "answer": 0,
+    "principle": "Compare ordinary aqueous solubilities and thermal decomposition products of alkaline-earth nitrates.",
+    "steps": [
+      "I: at room temperature hydrated Ca²⁺ and Mg²⁺ chlorides have higher usual mass solubility than NaCl. The exact comparison depends on temperature and units.",
+      "II: 2Ca(NO₃)₂→2CaO+4NO₂+O₂, yielding oxide, nitrogen dioxide and oxygen.",
+      "Both statements are true under the intended comparison. B and C incorrectly reject one; D rejects both."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/134",
+    "paper": "2026-05-11-s2",
+    "number": 134,
+    "sourceId": "1051311894",
+    "page": 64,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "p-block elements and boron compounds",
+    "stem": "Find the empirical formula mass of borazine using atomic masses B=10.8, N=14, H=1 u.",
+    "options": [
+      "13.0",
+      "13.4",
+      "26.8",
+      "40.2"
+    ],
+    "answer": 2,
+    "principle": "Borazine molecular formula is B₃N₃H₆. Divide subscripts by their greatest common divisor to find empirical formula.",
+    "steps": [
+      "Empirical formula is BNH₂.",
+      "Formula mass=10.8+14+2×1=26.8 u."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/135",
+    "paper": "2026-05-11-s2",
+    "number": 135,
+    "sourceId": "1051311895",
+    "page": 65,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Hydrogen and its preparation",
+    "stem": "Which processes produce hydrogen gas? I. Tin reacted with steam. II. Steam passed over hot coke. III. Air passed over hot coke.",
+    "options": [
+      "II, III only",
+      "I, III only",
+      "I, II, III",
+      "I, II only"
+    ],
+    "answer": 3,
+    "principle": "Steam can oxidize a suitable metal or hot carbon, releasing hydrogen. Dry air lacks a hydrogen source.",
+    "steps": [
+      "I true: Sn+2H₂O(g)→SnO₂+2H₂ under appropriate heating.",
+      "II true: C+H₂O(g)→CO+H₂, water gas reaction.",
+      "III false: air over hot coke principally forms CO/CO₂ with nitrogen, not H₂ in the stated dry-air process.",
+      "D includes only I and II. A/B/C incorrectly include III."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/136",
+    "paper": "2026-05-11-s2",
+    "number": 136,
+    "sourceId": "1051311896",
+    "page": 65,
+    "subject": "Chemistry",
+    "chapter": "Environmental Chemistry",
+    "topic": "Photochemical smog",
+    "stem": "Among A=PAN, B=acrolein, C=CF₂Cl₂, D=CH₂O, E=vinyl chloride, identify pollutants generated in atmospheric reactions of unburnt hydrocarbons.",
+    "options": [
+      "A,B,C,D,E",
+      "A,B,D only",
+      "A,B,E only",
+      "B,C,D only"
+    ],
+    "answer": 1,
+    "principle": "Photochemical oxidation of volatile hydrocarbons in the presence of NOx can yield secondary oxidants and aldehydes.",
+    "steps": [
+      "A PAN (peroxyacetyl nitrate): secondary photochemical smog pollutant, yes.",
+      "B acrolein (propenal): reactive unsaturated aldehyde formed in atmospheric hydrocarbon oxidation, yes.",
+      "C CF₂Cl₂: CFC-12, a manufactured refrigerant/ozone-depleting compound, not a typical product, no.",
+      "D CH₂O: formaldehyde, a secondary oxidation product of hydrocarbons, yes.",
+      "E vinyl chloride: industrial chlorinated monomer, not the standard secondary product in this context, no.",
+      "So A,B,D only, option B."
     ]
   }
 ]
