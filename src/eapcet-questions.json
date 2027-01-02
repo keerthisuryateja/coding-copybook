@@ -1,5 +1,1093 @@
 [
   {
+    "id": "2024-05-10-s2/1",
+    "paper": "2024-05-10-s2",
+    "number": 1,
+    "sourceId": "3838233361",
+    "page": 3,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Functions and domains",
+    "stem": "Identify the real domain of $f(x)=\\sin^{-1}(\\log_2(x^2/2))$.",
+    "options": [
+      "$[-2,0)\\cup(1,2]$",
+      "$[-2,-1]\\cup[1,2]$",
+      "$[-1,0]\\cup[1,2]$",
+      "$[1,\\infty)\\cup(-2,0)$"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/2",
+    "paper": "2024-05-10-s2",
+    "number": 2,
+    "sourceId": "3838233362",
+    "page": 3,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Functions and domains",
+    "stem": "Find the range of $f(x)=\\log_3(5+4x-x^2)$ over its real domain.",
+    "options": [
+      "$(0,2)$",
+      "$[0,2]$",
+      "$(-\\infty,2]$",
+      "$[-1,5]$"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/3",
+    "paper": "2024-05-10-s2",
+    "number": 3,
+    "sourceId": "3838233363",
+    "page": 4,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Counting and divisibility",
+    "stem": "For all natural numbers $n$, the expression $3^{2n+2}-8n-9$ is divisible by $2^P$. What is the largest possible integer $P$?",
+    "options": [
+      "8",
+      "7",
+      "6",
+      "9"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/4",
+    "paper": "2024-05-10-s2",
+    "number": 4,
+    "sourceId": "3838233364",
+    "page": 4,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Matrices and determinants",
+    "stem": "Let $A=(a_{ij})$ be a 3×3 matrix of positive integers, with every row summing to 6 and $a_{22}=2$. For each $i=1,2,3$, $a_{ii}=a_{ij}+a_{ji}$, where $j=i+1$ if $i<3$ and $j=4-i$ if $i=3$. Calculate $\\det A$.",
+    "options": [
+      "6",
+      "18",
+      "3",
+      "12"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/5",
+    "paper": "2024-05-10-s2",
+    "number": 5,
+    "sourceId": "3838233365",
+    "page": 5,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Matrices and determinants",
+    "stem": "Given $\\det(\\operatorname{adj}A)=x$ and $\\det(\\operatorname{adj}B)=y$, find $\\det((\\operatorname{adj}(AB))^{-1})$.",
+    "options": [
+      "$1/x+1/y$",
+      "$xy$",
+      "$1/(xy)$",
+      "$x+y$"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/6",
+    "paper": "2024-05-10-s2",
+    "number": 6,
+    "sourceId": "3838233366",
+    "page": 6,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Linear equations",
+    "stem": "For the homogeneous equations $x+3by+bz=0$, $x+2ay+az=0$, $x+4cy+cz=0$, select the statement about nonzero solutions.",
+    "options": [
+      "Only the zero solution for all a,b,c",
+      "Nonzero solutions for all a,b,c",
+      "Nonzero solutions whenever $b(a+c)=2ac$",
+      "Nonzero solutions whenever $a+c=2b$"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/7",
+    "paper": "2024-05-10-s2",
+    "number": 7,
+    "sourceId": "3838233367",
+    "page": 7,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Matrices and determinants",
+    "stem": "Compute the determinant $\\begin{vmatrix}-bc/a^2&c/a&b/a\\\\c/b&-ac/b^2&a/b\\\\b/c&a/c&-ab/c^2\\end{vmatrix}$.",
+    "options": [
+      "0",
+      "4",
+      "$-1$",
+      "$(a^2+b^2+c^2)/(a^2b^2c^2)$"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/8",
+    "paper": "2024-05-10-s2",
+    "number": 8,
+    "sourceId": "3838233368",
+    "page": 7,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "For $a\\in\\mathbb R$, the complex number $z=x+iy$ satisfies $z^2+az+a^2=0$. Which condition holds?",
+    "options": [
+      "$\\lvert z\\rvert=\\lvert a\\rvert$",
+      "$\\lvert z-a\\rvert=\\lvert a\\rvert$",
+      "$z=\\lvert a\\rvert$",
+      "$z=a$"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/9",
+    "paper": "2024-05-10-s2",
+    "number": 9,
+    "sourceId": "3838233369",
+    "page": 8,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "Complex numbers $z_1,z_2,z_3$ each have modulus 1 and satisfy $\\lvert z_1-z_2\\rvert^2+\\lvert z_1-z_3\\rvert^2=4$. Evaluate $z_1\\overline{z_2}+\\overline{z_1}z_2+z_1\\overline{z_3}+\\overline{z_1}z_3$.",
+    "options": [
+      "0",
+      "$\\lvert z_2\\rvert^2+\\lvert z_3\\rvert^2$",
+      "$\\lvert z_1\\rvert^2-\\lvert z_2+z_3\\rvert^2$",
+      "1"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/10",
+    "paper": "2024-05-10-s2",
+    "number": 10,
+    "sourceId": "3838233370",
+    "page": 9,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "For a complex cube root of unity $\\omega$, suppose $\\left(\\frac{a+b\\omega+c\\omega^2}{c+a\\omega+b\\omega^2}\\right)^k+\\left(\\frac{a+b\\omega+c\\omega^2}{b+a\\omega^2+c\\omega}\\right)^l=2$. Which divisor must divide $2k+l$?",
+    "options": [
+      "2",
+      "6",
+      "3",
+      "5"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/11",
+    "paper": "2024-05-10-s2",
+    "number": 11,
+    "sourceId": "3838233371",
+    "page": 10,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "Let $z_1=\\sqrt3+i\\sqrt3$ and $z_2=\\sqrt3+i$. The point $(x,y)$ satisfies $(z_1/z_2)^{50}=x+iy$. In which quadrant does it lie?",
+    "options": [
+      "First quadrant",
+      "Second quadrant",
+      "Third quadrant",
+      "Fourth quadrant"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/12",
+    "paper": "2024-05-10-s2",
+    "number": 12,
+    "sourceId": "3838233372",
+    "page": 10,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Equations and inequalities",
+    "stem": "Solve $3^x+3^{1-x}-4<0$ for real $x$.",
+    "options": [
+      "$(1,2)$",
+      "$(1,3)$",
+      "$(0,2)$",
+      "$(0,1)$"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/13",
+    "paper": "2024-05-10-s2",
+    "number": 13,
+    "sourceId": "3838233373",
+    "page": 11,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Equations and inequalities",
+    "stem": "Find the intersection of the solution sets of $x^2-4x\\le12$ and $x^2-2x\\ge15$.",
+    "options": [
+      "$(5,6)$",
+      "$[5,6]$",
+      "$[-3,5]$",
+      "$(-\\infty,-3]\\cup[5,\\infty)$"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/14",
+    "paper": "2024-05-10-s2",
+    "number": 14,
+    "sourceId": "3838233374",
+    "page": 11,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Theory of equations",
+    "stem": "Suppose $\\alpha,\\beta,\\gamma$ are the roots of $x^3-3x^2+3x+7=0$ and $\\omega,\\omega^2$ are non-real cube roots of unity. Subtract $h$ from every root so that the transformed polynomial has no $x^2$ or $x$ term. Evaluate $\\frac{\\alpha-h}{\\beta-h}+\\frac{\\beta-h}{\\gamma-h}+\\frac{\\gamma-h}{\\alpha-h}$.",
+    "options": [
+      "$3/\\omega^2$",
+      "$3\\omega$",
+      "0",
+      "$3\\omega^2$"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/15",
+    "paper": "2024-05-10-s2",
+    "number": 15,
+    "sourceId": "3838233375",
+    "page": 12,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Theory of equations",
+    "stem": "Match root properties of $3x^3+bx^2+bx+3=0$: A all roots negative, B two complex roots, C two positive roots, D all real and distinct. Conditions: I $(b-3)^2=36+P^2$ for real P, II $-3<b<9$, III $b\\in(-\\infty,-3)\\cup(9,\\infty)$, IV $b=9$, V $b=-3$.",
+    "options": [
+      "A-V, B-III, C-I, D-II",
+      "A-IV, B-I, C-II, D-III",
+      "A-V, B-II, C-III, D-I",
+      "A-IV, B-II, C-V, D-III"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/16",
+    "paper": "2024-05-10-s2",
+    "number": 16,
+    "sourceId": "3838233376",
+    "page": 13,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Permutations and combinations",
+    "stem": "Count circular arrangements of the letters of COMBINATIONS with no adjacent vowels.",
+    "options": [
+      "$\\frac{7!\\,6!}{(2!)^4}$",
+      "$\\frac{7!\\,6!}{(2!)^3}$",
+      "$\\frac{{}^8P_5\\,6!}{(2!)^3}$",
+      "$\\frac{7!\\,{}^8P_5}{(2!)^3}$"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/81",
+    "paper": "2024-05-10-s2",
+    "number": 81,
+    "sourceId": "3838233441",
+    "page": 61,
+    "subject": "Physics",
+    "chapter": "Dual nature of radiation and matter",
+    "topic": "Wave-particle duality",
+    "stem": "Which phenomenon cannot be explained by the classical wave model of light?",
+    "options": [
+      "Photoelectric effect",
+      "Interference",
+      "Diffraction",
+      "Polarization"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/82",
+    "paper": "2024-05-10-s2",
+    "number": 82,
+    "sourceId": "3838233442",
+    "page": 62,
+    "subject": "Physics",
+    "chapter": "Units and measurement",
+    "topic": "Relative errors and uncertainty",
+    "stem": "A capacitor of $(4.0\\pm0.2)\\ \\mu\\mathrm F$ is charged to $(10.0\\pm0.1)$ V. Determine its charge including fractional uncertainty as a percentage.",
+    "options": [
+      "2.5 μC ±3%",
+      "2.5 μC ±6%",
+      "40 μC ±3%",
+      "40 μC ±6%"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/83",
+    "paper": "2024-05-10-s2",
+    "number": 83,
+    "sourceId": "3838233443",
+    "page": 63,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Motion under gravity",
+    "stem": "A body is launched vertically up from ground at 35 m/s. With $g=10\\ \\mathrm{m/s^2}$, find the ratio of its speeds at times 3 s and 4 s.",
+    "options": [
+      "3:4",
+      "1:1",
+      "2:1",
+      "3:2"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/84",
+    "paper": "2024-05-10-s2",
+    "number": 84,
+    "sourceId": "3838233444",
+    "page": 63,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Projectile motion",
+    "stem": "A ball is launched upward at $30^\\circ$ to the horizontal from height h, initially at 40 m/s. It reaches the ground at 1.25 times its starting speed. Find h for $g=10\\ \\mathrm{m/s^2}$.",
+    "options": [
+      "75 m",
+      "60 m",
+      "30 m",
+      "45 m"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/85",
+    "paper": "2024-05-10-s2",
+    "number": 85,
+    "sourceId": "3838233445",
+    "page": 64,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Friction",
+    "stem": "For a block on a rough horizontal plane, changing the horizontal force from 20 N to 30 N changes acceleration from 6 to 11 m/s². Find its kinetic friction coefficient. Use $g=10\\ \\mathrm{m/s^2}$.",
+    "options": [
+      "0.2",
+      "0.3",
+      "0.4",
+      "0.5"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/86",
+    "paper": "2024-05-10-s2",
+    "number": 86,
+    "sourceId": "3838233446",
+    "page": 65,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Work and energy",
+    "stem": "Find the kinetic energy of a 4 kg object whose velocity is $(2\\hat i-4\\hat j-\\hat k)$ m/s.",
+    "options": [
+      "84 J",
+      "63 J",
+      "42 J",
+      "21 J"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/87",
+    "paper": "2024-05-10-s2",
+    "number": 87,
+    "sourceId": "3838233447",
+    "page": 65,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Collisions and restitution",
+    "stem": "A 0.5 kg ball P moving at 10 m/s hits a stationary 1 kg ball Q. With coefficient of restitution 0.4, what is the ratio of P's velocity to Q's after collision?",
+    "options": [
+      "1:7",
+      "2:7",
+      "2:5",
+      "5:6"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/88",
+    "paper": "2024-05-10-s2",
+    "number": 88,
+    "sourceId": "3838233448",
+    "page": 66,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Centre of mass",
+    "stem": "A circular hole of radius r is cut from a uniform circular plate of radius 4r. The two centres are 2r apart. Find the remaining plate's centre-of-mass distance from the original centre.",
+    "options": [
+      "$r/3$",
+      "$r/15$",
+      "$2r/15$",
+      "$2r$"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/121",
+    "paper": "2024-05-10-s2",
+    "number": 121,
+    "sourceId": "3838233481",
+    "page": 90,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Atomic structure",
+    "stem": "An electron has de Broglie wavelength $10^3$ nm. Calculate its momentum in kg m/s, using $h=6.625\\times10^{-34}$ J s.",
+    "options": [
+      "$6.625\\times10^{-31}$",
+      "$6.625\\times10^{-37}$",
+      "$6.625\\times10^{-28}$",
+      "$6.625\\times10^{-34}$"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/122",
+    "paper": "2024-05-10-s2",
+    "number": 122,
+    "sourceId": "3838233482",
+    "page": 91,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Atomic structure",
+    "stem": "Evaluate the statements: I. In hydrogen the 2s and 2p orbitals have equal energy. II. In neutral helium the 2s and 2p orbitals have equal energy.",
+    "options": [
+      "Both I and II true",
+      "Both I and II false",
+      "I true, II false",
+      "I false, II true"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/123",
+    "paper": "2024-05-10-s2",
+    "number": 123,
+    "sourceId": "3838233483",
+    "page": 92,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Periodicity",
+    "stem": "Which set contains elements with positive electron gain enthalpies?",
+    "options": [
+      "S, Se, Te",
+      "Kr, Xe, Rn",
+      "Cl, Br, I",
+      "K, Rb, Cs"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/124",
+    "paper": "2024-05-10-s2",
+    "number": 124,
+    "sourceId": "3838233484",
+    "page": 93,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Periodicity",
+    "stem": "Assertion A: $\\mathrm{Na^+}$ and $\\mathrm{F^-}$ have equal ionic radii. Reason R: $\\mathrm{Na^+}$ and $\\mathrm{F^-}$ are isoelectronic. Evaluate A and R.",
+    "options": [
+      "Both true and R correctly explains A",
+      "Both true but R does not correctly explain A",
+      "A true, R false",
+      "A false, R true"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/125",
+    "paper": "2024-05-10-s2",
+    "number": 125,
+    "sourceId": "3838233485",
+    "page": 93,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Chemical bonding and hybridization",
+    "stem": "Find the respective numbers of lone pairs on central atoms of ClF3, NF3, SF4 and XeF4.",
+    "options": [
+      "0,1,0,2",
+      "2,1,0,0",
+      "2,1,1,2",
+      "2,1,1,0"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/126",
+    "paper": "2024-05-10-s2",
+    "number": 126,
+    "sourceId": "3838233486",
+    "page": 94,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Chemical bonding and hybridization",
+    "stem": "Choose the central atom hybridizations for BF3, SnCl2 and HgCl2, respectively.",
+    "options": [
+      "$sp^2,sp^2,sp$",
+      "$sp^2,sp^2,sp^2$",
+      "$sp^3,sp^2,sp^2$",
+      "$sp^3,sp,sp^2$"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/127",
+    "paper": "2024-05-10-s2",
+    "number": 127,
+    "sourceId": "3838233487",
+    "page": 95,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Gaseous state",
+    "stem": "At 300 K and 1 atm, volume V of an ideal gas is plotted against mole number n. Find the slope.",
+    "options": [
+      "24.6 L",
+      "24.6 L/mol",
+      "$\\frac1{24.6}$ L⁻¹",
+      "$\\frac1{24.6}$ mol L⁻¹"
+    ]
+  },
+  {
+    "id": "2024-05-10-s2/128",
+    "paper": "2024-05-10-s2",
+    "number": 128,
+    "sourceId": "3838233488",
+    "page": 95,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Redox and stoichiometry",
+    "stem": "In the thermal reaction $2\\mathrm{KClO_3(s)}\\to2\\mathrm{KCl(s)}+3\\mathrm{O_2(g)}$, identify the oxidation and reduction changes.",
+    "options": [
+      "Cl oxidized, O reduced",
+      "Cl reduced, O oxidized",
+      "K oxidized, O reduced",
+      "K reduced, Cl also reduced"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/1",
+    "paper": "2025-05-03-s2",
+    "number": 1,
+    "sourceId": "9674212881",
+    "page": 1,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Functions and domains",
+    "stem": "Classify the function $f:\\mathbb R\\to\\mathbb R$ defined by $f(x)=5^{-\\lvert x\\rvert}+\\operatorname{sgn}(5^{-x})$, where sgn denotes the signum function.",
+    "options": [
+      "Injective but not surjective",
+      "Surjective but not injective",
+      "Both injective and surjective",
+      "Neither injective nor surjective"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/2",
+    "paper": "2025-05-03-s2",
+    "number": 2,
+    "sourceId": "9674212882",
+    "page": 2,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Functions and domains",
+    "stem": "The real function $f(x)=\\frac{x^2+x+k}{x^2-x+k}$ has range $[1/3,3]$. Find $k$.",
+    "options": [
+      "$-2$",
+      "$-1$",
+      "1",
+      "2"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/3",
+    "paper": "2025-05-03-s2",
+    "number": 3,
+    "sourceId": "9674212883",
+    "page": 2,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Equations and inequalities",
+    "stem": "Find the greatest integer $k$ for which $2^{n+4}+12\\ge k(n+4)$ holds for every $n\\in\\mathbb N$.",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/4",
+    "paper": "2025-05-03-s2",
+    "number": 4,
+    "sourceId": "9674212884",
+    "page": 3,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Linear equations",
+    "stem": "The equations $x-2y+z=0$, $2x+3y+z=6$ and $x+2y+pz=q$ have infinitely many solutions. Which condition follows?",
+    "options": [
+      "$p+q=4$",
+      "$pq=48/49$",
+      "$q-p=3$",
+      "$p/q=4$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/5",
+    "paper": "2025-05-03-s2",
+    "number": 5,
+    "sourceId": "9674212885",
+    "page": 3,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Linear equations",
+    "stem": "Find the least positive $\\theta$ for which the homogeneous system $(\\sin\\theta)x-y+z=0$, $x-(\\cos\\theta)y+z=0$, $x+y+(\\sin\\theta)z=0$ has a nonzero solution.",
+    "options": [
+      "$\\pi/6$",
+      "$\\pi/4$",
+      "$\\pi/3$",
+      "$\\pi/2$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/6",
+    "paper": "2025-05-03-s2",
+    "number": 6,
+    "sourceId": "9674212886",
+    "page": 4,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Matrices and determinants",
+    "stem": "Given $A=\\begin{pmatrix}1&2&3\\\\2&1&1\\\\1&3&1\\end{pmatrix}$ and $B=\\begin{pmatrix}2&3&4\\\\3&2&2\\\\2&4&2\\end{pmatrix}$, evaluate $\\sqrt{\\lvert\\operatorname{adj}(AB)\\rvert}$, with bars denoting determinant.",
+    "options": [
+      "176",
+      "208",
+      "198",
+      "234"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/7",
+    "paper": "2025-05-03-s2",
+    "number": 7,
+    "sourceId": "9674212887",
+    "page": 4,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Matrices and determinants",
+    "stem": "For $A=\\begin{pmatrix}1&5&2\\\\4&1&3\\\\2&6&3\\end{pmatrix}$, compute $\\det((\\operatorname{adj}A)^{-1})$.",
+    "options": [
+      "$-1$",
+      "1",
+      "4",
+      "$-4$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/8",
+    "paper": "2025-05-03-s2",
+    "number": 8,
+    "sourceId": "9674212888",
+    "page": 4,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "Determine the argument of the complex number $\\frac{(\\sqrt3+i)(1-\\sqrt3i)}{(-1+i)(-1-i)}$.",
+    "options": [
+      "$\\pi/2$",
+      "$\\pi/3$",
+      "$-5\\pi/12$",
+      "$-\\pi/6$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/9",
+    "paper": "2025-05-03-s2",
+    "number": 9,
+    "sourceId": "9674212889",
+    "page": 5,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "Let $z=x+iy$ represent $P(x,y)$. Its value satisfies $\\operatorname{Im}\\frac{z-3}{z+3i}=0$. Identify the locus.",
+    "options": [
+      "$x^2+y^2-3x+3y=0,\\ (x,y)\\ne(0,-3)$",
+      "$2xy-3x+3y+9=0,\\ (x,y)\\ne(0,-3)$",
+      "$x-y-3=0,\\ (x,y)\\ne(0,-3)$",
+      "$x+y+3=0,\\ (x,y)\\ne(0,-3)$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/10",
+    "paper": "2025-05-03-s2",
+    "number": 10,
+    "sourceId": "9674212890",
+    "page": 5,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "Evaluate $(\\sqrt3+i)^{10}+(\\sqrt3-i)^{10}$.",
+    "options": [
+      "$1024\\sqrt3$",
+      "1024",
+      "2048",
+      "$512\\sqrt3$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/11",
+    "paper": "2025-05-03-s2",
+    "number": 11,
+    "sourceId": "9674212891",
+    "page": 6,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "How many real values occur among the complex values of $(-1-\\sqrt3i)^{3/4}$?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/12",
+    "paper": "2025-05-03-s2",
+    "number": 12,
+    "sourceId": "9674212892",
+    "page": 6,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Quadratic equations",
+    "stem": "If $\\tan\\theta$ and $\\cot\\theta$ are distinct roots of $ax^2+bx+c=0$ with $a\\ne0,b\\ne0$, which relation holds?",
+    "options": [
+      "$\\cos2\\theta=-2b/c$",
+      "$\\sin2\\theta=-2c/b$",
+      "$\\tan2\\theta=2b/c$",
+      "$\\cot2\\theta=2c/a$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/13",
+    "paper": "2025-05-03-s2",
+    "number": 13,
+    "sourceId": "9674212893",
+    "page": 7,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Equations and inequalities",
+    "stem": "Determine the sum of all real roots of $\\left\\lvert\\lvert2x-3\\rvert-4\\right\\rvert=2$.",
+    "options": [
+      "8",
+      "0",
+      "6",
+      "9"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/14",
+    "paper": "2025-05-03-s2",
+    "number": 14,
+    "sourceId": "9674212894",
+    "page": 7,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Theory of equations",
+    "stem": "Dividing $3x^5-6x^4+2x^3+4x^2-5x+8$ by $x^2-2x+3$ yields quotient $ax^3+bx^2+cx+d$ and remainder $px+q$. Express $ab+cd$ using $p,q$.",
+    "options": [
+      "$p+2q$",
+      "$p+2q-2$",
+      "$2p+q$",
+      "$2p+q-2$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/15",
+    "paper": "2025-05-03-s2",
+    "number": 15,
+    "sourceId": "9674212895",
+    "page": 7,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Theory of equations",
+    "stem": "Let $\\alpha,\\beta,\\gamma,\\delta$ be roots of $12x^4-56x^3+89x^2-56x+12=0$, with $\\alpha\\beta=\\gamma\\delta=1$ and $(\\alpha+\\beta)/(\\gamma+\\delta)>1$. Find that ratio.",
+    "options": [
+      "$65/6$",
+      "$13/2$",
+      "$17/15$",
+      "$15/13$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/16",
+    "paper": "2025-05-03-s2",
+    "number": 16,
+    "sourceId": "9674212896",
+    "page": 8,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Permutations and combinations",
+    "stem": "Count the distinct arrangements of the letters of ACADEMICIAN in which all consonants form a single consecutive group and no two A's are adjacent.",
+    "options": [
+      "7200",
+      "14400",
+      "3600",
+      "1800"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/81",
+    "paper": "2025-05-03-s2",
+    "number": 81,
+    "sourceId": "9674212961",
+    "page": 38,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Fundamental forces",
+    "stem": "What is the approximate range of the weak nuclear force?",
+    "options": [
+      "$10^{16}$ m",
+      "$10^{-10}$ m",
+      "$10^{10}$ m",
+      "$10^{-16}$ m"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/82",
+    "paper": "2025-05-03-s2",
+    "number": 82,
+    "sourceId": "9674212962",
+    "page": 38,
+    "subject": "Physics",
+    "chapter": "Units and measurement",
+    "topic": "Significant figures",
+    "stem": "Cut a 3.532 m piece from a 43.4 m rod. Find the remaining length, rounded to the correct precision in metres.",
+    "options": [
+      "39.9",
+      "39.8",
+      "39.868",
+      "39.87"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/83",
+    "paper": "2025-05-03-s2",
+    "number": 83,
+    "sourceId": "9674212963",
+    "page": 39,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Motion under gravity",
+    "stem": "A parachutist jumps from 2 km above ground, freely falls 20 m from rest and then continues uniformly at the speed acquired during that free fall. With $g=10\\ \\mathrm{m/s^2}$, find the total descent time.",
+    "options": [
+      "99 s",
+      "100 s",
+      "101 s",
+      "102 s"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/84",
+    "paper": "2025-05-03-s2",
+    "number": 84,
+    "sourceId": "9674212964",
+    "page": 39,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Projectile motion",
+    "stem": "A ball launched at $45^\\circ$ crosses two points at the same height at times 2 s and 8 s. Find their horizontal separation, with $g=10\\ \\mathrm{m/s^2}$.",
+    "options": [
+      "300 m",
+      "400 m",
+      "500 m",
+      "600 m"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/85",
+    "paper": "2025-05-03-s2",
+    "number": 85,
+    "sourceId": "9674212965",
+    "page": 40,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Friction",
+    "stem": "An 8-tonne truck carries a 2-tonne block. A 25 kN braking force acts on the truck. If the coefficient of static friction between truck and block is 0.3, find the friction force on the block.",
+    "options": [
+      "6250 N",
+      "6000 N",
+      "5000 N",
+      "1000 N"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/86",
+    "paper": "2025-05-03-s2",
+    "number": 86,
+    "sourceId": "9674212966",
+    "page": 40,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Work and energy",
+    "stem": "A force $F_y=-K/y^2$ acts along the y-axis. Find the work it performs moving a particle from $y=a$ to $y=2a$.",
+    "options": [
+      "$-5K/(8a)$",
+      "$-14K/(8a^3)$",
+      "$-K/a^2$",
+      "$-K/(2a)$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/87",
+    "paper": "2025-05-03-s2",
+    "number": 87,
+    "sourceId": "9674212967",
+    "page": 41,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Motion under gravity",
+    "stem": "A body falls from rest through 20 m and reaches the ground at 18 m/s in the presence of air resistance. Estimate the fall time.",
+    "options": [
+      "1.8 s",
+      "2.2 s",
+      "2 s",
+      "2.5 s"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/88",
+    "paper": "2025-05-03-s2",
+    "number": 88,
+    "sourceId": "9674212968",
+    "page": 41,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Torque and equilibrium",
+    "stem": "A uniform 100 g metre scale has a 200 g plate at each end and a pivot at the 45 cm mark. A 300 g weight at 0 cm balances vegetables on the 100 cm plate. What is the weighing error?",
+    "options": [
+      "36.4 g",
+      "63.6 g",
+      "200 g",
+      "100 g"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/121",
+    "paper": "2025-05-03-s2",
+    "number": 121,
+    "sourceId": "9674213001",
+    "page": 58,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Atomic structure",
+    "stem": "Hydrogen transitions $n=4\\to2$ and $n=3\\to1$ emit wavelengths $\\lambda_1,\\lambda_2$ respectively (in Å). Express $\\lambda_1-\\lambda_2$ in cm using the Rydberg constant $R_H$.",
+    "options": [
+      "$\\frac1{R_H}\\frac{24}{101}$",
+      "$R_H\\frac{24}{101}$",
+      "$\\frac1{R_H}\\frac{101}{24}$",
+      "$R_H\\frac{101}{24}$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/122",
+    "paper": "2025-05-03-s2",
+    "number": 122,
+    "sourceId": "9674213002",
+    "page": 58,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Atomic structure",
+    "stem": "Metal work functions are $M_1:4.8$, $M_2:4.3$, $M_3:4.75$, $M_4:3.75$ eV. Which metals fail to emit photoelectrons under irradiation at 310 nm?",
+    "options": [
+      "M1 and M2 only",
+      "M1 and M3 only",
+      "M1, M2 and M3 only",
+      "M1, M2 and M4 only"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/123",
+    "paper": "2025-05-03-s2",
+    "number": 123,
+    "sourceId": "9674213003",
+    "page": 59,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Periodicity",
+    "stem": "Which two second-period elements each have higher first ionization enthalpy than both the adjacent preceding and succeeding elements?",
+    "options": [
+      "B, C",
+      "Al, S",
+      "Be, N",
+      "Na, S"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/124",
+    "paper": "2025-05-03-s2",
+    "number": 124,
+    "sourceId": "9674213004",
+    "page": 59,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Periodicity",
+    "stem": "Select the pairs with nearly identical atomic radii. I: Y and La, II: Zr and Hf, III: Mo and W, IV: Cr and Mo.",
+    "options": [
+      "I and II",
+      "II and III",
+      "III and IV",
+      "I and III"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/125",
+    "paper": "2025-05-03-s2",
+    "number": 125,
+    "sourceId": "9674213005",
+    "page": 60,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Molecular orbital theory",
+    "stem": "The sum of bond orders of $\\mathrm{O_2^-}$ and $\\mathrm{O_2^{2-}}$ is $x$. Express the bond order of $\\mathrm{O_2^{2+}}$ in terms of $x$.",
+    "options": [
+      "$1.20x$",
+      "$1.33x$",
+      "$1.50x$",
+      "$2.50x$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/126",
+    "paper": "2025-05-03-s2",
+    "number": 126,
+    "sourceId": "9674213006",
+    "page": 60,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Chemical bonding and hybridization",
+    "stem": "Which listed species has a sigma-to-pi bond count ratio of 3:2?",
+    "options": [
+      "$\\mathrm{HCO_3^-}$",
+      "$\\mathrm{CH_2(CN)_2}$",
+      "$\\mathrm{HClO_4}$",
+      "$\\mathrm{XeO_3}$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/127",
+    "paper": "2025-05-03-s2",
+    "number": 127,
+    "sourceId": "9674213007",
+    "page": 60,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Gaseous state",
+    "stem": "At 298 K, flask A of volume $V$ contains O2 at 5 atm; flask B (2 L) contains He at 3 atm. Connect them through a negligible-volume tube and mix completely. The oxygen mole fraction becomes 0.2. Find V in litres, assuming ideal gases.",
+    "options": [
+      "0.1",
+      "0.3",
+      "0.2",
+      "0.4"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/128",
+    "paper": "2025-05-03-s2",
+    "number": 128,
+    "sourceId": "9674213008",
+    "page": 61,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Redox and stoichiometry",
+    "stem": "Choose the compound in which nitrogen has the lowest oxidation state.",
+    "options": [
+      "$\\mathrm{NH_2OH}$",
+      "$\\mathrm{NH_4Cl}$",
+      "$\\mathrm{N_2H_4}$",
+      "$\\mathrm{HNO_2}$"
+    ]
+  },
+  {
     "id": "2026-05-11-s2/1",
     "paper": "2026-05-11-s2",
     "number": 1,
