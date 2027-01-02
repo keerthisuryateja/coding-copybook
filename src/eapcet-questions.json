@@ -5168,6 +5168,550 @@
     ]
   },
   {
+    "id": "2025-05-03-s2/17",
+    "paper": "2025-05-03-s2",
+    "number": 17,
+    "sourceId": "9674212897",
+    "page": 8,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Permutations and combinations",
+    "stem": "Using the letters of FEBRUARY, count distinct three-letter arrangements with a vowel in the middle, respecting the available multiplicities.",
+    "options": [
+      "90",
+      "93",
+      "126",
+      "129"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/18",
+    "paper": "2025-05-03-s2",
+    "number": 18,
+    "sourceId": "9674212898",
+    "page": 9,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Permutations and combinations",
+    "stem": "In how many ways can six distinct boys and four distinct girls stand in one line if each successive pair of girls has exactly two boys between them?",
+    "options": [
+      "$6!5!$",
+      "$72(6!)$",
+      "$144(5!)$",
+      "$4!7!$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/19",
+    "paper": "2025-05-03-s2",
+    "number": 19,
+    "sourceId": "9674212899",
+    "page": 9,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Binomial theorem",
+    "stem": "Write $C_r=\\binom nr$, the coefficient of $x^r$ in $(1+x)^n$. Evaluate $\\sum_{r=0}^n r^3 C_r$ for $n=5$.",
+    "options": [
+      "320",
+      "560",
+      "720",
+      "800"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/20",
+    "paper": "2025-05-03-s2",
+    "number": 20,
+    "sourceId": "9674212900",
+    "page": 10,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Binomial theorem",
+    "stem": "Extract the coefficient of $x^{12}$ from $(x^2+2x+2)^8$.",
+    "options": [
+      "1120",
+      "2240",
+      "2576",
+      "4152"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/21",
+    "paper": "2025-05-03-s2",
+    "number": 21,
+    "sourceId": "9674212901",
+    "page": 10,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Partial fractions",
+    "stem": "Suppose $\\frac{x^2+1}{(x^2+2)(x^2+3)}=\\frac{Ax+B}{x^2+2}+\\frac{Cx+D}{x^2+3}$. Compute $A+B+C+D$.",
+    "options": [
+      "0",
+      "1",
+      "-1",
+      "6"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/22",
+    "paper": "2025-05-03-s2",
+    "number": 22,
+    "sourceId": "9674212902",
+    "page": 10,
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "topic": "Trigonometric equations",
+    "stem": "Given $2\\sin\\theta+3\\cos\\theta=2$ and $\\theta\\ne(2n+1)\\frac{\\pi}{2}$ for integers $n$, determine $\\sin\\theta+\\cos\\theta$.",
+    "options": [
+      "$\\frac5{13}$",
+      "$\\frac35$",
+      "$\\frac7{13}$",
+      "$\\frac45$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/23",
+    "paper": "2025-05-03-s2",
+    "number": 23,
+    "sourceId": "9674212903",
+    "page": 11,
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "topic": "Trigonometric identities",
+    "stem": "Let $\\sin A=-\\frac{24}{25}$ and $\\cos B=\\frac{15}{17}$. If $A$ is not in quadrant IV and $B$ is not in quadrant I, which quadrant contains $A+B$?",
+    "options": [
+      "First",
+      "Second",
+      "Third",
+      "Fourth"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/24",
+    "paper": "2025-05-03-s2",
+    "number": 24,
+    "sourceId": "9674212904",
+    "page": 11,
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "topic": "Trigonometric identities",
+    "stem": "Simplify $4\\cos\\frac{7\\theta}{2}\\cos\\frac{3\\theta}{2}\\sin5\\theta$.",
+    "options": [
+      "$\\sin10\\theta+\\sin7\\theta-\\sin3\\theta$",
+      "$\\sin10\\theta+\\sin7\\theta-\\sin5\\theta$",
+      "$\\sin10\\theta+\\sin7\\theta+\\sin3\\theta$",
+      "$\\sin10\\theta+\\sin7\\theta+\\sin5\\theta$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/25",
+    "paper": "2025-05-03-s2",
+    "number": 25,
+    "sourceId": "9674212905",
+    "page": 12,
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "topic": "Trigonometric equations",
+    "stem": "Count the values of $x$ in $(-\\pi,\\pi)$ for which $2\\sin x\\sin3x\\sin5x+\\sin5x\\cos4x=0$.",
+    "options": [
+      "14",
+      "12",
+      "13",
+      "9"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/26",
+    "paper": "2025-05-03-s2",
+    "number": 26,
+    "sourceId": "9674212906",
+    "page": 12,
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "topic": "Inverse trigonometric functions",
+    "stem": "How many real values of $x$ satisfy $\\tan^{-1}(x+\\frac{\\sqrt2}{x})+\\tan^{-1}(x-\\frac{\\sqrt2}{x})=\\tan^{-1}x$?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/27",
+    "paper": "2025-05-03-s2",
+    "number": 27,
+    "sourceId": "9674212907",
+    "page": 12,
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "topic": "Hyperbolic functions",
+    "stem": "Choose an equivalent expression for $\\coth^2x-\\tanh^2x$.",
+    "options": [
+      "$4\\operatorname{cosech}2x\\tanh2x$",
+      "$4\\operatorname{sech}2x\\coth2x$",
+      "$4\\operatorname{sech}2x\\tanh2x$",
+      "$4\\cosh2x(\\operatorname{cosech}2x)^2$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/28",
+    "paper": "2025-05-03-s2",
+    "number": 28,
+    "sourceId": "9674212908",
+    "page": 13,
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "topic": "Properties of triangles",
+    "stem": "A triangle has side lengths 3, 5 and 7. Determine its circumradius.",
+    "options": [
+      "$\\frac7{\\sqrt3}$",
+      "$\\frac{15}2$",
+      "$\\frac{15\\sqrt3}{4}$",
+      "$\\frac{\\sqrt3}2$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/29",
+    "paper": "2025-05-03-s2",
+    "number": 29,
+    "sourceId": "9674212909",
+    "page": 13,
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "topic": "Properties of triangles",
+    "stem": "Two ships depart together from one port. Their courses and speeds are E50°N at 8 km/h and S20°E at 12 km/h. How far apart are they after 2 hours, in km?",
+    "options": [
+      "$8\\sqrt7$",
+      "34",
+      "$8\\sqrt{19}$",
+      "32"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/30",
+    "paper": "2025-05-03-s2",
+    "number": 30,
+    "sourceId": "9674212910",
+    "page": 14,
+    "subject": "Mathematics",
+    "chapter": "Vector algebra",
+    "topic": "Scalar product",
+    "stem": "For triangle ABC let $\\overrightarrow{BC}=\\mathbf i-2\\mathbf j+2\\mathbf k$ and $\\overrightarrow{CA}=6\\mathbf i+3\\mathbf j-2\\mathbf k$. Find its perimeter.",
+    "options": [
+      "$5(2+\\sqrt3)$",
+      "$5(2+\\sqrt2)$",
+      "$\\sqrt{10}(3+\\sqrt{10})$",
+      "$10(2+\\sqrt5)$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/31",
+    "paper": "2025-05-03-s2",
+    "number": 31,
+    "sourceId": "9674212911",
+    "page": 14,
+    "subject": "Mathematics",
+    "chapter": "Vector algebra",
+    "topic": "Centroid and section formula",
+    "stem": "The four vertices of tetrahedron ABCD have position vectors $\\mathbf i+\\mathbf j+\\mathbf k$, $a_1\\mathbf i+b_1\\mathbf j+c_1\\mathbf k$, $a_2\\mathbf i+b_2\\mathbf j+c_2\\mathbf k$, $a_3\\mathbf i+b_3\\mathbf j+c_3\\mathbf k$, respectively. The centroid of face BCD is at $\\frac23(\\mathbf i+\\mathbf j+\\mathbf k)$. If the tetrahedron centroid is $\\alpha\\mathbf i+\\beta\\mathbf j+\\gamma\\mathbf k$, evaluate $2\\alpha+\\beta+\\gamma$.",
+    "options": [
+      "3",
+      "2",
+      "$\\frac23$",
+      "$\\frac34$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/32",
+    "paper": "2025-05-03-s2",
+    "number": 32,
+    "sourceId": "9674212912",
+    "page": 15,
+    "subject": "Mathematics",
+    "chapter": "Vector algebra",
+    "topic": "Scalar product",
+    "stem": "For $\\mathbf a=\\mathbf i-2\\mathbf j+2\\mathbf k$ and $\\mathbf b=9\\mathbf i+6\\mathbf j-18\\mathbf k$, calculate the scalar projection of b on a divided by the scalar projection of a on b.",
+    "options": [
+      "21",
+      "7",
+      "$\\frac73$",
+      "3"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/33",
+    "paper": "2025-05-03-s2",
+    "number": 33,
+    "sourceId": "9674212913",
+    "page": 15,
+    "subject": "Mathematics",
+    "chapter": "Vector algebra",
+    "topic": "Scalar product",
+    "stem": "Let $\\mathbf a=\\mathbf i+2\\mathbf j+3\\mathbf k$, $\\mathbf b=2\\mathbf i-3\\mathbf j+\\mathbf k$, and $\\mathbf c=3\\mathbf i+\\mathbf j-2\\mathbf k$. A vector $\\mathbf r$ has $\\mathbf r\\cdot\\mathbf a=0$, $\\mathbf r\\cdot\\mathbf b=-2$, $\\mathbf r\\cdot\\mathbf c=6$. Find $\\mathbf r\\cdot(3\\mathbf i+\\mathbf j+\\mathbf k)$.",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/34",
+    "paper": "2025-05-03-s2",
+    "number": 34,
+    "sourceId": "9674212914",
+    "page": 16,
+    "subject": "Mathematics",
+    "chapter": "Vector algebra",
+    "topic": "Cross product and dot product",
+    "stem": "Take $\\mathbf a=\\mathbf i-\\mathbf j+\\mathbf k$, $\\mathbf b=\\mathbf i-2\\mathbf j-2\\mathbf k$, and $\\mathbf c=6\\mathbf i+3\\mathbf j-2\\mathbf k$. If $\\mathbf d$ is orthogonal to a and b and $\\lvert\\mathbf d\\times\\mathbf c\\rvert=14$, compute $\\lvert\\mathbf d\\cdot\\mathbf c\\rvert$.",
+    "options": [
+      "35",
+      "70",
+      "140",
+      "105"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/35",
+    "paper": "2025-05-03-s2",
+    "number": 35,
+    "sourceId": "9674212915",
+    "page": 16,
+    "subject": "Mathematics",
+    "chapter": "Probability and statistics",
+    "topic": "Mean deviation",
+    "stem": "Calculate the mean absolute deviation about the arithmetic mean for the data 2, 3, 5, 7, 11, 13, 17, 19, 22.",
+    "options": [
+      "8",
+      "7.5",
+      "5.5",
+      "6"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/36",
+    "paper": "2025-05-03-s2",
+    "number": 36,
+    "sourceId": "9674212916",
+    "page": 16,
+    "subject": "Mathematics",
+    "chapter": "Probability and statistics",
+    "topic": "Combinatorial probability",
+    "stem": "A set consists of 25 consecutive positive integers, beginning with an odd integer. If three distinct integers are selected at random, what is the probability that their sum is even?",
+    "options": [
+      "$\\frac{289}{575}$",
+      "$\\frac{286}{575}$",
+      "$\\frac{288}{575}$",
+      "$\\frac{287}{575}$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/37",
+    "paper": "2025-05-03-s2",
+    "number": 37,
+    "sourceId": "9674212917",
+    "page": 17,
+    "subject": "Mathematics",
+    "chapter": "Probability and statistics",
+    "topic": "Combinatorial probability",
+    "stem": "Three fair six-sided dice are rolled simultaneously. Find the probability that the total is prime.",
+    "options": [
+      "$\\frac38$",
+      "$\\frac{73}{216}$",
+      "$\\frac4{27}$",
+      "$\\frac5{54}$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/38",
+    "paper": "2025-05-03-s2",
+    "number": 38,
+    "sourceId": "9674212918",
+    "page": 17,
+    "subject": "Mathematics",
+    "chapter": "Probability and statistics",
+    "topic": "Conditional probability",
+    "stem": "A car manufacturer sources 40%, 35%, and 25% of its tyres from C1, C2, and C3, respectively. Their defective rates are 2%, 3%, and 4%. A randomly selected supplied tyre is defective. What is the probability that it came from C2?",
+    "options": [
+      "$\\frac7{19}$",
+      "$\\frac{12}{19}$",
+      "$\\frac{10}{57}$",
+      "$\\frac{26}{57}$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/39",
+    "paper": "2025-05-03-s2",
+    "number": 39,
+    "sourceId": "9674212919",
+    "page": 18,
+    "subject": "Mathematics",
+    "chapter": "Probability and statistics",
+    "topic": "Discrete random variables",
+    "stem": "A discrete random variable takes values 2, 3, 5, 7, 12 with corresponding probabilities $3k,k,k,2k,k$. Determine its standard deviation.",
+    "options": [
+      "5",
+      "11",
+      "$\\sqrt{11}$",
+      "$\\sqrt5$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/40",
+    "paper": "2025-05-03-s2",
+    "number": 40,
+    "sourceId": "9674212920",
+    "page": 19,
+    "subject": "Mathematics",
+    "chapter": "Probability and statistics",
+    "topic": "Binomial distribution",
+    "stem": "A binomial random variable X has mean $\\frac43$ and variance $\\frac{10}9$. Evaluate $P(X\\ge6)$.",
+    "options": [
+      "$\\frac{41}{6^8}$",
+      "$\\frac{741}{6^8}$",
+      "$1-\\frac{741}{6^8}$",
+      "$1-\\frac{41}{6^8}$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/41",
+    "paper": "2025-05-03-s2",
+    "number": 41,
+    "sourceId": "9674212921",
+    "page": 19,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Locus and conics",
+    "stem": "A variable line through (3,2) intersects the x-axis at A and the y-axis at B. P divides AB internally in the ratio 2:3. Find the locus of P.",
+    "options": [
+      "$\\frac9x+\\frac4y=1$",
+      "$9x+4y=5xy$",
+      "$4x+9y=5xy$",
+      "$\\frac4x+\\frac9y=1$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/42",
+    "paper": "2025-05-03-s2",
+    "number": 42,
+    "sourceId": "9674212922",
+    "page": 20,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Translation of axes",
+    "stem": "Translate the origin to (-1,2) without rotating the axes. The equation $2x^2-xy+y^2-3x+4y-5=0$ becomes $ax^2+2hxy+by^2+2gx+2fy+c=0$. Which expression equals $2(f+g+h)$?",
+    "options": [
+      "$a+b+c$",
+      "$a-5(b+c)$",
+      "$3(a+b+c)$",
+      "$c-5(a+b)$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/43",
+    "paper": "2025-05-03-s2",
+    "number": 43,
+    "sourceId": "9674212923",
+    "page": 20,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Straight lines and distances",
+    "stem": "A line through A(-2,4) makes an angle of 60° anticlockwise from the positive x-axis. Its third-quadrant point B(p,q) is 6 units from A. Evaluate $\\sqrt{p^2+q^2-8q}$.",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/44",
+    "paper": "2025-05-03-s2",
+    "number": 44,
+    "sourceId": "9674212924",
+    "page": 21,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Straight lines and distances",
+    "stem": "The foot of the perpendicular from (2,-3) to $4x-3y+8=0$ is M(a,b). If $a^3-b^3=k^3$, find k.",
+    "options": [
+      "1",
+      "-1",
+      "2",
+      "-2"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/45",
+    "paper": "2025-05-03-s2",
+    "number": 45,
+    "sourceId": "9674212925",
+    "page": 21,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Straight lines and distances",
+    "stem": "Reflect P(1,2) across $x+y+1=0$ to obtain Q, and reflect Q across $x-y-1=0$ to obtain R. Let M and N be the respective midpoints of PQ and QR. Find MN.",
+    "options": [
+      "$\\sqrt{10}$",
+      "4",
+      "$\\sqrt{22}$",
+      "5"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/46",
+    "paper": "2025-05-03-s2",
+    "number": 46,
+    "sourceId": "9674212926",
+    "page": 21,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Pair of straight lines",
+    "stem": "The slopes of the two lines $6x^2+2hxy+4y^2=0$ have ratio 2:3. Both inclinations measured anticlockwise from the positive x-axis are acute. Find h.",
+    "options": [
+      "5",
+      "$\\frac52$",
+      "-5",
+      "$-\\frac52$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/47",
+    "paper": "2025-05-03-s2",
+    "number": 47,
+    "sourceId": "9674212927",
+    "page": 22,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Circle chords and midpoints",
+    "stem": "The circle $x^2+y^2+2gx+2fy-23=0$ is centred at (3,-2). Which point A on the circle is nearest to P(-1,-5)?",
+    "options": [
+      "$(3,-2)$",
+      "$(\\frac95,\\frac{28}{5})$",
+      "$(\\frac35,-\\frac25)$",
+      "$(-\\frac95,-\\frac{28}{5})$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/48",
+    "paper": "2025-05-03-s2",
+    "number": 48,
+    "sourceId": "9674212928",
+    "page": 23,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Circle tangent to two lines",
+    "stem": "Two circles tangent to both coordinate axes meet at A and B. Given A=(1,2), find AB.",
+    "options": [
+      "5",
+      "13",
+      "$2\\sqrt2$",
+      "$\\sqrt2$"
+    ]
+  },
+  {
     "id": "2025-05-03-s2/81",
     "paper": "2025-05-03-s2",
     "number": 81,
@@ -5304,6 +5848,278 @@
     ]
   },
   {
+    "id": "2025-05-03-s2/89",
+    "paper": "2025-05-03-s2",
+    "number": 89,
+    "sourceId": "9674212969",
+    "page": 42,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Moment of inertia and radius of gyration",
+    "stem": "A thin ring and a uniform circular disc have equal radii. Their radii of gyration about tangents lying in their respective planes have ratio $\\sqrt{12}:\\sqrt K$. Find K.",
+    "options": [
+      "10",
+      "24",
+      "5",
+      "12"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/90",
+    "paper": "2025-05-03-s2",
+    "number": 90,
+    "sourceId": "9674212970",
+    "page": 42,
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "topic": "Simple pendulum",
+    "stem": "At the same location, a simple pendulum must change its oscillation count from 72 per minute to 90. By what percentage should its length be reduced?",
+    "options": [
+      "64%",
+      "36%",
+      "50%",
+      "56%"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/91",
+    "paper": "2025-05-03-s2",
+    "number": 91,
+    "sourceId": "9674212971",
+    "page": 42,
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "topic": "Orbital speed",
+    "stem": "Near Earth's surface the circular orbital speed is 8 km/s. What is the circular orbital speed at altitude 19,200 km if Earth's radius is 6,400 km?",
+    "options": [
+      "4 km/s",
+      "6 km/s",
+      "7.5 km/s",
+      "9 km/s"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/92",
+    "paper": "2025-05-03-s2",
+    "number": 92,
+    "sourceId": "9674212972",
+    "page": 43,
+    "subject": "Physics",
+    "chapter": "Properties of matter",
+    "topic": "Elasticity",
+    "stem": "A wire is made of material with Young's modulus Y and Poisson ratio $\\sigma$. What tensile force reduces its cross-sectional area by $\\Delta A$?",
+    "options": [
+      "$\\frac{Y\\Delta A}{4\\sigma}$",
+      "$\\frac{2Y\\Delta A}{\\sigma}$",
+      "$\\frac{Y\\Delta A}{2\\sigma}$",
+      "$\\frac{Y\\Delta A}{\\sigma}$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/93",
+    "paper": "2025-05-03-s2",
+    "number": 93,
+    "sourceId": "9674212973",
+    "page": 44,
+    "subject": "Physics",
+    "chapter": "Properties of matter",
+    "topic": "Surface tension",
+    "stem": "A water film spans two straight parallel wires of length 8 cm, initially 0.6 cm apart. With water surface tension 0.07 N/m, find the work to increase their separation to 0.8 cm.",
+    "options": [
+      "33.6 μJ",
+      "22.4 μJ",
+      "11.2 μJ",
+      "44.8 μJ"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/94",
+    "paper": "2025-05-03-s2",
+    "number": 94,
+    "sourceId": "9674212974",
+    "page": 44,
+    "subject": "Physics",
+    "chapter": "Properties of matter",
+    "topic": "Viscosity and Stokes law",
+    "stem": "A raindrop of diameter 1 mm falls through air at terminal speed 0.7 m/s. For air viscosity $2\\times10^{-5}$ Pa·s, determine the Stokes viscous force.",
+    "options": [
+      "$13.2\\times10^{-8}$ N",
+      "$6.6\\times10^{-8}$ N",
+      "$26.4\\times10^{-8}$ N",
+      "$10.4\\times10^{-8}$ N"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/95",
+    "paper": "2025-05-03-s2",
+    "number": 95,
+    "sourceId": "9674212975",
+    "page": 44,
+    "subject": "Physics",
+    "chapter": "Thermal properties",
+    "topic": "Temperature scales",
+    "stem": "At which temperature does the Fahrenheit numerical reading exceed the Celsius reading by 90%?",
+    "options": [
+      "280°F",
+      "580°F",
+      "608°F",
+      "320°F"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/96",
+    "paper": "2025-05-03-s2",
+    "number": 96,
+    "sourceId": "9674212976",
+    "page": 45,
+    "subject": "Physics",
+    "chapter": "Thermal properties",
+    "topic": "Heat conduction",
+    "stem": "A rectangular ice box with total surface area 1000 cm² initially holds 1.5 kg ice at 0°C. Its wall thickness is 2 mm and the outside is at 42°C. Using thermal conductivity $10^{-2}$ W/(m·K) and latent heat $336\\times10^3$ J/kg, find the mass of ice remaining after 160 minutes.",
+    "options": [
+      "0.6 kg",
+      "0.9 kg",
+      "0.8 kg",
+      "0.7 kg"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/97",
+    "paper": "2025-05-03-s2",
+    "number": 97,
+    "sourceId": "9674212977",
+    "page": 45,
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "topic": "Isobaric heat and internal energy",
+    "stem": "At constant pressure, the same quantity of heat is delivered separately to a monatomic and a diatomic ideal gas. Find the ratio of their internal-energy increases, monatomic to diatomic.",
+    "options": [
+      "1:1",
+      "9:49",
+      "3:7",
+      "21:25"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/98",
+    "paper": "2025-05-03-s2",
+    "number": 98,
+    "sourceId": "9674212978",
+    "page": 46,
+    "subject": "Physics",
+    "chapter": "Kinetic theory",
+    "topic": "RMS molecular speed",
+    "stem": "The rms speed of a gas at 77°C is 50 m/s. What is its rms speed at 150.5°C?",
+    "options": [
+      "65 m/s",
+      "35 m/s",
+      "55 m/s",
+      "45 m/s"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/99",
+    "paper": "2025-05-03-s2",
+    "number": 99,
+    "sourceId": "9674212979",
+    "page": 46,
+    "subject": "Physics",
+    "chapter": "Waves",
+    "topic": "Beats",
+    "stem": "Two forks vibrate together at frequencies 320 Hz and 323 Hz. What is the time separating a loudness maximum and the next minimum?",
+    "options": [
+      "$\\frac16$ s",
+      "$\\frac13$ s",
+      "$\\frac1{12}$ s",
+      "$\\frac19$ s"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/100",
+    "paper": "2025-05-03-s2",
+    "number": 100,
+    "sourceId": "9674212980",
+    "page": 47,
+    "subject": "Physics",
+    "chapter": "Waves",
+    "topic": "Doppler effect",
+    "stem": "An observer hears frequency $n_1$ when moving towards a fixed sound source and $n_2$ when moving away at the same speed. Sound travels at 340 m/s and $n_1:n_2=71:65$. Find the observer's speed.",
+    "options": [
+      "36 km/h",
+      "27 km/h",
+      "15 km/h",
+      "54 km/h"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/101",
+    "paper": "2025-05-03-s2",
+    "number": 101,
+    "sourceId": "9674212981",
+    "page": 47,
+    "subject": "Physics",
+    "chapter": "Ray optics",
+    "topic": "Reflecting telescopes",
+    "stem": "A Cassegrain telescope has mirrors with curvature radii 25 cm and 16 cm, separated by 2.5 cm. Locate the final image for an object at infinity.",
+    "options": [
+      "40 cm from the convex mirror",
+      "4.44 cm from the concave mirror",
+      "4.44 cm from the convex mirror",
+      "40 cm from the concave mirror"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/102",
+    "paper": "2025-05-03-s2",
+    "number": 102,
+    "sourceId": "9674212982",
+    "page": 48,
+    "subject": "Physics",
+    "chapter": "Ray optics",
+    "topic": "Lens maker formula",
+    "stem": "A convex lens made of material of refractive index 1.5 has curvature radii 6 cm and 12 cm. It is submerged in liquid of index 1.3. What focal length does it have in the liquid?",
+    "options": [
+      "39 cm",
+      "13 cm",
+      "26 cm",
+      "52 cm"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/103",
+    "paper": "2025-05-03-s2",
+    "number": 103,
+    "sourceId": "9674212983",
+    "page": 48,
+    "subject": "Physics",
+    "chapter": "Wave optics",
+    "topic": "Polarization and Malus law",
+    "stem": "Unpolarized light from air enters a medium of refractive index $\\sqrt3$. At the incidence angle producing fully polarized reflected light, determine the refraction angle.",
+    "options": [
+      "30°",
+      "53°",
+      "60°",
+      "37°"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/104",
+    "paper": "2025-05-03-s2",
+    "number": 104,
+    "sourceId": "9674212984",
+    "page": 49,
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "topic": "Motion in electric field",
+    "stem": "A proton and an alpha particle start at rest in the same uniform electric field. What is the ratio of the times required for the proton and alpha particle, respectively, to cover equal displacements?",
+    "options": [
+      "$\\sqrt2:1$",
+      "1:2",
+      "$1:\\sqrt2$",
+      "2:1"
+    ]
+  },
+  {
     "id": "2025-05-03-s2/121",
     "paper": "2025-05-03-s2",
     "number": 121,
@@ -5437,6 +6253,278 @@
       "$\\mathrm{NH_4Cl}$",
       "$\\mathrm{N_2H_4}$",
       "$\\mathrm{HNO_2}$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/129",
+    "paper": "2025-05-03-s2",
+    "number": 129,
+    "sourceId": "9674213009",
+    "page": 61,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Thermodynamics and reversibility",
+    "stem": "Identify the reversible processes from the list: I. Liquid vaporization at the boiling point. II. Free expansion of gas into a vacuum. III. Melting at the melting point. IV. Acid-base neutralization.",
+    "options": [
+      "I and III",
+      "II and III",
+      "II and IV",
+      "I and IV"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/130",
+    "paper": "2025-05-03-s2",
+    "number": 130,
+    "sourceId": "9674213010",
+    "page": 61,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Ionic equilibrium",
+    "stem": "A solution is saturated with MgCO₃ and Ag₂CO₃ at temperature T. Its Mg²⁺ concentration is $3.2\\times10^{-5}$ M. Given $K_{sp}(MgCO_3)=1.6\\times10^{-6}$ and $K_{sp}(Ag_2CO_3)=8.0\\times10^{-12}$, find [Ag⁺].",
+    "options": [
+      "$\\sqrt{1.3}\\times10^{-7}$ M",
+      "$\\sqrt{1.5}\\times10^{-6}$ M",
+      "$\\sqrt{1.6}\\times10^{-6}$ M",
+      "$\\sqrt{1.6}\\times10^{-5}$ M"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/131",
+    "paper": "2025-05-03-s2",
+    "number": 131,
+    "sourceId": "9674213011",
+    "page": 62,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Hydrogen and heavy water",
+    "stem": "Let x and y (in K) be the temperatures of maximum density of D₂O and H₂O, respectively. Estimate x−y.",
+    "options": [
+      "7.0",
+      "3.5",
+      "4.0",
+      "8.5"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/132",
+    "paper": "2025-05-03-s2",
+    "number": 132,
+    "sourceId": "9674213012",
+    "page": 62,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "s-block elements",
+    "stem": "Among Be, Na, Mg, Ba, Sr, Li, K, count the metals that form both oxide and nitride when burned in air.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/133",
+    "paper": "2025-05-03-s2",
+    "number": 133,
+    "sourceId": "9674213013",
+    "page": 63,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "s-block elements",
+    "stem": "Which of the proposed property trends is incorrect?",
+    "options": [
+      "BeCO₃ < MgCO₃ < CaCO₃ < SrCO₃ (thermal stability)",
+      "BeSO₄ > MgSO₄ > CaSO₄ > SrSO₄ (water solubility)",
+      "Li₂CO₃ > Na₂CO₃ > K₂CO₃ > Rb₂CO₃ (thermal stability)",
+      "BeCO₃ > MgCO₃ > CaCO₃ > SrCO₃ (water solubility)"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/134",
+    "paper": "2025-05-03-s2",
+    "number": 134,
+    "sourceId": "9674213014",
+    "page": 63,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "p-block elements and boron compounds",
+    "stem": "Diborane reacts with water to give X. Select the true statements: I. X is a tribasic acid. II. X is a weak monobasic acid. III. X has a layered structure. IV. X is highly soluble in water.",
+    "options": [
+      "I and III",
+      "II and III",
+      "II and IV",
+      "I and IV"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/135",
+    "paper": "2025-05-03-s2",
+    "number": 135,
+    "sourceId": "9674213015",
+    "page": 64,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Allotropes of carbon",
+    "stem": "Select the true statements: I. Graphite has layers. II. Buckminsterfullerene is nonaromatic. III. Adjacent graphite layers are spaced 141.5 pm apart. IV. The carbon hybridization in graphite and buckminsterfullerene is the same.",
+    "options": [
+      "I and IV",
+      "I and II",
+      "II and III",
+      "III and IV"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/136",
+    "paper": "2025-05-03-s2",
+    "number": 136,
+    "sourceId": "9674213016",
+    "page": 64,
+    "subject": "Chemistry",
+    "chapter": "Environmental Chemistry",
+    "topic": "Air pollutants",
+    "stem": "Which listed gas is a lung irritant associated with acute respiratory disease in children?",
+    "options": [
+      "SO₂",
+      "CO₂",
+      "CO",
+      "NO₂"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/137",
+    "paper": "2025-05-03-s2",
+    "number": 137,
+    "sourceId": "9674213017",
+    "page": 64,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "Hydrocarbon boiling points",
+    "stem": "Arrange these compounds from highest to lowest boiling point: A = 2-methylbutane, B = 2,2-dimethylpropane, C = pentane, D = hexane.",
+    "options": [
+      "D > C > A > B",
+      "B > A > C > D",
+      "D > A > C > B",
+      "B > C > A > D"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/138",
+    "paper": "2025-05-03-s2",
+    "number": 138,
+    "sourceId": "9674213018",
+    "page": 65,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "Aromaticity",
+    "stem": "Identify the nonaromatic species from the structures described below.",
+    "options": [
+      "Cyclohexadienyl cation (six-membered ring, two conjugated double bonds and a carbocation)",
+      "Cyclopentadienyl anion (five-membered ring, two double bonds and a lone pair on the negatively charged carbon)",
+      "Tropylium cation (seven-membered ring with three conjugated double bonds and a positive charge)",
+      "Naphthalene (two fused benzene rings)"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/139",
+    "paper": "2025-05-03-s2",
+    "number": 139,
+    "sourceId": "9674213019",
+    "page": 65,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "Kjeldahl nitrogen estimation",
+    "stem": "In a Kjeldahl nitrogen analysis, ammonia from 0.933 g of X is absorbed in 60 mL of 0.1 M H₂SO₄. Titrating the remaining acid consumes 20 mL of 0.1 M NaOH. Identify X.",
+    "options": [
+      "C₆H₅CH₂NH₂",
+      "C₆H₅NH₂",
+      "CH₃CH₂NH₂",
+      "CH₃C(=O)NH₂"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/140",
+    "paper": "2025-05-03-s2",
+    "number": 140,
+    "sourceId": "9674213020",
+    "page": 66,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "Carbocation stability",
+    "stem": "Which carbocation has the lowest stability?",
+    "options": [
+      "CH₃–CH₂⁺",
+      "CH₂=CH⁺",
+      "CH₂=CH–CH₂⁺",
+      "C₆H₅–CH₂⁺"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/141",
+    "paper": "2025-05-03-s2",
+    "number": 141,
+    "sourceId": "9674213021",
+    "page": 66,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Solid state and unit cells",
+    "stem": "Select the false statement about Schottky defects in ionic crystals.",
+    "options": [
+      "Equal numbers of cations and anions are absent from their lattice sites",
+      "The crystal as a whole remains electrically neutral",
+      "The defect occurs in ionic solids whose ions are approximately equal in size",
+      "The crystal density increases"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/142",
+    "paper": "2025-05-03-s2",
+    "number": 142,
+    "sourceId": "9674213022",
+    "page": 67,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Raoult law and vapor composition",
+    "stem": "At 300 K an ideal solution containing 1 mol A and 3 mol B has total vapor pressure 550 mmHg. Adding 1 mol B at the same temperature raises the pressure to 560 mmHg. Find the ratio of the pure vapor pressures A:B.",
+    "options": [
+      "1:3",
+      "3:1",
+      "2:3",
+      "3:2"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/143",
+    "paper": "2025-05-03-s2",
+    "number": 143,
+    "sourceId": "9674213023",
+    "page": 67,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Electrolytic conductivity",
+    "stem": "Acetic acid has molar conductivity 390 S·cm²/mol at infinite dilution. Find its molar conductivity in a 0.01 M solution, given $K_a=1.8\\times10^{-5}$ and assuming $1-\\alpha=1$. Use S·cm²/mol.",
+    "options": [
+      "10.64",
+      "16.54",
+      "51.64",
+      "15.64"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/144",
+    "paper": "2025-05-03-s2",
+    "number": 144,
+    "sourceId": "9674213024",
+    "page": 68,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Zero-order kinetics",
+    "stem": "A zero-order reaction A → products has half-life 0.5 h when the initial concentration is 4 mol/L. Find the time in hours for [A] to decrease from 2.0 mol/L to 1.0 mol/L.",
+    "options": [
+      "$\\frac14$",
+      "$\\frac18$",
+      "$\\frac12$",
+      "$\\frac16$"
     ]
   },
   {
