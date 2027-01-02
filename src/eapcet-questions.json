@@ -5712,6 +5712,550 @@
     ]
   },
   {
+    "id": "2025-05-03-s2/49",
+    "paper": "2025-05-03-s2",
+    "number": 49,
+    "sourceId": "9674212929",
+    "page": 23,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Circle chords and midpoints",
+    "stem": "The line $4x-3y+2=0$ cuts the circle $x^2+y^2-2x+6y+c=0$ at A and B with AB=8. If (1,k) is on the circle and k>0, find k.",
+    "options": [
+      "8",
+      "4",
+      "2",
+      "1"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/50",
+    "paper": "2025-05-03-s2",
+    "number": 50,
+    "sourceId": "9674212930",
+    "page": 23,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Circle centre and radius",
+    "stem": "Two normals to a circle are $2x-3y+5=0$ and $4x-5y+7=0$. The circle contains (2,5). Determine its radius.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/51",
+    "paper": "2025-05-03-s2",
+    "number": 51,
+    "sourceId": "9674212931",
+    "page": 24,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Angle between circles",
+    "stem": "A circle through (1,-1) intersects $x^2+y^2+2x-3y-5=0$ and $x^2+y^2-3x+2y+1=0$ orthogonally. If its centre is $(\\alpha,\\beta)$, find $\\alpha-5\\beta$.",
+    "options": [
+      "-10",
+      "5",
+      "-11",
+      "10"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/52",
+    "paper": "2025-05-03-s2",
+    "number": 52,
+    "sourceId": "9674212932",
+    "page": 24,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Circle tangent to two circles",
+    "stem": "Find the centre of the circle that touches both $x^2+y^2-4x-6y-12=0$ and $x^2+y^2+6x+18y+26=0$ at their mutual contact point and passes through (1,-1).",
+    "options": [
+      "$(\\frac13,-1)$",
+      "$(\\frac15,\\frac65)$",
+      "$(\\frac12,1)$",
+      "$(-\\frac14,-\\frac12)$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/53",
+    "paper": "2025-05-03-s2",
+    "number": 53,
+    "sourceId": "9674212933",
+    "page": 25,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Normal to a parabola",
+    "stem": "How many distinct normals to $y^2=7x$ pass through (2,0)?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/54",
+    "paper": "2025-05-03-s2",
+    "number": 54,
+    "sourceId": "9674212934",
+    "page": 25,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Tangents to a parabola",
+    "stem": "Tangents from (1,4) to $y^2=11x$ have slopes $m_1,m_2$. Evaluate $2(m_1^2+m_2^2)$.",
+    "options": [
+      "24",
+      "22",
+      "21",
+      "18"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/55",
+    "paper": "2025-05-03-s2",
+    "number": 55,
+    "sourceId": "9674212935",
+    "page": 25,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Ellipse tangent and directrix",
+    "stem": "For $x^2/9+y^2/b^2=1$ with b<3, the perpendicular distance from a focus to its associated directrix is $4/\\sqrt5$. What is the tangent slope at $(3/\\sqrt2,b/\\sqrt2)$?",
+    "options": [
+      "$-\\frac23$",
+      "$\\frac23$",
+      "$\\frac32$",
+      "$-\\frac32$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/56",
+    "paper": "2025-05-03-s2",
+    "number": 56,
+    "sourceId": "9674212936",
+    "page": 26,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Ellipse chords",
+    "stem": "Compute the length of the chord cut from $x^2/4+y^2=1$ by $y=x+1$.",
+    "options": [
+      "$2\\sqrt2$",
+      "$\\frac45\\sqrt2$",
+      "$4\\sqrt2$",
+      "$\\frac85\\sqrt2$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/57",
+    "paper": "2025-05-03-s2",
+    "number": 57,
+    "sourceId": "9674212937",
+    "page": 27,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Hyperbola tangents",
+    "stem": "The circle $x^2+y^2=4$ meets $xy=\\sqrt3$ at four points, including $P=(\\alpha,\\beta)$ with $\\alpha>\\beta>0$. Find the tangent to the hyperbola at P.",
+    "options": [
+      "$x+y=2$",
+      "$x+\\sqrt3y=2\\sqrt3$",
+      "$\\sqrt3x+y=\\sqrt3$",
+      "$x-y=0$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/58",
+    "paper": "2025-05-03-s2",
+    "number": 58,
+    "sourceId": "9674212938",
+    "page": 27,
+    "subject": "Mathematics",
+    "chapter": "Three-dimensional geometry",
+    "topic": "Distances and angles in space",
+    "stem": "For how many real values of k do the points (-4,9,k), (-1,6,k) and (0,7,10) form a right-angled isosceles triangle?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "4"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/59",
+    "paper": "2025-05-03-s2",
+    "number": 59,
+    "sourceId": "9674212939",
+    "page": 27,
+    "subject": "Mathematics",
+    "chapter": "Three-dimensional geometry",
+    "topic": "Direction cosines",
+    "stem": "A line makes angles 60°, 45° and $\\theta$ with the positive x-, y-, z-axes respectively. If $\\theta$ is acute, evaluate $\\tan\\theta$.",
+    "options": [
+      "$\\sqrt3$",
+      "$1/\\sqrt3$",
+      "1",
+      "2"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/60",
+    "paper": "2025-05-03-s2",
+    "number": 60,
+    "sourceId": "9674212940",
+    "page": 28,
+    "subject": "Mathematics",
+    "chapter": "Three-dimensional geometry",
+    "topic": "Planes and perpendicular feet",
+    "stem": "The perpendicular foot from (2,0,-3) to plane $\\pi$ is (1,-2,0). If $\\pi$ has equation $ax+by-3z+d=0$, find a+b+d.",
+    "options": [
+      "0",
+      "1",
+      "6",
+      "2"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/61",
+    "paper": "2025-05-03-s2",
+    "number": 61,
+    "sourceId": "9674212941",
+    "page": 28,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Limits of floor functions",
+    "stem": "Let $\\lfloor t\\rfloor$ be the greatest integer no greater than t. Evaluate $\\lim_{x\\to3}\\frac{11-\\lfloor2-x\\rfloor}{\\lfloor x+10\\rfloor}$.",
+    "options": [
+      "1",
+      "8",
+      "5",
+      "Does not exist"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/62",
+    "paper": "2025-05-03-s2",
+    "number": 62,
+    "sourceId": "9674212942",
+    "page": 29,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Piecewise continuity",
+    "stem": "The real function $f(x)=\\begin{cases}\\frac{\\cos3x-\\cos x}{x\\sin x}&x<0\\\\p&x=0\\\\\\frac{\\log(1+q\\sin x)}x&x>0\\end{cases}$ is continuous at zero. Find p+q.",
+    "options": [
+      "4",
+      "-4",
+      "8",
+      "-8"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/63",
+    "paper": "2025-05-03-s2",
+    "number": 63,
+    "sourceId": "9674212943",
+    "page": 29,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Implicit differentiation",
+    "stem": "Suppose $y=\\sqrt{\\log(x^2+1)+\\sqrt{\\log(x^2+1)+\\sqrt{\\log(x^2+1)+\\cdots}}}$ for $\\lvert x\\rvert<1$. Determine dy/dx.",
+    "options": [
+      "$\\frac{x^2+1}{2y-1}$",
+      "$\\frac{2x}{2y-1}$",
+      "$\\frac1{(x^2+1)(2y-1)}$",
+      "$\\frac{2x}{(x^2+1)(2y-1)}$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/64",
+    "paper": "2025-05-03-s2",
+    "number": 64,
+    "sourceId": "9674212944",
+    "page": 30,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Implicit differentiation",
+    "stem": "If $x=\\sqrt{1-\\tan y}$, find dy/dx.",
+    "options": [
+      "$\\frac{2x}{x^4+2x^2+2}$",
+      "$-\\frac{2x}{x^4-2x^2+2}$",
+      "$\\frac{2x}{x^4-2x^2+2}$",
+      "$-\\frac{2x}{x^4+2x^2+2}$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/65",
+    "paper": "2025-05-03-s2",
+    "number": 65,
+    "sourceId": "9674212945",
+    "page": 30,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Inverse trigonometric differentiation",
+    "stem": "Let $y=\\sec^{-1}x$. Find its second derivative with respect to x.",
+    "options": [
+      "$\\frac{1-2x^2}{x\\lvert x\\rvert(x^2-1)^{3/2}}$",
+      "$\\frac{1-x^2}{x^2(x^2-1)^{3/2}}$",
+      "$\\frac{1-x^2}{-x^2(x^2-1)^{3/2}}$",
+      "$\\frac{1+2x^2}{x\\lvert x\\rvert(x^2-1)^{3/2}}$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/66",
+    "paper": "2025-05-03-s2",
+    "number": 66,
+    "sourceId": "9674212946",
+    "page": 31,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Parametric differentiation",
+    "stem": "Take $x=\\sin2\\theta\\cos3\\theta$ and $y=\\sin3\\theta\\cos2\\theta$. Compute dy/dx.",
+    "options": [
+      "$\\frac{2\\cos5\\theta+\\sin3\\theta\\sin2\\theta}{2\\cos5\\theta-\\cos3\\theta\\cos2\\theta}$",
+      "$\\frac{2\\cos5\\theta-\\sin3\\theta\\sin2\\theta}{2\\cos5\\theta+\\cos3\\theta\\cos2\\theta}$",
+      "$\\frac{2\\cos5\\theta+\\cos3\\theta\\cos2\\theta}{2\\cos5\\theta-\\sin3\\theta\\sin2\\theta}$",
+      "$\\frac{2\\cos5\\theta-\\sin3\\theta\\sin2\\theta}{2\\cos5\\theta-\\cos3\\theta\\cos2\\theta}$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/67",
+    "paper": "2025-05-03-s2",
+    "number": 67,
+    "sourceId": "9674212947",
+    "page": 31,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Tangents and normals",
+    "stem": "The tangent and normal to $xy^2+x^2y=12$ at (1,3) intercept the x-axis at T and N respectively. Find TN.",
+    "options": [
+      "$7/5$",
+      "$45/7$",
+      "$3\\sqrt{274}/7$",
+      "$274/35$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/68",
+    "paper": "2025-05-03-s2",
+    "number": 68,
+    "sourceId": "9674212948",
+    "page": 32,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Related rates",
+    "stem": "A person 5 ft tall walks away from a lamp 15 ft above ground at K miles/h. The length of the person's shadow increases at 11/5 ft/s. With 1 mile = 5280 ft, find K.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/69",
+    "paper": "2025-05-03-s2",
+    "number": 69,
+    "sourceId": "9674212949",
+    "page": 32,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Relative errors and differentials",
+    "stem": "A measuring scale of length 1 ft has a possible error of 0.03 cm. Using it, the height of a closed right circular cylinder and diameter of a sphere are both measured as 3.5 ft. The cylinder and sphere have equal radii. Find the approximate error (ft²) in their combined surface area.",
+    "options": [
+      "0.385",
+      "0.0962",
+      "0.77",
+      "0.1925"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/70",
+    "paper": "2025-05-03-s2",
+    "number": 70,
+    "sourceId": "9674212950",
+    "page": 33,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Monotonic functions",
+    "stem": "For real a, the real-valued function $f(x)=4x^3+ax^2+3x-2$ is monotonic throughout its domain. Which listed interval describes the range of a?",
+    "options": [
+      "$(-6,6)$",
+      "Empty set",
+      "$(-2,2)$",
+      "$(2,4)$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/71",
+    "paper": "2025-05-03-s2",
+    "number": 71,
+    "sourceId": "9674212951",
+    "page": 33,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Local extrema",
+    "stem": "Let $P=(x_1,y_1)$ be the point on $y=x^2-x+1$ nearest to the line $y=x-3$. Find the perpendicular distance from P to $3x+4y-2=0$.",
+    "options": [
+      "$16/5$",
+      "4",
+      "1",
+      "$7/5$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/72",
+    "paper": "2025-05-03-s2",
+    "number": 72,
+    "sourceId": "9674212952",
+    "page": 34,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Substitution and logarithmic integrals",
+    "stem": "Evaluate $\\int\\frac{3^x(x\\log3-1)}{x^2}dx$.",
+    "options": [
+      "$x3^x+C$",
+      "$\\frac{3^x}{x^2}+C$",
+      "$x^23^x+C$",
+      "$\\frac{3^x}{x}+C$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/73",
+    "paper": "2025-05-03-s2",
+    "number": 73,
+    "sourceId": "9674212953",
+    "page": 34,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Trigonometric integration",
+    "stem": "For $5\\pi/4<x<7\\pi/4$, evaluate $\\int\\sqrt{\\frac{1-\\sin2x}{1+\\sin2x}}dx$.",
+    "options": [
+      "$-\\sec^2(\\frac\\pi4-x)+C$",
+      "$-\\log\\lvert\\sec(\\frac\\pi4-x)\\rvert+C$",
+      "$\\sec^2(\\frac\\pi4-x)+C$",
+      "$\\log\\lvert\\sec(\\frac\\pi4-x)\\rvert+C$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/74",
+    "paper": "2025-05-03-s2",
+    "number": 74,
+    "sourceId": "9674212954",
+    "page": 35,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Integration by parts",
+    "stem": "Find $\\int x\\tan^{-1}\\sqrt{\\frac{1+x^2}{1-x^2}}dx$.",
+    "options": [
+      "$\\frac{x^2}{4}(\\pi-\\cos^{-1}x^2)+\\frac14\\sqrt{1-x^2}+C$",
+      "$\\frac{x^2}{4}(\\pi-\\cos^{-1}x^2)+\\frac14\\sqrt{1-x^4}+C$",
+      "$\\frac{x^2}{4}(\\pi+\\cos^{-1}x^2)-\\frac14\\sqrt{1-x^4}+C$",
+      "$\\frac{x^2}{4}(\\pi+\\cos^{-1}x^2)-\\frac14\\sqrt{1-x^2}+C$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/75",
+    "paper": "2025-05-03-s2",
+    "number": 75,
+    "sourceId": "9674212955",
+    "page": 35,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Trigonometric integration",
+    "stem": "Find an antiderivative of $1/(2\\cos x+\\sin x)^2$.",
+    "options": [
+      "$\\frac1{2+\\tan x}+C$",
+      "$-\\frac1{2\\tan x+1}+C$",
+      "$\\frac{\\cos x}{\\cos x+2\\sin x}+C$",
+      "$-\\frac{\\cos x}{2\\cos x+\\sin x}+C$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/76",
+    "paper": "2025-05-03-s2",
+    "number": 76,
+    "sourceId": "9674212956",
+    "page": 36,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Definite integrals and Riemann sums",
+    "stem": "Compute $\\int_{-1}^1\\frac{\\log2-\\log(1+x)}{\\sqrt{1-x^2}}dx$.",
+    "options": [
+      "$\\frac\\pi8\\log2$",
+      "$-\\frac\\pi2\\log2$",
+      "$-\\frac\\pi4\\log2$",
+      "$2\\pi\\log2$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/77",
+    "paper": "2025-05-03-s2",
+    "number": 77,
+    "sourceId": "9674212957",
+    "page": 36,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Trigonometric integration",
+    "stem": "Evaluate $\\int_0^{\\pi/4}\\frac{\\sec x}{3\\cos x+4\\sin x}dx$.",
+    "options": [
+      "$\\log(7/3)$",
+      "$\\frac14\\log(7/3)$",
+      "$\\frac14\\log7$",
+      "$\\log7$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/78",
+    "paper": "2025-05-03-s2",
+    "number": 78,
+    "sourceId": "9674212958",
+    "page": 36,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Definite integrals and Riemann sums",
+    "stem": "Calculate $\\int_{-2}^4\\lvert2-x^2\\rvert dx$.",
+    "options": [
+      "$\\frac{8\\sqrt2}{3}-3$",
+      "$\\frac{16\\sqrt2}{3}+12$",
+      "$\\frac{16\\sqrt2}{3}-3$",
+      "$\\frac{8\\sqrt2}{3}+12$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/79",
+    "paper": "2025-05-03-s2",
+    "number": 79,
+    "sourceId": "9674212959",
+    "page": 37,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Linear differential equations",
+    "stem": "Select the general solution of $\\frac{dy}{dx}+(\\sec x\\csc x)y=\\cos^2x$.",
+    "options": [
+      "$y\\sec^2x=\\sin^2x+C$",
+      "$y\\sec^2x=\\tan x+C$",
+      "$y\\tan x=\\sin x\\cos x+C$",
+      "$2y\\tan x=\\sin^2x+C$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/80",
+    "paper": "2025-05-03-s2",
+    "number": 80,
+    "sourceId": "9674212960",
+    "page": 37,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Linear differential equations",
+    "stem": "A homogeneous differential equation $f(x)y''+g(x)y'+h(x)y=0$ has general solution $y=Ae^x+B\\sin x$. Find f(x)+g(x)+h(x).",
+    "options": [
+      "$2\\cos x$",
+      "$4\\sin x$",
+      "0",
+      "$\\cos x-\\sin x$"
+    ]
+  },
+  {
     "id": "2025-05-03-s2/81",
     "paper": "2025-05-03-s2",
     "number": 81,
@@ -6120,6 +6664,278 @@
     ]
   },
   {
+    "id": "2025-05-03-s2/105",
+    "paper": "2025-05-03-s2",
+    "number": 105,
+    "sourceId": "9674212985",
+    "page": 49,
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "topic": "Capacitor charging energy",
+    "stem": "An air-filled parallel-plate capacitor has capacitance 4 μF. A dielectric of relative permittivity 5 completely fills its gap, and the capacitor is then charged to 100 V. Disconnect the battery. How much work is needed to remove the dielectric completely?",
+    "options": [
+      "0.1 J",
+      "0.5 J",
+      "0.6 J",
+      "0.4 J"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/106",
+    "paper": "2025-05-03-s2",
+    "number": 106,
+    "sourceId": "9674212986",
+    "page": 50,
+    "subject": "Physics",
+    "chapter": "Current electricity",
+    "topic": "Cell emf and internal resistance",
+    "stem": "A cell's terminal voltage is 20 V with 2 A flowing. When the current direction is reversed at the same magnitude, the terminal voltage is 30 V. Find its internal resistance.",
+    "options": [
+      "1 Ω",
+      "1.5 Ω",
+      "2 Ω",
+      "2.5 Ω"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/107",
+    "paper": "2025-05-03-s2",
+    "number": 107,
+    "sourceId": "9674212987",
+    "page": 50,
+    "subject": "Physics",
+    "chapter": "Current electricity",
+    "topic": "Series and parallel circuits",
+    "stem": "A uniform 36 Ω wire is bent into a closed semicircular loop (arc plus straight diameter). Determine the equivalent resistance between the two endpoints of the diameter.",
+    "options": [
+      "$\\frac{56}9$ Ω",
+      "$\\frac{36}7$ Ω",
+      "$\\frac{99}7$ Ω",
+      "$\\frac{77}9$ Ω"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/108",
+    "paper": "2025-05-03-s2",
+    "number": 108,
+    "sourceId": "9674212988",
+    "page": 51,
+    "subject": "Physics",
+    "chapter": "Magnetic effects of current",
+    "topic": "Motion in a magnetic field",
+    "stem": "An alpha particle traveling horizontally east enters a uniform magnetic field pointing vertically upward. What kind of motion follows?",
+    "options": [
+      "Vertical circle with unchanged speed",
+      "Horizontal circle with unchanged speed",
+      "Vertical circle with increased speed",
+      "Vertical circle with decreased speed"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/109",
+    "paper": "2025-05-03-s2",
+    "number": 109,
+    "sourceId": "9674212989",
+    "page": 51,
+    "subject": "Physics",
+    "chapter": "Magnetic effects of current",
+    "topic": "Moving coil galvanometer",
+    "stem": "For galvanometers A and B, the ratios of voltage sensitivity, resistance and coil area (A:B) are 4:3, 3:4 and 1:2 respectively. A has 200 turns. If other quantities are unchanged, find the number of turns in B.",
+    "options": [
+      "100",
+      "150",
+      "200",
+      "400"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/110",
+    "paper": "2025-05-03-s2",
+    "number": 110,
+    "sourceId": "9674212990",
+    "page": 52,
+    "subject": "Physics",
+    "chapter": "Magnetism and matter",
+    "topic": "Magnetic field intensity",
+    "stem": "A solenoid with 1000 turns per metre carries 2 A. It has an insulated core with relative permeability 400. What is the magnetic field intensity H inside it?",
+    "options": [
+      "$2\\times10^3$ A/m",
+      "1.0 A/m",
+      "$8\\times10^5$ A/m",
+      "794 A/m"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/111",
+    "paper": "2025-05-03-s2",
+    "number": 111,
+    "sourceId": "9674212991",
+    "page": 53,
+    "subject": "Physics",
+    "chapter": "Electromagnetic induction",
+    "topic": "Self-inductance and flux linkage",
+    "stem": "A rectangular loop of area 150 cm² develops 2.8 mV emf when its current increases from 3 A to 8 A in 0.2 s. Determine its self-inductance.",
+    "options": [
+      "112 μH",
+      "56 μH",
+      "28 μH",
+      "84 μH"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/112",
+    "paper": "2025-05-03-s2",
+    "number": 112,
+    "sourceId": "9674212992",
+    "page": 53,
+    "subject": "Physics",
+    "chapter": "Alternating current",
+    "topic": "Series RC circuit",
+    "stem": "A capacitor is in series with a $100\\sqrt3$ Ω resistor on a source $100\\sin(200t)$ V (t in seconds). The phase difference between current and supply voltage is 30°. Find the capacitance.",
+    "options": [
+      "30 μF",
+      "50 μF",
+      "100 μF",
+      "150 μF"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/113",
+    "paper": "2025-05-03-s2",
+    "number": 113,
+    "sourceId": "9674212993",
+    "page": 53,
+    "subject": "Physics",
+    "chapter": "Electromagnetic waves",
+    "topic": "Intensity and electric field",
+    "stem": "A beam of light has intensity $15/\\pi$ W/m². Calculate its electric field amplitude.",
+    "options": [
+      "120 N/C",
+      "15 N/C",
+      "60 N/C",
+      "30 N/C"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/114",
+    "paper": "2025-05-03-s2",
+    "number": 114,
+    "sourceId": "9674212994",
+    "page": 54,
+    "subject": "Physics",
+    "chapter": "Dual nature of radiation and matter",
+    "topic": "Photoelectric effect",
+    "stem": "Light incident on a photosensitive material with work function 1.5 eV ejects photoelectrons of maximum speed $8\\times10^5$ m/s. Use electron mass $9\\times10^{-31}$ kg and charge magnitude $1.6\\times10^{-19}$ C. Find the stopping potential magnitude.",
+    "options": [
+      "1.8 V",
+      "1.5 V",
+      "2.1 V",
+      "2.4 V"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/115",
+    "paper": "2025-05-03-s2",
+    "number": 115,
+    "sourceId": "9674212995",
+    "page": 54,
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "topic": "Bohr model and de Broglie wavelength",
+    "stem": "An electron in a hydrogen orbit has potential energy −6.8 eV. Express its de Broglie wavelength in terms of Bohr radius $r_0$.",
+    "options": [
+      "$2\\pi r_0$",
+      "$4\\pi r_0$",
+      "$\\pi r_0$",
+      "$3\\pi r_0$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/116",
+    "paper": "2025-05-03-s2",
+    "number": 116,
+    "sourceId": "9674212996",
+    "page": 55,
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "topic": "Radioactive decay and mean life",
+    "stem": "A radioactive sample loses 10% of its remaining quantity each 16 h. What percent remains after two days?",
+    "options": [
+      "82.2",
+      "18.8",
+      "27.1",
+      "72.9"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/117",
+    "paper": "2025-05-03-s2",
+    "number": 117,
+    "sourceId": "9674212997",
+    "page": 55,
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "topic": "Alpha and beta decay",
+    "stem": "Nucleus P transforms into Q by emitting one alpha particle and two beta-minus particles. What is the relationship between P and Q?",
+    "options": [
+      "Isotopes",
+      "Isobars",
+      "Isotones",
+      "Isomers"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/118",
+    "paper": "2025-05-03-s2",
+    "number": 118,
+    "sourceId": "9674212998",
+    "page": 56,
+    "subject": "Physics",
+    "chapter": "Semiconductor electronics",
+    "topic": "Transistor operating regions",
+    "stem": "For a common-emitter transistor, a plot of output voltage $V_o$ against input voltage $V_i$ has three regions in order of increasing input: I is the upper nearly horizontal portion, II is the steep falling portion, III is the lower nearly horizontal portion. Identify the active, saturation and cutoff regions respectively.",
+    "options": [
+      "I, II, III",
+      "II, III, I",
+      "I, III, II",
+      "III, I, II"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/119",
+    "paper": "2025-05-03-s2",
+    "number": 119,
+    "sourceId": "9674212999",
+    "page": 57,
+    "subject": "Physics",
+    "chapter": "Semiconductor electronics",
+    "topic": "Logic gates",
+    "stem": "Which of these digital gates can alone implement any Boolean function?",
+    "options": [
+      "AND",
+      "OR",
+      "NOT",
+      "NAND"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/120",
+    "paper": "2025-05-03-s2",
+    "number": 120,
+    "sourceId": "9674213000",
+    "page": 57,
+    "subject": "Physics",
+    "chapter": "Communication systems",
+    "topic": "Ionosphere and radio propagation",
+    "stem": "Which atmospheric layer efficiently returns high-frequency radio waves, especially at night?",
+    "options": [
+      "Troposphere",
+      "Stratosphere",
+      "Mesosphere",
+      "Thermosphere"
+    ]
+  },
+  {
     "id": "2025-05-03-s2/121",
     "paper": "2025-05-03-s2",
     "number": 121,
@@ -6525,6 +7341,278 @@
       "$\\frac18$",
       "$\\frac12$",
       "$\\frac16$"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/145",
+    "paper": "2025-05-03-s2",
+    "number": 145,
+    "sourceId": "9674213025",
+    "page": 68,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Colloids",
+    "stem": "Match colloid types A=Sol, B=Foam, C=Gel, D=Aerosol to examples I=Cloud, II=Whipped cream, III=Paint, IV=Butter.",
+    "options": [
+      "A–IV, B–II, C–III, D–I",
+      "A–III, B–I, C–IV, D–II",
+      "A–III, B–II, C–IV, D–I",
+      "A–IV, B–I, C–II, D–III"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/146",
+    "paper": "2025-05-03-s2",
+    "number": 146,
+    "sourceId": "9674213026",
+    "page": 69,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Metallurgy and Ellingham diagrams",
+    "stem": "Evaluate two statements. I. An Ellingham plot of standard Gibbs energy change against temperature can guide selection of a reducing agent for a metal oxide ore. II. According to this plot, the oxide with higher $\\Delta G^\\circ$ is more stable than the one with lower $\\Delta G^\\circ$.",
+    "options": [
+      "Both true",
+      "I true, II false",
+      "I false, II true",
+      "Both false"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/147",
+    "paper": "2025-05-03-s2",
+    "number": 147,
+    "sourceId": "9674213027",
+    "page": 70,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "p-block element trends",
+    "stem": "Which ordering correctly represents the indicated property?",
+    "options": [
+      "H₂S < H₂O < H₂Se < H₂Te (boiling point)",
+      "N₂O < NO < N₂O₃ < N₂O₄ < N₂O₅ (acidic nature)",
+      "HI < HCl < HBr < HF (acidic nature)",
+      "H₂O < H₂S < H₂Se < H₂Te (bond angle)"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/148",
+    "paper": "2025-05-03-s2",
+    "number": 148,
+    "sourceId": "9674213028",
+    "page": 70,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Noble gases",
+    "stem": "Noble gas X dilutes oxygen in modern diving apparatus, while noble gas Y supplies an inert atmosphere for high-temperature metallurgy. Identify Y and X in that order.",
+    "options": [
+      "He, Ar",
+      "Ar, He",
+      "He, Kr",
+      "Ar, Kr"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/149",
+    "paper": "2025-05-03-s2",
+    "number": 149,
+    "sourceId": "9674213029",
+    "page": 71,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Phosphorus oxoacids",
+    "stem": "A dibasic oxoacid of phosphorus disproportionates to products A and B. Identify the two products respectively.",
+    "options": [
+      "HPO₃, PH₃",
+      "H₃PO₂, H₂O",
+      "H₃PO₄, PH₃",
+      "H₄P₂O₆, H₃PO₂"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/150",
+    "paper": "2025-05-03-s2",
+    "number": 150,
+    "sourceId": "9674213030",
+    "page": 71,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Redox and stoichiometry",
+    "stem": "In acidic medium, how many moles of oxalate ions are oxidized per mole of permanganate ions?",
+    "options": [
+      "2.5",
+      "5.0",
+      "1.5",
+      "2.0"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/151",
+    "paper": "2025-05-03-s2",
+    "number": 151,
+    "sourceId": "9674213031",
+    "page": 71,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Coordination compounds and geometrical isomers",
+    "stem": "Find the total number of geometrical isomers possible for the complexes [NiCl₄]²⁻, [CoCl₂(NH₃)₄]⁺, [Co(NH₃)₃(NO₂)₃] and [Co(NH₃)₅Cl]²⁺.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/152",
+    "paper": "2025-05-03-s2",
+    "number": 152,
+    "sourceId": "9674213032",
+    "page": 72,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "Polymers and monomers",
+    "stem": "Match polymer types A=Fibre, B=Elastomer, C=Thermosetting polymer, D=Thermoplastic polymer to repeating structures: I = [–CH₂–CH(Cl)–]ₙ, II = [–NH–(CH₂)₆–NH–CO–(CH₂)₄–CO–]ₙ, III = [–CH₂–C(Cl)=CH–CH₂–]ₙ, IV = [–NH–CO–NH–CH₂–]ₙ.",
+    "options": [
+      "A–II, B–IV, C–I, D–III",
+      "A–II, B–III, C–IV, D–I",
+      "A–III, B–I, C–IV, D–II",
+      "A–III, B–II, C–IV, D–I"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/153",
+    "paper": "2025-05-03-s2",
+    "number": 153,
+    "sourceId": "9674213033",
+    "page": 72,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "Biomolecules and carbohydrates",
+    "stem": "Maltose hydrolysis yields two monosaccharides. Select the incorrect claim about the units.",
+    "options": [
+      "Both units are α-D-glucose only",
+      "One unit is α-D-glucose and the other β-D-fructose",
+      "Both are reducing sugars",
+      "The units are linked through a 1,4-glycosidic bond in maltose"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/154",
+    "paper": "2025-05-03-s2",
+    "number": 154,
+    "sourceId": "9674213034",
+    "page": 73,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "Chemistry in everyday life and drug classes",
+    "stem": "Which listed pair belongs to the antihistamine class in the textbook classification?",
+    "options": [
+      "Dimetapp, Seldane",
+      "Iproniazid, Nardil",
+      "Veronal, Valium",
+      "Heroin, Codeine"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/155",
+    "paper": "2025-05-03-s2",
+    "number": 155,
+    "sourceId": "9674213035",
+    "page": 73,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "Electrophilic and nucleophilic aromatic substitution",
+    "stem": "Chlorobenzene reacts with HNO₃ and concentrated H₂SO₄ to give major product X. Treat X with NaOH at 443 K, followed by H⁺, to obtain Y. Identify Y.",
+    "options": [
+      "2-Nitrophenol",
+      "4-Nitrophenol",
+      "2,4-Dinitrophenol",
+      "4-Hydroxybenzenesulfonic acid"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/156",
+    "paper": "2025-05-03-s2",
+    "number": 156,
+    "sourceId": "9674213036",
+    "page": 74,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "Ether cleavage and aromatic substitution",
+    "stem": "Anisole (C₆H₅OCH₃) reacts with HI to give X and Y. X yields benzene on heating with zinc. Y reacts with benzene in the presence of anhydrous AlCl₃ to give Z. Identify Z.",
+    "options": [
+      "Ethylbenzene",
+      "Benzyl chloride",
+      "Chlorobenzene",
+      "Toluene"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/157",
+    "paper": "2025-05-03-s2",
+    "number": 157,
+    "sourceId": "9674213037",
+    "page": 75,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "Carbonyl reductions",
+    "stem": "Which transformation is a Clemmensen reduction?",
+    "options": [
+      "RCOCl + H₂ → RCHO + HCl (Pd/BaSO₄)",
+      "RCHO → RCH₃ (NH₂NH₂, then KOH in ethylene glycol)",
+      "RCOOC₂H₅ → RCHO + C₂H₅OH (DIBAL-H, then H₂O)",
+      "RCOCH₃ → RCH₂CH₃ (Zn–Hg/HCl)"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/158",
+    "paper": "2025-05-03-s2",
+    "number": 158,
+    "sourceId": "9674213038",
+    "page": 75,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "Carboxylic acid reactions",
+    "stem": "Which compound undergoes the Hell–Volhard–Zelinsky reaction?",
+    "options": [
+      "C₆H₅CO₂H",
+      "C₆H₅CH₂CO₂H",
+      "C₆H₅CH₂CHO",
+      "C₆H₅CH₂COCH₃"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/159",
+    "paper": "2025-05-03-s2",
+    "number": 159,
+    "sourceId": "9674213039",
+    "page": 76,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "Acidity and substituent effects",
+    "stem": "Which of these compounds has the lowest pKa?",
+    "options": [
+      "4-Nitrophenol",
+      "Benzoic acid",
+      "4-Methoxybenzoic acid",
+      "4-Nitrobenzoic acid"
+    ]
+  },
+  {
+    "id": "2025-05-03-s2/160",
+    "paper": "2025-05-03-s2",
+    "number": 160,
+    "sourceId": "9674213040",
+    "page": 76,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "Nitriles and isocyanides",
+    "stem": "Ethanol is converted to A using HCl and anhydrous ZnCl₂. Ethanolic AgCN converts A to minor product B and major product C. Evaluate: I. B and C are functional isomers. II. Catalytic hydrogenation gives a primary amine from B and secondary amine from C. III. Acid hydrolysis of B yields formic acid and C gives C₃H₆O₂. IV. C forms an isocyanate with HgO.",
+    "options": [
+      "I and III",
+      "II and III",
+      "I, II and IV",
+      "II, III and IV"
     ]
   },
   {
