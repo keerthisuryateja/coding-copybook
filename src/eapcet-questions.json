@@ -1,5 +1,1093 @@
 [
   {
+    "id": "2016-05-15-a/1",
+    "paper": "2016-05-15-a",
+    "number": 1,
+    "sourceId": "2016-Code-A-Q1",
+    "page": 2,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Functions and domains",
+    "stem": "Let $f(x)=x^2-2x+4$. Find the set of $x$ such that $f(x-1)=f(x+1)$.",
+    "options": [
+      "$\\{-1\\}$",
+      "$\\{-1,1\\}$",
+      "$\\{1\\}$",
+      "$\\{1,2\\}$"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/2",
+    "paper": "2016-05-15-a",
+    "number": 2,
+    "sourceId": "2016-Code-A-Q2",
+    "page": 2,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Functions and domains",
+    "stem": "How many real linear functions satisfy $f(f(x))=x+f(x)$ for all real $x$?",
+    "options": [
+      "0",
+      "4",
+      "5",
+      "2"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/3",
+    "paper": "2016-05-15-a",
+    "number": 3,
+    "sourceId": "2016-Code-A-Q3",
+    "page": 2,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Counting and divisibility",
+    "stem": "For $n\\in\\mathbb N$, find the remainder of $7^n-6n-50$ upon division by 36.",
+    "options": [
+      "22",
+      "23",
+      "1",
+      "21"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/4",
+    "paper": "2016-05-15-a",
+    "number": 4,
+    "sourceId": "2016-Code-A-Q4",
+    "page": 3,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Linear equations",
+    "stem": "Real constants $a,b,c$ satisfy $a+b+c=0$. Classify the system $ax+by+cz=2$, $bx+cy+az=2$, $cx+ay+bz=2$.",
+    "options": [
+      "Exactly two solutions",
+      "Inconsistent",
+      "A unique solution",
+      "Infinitely many solutions"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/5",
+    "paper": "2016-05-15-a",
+    "number": 5,
+    "sourceId": "2016-Code-A-Q5",
+    "page": 3,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Matrices and determinants",
+    "stem": "Square matrices $A$ and $B$ are symmetric and have the same order. What type of matrix must $AB-BA$ be?",
+    "options": [
+      "Symmetric",
+      "Skew-symmetric",
+      "Scalar",
+      "Triangular"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/6",
+    "paper": "2016-05-15-a",
+    "number": 6,
+    "sourceId": "2016-Code-A-Q6",
+    "page": 4,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Matrices and determinants",
+    "stem": "Define $A(x)=\\det\\begin{pmatrix}x+1&2x+1&3x+1\\\\2x+1&3x+1&x+1\\\\3x+1&x+1&2x+1\\end{pmatrix}$. Evaluate $\\int_0^1 A(x)\\,dx$.",
+    "options": [
+      "$-15$",
+      "$-\\frac{15}2$",
+      "$-30$",
+      "$-5$"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/7",
+    "paper": "2016-05-15-a",
+    "number": 7,
+    "sourceId": "2016-Code-A-Q7",
+    "page": 4,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "Suppose $z=x+iy$ and a cube root of $z$ equals $a+ib$. Evaluate $\\dfrac1{a^2+b^2}\\left(\\frac xa+\\frac yb\\right)$ wherever defined.",
+    "options": [
+      "$-1$",
+      "$-2$",
+      "0",
+      "2"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/8",
+    "paper": "2016-05-15-a",
+    "number": 8,
+    "sourceId": "2016-Code-A-Q8",
+    "page": 4,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "Identify the locus of complex points satisfying $\\lvert z\\rvert+\\lvert z-1\\rvert=3$.",
+    "options": [
+      "Circle",
+      "Pair of straight lines",
+      "Ellipse",
+      "Parabola"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/9",
+    "paper": "2016-05-15-a",
+    "number": 9,
+    "sourceId": "2016-Code-A-Q9",
+    "page": 5,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "The point $z=(1+i)(1+2i)(1+3i)\\cdots(1+10i)$ lies on a circle centred at the origin with radius $r$. Find $r^2$.",
+    "options": [
+      "$10!$",
+      "$2\\times3\\times4\\times\\cdots\\times10$",
+      "$2\\times5\\times10\\times\\cdots\\times101$",
+      "$11!$"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/10",
+    "paper": "2016-05-15-a",
+    "number": 10,
+    "sourceId": "2016-Code-A-Q10",
+    "page": 5,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "Find the minimum possible value of $\\lvert z-1\\rvert+\\lvert z-5\\rvert$ for complex $z$.",
+    "options": [
+      "5",
+      "4",
+      "3",
+      "2"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/11",
+    "paper": "2016-05-15-a",
+    "number": 11,
+    "sourceId": "2016-Code-A-Q11",
+    "page": 5,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Equations and inequalities",
+    "stem": "How many real solutions does $\\lvert x\\rvert^2-5\\lvert x\\rvert+6=0$ have?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/12",
+    "paper": "2016-05-15-a",
+    "number": 12,
+    "sourceId": "2016-Code-A-Q12",
+    "page": 5,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Theory of equations",
+    "stem": "Let $\\alpha,\\beta$ be the roots of $x^2-x+1=0$. Which quadratic equation has roots $\\alpha^{2015},\\beta^{2015}$?",
+    "options": [
+      "$x^2-x+1=0$",
+      "$x^2+x+1=0$",
+      "$x^2+x-1=0$",
+      "$x^2-x-1=0$"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/13",
+    "paper": "2016-05-15-a",
+    "number": 13,
+    "sourceId": "2016-Code-A-Q13",
+    "page": 5,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Theory of equations",
+    "stem": "If $\\alpha,\\beta,\\gamma$ are roots of $x^3-5x+4=0$, find $(\\alpha^3+\\beta^3+\\gamma^3)^2$.",
+    "options": [
+      "12",
+      "13",
+      "169",
+      "144"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/14",
+    "paper": "2016-05-15-a",
+    "number": 14,
+    "sourceId": "2016-Code-A-Q14",
+    "page": 6,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Theory of equations",
+    "stem": "The roots of $x^3+x^2+2x+3=0$ are $\\alpha,\\beta,\\gamma$. Which listed monic cubic $f(x)$ has roots $\\alpha+\\beta,\\beta+\\gamma,\\gamma+\\alpha$?",
+    "options": [
+      "$x^3+2x^2-3x-1$",
+      "$x^3+2x^2-3x+1$",
+      "$x^3+2x^2+3x-1$",
+      "$x^3+2x^2+3x+1$"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/15",
+    "paper": "2016-05-15-a",
+    "number": 15,
+    "sourceId": "2016-Code-A-Q15",
+    "page": 6,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Permutations and combinations",
+    "stem": "How many four-letter strings can be formed from letters of EQUATION with at least one repeated letter?",
+    "options": [
+      "2400",
+      "2408",
+      "2416",
+      "2432"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/16",
+    "paper": "2016-05-15-a",
+    "number": 16,
+    "sourceId": "2016-Code-A-Q16",
+    "page": 6,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Counting and divisibility",
+    "stem": "Determine the number of positive divisors of $7!$.",
+    "options": [
+      "24",
+      "72",
+      "64",
+      "60"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/81",
+    "paper": "2016-05-15-a",
+    "number": 81,
+    "sourceId": "2016-Code-A-Q81",
+    "page": 27,
+    "subject": "Physics",
+    "chapter": "Dual nature of radiation and matter",
+    "topic": "Wave-particle duality",
+    "stem": "Which physical principle underlies an electron microscope?",
+    "options": [
+      "Photoelectric effect",
+      "Wave nature of electrons",
+      "Superconductivity",
+      "Electromagnetic induction laws"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/82",
+    "paper": "2016-05-15-a",
+    "number": 82,
+    "sourceId": "2016-Code-A-Q82",
+    "page": 27,
+    "subject": "Physics",
+    "chapter": "Units and measurement",
+    "topic": "Dimensional analysis",
+    "stem": "A force is expressed as $F=A\\cos(Bx)+C\\cos(Dt)$, where $x$ denotes displacement and $t$ time. Which quantity shares the dimensions of $D/B$?",
+    "options": [
+      "Velocity",
+      "Velocity gradient",
+      "Angular velocity",
+      "Angular momentum"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/83",
+    "paper": "2016-05-15-a",
+    "number": 83,
+    "sourceId": "2016-Code-A-Q83",
+    "page": 27,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Kinematics",
+    "stem": "A car starts at rest and accelerates along a straight line at $2\\,\\mathrm{m/s^2}$, then brakes to a stop. Its total displacement is 100 m over 20 s. Find its peak speed.",
+    "options": [
+      "10 m/s",
+      "20 m/s",
+      "15 m/s",
+      "5 m/s"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/84",
+    "paper": "2016-05-15-a",
+    "number": 84,
+    "sourceId": "2016-Code-A-Q84",
+    "page": 28,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Motion under gravity",
+    "stem": "A freely falling object starts at point A and passes through vertically aligned B, C and D below A. Distances BC and CD are equal. It takes 2 s from B to C and 1 s from C to D. Find the time from A to B, in seconds.",
+    "options": [
+      "0.6",
+      "0.5",
+      "0.2",
+      "0.4"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/85",
+    "paper": "2016-05-15-a",
+    "number": 85,
+    "sourceId": "2016-Code-A-Q85",
+    "page": 28,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Work and energy",
+    "stem": "A particle is displaced from $(1,0,3)$ to $(-3,4,5)$ under the constant force $\\vec F=\\hat i+5\\hat k$. Find the work in joules.",
+    "options": [
+      "14",
+      "10",
+      "6",
+      "15"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/86",
+    "paper": "2016-05-15-a",
+    "number": 86,
+    "sourceId": "2016-Code-A-Q86",
+    "page": 29,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Projectile motion",
+    "stem": "A particle is launched at speed $2\\sqrt{gh}$ and angle $60^\\circ$ above horizontal, just clearing two walls of equal height $h$ separated horizontally by $2h$. How long does it travel between the walls?",
+    "options": [
+      "$2\\sqrt{2h/g}$",
+      "$\\sqrt{h/(2g)}$",
+      "$2\\sqrt{h/g}$",
+      "$\\sqrt{h/g}$"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/87",
+    "paper": "2016-05-15-a",
+    "number": 87,
+    "sourceId": "2016-Code-A-Q87",
+    "page": 29,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Friction",
+    "stem": "A 20 kg body on a rough horizontal surface is connected by a light string over a smooth pulley to a vertically hanging 3 kg block. String tension is 27 N. Find the coefficient of kinetic friction on the heavy body ($g=10\\,\\mathrm{m/s^2}$).",
+    "options": [
+      "0.025",
+      "0.035",
+      "0.35",
+      "0.25"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/88",
+    "paper": "2016-05-15-a",
+    "number": 88,
+    "sourceId": "2016-Code-A-Q88",
+    "page": 30,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Laws of motion",
+    "stem": "Masses $m_1$ (left) and $m_2$ (right) on a smooth horizontal surface are joined by a light string. A horizontal force $F$ pulls $m_2$ rightward. What is the string tension?",
+    "options": [
+      "$\\frac{m_1}{m_1+m_2}F$",
+      "$\\frac{m_2F}{m_1+m_2}$",
+      "$\\frac{m_1}{m_2}F$",
+      "$\\frac{m_2F}{m_1}$"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/121",
+    "paper": "2016-05-15-a",
+    "number": 121,
+    "sourceId": "2016-Code-A-Q121",
+    "page": 44,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Atomic structure",
+    "stem": "Assertion A: Completely filled and half-filled subshells give atoms additional stability. Reason R: Such subshells have symmetrical electron distributions and maximum exchange energy. Select the relationship.",
+    "options": [
+      "Both true, R explains A",
+      "Both true, R does not explain A",
+      "A true, R false",
+      "A false, R true"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/122",
+    "paper": "2016-05-15-a",
+    "number": 122,
+    "sourceId": "2016-Code-A-Q122",
+    "page": 45,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Atomic structure",
+    "stem": "Which element has electron configuration $1s^2\\,2s^2\\,2p^6\\,3s^2\\,3p^6\\,3d^{10}\\,4s^1$?",
+    "options": [
+      "Cu",
+      "Ca",
+      "Cr",
+      "Co"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/123",
+    "paper": "2016-05-15-a",
+    "number": 123,
+    "sourceId": "2016-Code-A-Q123",
+    "page": 45,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Periodicity",
+    "stem": "Which of the following lists contain only isoelectronic species? I) $\\mathrm{O^{2-},F^-,Na^+,Mg^{2+}}$, II) $\\mathrm{Na^+,Mg^+,Al^{3+},F^-}$, III) $\\mathrm{N^{3-},O^{2-},F^-,Ne}$.",
+    "options": [
+      "I and II",
+      "I, II and III",
+      "II and III",
+      "I and III"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/124",
+    "paper": "2016-05-15-a",
+    "number": 124,
+    "sourceId": "2016-Code-A-Q124",
+    "page": 45,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Periodicity",
+    "stem": "Which atomic number corresponds to the temporary element symbol Uus used at the time of the paper?",
+    "options": [
+      "117",
+      "116",
+      "115",
+      "114"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/125",
+    "paper": "2016-05-15-a",
+    "number": 125,
+    "sourceId": "2016-Code-A-Q125",
+    "page": 46,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Chemical bonding and hybridization",
+    "stem": "Match molecules A) $\\mathrm{PCl_3}$, B) $\\mathrm{BF_3}$, C) $\\mathrm{ClF_3}$, D) $\\mathrm{XeF_4}$ with shapes I) square planar, II) T-shaped, III) trigonal pyramidal, IV) seesaw, V) trigonal planar. Options are listed in A,B,C,D order.",
+    "options": [
+      "IV, II, I, III",
+      "III, V, II, IV",
+      "III, V, II, I",
+      "II, IV, III, V"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/126",
+    "paper": "2016-05-15-a",
+    "number": 126,
+    "sourceId": "2016-Code-A-Q126",
+    "page": 47,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Chemical bonding and molecular polarity",
+    "stem": "Arrange KF, KI and KCl in increasing covalent character.",
+    "options": [
+      "$\\mathrm{KCl<KF<KI}$",
+      "$\\mathrm{KI<KCl<KF}$",
+      "$\\mathrm{KF<KI<KCl}$",
+      "$\\mathrm{KF<KCl<KI}$"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/127",
+    "paper": "2016-05-15-a",
+    "number": 127,
+    "sourceId": "2016-Code-A-Q127",
+    "page": 47,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Gaseous state",
+    "stem": "At temperature $T$ K, methane (molar mass 16 g/mol) has kinetic energy $X$ J. What is the corresponding kinetic energy of oxygen (molar mass 32 g/mol) at the same temperature?",
+    "options": [
+      "$X$",
+      "$2X$",
+      "$X^2$",
+      "$X/2$"
+    ]
+  },
+  {
+    "id": "2016-05-15-a/128",
+    "paper": "2016-05-15-a",
+    "number": 128,
+    "sourceId": "2016-Code-A-Q128",
+    "page": 47,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Gaseous state",
+    "stem": "A Maxwell speed-distribution graph for the same gas shows three peaks: $T_1$ has the leftmost, tallest peak, $T_3$ the middle peak, and $T_2$ the rightmost, broadest peak. Determine their temperature order.",
+    "options": [
+      "$T_1>T_2>T_3$",
+      "$T_1>T_3>T_2$",
+      "$T_3>T_2>T_1$",
+      "$T_2>T_3>T_1$"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/1",
+    "paper": "2017-05-12-a",
+    "number": 1,
+    "sourceId": "2017-Code-A-Q1",
+    "page": 2,
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "topic": "Trigonometric identities",
+    "stem": "Given $\\tan20^\\circ=\\lambda$, express $\\dfrac{\\tan160^\\circ-\\tan110^\\circ}{1+\\tan160^\\circ\\tan110^\\circ}$ in terms of $\\lambda$.",
+    "options": [
+      "$\\frac{1+\\lambda^2}{2\\lambda}$",
+      "$\\frac{1+\\lambda^2}{\\lambda}$",
+      "$\\frac{1-\\lambda^2}{\\lambda}$",
+      "$\\frac{1-\\lambda^2}{2\\lambda}$"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/2",
+    "paper": "2017-05-12-a",
+    "number": 2,
+    "sourceId": "2017-Code-A-Q2",
+    "page": 2,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Circle tangent to a line",
+    "stem": "For the circle $x^2+y^2-6x+4y=12$, which listed tangent is parallel to $4x+3y+5=0$?",
+    "options": [
+      "$4x+3y+10=0$",
+      "$4x+3y-9=0$",
+      "$4x+3y+9=0$",
+      "$4x+3y-31=0$"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/3",
+    "paper": "2017-05-12-a",
+    "number": 3,
+    "sourceId": "2017-Code-A-Q3",
+    "page": 3,
+    "subject": "Mathematics",
+    "chapter": "Probability and statistics",
+    "topic": "Mean deviation",
+    "stem": "The data $6,7,10,12,13,\\alpha,12,16$ have mean 10. Find the mean absolute deviation about that mean.",
+    "options": [
+      "3.5",
+      "3.25",
+      "3",
+      "3.75"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/4",
+    "paper": "2017-05-12-a",
+    "number": 4,
+    "sourceId": "2017-Code-A-Q4",
+    "page": 3,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Definite integrals and Riemann sums",
+    "stem": "Match I) $\\int_{-1}^{1}x\\lvert x\\rvert\\,dx$, II) $\\int_0^{\\pi/2}\\left(1+\\log\\frac{4+3\\sin x}{4+3\\cos x}\\right)dx$, III) $\\int_0^a f(x)\\,dx$, IV) $\\int_{-a}^a f(x)\\,dx$ with a) $\\pi/2$, b) $\\int_0^{a/2}f(x)\\,dx$, c) $\\int_0^a[f(x)+f(-x)]\\,dx$, d) 0, e) $\\int_0^a f(a-x)\\,dx$. Options list the matches in I,II,III,IV order.",
+    "options": [
+      "d, a, e, c",
+      "d, a, c, b",
+      "d, c, a, e",
+      "a, d, b, c"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/5",
+    "paper": "2017-05-12-a",
+    "number": 5,
+    "sourceId": "2017-Code-A-Q5",
+    "page": 4,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Differentiation",
+    "stem": "A differentiable function satisfies $f(x+y)=f(x)f(y)$ for all reals $x,y$, with $f(3)=3$ and $f'(0)=11$. Find $f'(3)$.",
+    "options": [
+      "$\\frac3{11}$",
+      "$\\frac{11}3$",
+      "8",
+      "33"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/6",
+    "paper": "2017-05-12-a",
+    "number": 6,
+    "sourceId": "2017-Code-A-Q6",
+    "page": 4,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Definite integrals and Riemann sums",
+    "stem": "Evaluate $\\int_0^\\pi \\dfrac{x}{4\\cos^2x+9\\sin^2x}\\,dx$.",
+    "options": [
+      "$\\frac{\\pi^2}{12}$",
+      "$\\frac{\\pi^2}4$",
+      "$\\frac{\\pi^2}6$",
+      "$\\frac{\\pi^2}3$"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/7",
+    "paper": "2017-05-12-a",
+    "number": 7,
+    "sourceId": "2017-Code-A-Q7",
+    "page": 4,
+    "subject": "Mathematics",
+    "chapter": "Probability and statistics",
+    "topic": "Discrete random variables",
+    "stem": "For $X=0,1,2,3,4$, the respective probabilities are 0.1, 0.4, 0.3, 0.2, 0. Find $\\operatorname{Var}(X)$.",
+    "options": [
+      "1.6",
+      "0.24",
+      "0.84",
+      "0.75"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/8",
+    "paper": "2017-05-12-a",
+    "number": 8,
+    "sourceId": "2017-Code-A-Q8",
+    "page": 5,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Matrices and determinants",
+    "stem": "Given $A=\\begin{pmatrix}1&0&1\\\\0&2&0\\\\1&-1&4\\end{pmatrix}$ and $A=B+C$ with $B=B^T$ and $C=-C^T$, determine $C$.",
+    "options": [
+      "$\\begin{pmatrix}0&0.5&0\\\\-0.5&0&0\\\\0&0&0\\end{pmatrix}$",
+      "$\\begin{pmatrix}0&0&0\\\\0&0&0.5\\\\0&-0.5&0\\end{pmatrix}$",
+      "$\\begin{pmatrix}0&-0.5&0.5\\\\0.5&0&0\\\\-0.5&0&0\\end{pmatrix}$",
+      "$\\begin{pmatrix}0&0.5&0\\\\-0.5&0&0.5\\\\0&-0.5&0\\end{pmatrix}$"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/9",
+    "paper": "2017-05-12-a",
+    "number": 9,
+    "sourceId": "2017-Code-A-Q9",
+    "page": 5,
+    "subject": "Mathematics",
+    "chapter": "Vector algebra",
+    "topic": "Cross product and dot product",
+    "stem": "For any unit vector $\\vec a$, find $\\lvert\\vec a\\times\\hat i\\rvert^2+\\lvert\\vec a\\times\\hat j\\rvert^2+\\lvert\\vec a\\times\\hat k\\rvert^2$.",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "0"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/10",
+    "paper": "2017-05-12-a",
+    "number": 10,
+    "sourceId": "2017-Code-A-Q10",
+    "page": 5,
+    "subject": "Mathematics",
+    "chapter": "Probability and statistics",
+    "topic": "Combinatorial probability",
+    "stem": "A bag holds 5 red, 3 black and 4 white balls. Three are selected randomly without replacement. What is the probability that they are not all the same colour?",
+    "options": [
+      "$\\frac{37}{44}$",
+      "$\\frac{31}{44}$",
+      "$\\frac{21}{44}$",
+      "$\\frac{41}{44}$"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/11",
+    "paper": "2017-05-12-a",
+    "number": 11,
+    "sourceId": "2017-Code-A-Q11",
+    "page": 6,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Radical axis and tangent",
+    "stem": "The radical centre of $x^2+y^2-4x-6y+5=0$, $x^2+y^2-2x-4y-1=0$, and $x^2+y^2-6x-2y=0$ lies on which line?",
+    "options": [
+      "$x+y-5=0$",
+      "$2x-4y+7=0$",
+      "$4x-6y+5=0$",
+      "$18x-12y+1=0$"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/12",
+    "paper": "2017-05-12-a",
+    "number": 12,
+    "sourceId": "2017-Code-A-Q12",
+    "page": 6,
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "topic": "Trigonometric identities",
+    "stem": "If $\\csc\\theta-\\cot\\theta=2017$, identify the quadrant of $\\theta$.",
+    "options": [
+      "I",
+      "IV",
+      "III",
+      "II"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/13",
+    "paper": "2017-05-12-a",
+    "number": 13,
+    "sourceId": "2017-Code-A-Q13",
+    "page": 6,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Integration by parts",
+    "stem": "Given $\\int e^{2x}f'(x)\\,dx=g(x)$, evaluate $\\int(e^{2x}f(x)+e^{2x}f'(x))\\,dx$.",
+    "options": [
+      "$\\frac12[e^{2x}f(x)-g(x)]+C$",
+      "$\\frac12[e^{2x}f(x)+g(x)]+C$",
+      "$\\frac12[e^{2x}f(2x)+g(x)]+C$",
+      "$\\frac12[e^{2x}f'(x)+g(x)]+C$"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/14",
+    "paper": "2017-05-12-a",
+    "number": 14,
+    "sourceId": "2017-Code-A-Q14",
+    "page": 7,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Straight lines and distances",
+    "stem": "Let $A=(5,3)$ and $B=(3,-2)$. Point P varies subject to the area of triangle PAB being 9. Identify the locus of P.",
+    "options": [
+      "Circle",
+      "Pair of coincident lines",
+      "Pair of parallel lines",
+      "Pair of perpendicular lines"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/15",
+    "paper": "2017-05-12-a",
+    "number": 15,
+    "sourceId": "2017-Code-A-Q15",
+    "page": 7,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Straight lines and distances",
+    "stem": "A line has a Y-intercept twice as long as its X-intercept and is at unit perpendicular distance from the origin. Identify the equations representing such a line.",
+    "options": [
+      "$2x+3y=\\pm\\sqrt5$",
+      "$x+y=\\pm2$",
+      "$x-y=\\pm2$",
+      "$2x+y=\\pm\\sqrt5$"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/16",
+    "paper": "2017-05-12-a",
+    "number": 16,
+    "sourceId": "2017-Code-A-Q16",
+    "page": 7,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Ellipse eccentricity",
+    "stem": "Let $S,S'$ be an ellipse's foci and B an endpoint of its minor axis. Triangle $SBS'$ is an isosceles right triangle. Find the eccentricity.",
+    "options": [
+      "$\\frac1{\\sqrt2}$",
+      "$\\frac12$",
+      "$\\frac{\\sqrt3}2$",
+      "$\\frac13$"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/81",
+    "paper": "2017-05-12-a",
+    "number": 81,
+    "sourceId": "2017-Code-A-Q81",
+    "page": 28,
+    "subject": "Physics",
+    "chapter": "Units and measurement",
+    "topic": "Relative errors and uncertainty",
+    "stem": "Force $F$ acts on a square plate of side $L$. The percentage errors in $L$ and $F$ are 3% and 4%. Estimate the permissible percentage error in pressure.",
+    "options": [
+      "13%",
+      "10%",
+      "7%",
+      "12%"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/82",
+    "paper": "2017-05-12-a",
+    "number": 82,
+    "sourceId": "2017-Code-A-Q82",
+    "page": 28,
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "topic": "Gauss law and spherical symmetry",
+    "stem": "A conducting spherical shell of net positive charge $Q$ has inner radius $R_1$ and outer radius $R_2$. A point charge $q$ is at the cavity's centre. Find the electric field magnitude in the cavity at distance $r$ from its centre.",
+    "options": [
+      "0",
+      "$\\frac{Q}{4\\pi\\varepsilon_0R^2}$",
+      "$\\frac q{4\\pi\\varepsilon_0r^2}$",
+      "$\\frac{q+Q}{4\\pi\\varepsilon_0r^2}$"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/83",
+    "paper": "2017-05-12-a",
+    "number": 83,
+    "sourceId": "2017-Code-A-Q83",
+    "page": 28,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Relative motion",
+    "stem": "A swimmer crosses a river 200 m wide flowing at 2 m/s. The swimmer's speed relative to the water is 1 m/s. At what distance from the point directly opposite the starting point does the swimmer reach the far bank?",
+    "options": [
+      "200 m",
+      "400 m",
+      "600 m",
+      "800 m"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/84",
+    "paper": "2017-05-12-a",
+    "number": 84,
+    "sourceId": "2017-Code-A-Q84",
+    "page": 29,
+    "subject": "Physics",
+    "chapter": "Electromagnetic induction",
+    "topic": "Faraday law",
+    "stem": "A coil of $n$ turns and resistance $R$ is connected to a galvanometer of resistance $4R$. It moves in time $t$ seconds from flux $\\phi_1$ Wb to $\\phi_2$ Wb. What is the induced current?",
+    "options": [
+      "$\\frac{\\phi_2-\\phi_1}{5Rnt}$",
+      "$-\\frac{n(\\phi_2-\\phi_1)}{5Rt}$",
+      "$-\\frac{\\phi_2-\\phi_1}{Rnt}$",
+      "$-\\frac{n(\\phi_2-\\phi_1)}{Rt}$"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/85",
+    "paper": "2017-05-12-a",
+    "number": 85,
+    "sourceId": "2017-Code-A-Q85",
+    "page": 29,
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "topic": "Simple pendulum",
+    "stem": "A simple pendulum of length 1 m hangs from an elevator ceiling. Calculate its small-oscillation period when the elevator accelerates upward at $2\\,\\mathrm{m/s^2}$, taking $g=10\\,\\mathrm{m/s^2}$.",
+    "options": [
+      "$\\frac{\\pi}{\\sqrt5}$ s",
+      "$\\sqrt{\\frac25}\\pi$ s",
+      "$\\frac{\\pi}{\\sqrt2}$ s",
+      "$\\frac{\\pi}{\\sqrt3}$ s"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/86",
+    "paper": "2017-05-12-a",
+    "number": 86,
+    "sourceId": "2017-Code-A-Q86",
+    "page": 30,
+    "subject": "Physics",
+    "chapter": "Electromagnetic induction",
+    "topic": "Motional emf",
+    "stem": "A metal sphere of radius $r$ moves at constant velocity $\\vec v$ in uniform magnetic field $\\vec B$. The vectors make an angle $\\alpha$. Find the maximum potential difference between points on the sphere.",
+    "options": [
+      "$r\\lvert\\vec B\\rvert\\lvert\\vec v\\rvert\\sin\\alpha$",
+      "$\\lvert\\vec B\\rvert\\lvert\\vec v\\rvert\\sin\\alpha$",
+      "$2r\\lvert\\vec B\\rvert\\lvert\\vec v\\rvert\\sin\\alpha$",
+      "$2r\\lvert\\vec B\\rvert\\lvert\\vec v\\rvert\\cos\\alpha$"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/87",
+    "paper": "2017-05-12-a",
+    "number": 87,
+    "sourceId": "2017-Code-A-Q87",
+    "page": 30,
+    "subject": "Physics",
+    "chapter": "Current electricity",
+    "topic": "Series and parallel circuits",
+    "stem": "Six ideal 20 V cells are arranged in two parallel branches with three series-aiding cells per branch, all with the same polarity. A $4\\,\\Omega$ resistor joins the common terminals. Determine the current through that resistor.",
+    "options": [
+      "6 A",
+      "3 A",
+      "4 A",
+      "5 A"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/88",
+    "paper": "2017-05-12-a",
+    "number": 88,
+    "sourceId": "2017-Code-A-Q88",
+    "page": 31,
+    "subject": "Physics",
+    "chapter": "Dual nature of radiation and matter",
+    "topic": "de Broglie wavelength",
+    "stem": "An electron's de Broglie wavelength is reduced from 1 nm to 0.5 nm. How much kinetic energy must be added relative to the initial energy?",
+    "options": [
+      "Four times the initial energy",
+      "Equal to initial energy",
+      "Twice initial energy",
+      "Three times initial energy"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/121",
+    "paper": "2017-05-12-a",
+    "number": 121,
+    "sourceId": "2017-Code-A-Q121",
+    "page": 45,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Raoult law and vapor composition",
+    "stem": "For a real solution exhibiting negative deviation from Raoult's law, choose the typical signs of enthalpy and volume of mixing.",
+    "options": [
+      "$\\Delta H_{\\rm mix}<0,\\ \\Delta V_{\\rm mix}>0$",
+      "$\\Delta H_{\\rm mix}>0,\\ \\Delta V_{\\rm mix}>0$",
+      "$\\Delta H_{\\rm mix}>0,\\ \\Delta V_{\\rm mix}<0$",
+      "$\\Delta H_{\\rm mix}<0,\\ \\Delta V_{\\rm mix}<0$"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/122",
+    "paper": "2017-05-12-a",
+    "number": 122,
+    "sourceId": "2017-Code-A-Q122",
+    "page": 45,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "Hydrocarbons and aromatic reactions",
+    "stem": "Which is the principal product of nitration of phenyl benzoate ($\\mathrm{C_6H_5COOC_6H_5}$)? The pictured products differ only in the ring and position of the nitro group.",
+    "options": [
+      "Phenyl 3-nitrobenzoate",
+      "4-nitrophenyl benzoate",
+      "3-nitrophenyl benzoate",
+      "Phenyl 4-nitrobenzoate"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/123",
+    "paper": "2017-05-12-a",
+    "number": 123,
+    "sourceId": "2017-Code-A-Q123",
+    "page": 46,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Atomic structure",
+    "stem": "Choose the ground-state electron configuration of praseodymium (Pr, atomic number 59).",
+    "options": [
+      "$[\\mathrm{Xe}]\\,4f^2\\,5d^1\\,6s^2$",
+      "$[\\mathrm{Xe}]\\,4f^1\\,5d^2\\,6s^2$",
+      "$[\\mathrm{Xe}]\\,4f^3\\,6s^2$",
+      "$[\\mathrm{Xe}]\\,4f^3\\,5d^2$"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/124",
+    "paper": "2017-05-12-a",
+    "number": 124,
+    "sourceId": "2017-Code-A-Q124",
+    "page": 46,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Periodicity",
+    "stem": "Which of the listed oxides is the most basic?",
+    "options": [
+      "$\\mathrm{SO_3}$",
+      "$\\mathrm{SeO_3}$",
+      "$\\mathrm{PoO}$",
+      "$\\mathrm{TeO}$"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/125",
+    "paper": "2017-05-12-a",
+    "number": 125,
+    "sourceId": "2017-Code-A-Q125",
+    "page": 46,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Oxidation states and ionic radii",
+    "stem": "Which element tends to form stable compounds in a lower oxidation state?",
+    "options": [
+      "Mg",
+      "Al",
+      "Ga",
+      "Tl"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/126",
+    "paper": "2017-05-12-a",
+    "number": 126,
+    "sourceId": "2017-Code-A-Q126",
+    "page": 46,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Periodicity",
+    "stem": "Select the atomic radii in picometres corresponding to Al, Si, N and F, respectively.",
+    "options": [
+      "117, 143, 64, 74",
+      "143, 117, 74, 64",
+      "143, 47, 64, 74",
+      "64, 74, 117, 143"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/127",
+    "paper": "2017-05-12-a",
+    "number": 127,
+    "sourceId": "2017-Code-A-Q127",
+    "page": 46,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "s-block elements and industrial chemistry",
+    "stem": "Which product forms when Calgon reacts with hard water containing $\\mathrm{Ca^{2+}}$ ions?",
+    "options": [
+      "$\\mathrm{[Na_2CaP_6O_{18}]^{2-}}$",
+      "$\\mathrm{Ca_2(PO_4)_3}$",
+      "$\\mathrm{CaCO_3}$",
+      "$\\mathrm{CaSO_4}$"
+    ]
+  },
+  {
+    "id": "2017-05-12-a/128",
+    "paper": "2017-05-12-a",
+    "number": 128,
+    "sourceId": "2017-Code-A-Q128",
+    "page": 47,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Gaseous state",
+    "stem": "Which gas-property statement is true?",
+    "options": [
+      "Pressure of a fixed amount of ideal gas is proportional to its temperature only.",
+      "Collision frequency increases in proportion to the square root of temperature.",
+      "Van der Waals constant a is smaller for ammonia than nitrogen.",
+      "When a gas expands at constant temperature, molecular kinetic energy decreases."
+    ]
+  },
+  {
     "id": "2018-05-04-s1/1",
     "paper": "2018-05-04-s1",
     "number": 1,

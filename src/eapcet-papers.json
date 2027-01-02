@@ -107,5 +107,23 @@
     "total": 160,
     "source": "https://cdn-images.prepp.in/public/image/TS_EAMCET_2018_Engineering_Question_Paper_and_Answer_Key_PDF_May_04_2018_Shift_1__bd4d018b234ee8a350d15452326a85a5.pdf",
     "reader": "https://cdn-images.prepp.in/public/image/TS_EAMCET_2018_Engineering_Question_Paper_and_Answer_Key_PDF_May_04_2018_Shift_1__bd4d018b234ee8a350d15452326a85a5.pdf"
+  },
+  {
+    "id": "2016-05-15-a",
+    "label": "2016 · May 15 · Code A",
+    "year": 2016,
+    "total": 160,
+    "reader": "https://prepp.in/ts-eamcet-exam/question-paper-2016",
+    "sourceDirectory": true,
+    "keySource": "https://education.sakshi.com/sites/default/files/pdf/2016/05/15/TS-EAMCET-2016_Engg_Final_Key.pdf"
+  },
+  {
+    "id": "2017-05-12-a",
+    "label": "2017 · May 12 · Code A",
+    "year": 2017,
+    "total": 160,
+    "reader": "https://prepp.in/ts-eamcet-exam/question-paper-2017",
+    "sourceDirectory": true,
+    "keySource": "https://uploads.sarvgyan.com/2017/05/TS-EAMCET-2017-Final-Answer-Key-Engineering.pdf"
   }
 ]
