@@ -89,5 +89,23 @@
     "total": 160,
     "source": "https://cdn-images.prepp.in/public/image/ts-eamcet-2020-engineering-question-paper-pdf-september-09-2020-shift-1-1772688295.pdf",
     "reader": "https://cdn-images.prepp.in/public/image/ts-eamcet-2020-engineering-question-paper-pdf-september-09-2020-shift-1-1772688295.pdf"
+  },
+  {
+    "id": "2019-05-03-s1",
+    "label": "2019 · May 3 · Shift 1",
+    "year": 2019,
+    "total": 160,
+    "source": "https://cdn-images.prepp.in/public/image/ts-eamcet-2019-engineering-question-paper-pdf-may-03-2019-shift-1-1772687129.pdf",
+    "reader": "https://cdn-images.prepp.in/public/image/ts-eamcet-2019-engineering-question-paper-pdf-may-03-2019-shift-1-1772687129.pdf",
+    "keySource": "https://cdn-images.prepp.in/public/image/ts-eamcet-2019-engineering-answer-key-pdf-may-03-2019-shift-1-1772451317.pdf",
+    "sourceMarked": false
+  },
+  {
+    "id": "2018-05-04-s1",
+    "label": "2018 · May 4 · Shift 1",
+    "year": 2018,
+    "total": 160,
+    "source": "https://cdn-images.prepp.in/public/image/TS_EAMCET_2018_Engineering_Question_Paper_and_Answer_Key_PDF_May_04_2018_Shift_1__bd4d018b234ee8a350d15452326a85a5.pdf",
+    "reader": "https://cdn-images.prepp.in/public/image/TS_EAMCET_2018_Engineering_Question_Paper_and_Answer_Key_PDF_May_04_2018_Shift_1__bd4d018b234ee8a350d15452326a85a5.pdf"
   }
 ]

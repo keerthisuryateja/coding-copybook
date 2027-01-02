@@ -1,5 +1,1093 @@
 [
   {
+    "id": "2018-05-04-s1/1",
+    "paper": "2018-05-04-s1",
+    "number": 1,
+    "sourceId": "4928631601",
+    "page": 1,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Functions and domains",
+    "stem": "Differentiable functions $f,g:\\mathbb R\\to\\mathbb R$ satisfy $(f\\circ g)(x)=x$. Given $f(x)=2x+\\cos x+\\sin^2 x$, evaluate $\\sum_{n=1}^{99}g(1+(2n-1)\\pi)$.",
+    "options": [
+      "$1250\\pi$",
+      "$\\frac{99^2\\pi}{2}$",
+      "$99^2\\pi$",
+      "$2500\\pi$"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/2",
+    "paper": "2018-05-04-s1",
+    "number": 2,
+    "sourceId": "4928631602",
+    "page": 2,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Functions and domains",
+    "stem": "For $f:[1,\\infty)\\to[1,\\infty)$ given by $f(x)=\\dfrac{1+\\sqrt{1+4\\log_2x}}2$, find $f^{-1}(3)$.",
+    "options": [
+      "0",
+      "1",
+      "64",
+      "$\\frac{1+\\sqrt5}2$"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/3",
+    "paper": "2018-05-04-s1",
+    "number": 3,
+    "sourceId": "4928631603",
+    "page": 3,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Counting and divisibility",
+    "stem": "Let $\\alpha$ and $\\beta$ be the greatest positive integers dividing $n(n^2-1)$ and $2n(n^2+2)$, respectively, for every natural number $n$. Find $\\alpha\\beta$.",
+    "options": [
+      "18",
+      "36",
+      "27",
+      "9"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/4",
+    "paper": "2018-05-04-s1",
+    "number": 4,
+    "sourceId": "4928631604",
+    "page": 3,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Matrices and determinants",
+    "stem": "Define $A=\\begin{pmatrix}\\frac16&-\\frac13&-\\frac16\\\\-\\frac13&\\frac23&\\frac13\\\\-\\frac16&\\frac13&\\frac16\\end{pmatrix}$. If $A^{2016l}+A^{2017m}+A^{2018n}=\\frac1\\alpha A$ for every $l,m,n\\in\\mathbb N$, find $\\alpha$.",
+    "options": [
+      "$\\frac16$",
+      "$\\frac13$",
+      "$\\frac12$",
+      "$\\frac23$"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/5",
+    "paper": "2018-05-04-s1",
+    "number": 5,
+    "sourceId": "4928631605",
+    "page": 4,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Matrices and determinants",
+    "stem": "For $l,m,n\\in\\mathbb R$, let $A=\\begin{pmatrix}1&r&r^2&l\\\\r&r^2&1&m\\\\r^2&1&r&n\\end{pmatrix}$. Determine the set of real $r$ for which $\\operatorname{rank}A=3$.",
+    "options": [
+      "$(0,\\infty)$",
+      "$\\mathbb R$",
+      "$\\mathbb R\\setminus\\{1\\}$",
+      "$\\mathbb R\\setminus\\{0\\}$"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/6",
+    "paper": "2018-05-04-s1",
+    "number": 6,
+    "sourceId": "4928631606",
+    "page": 5,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Linear equations",
+    "stem": "Classify the solution set of $x+y+z=9$, $2x+5y+7z=52$, and $x+7y+11z=77$.",
+    "options": [
+      "No solution",
+      "Exactly two solutions",
+      "Exactly one solution",
+      "Infinitely many solutions"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/7",
+    "paper": "2018-05-04-s1",
+    "number": 7,
+    "sourceId": "4928631607",
+    "page": 6,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "Find the area described by complex numbers $z$ satisfying $\\lvert z\\rvert\\le2$ and $-\\pi/3\\le\\arg z\\le\\pi/3$.",
+    "options": [
+      "$\\frac{2\\pi}3$",
+      "$\\frac\\pi3$",
+      "$\\frac{4\\pi}3$",
+      "$\\frac{8\\pi}3$"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/8",
+    "paper": "2018-05-04-s1",
+    "number": 8,
+    "sourceId": "4928631608",
+    "page": 7,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "In the Argand plane, identify the quadrilateral with consecutive vertices $z_1=-3+5i$, $z_2=-1+6i$, $z_3=-2+8i$, $z_4=-4+7i$.",
+    "options": [
+      "Parallelogram",
+      "Rectangle",
+      "Rhombus",
+      "Square"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/9",
+    "paper": "2018-05-04-s1",
+    "number": 9,
+    "sourceId": "4928631609",
+    "page": 7,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "For $n=8$, evaluate $(\\sqrt3+i)^n+(\\sqrt3-i)^n$.",
+    "options": [
+      "$-256$",
+      "$-128$",
+      "$256i$",
+      "$128i$"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/10",
+    "paper": "2018-05-04-s1",
+    "number": 10,
+    "sourceId": "4928631610",
+    "page": 8,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "One value of $z^{1/5}$ is $2\\operatorname{cis}(7\\pi/5)$, where $\\operatorname{cis}\\theta=\\cos\\theta+i\\sin\\theta$. Determine $z$.",
+    "options": [
+      "$32+32i$",
+      "$-32$",
+      "$-1$",
+      "32"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/11",
+    "paper": "2018-05-04-s1",
+    "number": 11,
+    "sourceId": "4928631611",
+    "page": 8,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Equations and inequalities",
+    "stem": "Determine the real solution set of $\\lvert x-1\\rvert+\\lvert x+1\\rvert<4$.",
+    "options": [
+      "$(-2,2)$",
+      "$(-\\infty,-2)\\cup(2,\\infty)$",
+      "$(-\\infty,-1]\\cup[1,\\infty)$",
+      "$(-2,-1)\\cup(1,2)$"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/12",
+    "paper": "2018-05-04-s1",
+    "number": 12,
+    "sourceId": "4928631612",
+    "page": 9,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Quadratic equations",
+    "stem": "Both roots of $x^2+x+a=0$ exceed $a$. Which condition on $a$ is implied?",
+    "options": [
+      "$a>2$",
+      "$a<-2$",
+      "$2<a<3$",
+      "$-2<a<-1$"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/13",
+    "paper": "2018-05-04-s1",
+    "number": 13,
+    "sourceId": "4928631613",
+    "page": 9,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Theory of equations",
+    "stem": "Let $p>q$ be the roots of $\\sqrt{\\frac{x}{1-x}}+\\sqrt{\\frac{1-x}{x}}=\\frac52$. The roots of $(p+q)x^4-pqx^2+\\frac pq=0$ are $\\alpha,\\beta,\\gamma,\\delta$. Find $(\\sum\\alpha)^2-\\sum\\alpha\\beta+\\alpha\\beta\\gamma\\delta$, with the sums over roots and unordered pairs, respectively.",
+    "options": [
+      "0",
+      "$\\frac{104}{25}$",
+      "$\\frac{25}4$",
+      "$\\frac{16}5$"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/14",
+    "paper": "2018-05-04-s1",
+    "number": 14,
+    "sourceId": "4928631614",
+    "page": 10,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Theory of equations",
+    "stem": "The equation $x^5-5x^3+5x^2-1=0$ has a triple root. Let $\\alpha,\\beta$ be its other two roots. Evaluate $\\alpha+\\beta+\\alpha\\beta$.",
+    "options": [
+      "$-4$",
+      "3",
+      "$-2$",
+      "$-5$"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/15",
+    "paper": "2018-05-04-s1",
+    "number": 15,
+    "sourceId": "4928631615",
+    "page": 10,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Permutations and combinations",
+    "stem": "Form every positive integer possible from digits 1,2,3,5,7 with no repeated digit (using any nonempty subset), then sort in descending order. What rank does 327 occupy?",
+    "options": [
+      "31",
+      "175",
+      "149",
+      "271"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/16",
+    "paper": "2018-05-04-s1",
+    "number": 16,
+    "sourceId": "4928631616",
+    "page": 11,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Counting and divisibility",
+    "stem": "For 10800, let $a$ count the positive even divisors and $b$ count the positive odd divisors. Evaluate $2a+3b$.",
+    "options": [
+      "72",
+      "132",
+      "96",
+      "136"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/81",
+    "paper": "2018-05-04-s1",
+    "number": 81,
+    "sourceId": "4928631681",
+    "page": 50,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Work and energy",
+    "stem": "Assertion A: A ball bounced on the ground eventually stops after losing its energy, violating conservation of energy. Reason R: Energy can transform between forms but total energy is conserved. Which relation holds?",
+    "options": [
+      "Both true, R explains A",
+      "Both true, R does not explain A",
+      "A true, R false",
+      "A false, R true"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/82",
+    "paper": "2018-05-04-s1",
+    "number": 82,
+    "sourceId": "4928631682",
+    "page": 51,
+    "subject": "Physics",
+    "chapter": "Units and measurement",
+    "topic": "Dimensional analysis",
+    "stem": "A gas obeys $PV^{5/3}=K$, where $P$ is pressure, $V$ volume and $K$ constant. Determine the dimensions of $K$.",
+    "options": [
+      "$ML^4T^{-2}$",
+      "$ML^2T^{-2}$",
+      "$ML^6T^{-2}$",
+      "$MLT^{-2}$"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/83",
+    "paper": "2018-05-04-s1",
+    "number": 83,
+    "sourceId": "4928631683",
+    "page": 52,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Kinematics",
+    "stem": "A car moves in the positive $y$ direction with speed $v(y)\\propto y^\\beta$ for positive constant $\\beta$. Over a distance $L$ its average velocity obeys $\\langle v\\rangle\\propto L^{1/3}$. Find $\\beta$.",
+    "options": [
+      "$\\frac14$",
+      "$\\frac13$",
+      "$\\frac23$",
+      "$\\frac12$"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/84",
+    "paper": "2018-05-04-s1",
+    "number": 84,
+    "sourceId": "4928631684",
+    "page": 53,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Kinematics",
+    "stem": "A particle moving along the positive $x$ axis has velocity $v=\\alpha\\sqrt{x}$ with $\\alpha>0$. It starts at $x=0$ at $t=0$. Determine the time dependence of velocity and acceleration, respectively.",
+    "options": [
+      "$\\frac{\\alpha^2}2t,\\ \\frac{\\alpha^2}2$",
+      "$\\alpha^2t,\\ \\alpha^2$",
+      "$\\frac\\alpha2t,\\ \\frac\\alpha2$",
+      "$\\frac{\\alpha^2}4t,\\ \\frac{\\alpha^2}4$"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/85",
+    "paper": "2018-05-04-s1",
+    "number": 85,
+    "sourceId": "4928631685",
+    "page": 54,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Kinematics",
+    "stem": "A particle has position $\\vec r=3t^2\\hat i+2t\\hat j+\\hat k$. The source asks for the magnitudes of acceleration and velocity, respectively, at $t=2$ s. Choose the listed pair.",
+    "options": [
+      "$\\sqrt{148},6$",
+      "$\\sqrt{144},6$",
+      "$\\sqrt{13},3$",
+      "$\\sqrt{14},3$"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/86",
+    "paper": "2018-05-04-s1",
+    "number": 86,
+    "sourceId": "4928631686",
+    "page": 54,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Projectile motion",
+    "stem": "Two objects at a height of 10 m are launched simultaneously at speed $2\\sqrt2$ m/s, at angles $45^\\circ$ and $135^\\circ$ to the positive $x$ axis. At what listed time are their velocity vectors perpendicular? Use $g=10\\,\\mathrm{m/s^2}$.",
+    "options": [
+      "0.2 s",
+      "0.4 s",
+      "0.6 s",
+      "0.8 s"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/87",
+    "paper": "2018-05-04-s1",
+    "number": 87,
+    "sourceId": "4928631687",
+    "page": 55,
+    "subject": "Physics",
+    "chapter": "Properties of matter",
+    "topic": "Elasticity",
+    "stem": "A string AB of unstretched length $L$ has endpoints fixed a distance $L$ apart. A downward force $F$ at its midpoint C makes each half AC and BC form angle $\\theta$ with horizontal AB. The string is modeled as an elastic element with force-to-extension ratio $K$. Find $F$.",
+    "options": [
+      "$KL(1-\\tan\\theta)\\sin\\theta$",
+      "$2KL(1-\\cos\\theta)\\tan\\theta$",
+      "$KL(1-\\cos\\theta)\\tan\\theta$",
+      "$2KL(1-\\sin\\theta)\\tan\\theta$"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/88",
+    "paper": "2018-05-04-s1",
+    "number": 88,
+    "sourceId": "4928631688",
+    "page": 55,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Friction",
+    "stem": "A 5 kg block rests on an accelerating wedge whose upper face rises at $45^\\circ$ to the horizontal. The friction coefficient is $\\mu=0.4$. Find the minimum magnitude of horizontal wedge acceleration that keeps the block stationary relative to the wedge. Take $g=10\\,\\mathrm{m/s^2}$.",
+    "options": [
+      "$\\frac{60}7\\,\\mathrm{m/s^2}$",
+      "$\\frac{30}7\\,\\mathrm{m/s^2}$",
+      "$\\frac{30}{\\sqrt7}\\,\\mathrm{m/s^2}$",
+      "$\\frac{60}{\\sqrt7}\\,\\mathrm{m/s^2}$"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/121",
+    "paper": "2018-05-04-s1",
+    "number": 121,
+    "sourceId": "4928631721",
+    "page": 79,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Atomic structure",
+    "stem": "Estimate the energy in joules of the electron in hydrogen's third Bohr orbit.",
+    "options": [
+      "$-2.18\\times10^{-18}$",
+      "$-2.42\\times10^{-19}$",
+      "$-1.21\\times10^{-19}$",
+      "$-3.63\\times10^{-19}$"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/122",
+    "paper": "2018-05-04-s1",
+    "number": 122,
+    "sourceId": "4928631722",
+    "page": 79,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Atomic structure",
+    "stem": "A particle of mass $11.043\\times10^{-26}$ kg travels at $6.0\\times10^7$ m/s. Find its de Broglie wavelength in metres.",
+    "options": [
+      "$1.0\\times10^{16}$",
+      "$6.0\\times10^{-16}$",
+      "$1.0\\times10^{-16}$",
+      "$6.0\\times10^{16}$"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/123",
+    "paper": "2018-05-04-s1",
+    "number": 123,
+    "sourceId": "4928631723",
+    "page": 80,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Periodicity",
+    "stem": "A chlorine molecule has covalent bond length 1.98 Å. What is the covalent radius of an individual chlorine atom, in Å?",
+    "options": [
+      "1.98",
+      "0.99",
+      "3.96",
+      "0.49"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/124",
+    "paper": "2018-05-04-s1",
+    "number": 124,
+    "sourceId": "4928631724",
+    "page": 80,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Coordination compounds and Werner valence",
+    "stem": "Determine the covalency of aluminium in $\\mathrm{[AlCl(H_2O)_5]^{2+}}$.",
+    "options": [
+      "3",
+      "5",
+      "1",
+      "6"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/125",
+    "paper": "2018-05-04-s1",
+    "number": 125,
+    "sourceId": "4928631725",
+    "page": 80,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Chemical bonding and hybridization",
+    "stem": "Choose the increasing order of bond angles for group 15 hydrides.",
+    "options": [
+      "$\\mathrm{NH_3<PH_3<AsH_3<SbH_3}$",
+      "$\\mathrm{SbH_3<AsH_3<PH_3<NH_3}$",
+      "$\\mathrm{NH_3<AsH_3<SbH_3<PH_3}$",
+      "$\\mathrm{PH_3<SbH_3<AsH_3<NH_3}$"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/126",
+    "paper": "2018-05-04-s1",
+    "number": 126,
+    "sourceId": "4928631726",
+    "page": 81,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Molecular orbital theory",
+    "stem": "Which of these species is predicted to be paramagnetic by molecular orbital theory?",
+    "options": [
+      "$\\mathrm{Be_2}$",
+      "$\\mathrm{C_2}$",
+      "$\\mathrm{N_2}$",
+      "$\\mathrm{O_2}$"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/127",
+    "paper": "2018-05-04-s1",
+    "number": 127,
+    "sourceId": "4928631727",
+    "page": 81,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Gaseous state",
+    "stem": "Which expression is the van der Waals equation for $n$ moles of a real gas?",
+    "options": [
+      "$\\left(P+\\frac a{v^2}\\right)(v-b)=nRT$",
+      "$P(v-b)=nRT$",
+      "$\\left(P+\\frac a{v^2}\\right)v=nRT$",
+      "$PV+\\frac{an^2}{V}-\\frac{abn^3}{V^2}-Pnb=nRT$"
+    ]
+  },
+  {
+    "id": "2018-05-04-s1/128",
+    "paper": "2018-05-04-s1",
+    "number": 128,
+    "sourceId": "4928631728",
+    "page": 82,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Gaseous state",
+    "stem": "Calculate the kinetic energy, in joules, of one mole of nitrogen gas at $27^\\circ\\mathrm C$. Use $R=8.314\\,\\mathrm{J\\,mol^{-1}K^{-1}}$.",
+    "options": [
+      "2,494",
+      "18,706",
+      "7,482",
+      "3,741"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/1",
+    "paper": "2019-05-03-s1",
+    "number": 1,
+    "sourceId": "7512364161",
+    "page": 1,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Functions and domains",
+    "stem": "Match A) $f:\\mathbb R\\to\\mathbb R$, $f(x)=\\cos(112x-37)$, B) $f:[-2,2]\\to[-4,4]$, $f(x)=x\\lvert x\\rvert$, C) $f:\\mathbb R\\to\\mathbb R$, $f(x)=(x-2)(x-3)(x-5)$, D) $f:\\mathbb N\\to\\mathbb N$, $f(n)=n+1$, to I) injective but not surjective, II) surjective but not injective, III) bijective, IV) neither injective nor surjective, V) composite. Each option lists the labels for A,B,C,D in order.",
+    "options": [
+      "I, II, III, IV",
+      "IV, I, II, III",
+      "IV, III, II, V",
+      "IV, III, II, I"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/2",
+    "paper": "2019-05-03-s1",
+    "number": 2,
+    "sourceId": "7512364162",
+    "page": 3,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Functions and domains",
+    "stem": "Using $\\lfloor x\\rfloor$ for the greatest integer function, find the real domain of $f(x)=\\sqrt{\\dfrac{x-\\lfloor x\\rfloor}{\\log(x^2-x)}}$.",
+    "options": [
+      "$(1,\\infty)$",
+      "$(1,\\infty)\\setminus\\mathbb Z$",
+      "$\\mathbb R\\setminus\\left[\\frac{1-\\sqrt5}{2},\\frac{1+\\sqrt5}{2}\\right]$",
+      "$\\left[\\frac{1-\\sqrt5}{2},\\frac{\\sqrt5+1}{2}\\right]$"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/3",
+    "paper": "2019-05-03-s1",
+    "number": 3,
+    "sourceId": "7512364163",
+    "page": 3,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Sequences and series",
+    "stem": "Assertion A: if $\\lvert x\\rvert<1$, $\\sum_{n=0}^{\\infty}(-1)^n x^{n+1}=\\frac{x}{x+1}$. Reason R: for $\\lvert x\\rvert<1$, $(1+x)^{-1}=1-x+x^2-x^3+\\cdots$. Choose their correct relationship.",
+    "options": [
+      "Both true, R explains A",
+      "Both true, R does not explain A",
+      "A true, R false",
+      "A false, R true"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/4",
+    "paper": "2019-05-03-s1",
+    "number": 4,
+    "sourceId": "7512364164",
+    "page": 4,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Matrices and determinants",
+    "stem": "Let $A=\\begin{pmatrix}1&2&3\\\\1&3&5\\\\2&1&6\\end{pmatrix}$. Evaluate $(\\operatorname{adj}(\\operatorname{adj}A))^{-1}$.",
+    "options": [
+      "$\\frac16\\begin{pmatrix}8&-6&3\\\\5&1&-2\\\\-5&3&1\\end{pmatrix}$",
+      "$\\frac16\\begin{pmatrix}13&-9&1\\\\4&0&-2\\\\-5&3&1\\end{pmatrix}$",
+      "$\\frac1{36}\\begin{pmatrix}13&-9&1\\\\4&0&-2\\\\-5&3&1\\end{pmatrix}$",
+      "$\\frac1{12}\\begin{pmatrix}4&-3&2\\\\3&4&2\\\\-5&2&1\\end{pmatrix}$"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/5",
+    "paper": "2019-05-03-s1",
+    "number": 5,
+    "sourceId": "7512364165",
+    "page": 5,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Matrices and determinants",
+    "stem": "Write $\\det\\begin{pmatrix}x^2+3x&x+1&x-3\\\\x-1&2-x&x+4\\\\x-3&x-3&3x\\end{pmatrix}=a_0+a_1x+a_2x^2+a_3x^3+a_4x^4$. Find $(a_1+a_3)+2(a_0+a_2+a_4)$.",
+    "options": [
+      "$-1$",
+      "0",
+      "1",
+      "$-29$"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/6",
+    "paper": "2019-05-03-s1",
+    "number": 6,
+    "sourceId": "7512364166",
+    "page": 6,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Linear equations",
+    "stem": "A nonhomogeneous system of three linear equations is $AX=D$. Suppose $\\det A=0$ and $\\operatorname{rank}A=\\operatorname{rank}[A:D]=\\alpha$. Which statement holds?",
+    "options": [
+      "Infinitely many solutions when $\\alpha=3$",
+      "Unique solution when $\\alpha<3$",
+      "Infinitely many solutions when $\\alpha<3$",
+      "No solution when $\\alpha<3$"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/7",
+    "paper": "2019-05-03-s1",
+    "number": 7,
+    "sourceId": "7512364167",
+    "page": 7,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "Let $x+iy=(1+i)^6-(1-i)^6$. Which value of $x+y$ follows?",
+    "options": [
+      "16",
+      "$-16$",
+      "$-8$",
+      "8"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/8",
+    "paper": "2019-05-03-s1",
+    "number": 8,
+    "sourceId": "7512364168",
+    "page": 7,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "Evaluate $i^2+i^3+\\cdots+i^{4000}$.",
+    "options": [
+      "1",
+      "0",
+      "$i$",
+      "$-i$"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/9",
+    "paper": "2019-05-03-s1",
+    "number": 9,
+    "sourceId": "7512364169",
+    "page": 8,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "With $1,\\omega,\\omega^2$ the cube roots of unity, simplify $(a+b+c)(a+b\\omega+c\\omega^2)(a+b\\omega^2+c\\omega)$.",
+    "options": [
+      "$a^3+b^3+c^3$",
+      "$a^3+b^3+c^3-3abc$",
+      "$(a+b+c)^3-3abc$",
+      "$a^3+b^3+c^3+3abc$"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/10",
+    "paper": "2019-05-03-s1",
+    "number": 10,
+    "sourceId": "7512364170",
+    "page": 8,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Theory of equations",
+    "stem": "For $k=1,2,3$, let $a_k=\\cos\\alpha_k+i\\sin\\alpha_k$. These are the roots of $x^3+bx+c=0$. Determine $\\operatorname{Re}(b)$.",
+    "options": [
+      "$-1$",
+      "1",
+      "0",
+      "$\\frac23$"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/11",
+    "paper": "2019-05-03-s1",
+    "number": 11,
+    "sourceId": "7512364171",
+    "page": 9,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Equations and inequalities",
+    "stem": "For which real values of $a$ does $\\dfrac{ax^2-2x+3}{2x-3x^2+a}$ attain every real value as real $x$ varies over its domain?",
+    "options": [
+      "$[2,3]$",
+      "$\\mathbb R\\setminus(2,3)$",
+      "$\\varnothing$",
+      "$[1,5]$"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/12",
+    "paper": "2019-05-03-s1",
+    "number": 12,
+    "sourceId": "7512364172",
+    "page": 9,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Quadratic equations",
+    "stem": "Suppose both roots of $x^2-4ax+1-3a+4a^2=0$ are greater than 1. In which interval does $a$ lie?",
+    "options": [
+      "$\\left(-\\infty,\\frac{7-\\sqrt{17}}8\\right)$",
+      "$\\left(\\frac{7+\\sqrt{17}}8,\\infty\\right)$",
+      "$\\left(\\frac{7-\\sqrt{17}}8,\\frac12\\right)$",
+      "$\\left(\\frac12,\\frac{7+\\sqrt{17}}8\\right)$"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/13",
+    "paper": "2019-05-03-s1",
+    "number": 13,
+    "sourceId": "7512364173",
+    "page": 10,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Theory of equations",
+    "stem": "The polynomial equation $x^3-ax^2+ax-1=0$ is identical to the cubic whose roots are the squares of its roots. What is the nonzero real value of $a$?",
+    "options": [
+      "$\\frac12$",
+      "2",
+      "3",
+      "$\\frac72$"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/14",
+    "paper": "2019-05-03-s1",
+    "number": 14,
+    "sourceId": "7512364174",
+    "page": 11,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Theory of equations",
+    "stem": "If $\\alpha,\\beta,\\gamma$ are the roots of $x^3+px^2+qx+r=0$, evaluate $(\\alpha+\\beta)(\\beta+\\gamma)(\\gamma+\\alpha)$.",
+    "options": [
+      "$p-qr$",
+      "$r-pq$",
+      "$q-rp$",
+      "$r+pq$"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/15",
+    "paper": "2019-05-03-s1",
+    "number": 15,
+    "sourceId": "7512364175",
+    "page": 11,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Permutations and combinations",
+    "stem": "Let $x$ count row arrangements of $m$ boys and $m$ girls with no adjacent boys. Let $y$ count row arrangements alternating boys and girls and $z$ count alternating arrangements around a circular table. Find $x:y:z$.",
+    "options": [
+      "$(m+1):m:(m-1)$",
+      "$3:2:1$",
+      "$(m-1):m:2$",
+      "$m(m+1):2m:1$"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/16",
+    "paper": "2019-05-03-s1",
+    "number": 16,
+    "sourceId": "7512364176",
+    "page": 12,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Permutations and combinations",
+    "stem": "How many even integers greater than 1,000,000 can be formed using all the digits 1,2,0,2,4,2,4?",
+    "options": [
+      "120",
+      "240",
+      "310",
+      "480"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/81",
+    "paper": "2019-05-03-s1",
+    "number": 81,
+    "sourceId": "7512364241",
+    "page": 53,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Fundamental forces",
+    "stem": "Match A) strong nuclear, B) weak nuclear, C) electromagnetic and D) gravitational forces to the textbook relative strengths I) $10^{-2}$, II) 1, III) $10^{-39}$, IV) $10^{-13}$. Options list the labels in A,B,C,D order.",
+    "options": [
+      "II, IV, I, III",
+      "III, II, IV, I",
+      "II, III, IV, I",
+      "IV, II, I, III"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/82",
+    "paper": "2019-05-03-s1",
+    "number": 82,
+    "sourceId": "7512364242",
+    "page": 55,
+    "subject": "Physics",
+    "chapter": "Units and measurement",
+    "topic": "Significant figures",
+    "stem": "Identify the incorrect statement about measurement and rounding.",
+    "options": [
+      "For true length 5.678 km, compared values 5.5 km and 5.51 km give the second greater precision.",
+      "Lengths 1 m and 0.5 m, both with absolute error 0.01 m, are equally accurate.",
+      "Both 1.6 and 0.60 have two significant digits.",
+      "Rounding 2.445 to two decimal places gives 2.45."
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/83",
+    "paper": "2019-05-03-s1",
+    "number": 83,
+    "sourceId": "7512364243",
+    "page": 55,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Motion under gravity",
+    "stem": "Ball 1 is released from rest at the top of a building. Simultaneously, ball 2 is launched upward at 14 m/s from a point 21 m below the top. How far has ball 1 fallen at their meeting? Take $g=10\\,\\mathrm{m/s^2}$.",
+    "options": [
+      "$\\frac{45}4$ m",
+      "$\\frac{52}6$ m",
+      "$\\frac{37}2$ m",
+      "$\\frac{25}2$ m"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/84",
+    "paper": "2019-05-03-s1",
+    "number": 84,
+    "sourceId": "7512364244",
+    "page": 56,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Relative motion",
+    "stem": "Rain has speed 40 m/s and falls at $30^\\circ$ from the vertical because of wind. A car moves horizontally at 40 m/s opposite to the wind (the rain's horizontal velocity). What angle to the vertical does the rain appear to make for the driver?",
+    "options": [
+      "$30^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$",
+      "$120^\\circ$"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/85",
+    "paper": "2019-05-03-s1",
+    "number": 85,
+    "sourceId": "7512364245",
+    "page": 57,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Friction",
+    "stem": "Two touching blocks of masses $m_1,m_2$ move on a plane inclined $60^\\circ$ to the horizontal. Their coefficients of friction with the plane are $1.5\\mu$ and $1.0\\mu$, respectively. Determine the contact reaction during motion.",
+    "options": [
+      "$(m_2-m_1)\\mu g$",
+      "$(m_2+m_1)\\mu g$",
+      "$\\frac12\\frac{m_1m_2}{m_1+m_2}\\mu g$",
+      "$\\frac14\\frac{m_1m_2}{m_1+m_2}\\mu g$"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/86",
+    "paper": "2019-05-03-s1",
+    "number": 86,
+    "sourceId": "7512364246",
+    "page": 57,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Laws of motion",
+    "stem": "Blocks of masses 3 kg, 5 kg and 8 kg, in that order uphill, are connected by massless strings on a frictionless $30^\\circ$ incline. A force of 104 N pulls the 8 kg block upward parallel to the incline. Find their acceleration ($g=10\\,\\mathrm{m/s^2}$).",
+    "options": [
+      "$6.0\\,\\mathrm{m/s^2}$",
+      "$4.5\\,\\mathrm{m/s^2}$",
+      "$3.0\\,\\mathrm{m/s^2}$",
+      "$1.5\\,\\mathrm{m/s^2}$"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/87",
+    "paper": "2019-05-03-s1",
+    "number": 87,
+    "sourceId": "7512364247",
+    "page": 58,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Friction",
+    "stem": "A 0.2 kg block rests on a 0.8 kg block on a horizontal table. The two blocks are connected by a string passing around a fixed pulley to their left, with one horizontal segment attached to each block. The friction coefficient at both contact surfaces is 0.1. Determine the rightward force $F$ on the lower block needed for its acceleration to be $5\\,\\mathrm{m/s^2}$. Take $g=10\\,\\mathrm{m/s^2}$.",
+    "options": [
+      "6.4 N",
+      "7.1 N",
+      "6.9 N",
+      "7.8 N"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/88",
+    "paper": "2019-05-03-s1",
+    "number": 88,
+    "sourceId": "7512364248",
+    "page": 59,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Collisions and restitution",
+    "stem": "A 3 kg box travelling at 4 m/s on a frictionless horizontal table strikes a stationary 3 kg box at the edge. They stick together and fall 1 m to the floor. Find their combined kinetic energy immediately before impact ($g=10\\,\\mathrm{m/s^2}$).",
+    "options": [
+      "40 J",
+      "80 J",
+      "96 J",
+      "72 J"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/121",
+    "paper": "2019-05-03-s1",
+    "number": 121,
+    "sourceId": "7512364281",
+    "page": 84,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Atomic structure",
+    "stem": "A hydrogen energy-level diagram gives $E_1=-2.18\\times10^{-18}$ J and $E_2=-0.545\\times10^{-18}$ J. Determine the pair $(E_\\infty,E_3)$ in joules.",
+    "options": [
+      "$1,-0.242\\times10^{-18}$",
+      "$\\infty,-0.726\\times10^{-18}$",
+      "$0,-0.242\\times10^{-18}$",
+      "$0,-0.321\\times10^{-18}$"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/122",
+    "paper": "2019-05-03-s1",
+    "number": 122,
+    "sourceId": "7512364282",
+    "page": 85,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Atomic structure",
+    "stem": "Match A) nodes, B) subsidiary quantum number, C) white light, D) Heisenberg uncertainty principle to I) three-dimensional orbital shape, II) significant for microscopic motion, III) $\\lvert\\psi\\rvert^2=0$, IV) electron spin state, V) continuous spectrum. Options list labels in A,B,C,D order.",
+    "options": [
+      "V, IV, II, I",
+      "III, IV, V, II",
+      "IV, III, II, I",
+      "III, I, V, II"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/123",
+    "paper": "2019-05-03-s1",
+    "number": 123,
+    "sourceId": "7512364283",
+    "page": 86,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Periodicity",
+    "stem": "Based on periodic classification, in which group would an element of atomic number 120 be placed?",
+    "options": [
+      "2",
+      "1",
+      "14",
+      "15"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/124",
+    "paper": "2019-05-03-s1",
+    "number": 124,
+    "sourceId": "7512364284",
+    "page": 86,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Oxidation states and ionic radii",
+    "stem": "Besides their common +3 oxidation state, which stable oxidation states occur for europium (Z=63) and terbium (Z=65), respectively?",
+    "options": [
+      "II, IV",
+      "IV, II",
+      "II, V",
+      "V, II"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/125",
+    "paper": "2019-05-03-s1",
+    "number": 125,
+    "sourceId": "7512364285",
+    "page": 87,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Molecular orbital theory",
+    "stem": "Count the diamagnetic species among $\\mathrm{He_2^+,H_2,H_2^+,H_2^-,He}$.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/126",
+    "paper": "2019-05-03-s1",
+    "number": 126,
+    "sourceId": "7512364286",
+    "page": 87,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Chemical bonding and molecular polarity",
+    "stem": "Which donor–hydrogen–acceptor combination is expected to give the strongest hydrogen bond in the textbook comparison?",
+    "options": [
+      "O–H···N",
+      "O–H···O",
+      "O–H···F",
+      "F–H···F"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/127",
+    "paper": "2019-05-03-s1",
+    "number": 127,
+    "sourceId": "7512364287",
+    "page": 88,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Gaseous state",
+    "stem": "The kinetic energy of one mole of oxygen is 3741.3 J. Estimate its most probable molecular speed.",
+    "options": [
+      "$\\sqrt{43851\\,\\mathrm{J\\,kg^{-1}}}$",
+      "$\\sqrt{48321\\,\\mathrm{J\\,kg^{-1}}}$",
+      "$\\sqrt{155887\\,\\mathrm{J\\,kg^{-1}}}$",
+      "$\\sqrt{3950\\,\\mathrm{J\\,kg^{-1}}}$"
+    ]
+  },
+  {
+    "id": "2019-05-03-s1/128",
+    "paper": "2019-05-03-s1",
+    "number": 128,
+    "sourceId": "7512364288",
+    "page": 88,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Gaseous state",
+    "stem": "In the van der Waals description of a real gas, which term corrects its pressure relative to the ideal-gas model?",
+    "options": [
+      "$\\frac{n^2}{V^2}$",
+      "$\\frac{aV^2}{n^2}$",
+      "$\\frac{an^2}{V^2}$",
+      "$\\frac{an^2}{V}-nb$"
+    ]
+  },
+  {
     "id": "2020-09-09-s1/1",
     "paper": "2020-09-09-s1",
     "number": 1,
