@@ -1565,6 +1565,397 @@
     "disputed": true
   },
   {
+    "id": "2026-05-11-s2/65",
+    "paper": "2026-05-11-s2",
+    "number": 65,
+    "sourceId": "1051311825",
+    "page": 31,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Inverse function differentiation",
+    "stem": "A twice-differentiable real bijection $f$ has inverse $g$ and $f(0)=\\alpha$. Find $g''(\\alpha)$.",
+    "options": [
+      "$-\\frac{f''(0)}{[f'(0)]^3}$",
+      "$-\\frac{f''(\\alpha)}{[f'(\\alpha)]^3}$",
+      "$-\\frac{f''(0)}{[f'(\\alpha)]^2}$",
+      "$-\\frac{f''(\\alpha)}{[f'(0)]^2}$"
+    ],
+    "answer": 0,
+    "principle": "Differentiate $f(g(x))=x$ twice.",
+    "steps": [
+      "First differentiate: $f'(g(x))g'(x)=1$.",
+      "Differentiate again: $f''(g(x))(g'(x))^2+f'(g(x))g''(x)=0$.",
+      "Since $g(\\alpha)=0$, substitute $g'(\\alpha)=1/f'(0)$.",
+      "Thus $g''(\\alpha)=-f''(0)/[f'(0)]^3$, provided $f'(0)\\ne0$; the question tacitly needs this condition."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/66",
+    "paper": "2026-05-11-s2",
+    "number": 66,
+    "sourceId": "1051311826",
+    "page": 32,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Radius of curvature",
+    "stem": "For $y=\\frac{x^4+x^2+1}{x^2+x+1}$, write $y_1=y'$ and $y_2=y''$. Evaluate $\\left\\lvert\\frac{(1+y_1^2)^{3/2}}{y_2}\\right\\rvert$ at $x=\\frac12+\\sqrt2$.",
+    "options": [
+      "$12\\sqrt2$",
+      "$27/\\sqrt2$",
+      "$27/2$",
+      "$30\\sqrt2/7$"
+    ],
+    "answer": 2,
+    "principle": "Factor before differentiating; this expression is the radius of curvature.",
+    "steps": [
+      "$x^4+x^2+1=(x^2+x+1)(x^2-x+1)$, so $y=x^2-x+1$.",
+      "$y_1=2x-1=2\\sqrt2$, and $y_2=2$.",
+      "Radius $=(1+8)^{3/2}/2=27/2$."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/67",
+    "paper": "2026-05-11-s2",
+    "number": 67,
+    "sourceId": "1051311827",
+    "page": 32,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Relative errors and differentials",
+    "stem": "A ruler has error 0.01 cm per cm. A cuboid has dimensions 12 cm, 5 cm and 7 cm. Estimate its percentage volume error.",
+    "options": [
+      "1.79",
+      "17.9",
+      "3",
+      "3.5"
+    ],
+    "answer": 2,
+    "principle": "For $V=lbh$, first-order relative errors add.",
+    "steps": [
+      "Each measurement has fractional error $0.01$ (1%).",
+      "$\\frac{dV}{V}=\\frac{dl}{l}+\\frac{db}{b}+\\frac{dh}{h}=0.03$.",
+      "Percentage error is 3% (differential approximation)."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/68",
+    "paper": "2026-05-11-s2",
+    "number": 68,
+    "sourceId": "1051311828",
+    "page": 33,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Tangents and normals",
+    "stem": "The line $2x+y=7$ is tangent to $y=f(x)$ at $x=1/2$. Find the combined lengths of the normal and subnormal.",
+    "options": [
+      "$6+2\\sqrt5$",
+      "$6(2+\\sqrt5)$",
+      "$12+\\sqrt5$",
+      "$7+5\\sqrt5$"
+    ],
+    "answer": 1,
+    "principle": "For slope $m$, normal length is $\\lvert y\\rvert\\sqrt{1+m^2}$ and subnormal length is $\\lvert ym\\rvert$.",
+    "steps": [
+      "At $x=1/2$, the tangent gives $y=6$ and $m=-2$.",
+      "Normal length $=6\\sqrt5$ and subnormal length $=12$.",
+      "Sum $=6(2+\\sqrt5)$."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/69",
+    "paper": "2026-05-11-s2",
+    "number": 69,
+    "sourceId": "1051311829",
+    "page": 33,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Lagrange mean value theorem",
+    "stem": "A cubic passes through the origin, increases on $(-\\infty,0)\\cup(1,\\infty)$ and decreases on $(0,1)$. Given $f'(2)=6$, identify the equation satisfied by the mean-value point $c$ in $[0,2]$.",
+    "options": [
+      "$3c^2-c-1=0$",
+      "$3c^2+5c-1=0$",
+      "$3c^2-3c-1=0$",
+      "$3c^2+2c-1=0$"
+    ],
+    "answer": 2,
+    "principle": "The derivative changes sign at 0 and 1; the mean-value theorem equates its value to the secant slope.",
+    "steps": [
+      "Let $f'(x)=kx(x-1)$. At $x=2$, $2k=6$, so $k=3$.",
+      "Integrate: $f(x)=x^3-\\frac32x^2$ since $f(0)=0$.",
+      "Secant slope $=(f(2)-f(0))/2=1$.",
+      "Set $3c^2-3c=1$, giving $3c^2-3c-1=0$."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/70",
+    "paper": "2026-05-11-s2",
+    "number": 70,
+    "sourceId": "1051311830",
+    "page": 34,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Tangents and normals",
+    "stem": "For a nonvertex point $P=(x,y)$ on $y^2=4ax$, in which progression are its subtangent length, $y$ coordinate and subnormal length?",
+    "options": [
+      "Arithmetic progression",
+      "Arithmetic-geometric progression",
+      "Harmonic progression",
+      "Geometric progression"
+    ],
+    "answer": 3,
+    "principle": "Three nonzero terms are in geometric progression when the square of the middle equals the product of the ends.",
+    "steps": [
+      "Differentiate $2yy'=4a$, so $y'=2a/y$.",
+      "Subtangent length $=\\lvert y/y'\\rvert=2\\lvert x\\rvert$ and subnormal length $=\\lvert yy'\\rvert=2\\lvert a\\rvert$.",
+      "Their product is $4\\lvert ax\\rvert=y^2$. Thus D is correct (a negative common ratio is possible when $y<0$).",
+      "A requires equal differences, B combines arithmetic and geometric factors, C requires reciprocals in arithmetic progression; none of these is generally guaranteed."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/71",
+    "paper": "2026-05-11-s2",
+    "number": 71,
+    "sourceId": "1051311831",
+    "page": 35,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Local extrema",
+    "stem": "For $a>0$, the local maximum of $f(x)=2(x^3-1)-3ax(x+4a)$ is 54. Determine $a$.",
+    "options": [
+      "4",
+      "2",
+      "9",
+      "27"
+    ],
+    "answer": 1,
+    "principle": "Use the stationary point with negative second derivative.",
+    "steps": [
+      "$f'(x)=6(x+a)(x-2a)$, so stationary points are $-a,2a$.",
+      "At $-a$, $f''(-a)=-18a<0$, giving the local maximum.",
+      "$f(-a)=7a^3-2=54$, so $a^3=8$ and $a=2$."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/72",
+    "paper": "2026-05-11-s2",
+    "number": 72,
+    "sourceId": "1051311832",
+    "page": 35,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Local extrema",
+    "stem": "Suppose $\\int\\frac{e^{\\cos x}\\sin x}{e^{\\cos x}+e^{-\\cos x}}dx=-\\frac12[f(x)+\\log(e^{\\cos x}+e^{-\\cos x})]+C$ and $f(\\pi/3)=1/2$. How many maximum points does $f$ have on $[-2\\pi,2\\pi]$?",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+    ],
+    "answer": 2,
+    "principle": "Differentiate the integral identity and use the given value.",
+    "steps": [
+      "Write $A=e^{\\cos x}$ and $B=e^{-\\cos x}$. The derivative of $\\log(A+B)$ is $-(A-B)\\sin x/(A+B)$.",
+      "Rearranging the differentiated identity yields $f'(x)=-\\sin x$.",
+      "Thus $f(x)=\\cos x+K$. The given value forces $K=0$.",
+      "Maximum 1 occurs at $-2\\pi,0,2\\pi$: three points."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/73",
+    "paper": "2026-05-11-s2",
+    "number": 73,
+    "sourceId": "1051311833",
+    "page": 35,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Trigonometric integration",
+    "stem": "If $\\int \\frac{\\cos(7x/2)}{\\cos(x/2)}dx=a\\sin x+b\\sin 2x+c\\sin^3x-dx+k$, calculate $a+b+c+d$.",
+    "options": [
+      "1",
+      "$-2/3$",
+      "$4/3$",
+      "2"
+    ],
+    "answer": 2,
+    "principle": "Reduce the ratio using $2\\cos u\\cos v=\\cos(u+v)+\\cos(u-v)$.",
+    "steps": [
+      "The quotient is $2\\cos 3x-2\\cos 2x+2\\cos x-1$.",
+      "Integrate to get $\\frac23\\sin3x-\\sin2x+2\\sin x-x+k$.",
+      "Use $\\sin3x=3\\sin x-4\\sin^3x$; hence $a=4,b=-1,c=-8/3,d=1$.",
+      "Sum $=4/3$."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/74",
+    "paper": "2026-05-11-s2",
+    "number": 74,
+    "sourceId": "1051311834",
+    "page": 36,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Substitution and logarithmic integrals",
+    "stem": "Evaluate $\\int\\frac{\\sin^2x\\tan x}{\\cos^6x+\\sin^4x\\cos^2x+\\cos^4x\\sin^2x+\\sin^6x}dx$.",
+    "options": [
+      "$\\log(\\sin^4x+\\cos^4x)+C$",
+      "$\\frac14\\log(\\sin^4x+\\cos^4x)+C$",
+      "$\\frac14\\log(1+\\tan^4x)+C$",
+      "$\\log(1+\\tan^4x)+C$"
+    ],
+    "answer": 2,
+    "principle": "Factor the denominator and substitute $t=\\tan x$.",
+    "steps": [
+      "Denominator $=(\\sin^2x+\\cos^2x)(\\sin^4x+\\cos^4x)=\\sin^4x+\\cos^4x$.",
+      "After division by $\\cos^4 x$, the integrand becomes $\\tan^3x\\sec^2x/(1+\\tan^4x)$.",
+      "With $dt=\\sec^2x\\,dx$, integrate $t^3/(1+t^4)$ to obtain $\\frac14\\log(1+t^4)+C$."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/75",
+    "paper": "2026-05-11-s2",
+    "number": 75,
+    "sourceId": "1051311835",
+    "page": 36,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Substitution and radical integrals",
+    "stem": "Compute $\\int\\frac{x^7-1}{x^8\\sqrt{1-2x^7+7x^{14}}}dx$.",
+    "options": [
+      "$\\frac{\\sqrt{1-2x^7+7x^{14}}}{7x^7}+C$",
+      "$\\log\\sqrt{1-2x^7+7x^{14}}+C$",
+      "$1/x^8-1/x^{15}+C$",
+      "$\\sqrt{1/x^8-2/x^7+7/x^{14}}+C$"
+    ],
+    "answer": 0,
+    "principle": "Differentiate the candidate radical quotient, or substitute $u=x^{-7}$.",
+    "steps": [
+      "Let $R=1-2x^7+7x^{14}$, so $R'=14x^6(-1+7x^7)$.",
+      "Derivative of $\\sqrt R/(7x^7)$ is $R'/(14x^7\\sqrt R)-\\sqrt R/x^8$.",
+      "Combining over $x^8\\sqrt R$ gives numerator $x^7(-1+7x^7)-R=x^7-1$. Thus A."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/76",
+    "paper": "2026-05-11-s2",
+    "number": 76,
+    "sourceId": "1051311836",
+    "page": 37,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Definite integrals and Riemann sums",
+    "stem": "Let $f(x)=\\frac{x^3}{1-3x+3x^2}$. Evaluate $\\lim_{n\\to\\infty}\\frac2n\\sum_{r=1}^n f(r/n)$.",
+    "options": [
+      "$1/2$",
+      "$3/2$",
+      "1",
+      "2"
+    ],
+    "answer": 2,
+    "principle": "A Riemann sum converges to an integral; pair $f(x)$ with $f(1-x)$.",
+    "steps": [
+      "The limit equals $2I$, where $I=\\int_0^1f(x)dx$.",
+      "The denominator is invariant under $x\\mapsto1-x$, and $x^3+(1-x)^3=1-3x+3x^2$.",
+      "So $f(x)+f(1-x)=1$. Integrate to get $2I=1$."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/77",
+    "paper": "2026-05-11-s2",
+    "number": 77,
+    "sourceId": "1051311837",
+    "page": 37,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Integration by parts",
+    "stem": "An odd function $f$ satisfies $\\int_{-1}^1x^3 f''(x)dx=8/5$. For $g(x)=xf(x)$, $g'(1)=8/3$ and $\\int_0^1g(x)dx=2/15$. Find $f(1)$.",
+    "options": [
+      "$1/2$",
+      "$2/3$",
+      "$3/4$",
+      "$4/5$"
+    ],
+    "answer": 1,
+    "principle": "The integrand $x^3 f''(x)$ is even. Integrate by parts twice.",
+    "steps": [
+      "$\\int_0^1x^3f''(x)dx=4/5$. Integration by parts gives $f'(1)-3f(1)+6\\int_0^1xf(x)dx$.",
+      "Insert the given integral: $4/5=f'(1)-3f(1)+4/5$, hence $f'(1)=3f(1)$.",
+      "$g'(1)=f(1)+f'(1)=4f(1)=8/3$.",
+      "Therefore $f(1)=2/3$."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/78",
+    "paper": "2026-05-11-s2",
+    "number": 78,
+    "sourceId": "1051311838",
+    "page": 38,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Areas bounded by curves",
+    "stem": "Find the area enclosed by $y=x^2+1$, $x=y^2+1$, both coordinate axes and $x=2$.",
+    "options": [
+      "$13/3$",
+      "4",
+      "6",
+      "$15/2$"
+    ],
+    "answer": 1,
+    "principle": "Use vertical strips with upper curve $y=x^2+1$; the lower boundary changes at $x=1$.",
+    "steps": [
+      "For $0\\le x\\le1$, bottom is $y=0$. For $1\\le x\\le2$, bottom is $y=\\sqrt{x-1}$.",
+      "Total $=\\int_0^2(x^2+1)dx-\\int_1^2\\sqrt{x-1}dx$.",
+      "Evaluate $14/3-2/3=4$ square units."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/79",
+    "paper": "2026-05-11-s2",
+    "number": 79,
+    "sourceId": "1051311839",
+    "page": 38,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Linear differential equations",
+    "stem": "Determine the integrating factor when $\\frac{dy}{dx}=\\frac1{3x+y+2}$ is written as a linear equation in $x$.",
+    "options": [
+      "$e^{-3x}$",
+      "$e^{-x}$",
+      "$e^{-3y}$",
+      "$e^{-y}$"
+    ],
+    "answer": 2,
+    "principle": "Treat $x$ as the dependent variable and $y$ as independent.",
+    "steps": [
+      "Invert: $dx/dy=3x+y+2$.",
+      "Standard form is $dx/dy-3x=y+2$.",
+      "The integrating factor is $e^{\\int -3dy}=e^{-3y}$."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/80",
+    "paper": "2026-05-11-s2",
+    "number": 80,
+    "sourceId": "1051311840",
+    "page": 39,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Differential equations by substitution",
+    "stem": "The general solution of $\\frac{dy}{dx}+\\frac{2x+2y-1}{x+y-5}=0$ is $ax+by-9\\log\\lvert x+y+p\\rvert=C$. If $b,a,p$ form a GP, find its ratio.",
+    "options": [
+      "3",
+      "2",
+      "$1/2$",
+      "$1/3$"
+    ],
+    "answer": 1,
+    "principle": "Substitute $u=x+y$ to make the equation separable.",
+    "steps": [
+      "$du/dx=1-(2u-1)/(u-5)=-(u+4)/(u-5)$.",
+      "Therefore $dx/du=-1+9/(u+4)$.",
+      "Integration gives $x+u-9\\log\\lvert u+4\\rvert=C$ (renamed constant).",
+      "Hence $a=2,b=1,p=4$. The GP $1,2,4$ has common ratio 2."
+    ]
+  },
+  {
     "id": "2026-05-11-s2/81",
     "paper": "2026-05-11-s2",
     "number": 81,
@@ -2318,6 +2709,195 @@
       "For RL, $R/\\sqrt{R^2+X_L^2}=2/\\sqrt{13}$, giving XL/R=3/2.",
       "For RC, $R/\\sqrt{R^2+X_C^2}=1/\\sqrt2$, giving XC/R=1.",
       "Hence net reactance is R/2. Z=R√5/2, so R:Z=2:√5."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/113",
+    "paper": "2026-05-11-s2",
+    "number": 113,
+    "sourceId": "1051311873",
+    "page": 55,
+    "subject": "Physics",
+    "chapter": "Electromagnetic waves",
+    "topic": "Electromagnetic spectrum and radar",
+    "stem": "Which wavelength band is suitable for radar aircraft navigation?",
+    "options": [
+      "0.1 m to 1 mm",
+      "700 nm to 400 nm",
+      "300 nm to 10 nm",
+      "1 nm to $10^{-3}$ nm"
+    ],
+    "answer": 0,
+    "principle": "Radar commonly uses microwaves because directional beams and reflections are useful for ranging.",
+    "steps": [
+      "A: 0.1 m to 1 mm is the microwave range, appropriate for radar.",
+      "B: 400–700 nm is visible light, not the standard microwave radar band.",
+      "C: 10–300 nm is ultraviolet, not used for conventional aircraft radar.",
+      "D: 0.001–1 nm is X-ray/very short-wavelength radiation, unsuitable for conventional navigation radar."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/114",
+    "paper": "2026-05-11-s2",
+    "number": 114,
+    "sourceId": "1051311874",
+    "page": 56,
+    "subject": "Physics",
+    "chapter": "Dual nature of radiation and matter",
+    "topic": "de Broglie wavelength",
+    "stem": "An electron starts from rest in a uniform electric field of 4125 N/C. What is its de Broglie wavelength at $t=2\\times10^{-9}$ s? Use $h=6.6\\times10^{-34}$ J s.",
+    "options": [
+      "12 Å",
+      "2 Å",
+      "10 Å",
+      "5 Å"
+    ],
+    "answer": 3,
+    "principle": "Impulse gives momentum $p=eEt$; wavelength is $\\lambda=h/p$.",
+    "steps": [
+      "$p=1.6\\times10^{-19}\\times4125\\times2\\times10^{-9}=1.32\\times10^{-24}$ kg m/s.",
+      "$\\lambda=6.6\\times10^{-34}/(1.32\\times10^{-24})=5\\times10^{-10}$ m.",
+      "Since 1 Å = $10^{-10}$ m, the wavelength is 5 Å."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/115",
+    "paper": "2026-05-11-s2",
+    "number": 115,
+    "sourceId": "1051311875",
+    "page": 56,
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "topic": "Bohr model and orbit period",
+    "stem": "The electron's ground-state orbital period in hydrogen is $1.5\\times10^{-16}$ s. Find the period in the third excited state.",
+    "options": [
+      "$2.4\\times10^{-15}$ s",
+      "$9.6\\times10^{-15}$ s",
+      "$6.4\\times10^{-15}$ s",
+      "$4.8\\times10^{-15}$ s"
+    ],
+    "answer": 1,
+    "principle": "In the Bohr model $r_n\\propto n^2$, $v_n\\propto 1/n$, so $T_n\\propto n^3$.",
+    "steps": [
+      "Third excited state means $n=4$.",
+      "$T_4=4^3T_1=64(1.5\\times10^{-16})=9.6\\times10^{-15}$ s."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/116",
+    "paper": "2026-05-11-s2",
+    "number": 116,
+    "sourceId": "1051311876",
+    "page": 56,
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "topic": "Radioactive decay and mean life",
+    "stem": "A radioactive sample has mean lifetime $20/\\ln4$ minutes. After 30 minutes, what is the ratio of undecayed to decayed atoms?",
+    "options": [
+      "3:8",
+      "7:8",
+      "1:7",
+      "1:8"
+    ],
+    "answer": 2,
+    "principle": "Radioactive survival fraction is $N/N_0=e^{-t/\\tau}$.",
+    "steps": [
+      "$t/\\tau=30\\ln4/20=\\frac32\\ln4$.",
+      "$N/N_0=4^{-3/2}=1/8$. Decayed fraction is $7/8$.",
+      "Ratio $=(1/8):(7/8)=1:7$."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/117",
+    "paper": "2026-05-11-s2",
+    "number": 117,
+    "sourceId": "1051311877",
+    "page": 57,
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "topic": "Binding energy per nucleon",
+    "stem": "On the standard binding-energy-per-nucleon curve, which listed mass number is nearest the maximum?",
+    "options": [
+      "56",
+      "35",
+      "106",
+      "115"
+    ],
+    "answer": 0,
+    "principle": "Binding energy per nucleon peaks around the iron/nickel region, then falls toward heavy nuclei.",
+    "steps": [
+      "A: 56 is in the peak region. The common textbook graph labels the maximum near Fe-56; very precise isotope data put Ni-62 slightly higher.",
+      "B: 35 is on the lighter side of the curve.",
+      "C and D: 106 and 115 are on the heavier side, below the maximum. Among the offered values, 56 is correct."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/118",
+    "paper": "2026-05-11-s2",
+    "number": 118,
+    "sourceId": "1051311878",
+    "page": 57,
+    "subject": "Physics",
+    "chapter": "Semiconductor electronics",
+    "topic": "Band gap and electron-hole pairs",
+    "stem": "A semiconductor's band gap equals the energy of a 620 nm photon. Estimate the minimum energy to generate eight electron-hole pairs.",
+    "options": [
+      "8 eV",
+      "4 eV",
+      "16 eV",
+      "2 eV"
+    ],
+    "answer": 2,
+    "principle": "Each generated pair needs at least one band-gap energy $E_g=hc/\\lambda$.",
+    "steps": [
+      "$E_g\\approx1240/620=2$ eV.",
+      "For eight pairs, minimum ideal total is $8\\times2=16$ eV."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/119",
+    "paper": "2026-05-11-s2",
+    "number": 119,
+    "sourceId": "1051311879",
+    "page": 58,
+    "subject": "Physics",
+    "chapter": "Semiconductor electronics",
+    "topic": "Transistor gain",
+    "stem": "A common-emitter amplifier has current gain 50, power gain 3000 and input resistance 1200 Ω. Find the output resistance.",
+    "options": [
+      "1720 Ω",
+      "1800 Ω",
+      "2400 Ω",
+      "1440 Ω"
+    ],
+    "answer": 3,
+    "principle": "Power gain $A_p=A_i^2(R_{\\rm out}/R_{\\rm in})$.",
+    "steps": [
+      "$R_{\\rm out}=A_pR_{\\rm in}/A_i^2$.",
+      "$=3000\\times1200/2500=1440$ Ω."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/120",
+    "paper": "2026-05-11-s2",
+    "number": 120,
+    "sourceId": "1051311880",
+    "page": 58,
+    "subject": "Physics",
+    "chapter": "Communication systems",
+    "topic": "Amplitude modulation",
+    "stem": "The message signal's peak voltage is 60% below the carrier peak voltage. Find the amplitude modulation index.",
+    "options": [
+      "0.3",
+      "0.4",
+      "0.6",
+      "0.2"
+    ],
+    "answer": 1,
+    "principle": "For amplitude modulation, $m=V_m/V_c$.",
+    "steps": [
+      "60% less means $V_m=(1-0.60)V_c=0.40V_c$.",
+      "Thus $m=0.4$."
     ]
   },
   {
@@ -3105,6 +3685,207 @@
       "A: Glyptal is an alkyd polyester from glycerol and phthalic acid/anhydride, not these monomers.",
       "B: Bakelite is phenol-formaldehyde resin, obtained by condensation of the two products. Correct.",
       "C: Nylon 6,6 is a polyamide made using hexamethylenediamine and adipic acid. D: Dacron is polyester from ethylene glycol and terephthalic acid. Both are different monomer pairs."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/153",
+    "paper": "2026-05-11-s2",
+    "number": 153,
+    "sourceId": "1051311913",
+    "page": 74,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "Biomolecules and vitamin deficiencies",
+    "stem": "Match vitamins A thiamine, B ascorbic acid, C pyridoxine, D riboflavin to I cheilosis, II convulsions, III beriberi, IV rickets, V scurvy.",
+    "options": [
+      "A-III, B-IV, C-I, D-II",
+      "A-III, B-V, C-II, D-I",
+      "A-II, B-V, C-I, D-III",
+      "A-III, B-IV, C-II, D-I"
+    ],
+    "answer": 1,
+    "principle": "Match vitamins by their characteristic deficiency disorders.",
+    "steps": [
+      "A: thiamine (B1) deficiency causes beriberi (III).",
+      "B: ascorbic acid (C) deficiency causes scurvy (V), not rickets.",
+      "C: pyridoxine (B6) deficiency may cause convulsions (II).",
+      "D: riboflavin (B2) deficiency causes cheilosis (I). Rickets (IV) is associated with vitamin D deficiency.",
+      "Only option B has all four pairs right."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/154",
+    "paper": "2026-05-11-s2",
+    "number": 154,
+    "sourceId": "1051311914",
+    "page": 75,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "Chemistry in everyday life and sweeteners",
+    "stem": "Which artificial sweetener contains chlorine and remains suitable at cooking temperatures?",
+    "options": [
+      "Aspartame",
+      "Alitame",
+      "Saccharin",
+      "Sucralose"
+    ],
+    "answer": 3,
+    "principle": "Sucralose is made by replacing three hydroxyl groups in sucrose-derived structure with chlorine.",
+    "steps": [
+      "A: aspartame is a dipeptide derivative, chlorine-free and less heat stable.",
+      "B: alitame is another peptide-derived sweetener without chlorine.",
+      "C: saccharin contains sulfur in a sulfonimide structure, no chlorine.",
+      "D: sucralose contains covalent C–Cl bonds and is the intended cooking-stable option."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/155",
+    "paper": "2026-05-11-s2",
+    "number": 155,
+    "sourceId": "1051311915",
+    "page": 75,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "Electrophilic and radical halogenation",
+    "stem": "Brominate toluene using anhydrous AlCl3 to get X; brominate cyclohexene under light to get Y. Choose the product classes.",
+    "options": [
+      "Aryl bromide, allyl bromide",
+      "Benzyl bromide, allyl bromide",
+      "Aryl bromide, vinyl bromide",
+      "Benzyl bromide, vinyl bromide"
+    ],
+    "answer": 0,
+    "principle": "Lewis-acid halogenation favors aromatic substitution; light initiates radical allylic substitution under the intended conditions.",
+    "steps": [
+      "X is bromotoluene, with Br directly bonded to aromatic ring carbon: aryl bromide.",
+      "Y is allylic bromocyclohexene, with Br on a carbon next to the double bond. Controlled radical conditions are intended; direct Br2 addition can compete.",
+      "Benzyl bromide would have Br on toluene's methyl side chain, not on the ring. Vinyl bromide has Br directly on an alkene carbon, not allylic.",
+      "Only A combines the intended aryl and allylic product classes."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/156",
+    "paper": "2026-05-11-s2",
+    "number": 156,
+    "sourceId": "1051311916",
+    "page": 76,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "Alcohols and alkene transformations",
+    "stem": "Convert $(CH_3)_3COH$ via intermediate X into $(CH_3)_2CHCH_2OH$. Which reagent sets work? I: H2SO4, HBr, OH−. II: Cu/573 K, HBr with benzoyl peroxide, OH−. III: 20% H3PO4/358 K, diborane, H2O2/OH−. IV: 20% H3PO4/358 K, HBr, OH−.",
+    "options": [
+      "III, IV only",
+      "II, III, IV only",
+      "I, II, III only",
+      "II, III only"
+    ],
+    "answer": 3,
+    "principle": "A tertiary alcohol dehydrates to 2-methylpropene; an anti-Markovnikov pathway then gives the primary alcohol.",
+    "steps": [
+      "I: HBr without peroxide adds Markovnikov, producing tertiary bromide, so the primary alcohol is not obtained.",
+      "II: heated Cu dehydrates the tertiary alcohol. Peroxide-assisted HBr gives primary bromide and aqueous OH− yields the target.",
+      "III: acid dehydrates the alcohol. Hydroboration-oxidation adds OH to the less substituted alkene carbon, making the target.",
+      "IV: ordinary HBr gives the tertiary bromide, not the required primary bromide. Thus only II and III."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/157",
+    "paper": "2026-05-11-s2",
+    "number": 157,
+    "sourceId": "1051311917",
+    "page": 76,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "Ketone identification and oxidation",
+    "stem": "An aromatic C8H8O compound X gives positive iodoform and 2,4-DNP tests. Product Z releases CO2 with NaHCO3. Which reagent sets convert X to Z? I: Zn-Hg/HCl then KMnO4/OH− and H3O+. II: KMnO4/OH− then H3O+. III: LiAlH4 then H2O.",
+    "options": [
+      "I, II only",
+      "I, III only",
+      "II, III only",
+      "I only"
+    ],
+    "answer": 0,
+    "principle": "The two tests indicate a methyl ketone (acetophenone); bicarbonate effervescence identifies a carboxylic acid.",
+    "steps": [
+      "I: Clemmensen reduction gives ethylbenzene; strong side-chain oxidation gives benzoic acid.",
+      "II: strong permanganate oxidation of the aryl methyl ketone yields benzoic acid after acidification.",
+      "III: LiAlH4 reduces the ketone to 1-phenylethanol, not a carboxylic acid; it does not liberate CO2 with bicarbonate.",
+      "Both I and II work, so A is correct."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/158",
+    "paper": "2026-05-11-s2",
+    "number": 158,
+    "sourceId": "1051311918",
+    "page": 77,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "Diazonium salts and substitution",
+    "stem": "Diazotize p-toluidine with NaNO2/HCl at 273–278 K. Check the subsequent reagent/product pairs: I CuCN/KCN then H3O+ → p-methylbenzoic acid. II Cu/HBr then KMnO4/OH− and H3O+ → p-bromobenzoic acid. III H3PO2/H2O → anisole.",
+    "options": [
+      "I, II only",
+      "II only",
+      "I, III only",
+      "III only"
+    ],
+    "answer": 0,
+    "principle": "Diazonium groups can be replaced by CN, Br or H depending on reagents.",
+    "steps": [
+      "I: replacement by CN followed by nitrile hydrolysis forms p-methylbenzoic acid. Correct.",
+      "II: replacement by Br, then oxidation of the methyl side chain, gives p-bromobenzoic acid. Correct.",
+      "III: hypophosphorous acid replaces diazonium by H, giving toluene, not anisole. Incorrect.",
+      "Thus I and II only."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/159",
+    "paper": "2026-05-11-s2",
+    "number": 159,
+    "sourceId": "1051311919",
+    "page": 78,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "Grignard carboxylation and aromatic side-chain oxidation",
+    "stem": "Starting from ethylbenzene, X is obtained using Br2/light, Mg/dry ether, then CO2 and H3O+. Y is obtained using Br2/Fe, then KMnO4/OH− and H3O+. Identify X and Y in order.",
+    "options": [
+      "3-phenylpropanoic acid, 2-(4-bromophenyl)acetic acid",
+      "2-phenylpropanoic acid, 4-bromobenzoic acid",
+      "4-ethylbenzoic acid, 2-bromo-2-phenylacetic acid",
+      "3-ethylbenzoic acid, 4-bromobenzoic acid"
+    ],
+    "answer": 1,
+    "principle": "Radical bromination targets the benzylic carbon; ring bromination of ethylbenzene favors ortho/para substitution.",
+    "steps": [
+      "For X: benzylic bromide $C_6H_5CHBrCH_3$ forms Grignard reagent, which gains a carboxyl carbon from CO2: $C_6H_5CH(CH_3)COOH$.",
+      "For Y: the intended para-brominated ethylbenzene oxidizes at its side chain to para-bromobenzoic acid (ortho product may also form).",
+      "A instead assumes terminal chain carboxylation and an unoxidized longer acid chain. C places the carboxyl group on the ring and retains benzylic Br. D invokes meta substitution and wrong X.",
+      "B is the intended pair."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/160",
+    "paper": "2026-05-11-s2",
+    "number": 160,
+    "sourceId": "1051311920",
+    "page": 79,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "Preparation of amines and chain extension",
+    "stem": "Which reagent sequences convert benzoic acid into a primary amine with one extra carbon? I: NH3/heat then Br2/OH−. II: NH3/heat then LiAlH4 and H2O. III: LiAlH4/H2O, NaBr/H2SO4, KCN, then H2/Ni.",
+    "options": [
+      "I, II only",
+      "II, III only",
+      "III only",
+      "II only"
+    ],
+    "answer": 2,
+    "principle": "Nitrile formation adds a carbon; reduction converts the nitrile to a primary amine.",
+    "steps": [
+      "I: benzamide undergoes Hofmann degradation to aniline, losing one carbon, so it fails.",
+      "II: benzamide reduction yields benzylamine, retaining seven carbons, so it fails.",
+      "III: acid → benzyl alcohol → benzyl bromide → phenylacetonitrile → phenethylamine (eight carbons).",
+      "Only III increases the carbon count from seven to eight."
     ]
   }
 ]
