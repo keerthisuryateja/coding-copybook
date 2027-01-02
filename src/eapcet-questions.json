@@ -1168,6 +1168,403 @@
     ]
   },
   {
+    "id": "2026-05-11-s2/49",
+    "paper": "2026-05-11-s2",
+    "number": 49,
+    "sourceId": "1051311809",
+    "page": 23,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Circle chords and midpoints",
+    "stem": "Chords of $S=x^2+y^2-6x-8y-11=0$ subtend a right angle at A=(1,2). Their midpoints trace a circle S'. Describe the center of S'.",
+    "options": [
+      "Midpoint of A and the center of S",
+      "Divides the segment from A to the center of S in ratio 1:2",
+      "Outside S",
+      "A third vertex forming a triangle with A and the center of S"
+    ],
+    "answer": 0,
+    "principle": "A right triangle's hypotenuse midpoint is equidistant from all three vertices. A circle's center is perpendicular to a chord through its midpoint.",
+    "steps": [
+      "Let chord endpoints be U,V and midpoint M. Since ∠UAV=90°, MA=MU=MV.",
+      "Original circle has center O=(3,4), radius 6. Right triangle OMU gives OM²+MU²=36.",
+      "Thus OM²+AM²=36. Expanding shows $2(x-2)^2+2(y-3)^2=32$, so S' has center (2,3).",
+      "A is correct because (2,3) is the midpoint of A and O. B would be a different division, C is false as the center lies inside S, and D is false because these three points are collinear."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/50",
+    "paper": "2026-05-11-s2",
+    "number": 50,
+    "sourceId": "1051311810",
+    "page": 24,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Pole and polar of a circle",
+    "stem": "For circle $S=x^2+y^2+8x+10y-8=0$, L=0 is the chord of contact of tangents from (5,1). The pole of L with respect to $S'=x^2+y^2+4y-21=0$ is (−k,−h). Find k+h.",
+    "options": [
+      "35",
+      "77",
+      "143",
+      "15"
+    ],
+    "answer": 1,
+    "principle": "For $x^2+y^2+2gx+2fy+c=0$, the polar of (u,v) is $ux+vy+g(x+u)+f(y+v)+c=0$.",
+    "steps": [
+      "For S at (5,1), L is 5x+y+4(x+5)+5(y+1)−8=0, hence 9x+6y+17=0.",
+      "For S' at (−k,−h), the polar is −kx+(2−h)y−2h−21=0.",
+      "Compare proportional coefficients: −k=9t, 2−h=6t, −2h−21=17t. Substitute h=2−6t to get −25+12t=17t.",
+      "t=−5, therefore k=45 and h=32. Sum=77."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/51",
+    "paper": "2026-05-11-s2",
+    "number": 51,
+    "sourceId": "1051311811",
+    "page": 24,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Angle between circles",
+    "stem": "Three circles are $S=x^2+y^2-6x+4y+c=0$, $S'=x^2+y^2-4x+6y+9=0$ and $S''=x^2+y^2+5x+3y+k=0$. The angles of intersection of S' with S and S'' are π/4 and π/2 respectively. Find c+k.",
+    "options": [
+      "1",
+      "15",
+      "21",
+      "9"
+    ],
+    "answer": 0,
+    "principle": "For centers separated by d, radii r₁,r₂ and intersection angle θ, $\\cos\\theta=(r_1^2+r_2^2-d^2)/(2r_1r_2)$ (using the acute angle where appropriate).",
+    "steps": [
+      "S' has center (2,−3), radius 2. S has center (3,−2), radius r with r²=13−c, and squared center distance 2.",
+      "Then $(r^2+2)/(4r)=1/\\sqrt2$, implying $(r-\\sqrt2)^2=0$. Therefore r²=2 and c=11.",
+      "S'' has center (−5/2,−3/2), radius²=17/2−k. Its squared center distance from S' is 45/2.",
+      "Orthogonality means $4+17/2-k=45/2$, so k=−10. Sum=1."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/52",
+    "paper": "2026-05-11-s2",
+    "number": 52,
+    "sourceId": "1051311812",
+    "page": 25,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Radical axis and tangent",
+    "stem": "The radical axis of $x^2+y^2+4x+6y+7=0$ and $4x^2+4y^2+8x+12y-24=0$ touches $x^2+y^2=13$ at (α,β). Find α+β.",
+    "options": [
+      "0",
+      "$-5/2$",
+      "1",
+      "−5"
+    ],
+    "answer": 3,
+    "principle": "Normalize the squared terms and subtract the two circle equations to get the radical axis.",
+    "steps": [
+      "Divide the second equation by 4, obtaining x²+y²+2x+3y−6=0.",
+      "Subtract it from the first, giving 2x+3y+13=0.",
+      "For the circle centered at the origin, the contact point lies on its normal (2,3). The perpendicular foot is $-13(2,3)/(2^2+3^2)=(-2,-3)$.",
+      "Hence α+β=−5."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/53",
+    "paper": "2026-05-11-s2",
+    "number": 53,
+    "sourceId": "1051311813",
+    "page": 25,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Parabola focus and latus rectum",
+    "stem": "Parabola $P:y^2+2y-x+6=0$ and another parabola S share an axis. Their foci are 5/4 apart and are on opposite sides of the vertex of S. The vertex of S lies on P's directrix. Find the latus rectum length of S.",
+    "options": [
+      "1",
+      "3",
+      "$18/4$",
+      "4"
+    ],
+    "answer": 1,
+    "principle": "For $(y-k)^2=4a(x-h)$, the focus is (h+a,k), the directrix x=h−a and the latus rectum length 4∣a∣.",
+    "steps": [
+      "Complete the square: $(y+1)^2=x-5$. P has vertex (5,−1) and a=1/4, so focus (21/4,−1), directrix x=19/4.",
+      "The shared axis is y=−1. S has vertex (19/4,−1). P's focus is 1/2 to the right of that vertex.",
+      "S's focus must lie to its left, so the remaining distance is 5/4−1/2=3/4.",
+      "Its focal length is 3/4. Latus rectum length=4×3/4=3."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/54",
+    "paper": "2026-05-11-s2",
+    "number": 54,
+    "sourceId": "1051311814",
+    "page": 26,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Normal to a parabola",
+    "stem": "The normal at parameter t=1 on $x^2+4y+2x-8=0$ meets the parabola again at A=(α,β). Find 4αβ.",
+    "options": [
+      "189",
+      "−24",
+      "152",
+      "−38"
+    ],
+    "answer": 0,
+    "principle": "Complete the square to the downward parabola $(x+1)^2=-4(y-9/4)$, parameterized by $x+1=2t$, $y-9/4=-t^2$.",
+    "steps": [
+      "At t=1 the point is (1,5/4), and the tangent slope is −1. The normal slope is 1.",
+      "The normal has equation y=x+1/4. Substitute into the parabola to obtain x²+6x−7=0.",
+      "Factor (x−1)(x+7)=0. The second intersection has α=−7 and β=−27/4.",
+      "4αβ=4×(−7)×(−27/4)=189."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/55",
+    "paper": "2026-05-11-s2",
+    "number": 55,
+    "sourceId": "1051311815",
+    "page": 26,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Ellipse latus rectum",
+    "stem": "The latus rectum of $x^2/16+y^2/b^2=1$ subtends angle π/3 at the center of this ellipse (major axis along x). Find b².",
+    "options": [
+      "9",
+      "$\\frac94(\\sqrt{13}-1)$",
+      "$\\frac83(\\sqrt{13}-1)$",
+      "7"
+    ],
+    "answer": 2,
+    "principle": "For an ellipse with semimajor axis a and semiminor b, focal distance c=√(a²−b²) and latus rectum endpoints (c,±b²/a).",
+    "steps": [
+      "Here a=4. Half of the subtended angle is π/6, so $\\tan(\\pi/6)=(b^2/4)/\\sqrt{16-b^2}$.",
+      "Set u=b² and square: 3u²=16(16−u), giving 3u²+16u−256=0.",
+      "The positive root is $u=\\frac83(\\sqrt{13}-1)$; the other root is negative and cannot be b²."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/56",
+    "paper": "2026-05-11-s2",
+    "number": 56,
+    "sourceId": "1051311816",
+    "page": 27,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Ellipse eccentricity",
+    "stem": "The minor-axis length of an ellipse equals one-third of the sum of the distances from any point on the ellipse to its two foci. Find its eccentricity.",
+    "options": [
+      "$1/\\sqrt2$",
+      "$2\\sqrt2/3$",
+      "$\\sqrt2/\\sqrt3$",
+      "$2\\sqrt2/5$"
+    ],
+    "answer": 1,
+    "principle": "For an ellipse with semiaxes a,b, the focal distance sum is 2a, minor axis length is 2b, and $e=\\sqrt{1-b^2/a^2}$.",
+    "steps": [
+      "Given 2b=(2a)/3, so b/a=1/3.",
+      "Hence $e=\\sqrt{1-1/9}=2\\sqrt2/3$."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/57",
+    "paper": "2026-05-11-s2",
+    "number": 57,
+    "sourceId": "1051311817",
+    "page": 27,
+    "subject": "Mathematics",
+    "chapter": "Coordinate geometry",
+    "topic": "Confocal ellipse and hyperbola",
+    "stem": "The ellipse $x^2/25+y^2/16=1$ and hyperbola $x^2/a^2-y^2/b^2=1$ have the same foci. If the difference of the squares of their eccentricities is at least 1, what is the maximum transverse-axis length of the hyperbola?",
+    "options": [
+      "$15\\sqrt{2/17}$",
+      "6",
+      "$30/\\sqrt{17}$",
+      "$15/\\sqrt{34}$"
+    ],
+    "answer": 0,
+    "principle": "The ellipse has c²=25−16=9, so both conics share focal distance c=3. Eccentricity is c divided by semimajor or semitransverse axis.",
+    "steps": [
+      "Ellipse eccentricity squared is 9/25. Hyperbola eccentricity squared is 9/a².",
+      "The condition is 9/a²−9/25≥1, giving a²≤225/34.",
+      "Thus the maximum transverse axis is $2a=30/\\sqrt{34}=15\\sqrt{2/17}$. This also satisfies a²<9, as required for a real confocal hyperbola."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/58",
+    "paper": "2026-05-11-s2",
+    "number": 58,
+    "sourceId": "1051311818",
+    "page": 28,
+    "subject": "Mathematics",
+    "chapter": "Three-dimensional geometry",
+    "topic": "Section formula and angle bisector",
+    "stem": "For triangle A=(3,5,−4), B=(−5,−5,−2), C=(−1,1,2), internal angle bisector CP meets AB at P. Let G be the centroid. If (α,β,γ) divides GP internally in ratio 1:3, find α+β−γ.",
+    "options": [
+      "0",
+      "1",
+      "5",
+      "3"
+    ],
+    "answer": 1,
+    "principle": "Angle bisector theorem gives AP/PB=CA/CB. The centroid is the coordinate-wise average of the vertices.",
+    "steps": [
+      "CA²=4²+4²+6²=68 and CB²=4²+6²+4²=68. Thus AP=PB and P=(−1,0,−3).",
+      "Centroid G=(−1,1/3,−4/3). Internal section point is (3G+P)/4=(−1,1/4,−7/4).",
+      "α+β−γ=−1+1/4+7/4=1."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/59",
+    "paper": "2026-05-11-s2",
+    "number": 59,
+    "sourceId": "1051311819",
+    "page": 28,
+    "subject": "Mathematics",
+    "chapter": "Three-dimensional geometry",
+    "topic": "Direction cosines",
+    "stem": "Direction cosines (l,m,n) of two distinct lines satisfy l+m−n=0 and $3l^2+m^2+6nl=0$. What relationship holds between them?",
+    "options": [
+      "Parallel",
+      "Perpendicular",
+      "Skew",
+      "Intersecting"
+    ],
+    "answer": 0,
+    "principle": "Lines with proportional direction ratios have the same direction (possibly opposite orientations) and, if distinct, are parallel.",
+    "steps": [
+      "Use n=l+m. Substitute into the quadratic to obtain $9l^2+6lm+m^2=(3l+m)^2=0$.",
+      "Thus m=−3l and n=−2l. Both lines have direction ratios proportional to (1,−3,−2).",
+      "A is correct. B requires zero direction dot product, C requires nonparallel noncoplanar lines, and D requires distinct crossing directions. With coincident lines allowed, coincidence is also possible, but the intended distinct lines are parallel."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/60",
+    "paper": "2026-05-11-s2",
+    "number": 60,
+    "sourceId": "1051311820",
+    "page": 29,
+    "subject": "Mathematics",
+    "chapter": "Three-dimensional geometry",
+    "topic": "Perpendicular planes",
+    "stem": "The common line of two perpendicular planes $2x+3y+4z+d=0$ and $x+py+z+5=0$ is $(x+3)/a=(y-1)/b=z/c$. Find p+d.",
+    "options": [
+      "−5",
+      "1",
+      "−4",
+      "2"
+    ],
+    "answer": 1,
+    "principle": "Perpendicular planes have orthogonal normal vectors; any point on their intersection satisfies both equations.",
+    "steps": [
+      "Normals (2,3,4) and (1,p,1) have dot product 2+3p+4=0, so p=−2.",
+      "The common line contains (−3,1,0). In the first plane, −6+3+d=0 gives d=3.",
+      "p+d=−2+3=1."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/61",
+    "paper": "2026-05-11-s2",
+    "number": 61,
+    "sourceId": "1051311821",
+    "page": 29,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Trigonometric and exponential limits",
+    "stem": "Given $k=\\lim_{x\\to0}\\frac{2^{\\tan x}-2^{\\sin x}}{x^2\\sin x}$, evaluate $e^{2k}$.",
+    "options": [
+      "1",
+      "$\\log2$",
+      "2",
+      "$\\frac12\\log2$"
+    ],
+    "answer": 2,
+    "principle": "Near zero, $(2^u-1)/u\\to\\ln 2$ and $\\tan x-\\sin x=\\sin x(1-\\cos x)/\\cos x$.",
+    "steps": [
+      "Factor the numerator as $2^{\\sin x}(2^{\\tan x-\\sin x}-1)$.",
+      "Divide and multiply by tan x−sin x. The first exponential tends to 1 and the exponential difference quotient tends to ln 2.",
+      "The remaining ratio is $(1-\\cos x)/(x^2\\cos x)\\to1/2$. Thus k=(ln 2)/2.",
+      "$e^{2k}=e^{\\ln2}=2$."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/62",
+    "paper": "2026-05-11-s2",
+    "number": 62,
+    "sourceId": "1051311822",
+    "page": 29,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Piecewise continuity",
+    "stem": "On [1,7], define $f(x)=\\begin{cases}2x^2-1&x\\le\\sqrt7\\\\\\sqrt7x+6&\\sqrt7<x<5\\\\\\sin(\\pi x)&5\\le x\\le6\\\\x-\\lfloor x\\rfloor&6<x\\le7\\end{cases}$. How many discontinuity points are in the closed domain [1,7]?",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "answer": 3,
+    "principle": "Check each piece boundary using one-sided limits; at an endpoint of a closed interval, continuity is defined relative to the domain.",
+    "steps": [
+      "At x=√7, both adjacent expressions approach 13, and f(√7)=13. Continuous.",
+      "At x=5, left limit is 5√7+6 while f(5)=0. Discontinuous.",
+      "At x=6, left limit sin(6π)=0 and right limit x−6→0. Continuous.",
+      "At x=7, the left limit of x−6 is 1, while f(7)=7−7=0. Thus 7 is discontinuous in standard closed-domain continuity.",
+      "There are two discontinuities: 5 and 7 (C). The supplied key D counts only interior discontinuities, apparently omitting the endpoint. Key disputed."
+    ],
+    "disputed": true
+  },
+  {
+    "id": "2026-05-11-s2/63",
+    "paper": "2026-05-11-s2",
+    "number": 63,
+    "sourceId": "1051311823",
+    "page": 30,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Piecewise differentiability",
+    "stem": "Let $f(x)=\\begin{cases}-150-25x&-10\\le x\\le-5\\\\x\\lvert x\\rvert&-5\\le x\\le5\\\\150-25x&5\\le x\\le10\\end{cases}$. Which assertion is correct?",
+    "options": [
+      "Continuous except x=±5",
+      "Differentiable except x=±5",
+      "Not differentiable at x=0 because ∣x∣ is not",
+      "Has four discontinuities"
+    ],
+    "answer": 1,
+    "principle": "Continuity requires equal boundary values. Differentiability requires the neighboring derivatives to agree; for the closed domain, endpoints use the natural one-sided derivative convention.",
+    "steps": [
+      "At x=−5 both branches give −25; at x=5 both give 25. All pieces meet continuously.",
+      "For negative x, x∣x∣=−x² with derivative −2x. For positive x it is x² with derivative 2x.",
+      "At x=−5, slopes are −25 and 10; at x=5 they are 10 and −25. Both are nondifferentiable.",
+      "At x=0, the difference quotient is ∣h∣→0, so f is differentiable.",
+      "A and D falsely claim discontinuities; C falsely transfers the nondifferentiability of ∣x∣ to x∣x∣. B is correct."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/64",
+    "paper": "2026-05-11-s2",
+    "number": 64,
+    "sourceId": "1051311824",
+    "page": 31,
+    "subject": "Mathematics",
+    "chapter": "Calculus",
+    "topic": "Inverse trigonometric differentiation",
+    "stem": "Differentiate $\\sin^{-1}(\\tan x)+\\tan^{-1}(\\sin x)$ on intervals where it is differentiable.",
+    "options": [
+      "$\\frac1{\\cos x\\sqrt{\\cos2x}}+\\frac{2\\cos x}{3-\\cos2x}$",
+      "$\\frac{\\sec x}{\\sqrt{1+\\tan^2x}}+\\frac{\\cos x}{1-\\sin^2x}$",
+      "$\\frac{\\sec x\\tan x}{\\sqrt{\\cos2x}}+\\frac{\\sin x}{1+\\cos2x}$",
+      "$\\frac{\\sec x}{1-\\tan^2x}+\\frac{\\cos x}{\\sqrt{1+\\sin^2x}}$"
+    ],
+    "answer": 0,
+    "principle": "Use the chain rule: $(\\arcsin u)'=u'/\\sqrt{1-u^2}$ and $(\\arctan u)'=u'/(1+u^2)$.",
+    "steps": [
+      "The unsimplified derivative is $\\sec^2x/\\sqrt{1-\\tan^2x}+\\cos x/(1+\\sin^2x)$.",
+      "Use $1-\\tan^2x=\\cos2x/\\cos^2x$ and $1+\\sin^2x=(3-\\cos2x)/2$.",
+      "The global result is $1/(\\lvert\\cos x\\rvert\\sqrt{\\cos2x})+2\\cos x/(3-\\cos2x)$ wherever ∣tan x∣<1.",
+      "The source marks A, which matches only where cos x>0. No restriction to those intervals is stated; e.g. at x=π the derivative is 0, but A gives −2. Key disputed. B,C,D do not implement the chain-rule derivatives."
+    ],
+    "disputed": true
+  },
+  {
     "id": "2026-05-11-s2/81",
     "paper": "2026-05-11-s2",
     "number": 81,
@@ -1734,6 +2131,193 @@
     "steps": [
       "Choose a coaxial Gaussian cylinder of radius R and length L wholly in the gap.",
       "By symmetry E×2πRL=λL/ε₀. Therefore $E=\\lvert\\lambda\\rvert/(2\\pi\\epsilon_0R)$, with the listed option using positive λ."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/105",
+    "paper": "2026-05-11-s2",
+    "number": 105,
+    "sourceId": "1051311865",
+    "page": 51,
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "topic": "Capacitor charging energy",
+    "stem": "An initially uncharged capacitor is connected to a constant-voltage battery. Find the ratio of work done by the battery to the final stored energy.",
+    "options": [
+      "3:2",
+      "1:2",
+      "1:1",
+      "2:1"
+    ],
+    "answer": 3,
+    "principle": "Battery work W=QV=CV²; stored electrostatic energy U=CV²/2.",
+    "steps": [
+      "Charging to voltage V transfers charge Q=CV.",
+      "Battery work is CV² while capacitor energy is CV²/2. Hence W:U=2:1 (other half is dissipated in a conventional charging circuit)."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/106",
+    "paper": "2026-05-11-s2",
+    "number": 106,
+    "sourceId": "1051311866",
+    "page": 52,
+    "subject": "Physics",
+    "chapter": "Current electricity",
+    "topic": "Conductivity and current density",
+    "stem": "A copper wire 100 cm long has a 2 V potential difference across it and conductivity $5.95\\times10^7$ S/m. Calculate current density in A/m².",
+    "options": [
+      "$1.19\\times10^8$",
+      "$2.975\\times10^7$",
+      "$2.38\\times10^6$",
+      "$1.487\\times10^7$"
+    ],
+    "answer": 0,
+    "principle": "Microscopic Ohm law gives J=σE and E=V/L for a uniform wire.",
+    "steps": [
+      "Convert L=100 cm=1 m. Electric field=2/1=2 V/m.",
+      "$J=5.95\\times10^7\\times2=1.19\\times10^8$ A/m²."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/107",
+    "paper": "2026-05-11-s2",
+    "number": 107,
+    "sourceId": "1051311867",
+    "page": 52,
+    "subject": "Physics",
+    "chapter": "Current electricity",
+    "topic": "Potentiometer",
+    "stem": "A uniform 10 m potentiometer wire of resistance 9 Ω is powered directly by a cell of emf E and internal resistance 1 Ω. If the largest potential difference to be measured is V, what must hold?",
+    "options": [
+      "E=V",
+      "9E≥10V",
+      "E<V",
+      "9V=10E"
+    ],
+    "answer": 1,
+    "principle": "To measure V by balance, the total drop along the potentiometer wire must be at least V.",
+    "steps": [
+      "The current in the driver circuit is E/(9+1)=E/10.",
+      "Voltage across the wire is 9E/10. Require 9E/10≥V, or 9E≥10V."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/108",
+    "paper": "2026-05-11-s2",
+    "number": 108,
+    "sourceId": "1051311868",
+    "page": 52,
+    "subject": "Physics",
+    "chapter": "Magnetic effects of current",
+    "topic": "Field on axis of circular coils",
+    "stem": "Two identical circular N-turn coils have radius R and coaxial separation R. Each carries current I. Find the maximum resultant magnetic field halfway between their centers.",
+    "options": [
+      "$2\\mu_0NI/R$",
+      "$4\\mu_0NI/(\\sqrt5R)$",
+      "$8\\mu_0NI/(5\\sqrt5R)$",
+      "$\\mu_0NI/(\\pi R)$"
+    ],
+    "answer": 2,
+    "principle": "A coil's axial field is $B=\\mu_0NIR^2/[2(R^2+z^2)^{3/2}]$. For maximum resultant, both fields point the same way.",
+    "steps": [
+      "Midpoint distance from each coil is z=R/2.",
+      "Adding two equal fields yields $B=\\mu_0NIR^2/(5R^2/4)^{3/2}$.",
+      "Simplification gives $8\\mu_0NI/(5\\sqrt5R)$."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/109",
+    "paper": "2026-05-11-s2",
+    "number": 109,
+    "sourceId": "1051311869",
+    "page": 53,
+    "subject": "Physics",
+    "chapter": "Magnetic effects of current",
+    "topic": "Cyclotron",
+    "stem": "A proton exits a cyclotron of dee radius 70 cm and oscillator frequency 5 MHz. Proton mass is $1.67\\times10^{-27}$ kg. Find maximum kinetic energy in MeV.",
+    "options": [
+      "2.53",
+      "3.87",
+      "1.46",
+      "4.84"
+    ],
+    "answer": 0,
+    "principle": "For ideal nonrelativistic cyclotron motion, v=2πfr and K=mv²/2.",
+    "steps": [
+      "r=0.70 m and f=5×10⁶ Hz, so v≈2.199×10⁷ m/s.",
+      "$K\\approx4.04\\times10^{-13}$ J. Divide by $1.602\\times10^{-13}$ J/MeV to get approximately 2.53 MeV."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/110",
+    "paper": "2026-05-11-s2",
+    "number": 110,
+    "sourceId": "1051311870",
+    "page": 53,
+    "subject": "Physics",
+    "chapter": "Magnetism and matter",
+    "topic": "Magnetic dipole energy",
+    "stem": "A bar magnet of moment 1.8 A·m² rotates freely around a vertical axis through its center. Earth's vertical field component is $0.3\\times10^{-4}$ T and dip is 45°. Starting at rest along east–west, what kinetic energy (μJ) does it acquire upon reaching the aligned north–south direction?",
+    "options": [
+      "72",
+      "54",
+      "27",
+      "36"
+    ],
+    "answer": 1,
+    "principle": "Magnetic potential energy U=−mB cosθ. For horizontal rotation, only Earth's horizontal component BH contributes.",
+    "steps": [
+      "Dip satisfies tan45°=BV/BH, so BH=BV=3×10⁻⁵ T.",
+      "At east–west, θ=90° and U=0. At the aligned north–south orientation θ=0 and U=−mBH.",
+      "K gained=mBH=1.8×3×10⁻⁵ J=54 μJ, neglecting friction."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/111",
+    "paper": "2026-05-11-s2",
+    "number": 111,
+    "sourceId": "1051311871",
+    "page": 54,
+    "subject": "Physics",
+    "chapter": "Electromagnetic induction",
+    "topic": "Self-inductance and flux linkage",
+    "stem": "A 50-turn coil with self-inductance 50 mH carries 5 A. Find its total magnetic flux linkage, in units of 10⁻³ Wb-turn.",
+    "options": [
+      "5",
+      "20",
+      "10",
+      "250"
+    ],
+    "answer": 3,
+    "principle": "Self-inductance is total flux linkage per current: NΦ=LI.",
+    "steps": [
+      "L=0.050 H and I=5 A. Total flux linkage is 0.050×5=0.250 Wb-turn.",
+      "In the requested scale this is 250. If asked for flux through each turn instead, divide by 50 to get 5×10⁻³ Wb; the source's keyed wording means linkage, not per-turn flux."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/112",
+    "paper": "2026-05-11-s2",
+    "number": 112,
+    "sourceId": "1051311872",
+    "page": 54,
+    "subject": "Physics",
+    "chapter": "Alternating current",
+    "topic": "Series RLC circuit and power factor",
+    "stem": "A series RL circuit has power factor $2/\\sqrt{13}$ and the same resistor in a series RC circuit has power factor $1/\\sqrt2$ at the same AC frequency. Put R,L,C in series. Find resistance-to-impedance ratio R:Z.",
+    "options": [
+      "$1:\\sqrt7$",
+      "$2:\\sqrt5$",
+      "$2:\\sqrt7$",
+      "$1:\\sqrt5$"
+    ],
+    "answer": 1,
+    "principle": "Power factor is R/Z. Reactances are XL=ωL, XC=1/(ωC); combined series impedance is $Z=\\sqrt{R^2+(X_L-X_C)^2}$.",
+    "steps": [
+      "For RL, $R/\\sqrt{R^2+X_L^2}=2/\\sqrt{13}$, giving XL/R=3/2.",
+      "For RC, $R/\\sqrt{R^2+X_C^2}=1/\\sqrt2$, giving XC/R=1.",
+      "Hence net reactance is R/2. Z=R√5/2, so R:Z=2:√5."
     ]
   },
   {
@@ -2324,6 +2908,203 @@
       "At t=100 s, PA=1.00−0.60=0.40 atm. At t=x, PA=1.00−0.65=0.35 atm.",
       "Take the ratio of the two time equations: x/100=log(0.5/0.35)/log(0.5/0.40).",
       "x=100×0.1549/0.097≈159.7 s, nearest 160 s."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/145",
+    "paper": "2026-05-11-s2",
+    "number": 145,
+    "sourceId": "1051311905",
+    "page": 70,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Freundlich adsorption isotherm",
+    "stem": "Gas A adsorbs on 10 g of solid B at a fixed temperature following the Freundlich isotherm. The supplied straight-line graph passes through horizontal coordinate 0.1 and vertical coordinate 0.1. At pressure 1.259 atm, what mass of gas is adsorbed per gram of B? Given log₁₀1.259=0.1.",
+    "options": [
+      "1.259",
+      "12.59",
+      "0.1259",
+      "0.1"
+    ],
+    "answer": 1,
+    "principle": "The conventional Freundlich linear plot is $\\log(x/m)=\\log k+(1/n)\\log P$, where x is total adsorbed mass and m is adsorbent mass.",
+    "steps": [
+      "At P=1.259 atm, log P=0.1. Reading the plotted point gives log(x/m)=0.1.",
+      "Thus x/m=10⁰·¹=1.259 g per gram. For m=10 g, the total mass x would be 12.59 g.",
+      "The paper explicitly asks quantity on one gram, for which A follows from the conventional plot. Its marked B is the total on 10 g, not per gram. The graph axes are not named beyond x,y. Key disputed."
+    ],
+    "disputed": true
+  },
+  {
+    "id": "2026-05-11-s2/146",
+    "paper": "2026-05-11-s2",
+    "number": 146,
+    "sourceId": "1051311906",
+    "page": 71,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Metallurgy and zone refining",
+    "stem": "Which pair of metals is commonly purified using zone refining?",
+    "options": [
+      "Zr and Ti",
+      "Ga and Ti",
+      "Ga and In",
+      "Al and Cu"
+    ],
+    "answer": 2,
+    "principle": "Zone refining exploits different impurity solubility in molten versus solid metal; moving a narrow molten region concentrates impurities at an end.",
+    "steps": [
+      "A: Zr and Ti are classically purified by the van Arkel (iodide) process, not the intended zone-refining pair.",
+      "B: Ga is a zone-refining metal, but Ti is associated with iodide purification.",
+      "C: Ga and In are listed as high-purity zone-refined metals, correct.",
+      "D: Al and Cu are commonly purified with electrolytic techniques rather than being the standard zone-refining pair."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/147",
+    "paper": "2026-05-11-s2",
+    "number": 147,
+    "sourceId": "1051311907",
+    "page": 71,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Xenon compounds and molecular shape",
+    "stem": "XeF₄ reacts with O₂F₂ at 143 K to form xenon compound A. Complete hydrolysis of A gives HF and B. What is the conventional hybridization of the central atom in B?",
+    "options": [
+      "sp³",
+      "sp²",
+      "sp³d",
+      "sp³d²"
+    ],
+    "answer": 0,
+    "principle": "Dioxygen difluoride fluorination gives XeF₆; its complete hydrolysis forms XeO₃ and HF.",
+    "steps": [
+      "$XeF_4+O_2F_2\\to XeF_6+O_2$. Then $XeF_6+3H_2O\\to XeO_3+6HF$.",
+      "XeO₃ has three bonding domains and one lone pair on Xe (AX₃E), giving tetrahedral electron-domain geometry and trigonal pyramidal shape.",
+      "A sp³ is the conventional steric-number-4 description. B sp² would have 3 domains; C sp³d would have 5; D sp³d² would have 6, so none fit XeO₃. The hybridization label is a textbook geometry model, not a literal d-orbital bonding claim."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/148",
+    "paper": "2026-05-11-s2",
+    "number": 148,
+    "sourceId": "1051311908",
+    "page": 71,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Halogens and metallurgy",
+    "stem": "Judge the statements: I. Excess fluorine reacting with bromine forms a T-shaped interhalogen. II. Iodine oxides decompose on heating. III. Roasting sulfide ores produces SO₂ as a by-product.",
+    "options": [
+      "I and II only",
+      "II and III only",
+      "I and III only",
+      "I, II and III"
+    ],
+    "answer": 1,
+    "principle": "Interhalogen geometry follows electron domains; roasting heats sulfides in oxygen.",
+    "steps": [
+      "I: False. Excess fluorine forms BrF₅, which is AX₅E and square pyramidal. BrF₃ is the T-shaped (AX₃E) compound.",
+      "II: True in the usual thermal decomposition description of iodine oxides, e.g. at sufficient temperature iodine pentoxide decomposes.",
+      "III: True. Sulfide roasting in oxygen commonly converts sulfur to sulfur dioxide, e.g. 2ZnS+3O₂→2ZnO+2SO₂.",
+      "Only II and III are correct, B."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/149",
+    "paper": "2026-05-11-s2",
+    "number": 149,
+    "sourceId": "1051311909",
+    "page": 72,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Xenon fluoride reactions",
+    "stem": "Which product equations are correct? I. XeF₆+NaF→Na[XeF₇]. II. XeF₂+PF₅→[XeF]⁺[PF₆]⁻. III. XeF₄+SbF₅→[XeF₃]⁺[SbF₆]⁻.",
+    "options": [
+      "II and III only",
+      "I and III only",
+      "I and II only",
+      "I, II and III"
+    ],
+    "answer": 3,
+    "principle": "Lewis fluoride donors and acceptors can transfer F⁻ to or from xenon fluorides, producing ionic salts.",
+    "steps": [
+      "I: True. XeF₆ accepts F⁻ from NaF to give the heptafluoroxenate anion [XeF₇]⁻ with Na⁺.",
+      "II: True. PF₅ accepts F⁻ from XeF₂, forming PF₆⁻ and XeF⁺.",
+      "III: True. SbF₅ is a strong fluoride acceptor and takes F⁻ from XeF₄, giving SbF₆⁻ and XeF₃⁺.",
+      "All three products have consistent fluoride counts and charges, so D."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/150",
+    "paper": "2026-05-11-s2",
+    "number": 150,
+    "sourceId": "1051311910",
+    "page": 72,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Transition metals and reduction potentials",
+    "stem": "Match Cr, Co, Mn, Fe with standard reduction potentials for M²⁺+2e⁻→M. I: −1.18 V, II: −0.28 V, III: −0.44 V, IV: −0.90 V.",
+    "options": [
+      "Cr–IV Co–I Mn–II Fe–III",
+      "Cr–I Co–II Mn–IV Fe–III",
+      "Cr–III Co–IV Mn–II Fe–I",
+      "Cr–IV Co–II Mn–I Fe–III"
+    ],
+    "answer": 3,
+    "principle": "Use standard aqueous M²⁺/M reduction potentials relative to the standard hydrogen electrode.",
+    "steps": [
+      "Chromium has approximately −0.90 V (IV) and cobalt −0.28 V (II).",
+      "Manganese is −1.18 V (I) and iron −0.44 V (III).",
+      "D matches all four. A swaps Co/Mn; B swaps Cr/Mn; C assigns all four differently."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/151",
+    "paper": "2026-05-11-s2",
+    "number": 151,
+    "sourceId": "1051311911",
+    "page": 73,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Coordination compounds and Werner valence",
+    "stem": "In $[CrCl_2(C_2O_4)_2]^{3-}$, let chromium's primary and secondary valences be x and y respectively. Find x+y.",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "6"
+    ],
+    "answer": 2,
+    "principle": "Primary valence is the metal oxidation state, while secondary valence is the coordination number (number of ligand donor atoms).",
+    "steps": [
+      "Two Cl⁻ and two oxalate C₂O₄²⁻ give total ligand charge −6. Then x−6=−3, so x=+3.",
+      "Each chloride is monodentate and each oxalate is bidentate. Thus y=2×1+2×2=6.",
+      "x+y=3+6=9."
+    ]
+  },
+  {
+    "id": "2026-05-11-s2/152",
+    "paper": "2026-05-11-s2",
+    "number": 152,
+    "sourceId": "1051311912",
+    "page": 73,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry",
+    "topic": "Polymers and monomers",
+    "stem": "X is the product of partial oxidation of methane with O₂ over heated MoO₃. Y is formed by reacting chlorobenzene with NaOH at 623 K and 300 atm followed by acidification. Which polymer is obtained from X and Y?",
+    "options": [
+      "Glyptal",
+      "Bakelite",
+      "Nylon 6,6",
+      "Dacron"
+    ],
+    "answer": 1,
+    "principle": "Identify the two monomers, then match them to the appropriate condensation polymer.",
+    "steps": [
+      "Controlled oxidation of CH₄ over MoO₃ produces formaldehyde (methanal), X. Chlorobenzene under the specified Dow-process conditions followed by acidification gives phenol, Y.",
+      "A: Glyptal is an alkyd polyester from glycerol and phthalic acid/anhydride, not these monomers.",
+      "B: Bakelite is phenol-formaldehyde resin, obtained by condensation of the two products. Correct.",
+      "C: Nylon 6,6 is a polyamide made using hexamethylenediamine and adipic acid. D: Dacron is polyester from ethylene glycol and terephthalic acid. Both are different monomer pairs."
     ]
   }
 ]
