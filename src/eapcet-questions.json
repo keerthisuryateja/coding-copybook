@@ -1,5 +1,1093 @@
 [
   {
+    "id": "2020-09-09-s1/1",
+    "paper": "2020-09-09-s1",
+    "number": 1,
+    "sourceId": "719650161",
+    "page": 1,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Functions and domains",
+    "stem": "Match A) range of $\\sec^{-1}\\lfloor1+\\cos^2x\\rfloor$, B) domain of $f$ where $f(x+1/x)=x^2+1/x^2$, C) function with $f(x+y)=f(x)+f(y)$ and $f(1)=5$, D) solutions of $\\sin^{-1}x-\\cos^{-1}x+\\sin^{-1}(1-x)=0$ with I) odd function, II) $\\{0,1/2\\}$, III) $\\{\\sec^{-1}5,\\sec^{-1}4\\}$, IV) $\\mathbb R\\setminus(-2,2)$, V) $\\{\\sec^{-1}1,\\sec^{-1}2\\}$. Here the floor denotes the greatest integer function. Options list matches in A,B,C,D order.",
+    "options": [
+      "V, IV, I, II",
+      "III, IV, II, I",
+      "V, II, III, IV",
+      "III, II, I, IV"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/2",
+    "paper": "2020-09-09-s1",
+    "number": 2,
+    "sourceId": "719650162",
+    "page": 3,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Functions and domains",
+    "stem": "Determine the domain of $f(x)=\\sec^{-1}(3x-4)+\\tanh^{-1}\\left(\\frac{x+3}5\\right)$.",
+    "options": [
+      "$(-8,1)\\cup(5/3,2)$",
+      "$(1,5/3)$",
+      "$[-8,1]\\cup[5/3,2]$",
+      "$(-8,1]\\cup[5/3,2)$"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/3",
+    "paper": "2020-09-09-s1",
+    "number": 3,
+    "sourceId": "719650163",
+    "page": 4,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Counting and divisibility",
+    "stem": "Let $m=(9n^2+54n+80)(9n^2+45n+54)(9n^2+36n+35)$. Find the greatest positive integer that divides $m$ for every positive integer $n$.",
+    "options": [
+      "720",
+      "724",
+      "696",
+      "842"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/4",
+    "paper": "2020-09-09-s1",
+    "number": 4,
+    "sourceId": "719650164",
+    "page": 4,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Matrices and determinants",
+    "stem": "A $3\\times3$ matrix $A$ has cofactor matrix $\\begin{pmatrix}1&-2&1\\\\4&-5&-2\\\\-2&4&1\\end{pmatrix}$. Which is a possible value of $\\det A$?",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/5",
+    "paper": "2020-09-09-s1",
+    "number": 5,
+    "sourceId": "719650165",
+    "page": 5,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Matrices and determinants",
+    "stem": "Given $A=\\begin{pmatrix}3&-3&4\\\\2&-3&4\\\\0&-1&1\\end{pmatrix}$, identify $(A^2)^{-1}$.",
+    "options": [
+      "$A^2$",
+      "$2A$",
+      "$A^3$",
+      "$\\begin{pmatrix}1&2&2\\\\2&1&-2\\\\-2&2&-1\\end{pmatrix}$"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/6",
+    "paper": "2020-09-09-s1",
+    "number": 6,
+    "sourceId": "719650166",
+    "page": 5,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Linear equations",
+    "stem": "Classify the solutions of $x+y+z=3$, $x+2y+2z=6$, and $x+ay+3z=b$.",
+    "options": [
+      "No solution when $a\\ne3$ for any $b$",
+      "Infinitely many solutions when $b\\ne9$",
+      "A unique solution when $a\\ne3$ for any $b$",
+      "A unique solution when $a=3$ and $b\\ne9$"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/7",
+    "paper": "2020-09-09-s1",
+    "number": 7,
+    "sourceId": "719650167",
+    "page": 6,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "Let $z\\in\\mathbb C$ and $i=\\sqrt{-1}$. Suppose $a,b,c\\in(0,1)$, $a^2+b^2+c^2=1$, and $b+ic=(1+a)z$. Evaluate $\\frac{1+iz}{1-iz}$.",
+    "options": [
+      "$\\frac{a+ib}{1+c}$",
+      "$\\frac{a-ib}{1+c}$",
+      "$\\frac{a-ib}{1-c}$",
+      "$\\frac{a+ib}{1-c}$"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/8",
+    "paper": "2020-09-09-s1",
+    "number": 8,
+    "sourceId": "719650168",
+    "page": 7,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "For $z=x+iy$ satisfying $\\operatorname{Re}\\left(\\frac{\\bar z-1}{z-i}\\right)=2$, what is the locus of $P(x,y)$ in the Cartesian plane?",
+    "options": [
+      "A pair of lines through $(-1,-1)$",
+      "A circle of radius $1/\\sqrt2$ centred at $(-1/2,3/2)$",
+      "A pair of lines through $(-1,-2)$",
+      "A circle of radius $1/2$"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/9",
+    "paper": "2020-09-09-s1",
+    "number": 9,
+    "sourceId": "719650169",
+    "page": 8,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "Let $\\omega$ be a nonreal cube root of unity. Find $(1-\\omega+\\omega^2)^6+(1-\\omega^2+\\omega)^6$.",
+    "options": [
+      "0",
+      "6",
+      "64",
+      "128"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/10",
+    "paper": "2020-09-09-s1",
+    "number": 10,
+    "sourceId": "719650170",
+    "page": 8,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Theory of equations",
+    "stem": "If $e^{ix}$ solves $z^n+p_1z^{n-1}+p_2z^{n-2}+\\cdots+p_n=0$ with real coefficients $p_i$, determine $p_n\\sin(nx)+p_{n-1}\\sin((n-1)x)+\\cdots+p_1\\sin x+1$.",
+    "options": [
+      "$\\cos((n+1)x)$",
+      "$\\sin(n(n+1)x)$",
+      "1",
+      "0"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/11",
+    "paper": "2020-09-09-s1",
+    "number": 11,
+    "sourceId": "719650171",
+    "page": 9,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Quadratic equations",
+    "stem": "Assertion (A): $3x^2-16x+4>-16$ holds for some real $x$ in $(0,10/3)$. Reason (R): When $b^2-4ac>0$, the quadratic $ax^2+bx+c$ has the same sign as $a$ for some real $x$. Select the correct evaluation.",
+    "options": [
+      "A and R are true and R explains A",
+      "A and R are true but R does not explain A",
+      "A is true but R is false",
+      "A is false but R is true"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/12",
+    "paper": "2020-09-09-s1",
+    "number": 12,
+    "sourceId": "719650172",
+    "page": 10,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Quadratic equations",
+    "stem": "The roots of $ax^2+bx+c=0$ are nonreal. Which inequality holds for the minimum over real $x$ of $3a^2x^2+6abx+2b^2$?",
+    "options": [
+      "$<4ab$",
+      "$>4ac$",
+      "$>-4ac$",
+      "$<-4ab$"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/13",
+    "paper": "2020-09-09-s1",
+    "number": 13,
+    "sourceId": "719650173",
+    "page": 10,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Theory of equations",
+    "stem": "Let $\\alpha,\\beta,\\gamma$ be the roots of $x^3+px+q=0$ and $f(x)=3p^2x^2+p^2x+3q$. Determine $\\sum\\alpha^2\\beta+\\sum\\alpha^4$ (summation notation as in the source).",
+    "options": [
+      "$f(1)$",
+      "$f(-1)$",
+      "$f(0)$",
+      "$f(2)$"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/14",
+    "paper": "2020-09-09-s1",
+    "number": 14,
+    "sourceId": "719650174",
+    "page": 11,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Theory of equations",
+    "stem": "If $\\alpha,\\beta,\\gamma$ are roots of $x^3+ax^2-bx+c=0$, evaluate $\\sum_{\\mathrm{cyc}}\\beta^2(\\gamma+\\alpha)$.",
+    "options": [
+      "$\\frac{a^2+b-c}{3ab}$",
+      "$ac+b^3$",
+      "$\\frac{bc+a^2}{3ab}$",
+      "$ab+3c$"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/15",
+    "paper": "2020-09-09-s1",
+    "number": 15,
+    "sourceId": "719650175",
+    "page": 12,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Permutations and combinations",
+    "stem": "The number of permutations of the letters of MATHEMATICS in which repeated letters are not adjacent is $982X$. Find $X$.",
+    "options": [
+      "5040",
+      "14400",
+      "21600",
+      "86400"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/16",
+    "paper": "2020-09-09-s1",
+    "number": 16,
+    "sourceId": "719650176",
+    "page": 12,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Permutations and combinations",
+    "stem": "There are 10 red and 5 yellow roses of distinct sizes. Let $x$ count garlands of all flowers with no two yellow roses adjacent, and let $y$ count garlands in which all red roses are together. Determine $2(x-y)/10!$.",
+    "options": [
+      "$\\frac{9!}{5!}-5!$",
+      "$11^2(4!)$",
+      "$10!-6!$",
+      "$6!(5!-2)$"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/81",
+    "paper": "2020-09-09-s1",
+    "number": 81,
+    "sourceId": "719650241",
+    "page": 59,
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "topic": "Fusion and plasma confinement",
+    "stem": "Which scientific principle is central to tokamak technology?",
+    "options": [
+      "Controlled nuclear fission",
+      "Motion of charged particles in electromagnetic fields",
+      "Magnetic confinement of plasma",
+      "Superconductivity"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/82",
+    "paper": "2020-09-09-s1",
+    "number": 82,
+    "sourceId": "719650242",
+    "page": 59,
+    "subject": "Physics",
+    "chapter": "Units and measurement",
+    "topic": "Dimensional analysis",
+    "stem": "Suppose $E,E_0$ are energies and $t,t_0$ are times. Which equation is dimensionally correct?",
+    "options": [
+      "$E=E_0e^{-t}$",
+      "$E=E_0t_0e^{-t/t_0}$",
+      "$E=E_0t_0e^{-t^2}$",
+      "$E=E_0e^{-t/t_0}$"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/83",
+    "paper": "2020-09-09-s1",
+    "number": 83,
+    "sourceId": "719650243",
+    "page": 60,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Motion under gravity",
+    "stem": "A ball is dropped from a bridge 45 m above water and lands in a boat moving at constant speed. When the ball is released, the boat is 12 m from the impact point. Calculate the boat's speed, using $g=10\\,\\mathrm{m/s^2}$.",
+    "options": [
+      "2 m/s",
+      "3 m/s",
+      "4 m/s",
+      "5 m/s"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/84",
+    "paper": "2020-09-09-s1",
+    "number": 84,
+    "sourceId": "719650244",
+    "page": 61,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Motion under gravity",
+    "stem": "A ball dropped from rest at height $H$ travels $H/2$ during its final 1.0 second of descent. How long does the complete descent take?",
+    "options": [
+      "3.85 s",
+      "3.41 s",
+      "2.55 s",
+      "4.65 s"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/85",
+    "paper": "2020-09-09-s1",
+    "number": 85,
+    "sourceId": "719650245",
+    "page": 61,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Circular motion",
+    "stem": "A planet on a circular orbit completes two revolutions in 360 days. What is its angular frequency?",
+    "options": [
+      "$1.5\\times10^{-2}$ rad/day",
+      "$2.5\\times10^{-2}$ rad/day",
+      "$3.5\\times10^{-2}$ rad/day",
+      "$4.5\\times10^{-2}$ rad/day"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/86",
+    "paper": "2020-09-09-s1",
+    "number": 86,
+    "sourceId": "719650246",
+    "page": 62,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Vector properties",
+    "stem": "The vector sum of two forces is perpendicular to their vector difference. Which conclusion about the forces follows?",
+    "options": [
+      "They cannot be predicted",
+      "They are always equal as vectors",
+      "Their magnitudes are equal",
+      "Their magnitudes are unequal"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/87",
+    "paper": "2020-09-09-s1",
+    "number": 87,
+    "sourceId": "719650247",
+    "page": 63,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Torque and equilibrium",
+    "stem": "A mass $m$ hangs from a massless string unwound from a uniform hollow cylinder of mass $m$ and radius $R$, mounted on a fixed axis. The string does not slip. Find the acceleration of the released mass in terms of $g$.",
+    "options": [
+      "$\\frac{2g}3$",
+      "$\\frac g2$",
+      "$\\frac{5g}6$",
+      "$g$"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/88",
+    "paper": "2020-09-09-s1",
+    "number": 88,
+    "sourceId": "719650248",
+    "page": 64,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Elastic collisions",
+    "stem": "A particle of mass $m_1$ collides elastically with a stationary particle of mass $m_2$. After collision their velocities are perpendicular. Find $m_2/m_1$.",
+    "options": [
+      "1.0",
+      "1.5",
+      "2.0",
+      "2.5"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/121",
+    "paper": "2020-09-09-s1",
+    "number": 121,
+    "sourceId": "719650281",
+    "page": 89,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Atomic structure",
+    "stem": "Which two hydrogen atomic spectral series do not belong to the infrared region?",
+    "options": [
+      "Lyman and Paschen",
+      "Balmer and Brackett",
+      "Pfund and Lyman",
+      "Lyman and Balmer"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/122",
+    "paper": "2020-09-09-s1",
+    "number": 122,
+    "sourceId": "719650282",
+    "page": 90,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Atomic structure",
+    "stem": "Which activity provides an analogy for the concept of quantisation?",
+    "options": [
+      "A car travelling along a road",
+      "An apple falling from a tree",
+      "A person standing on one of the steps of a staircase",
+      "Throwing a playing disc"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/123",
+    "paper": "2020-09-09-s1",
+    "number": 123,
+    "sourceId": "719650283",
+    "page": 91,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Periodicity",
+    "stem": "What temporary systematic IUPAC symbol and name correspond to atomic number 123?",
+    "options": [
+      "Unt and Unniltrium",
+      "Ubq and Unbiquadium",
+      "Ubt and Unbitrium",
+      "Unb and Unnilbium"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/124",
+    "paper": "2020-09-09-s1",
+    "number": 124,
+    "sourceId": "719650284",
+    "page": 91,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Periodicity",
+    "stem": "Identify the incorrect general statement about the enthalpy of atomization.",
+    "options": [
+      "It decreases down a group in s-block elements",
+      "It decreases down a group in p-block elements",
+      "It decreases down a group in d-block elements",
+      "It increases down a group in d-block elements"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/125",
+    "paper": "2020-09-09-s1",
+    "number": 125,
+    "sourceId": "719650285",
+    "page": 92,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Chemical bonding and molecular polarity",
+    "stem": "Select the correct decreasing order of ionic character for (i) $\\mathrm{SO_2}$, (ii) $\\mathrm{K_2O}$, (iii) $\\mathrm{N_2}$, (iv) $\\mathrm{LiF}$.",
+    "options": [
+      "iv > ii > iii > i",
+      "iv > ii > i > iii",
+      "ii > iv > i > iii",
+      "ii > iv > iii > i"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/126",
+    "paper": "2020-09-09-s1",
+    "number": 126,
+    "sourceId": "719650286",
+    "page": 93,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Molecular orbital theory",
+    "stem": "Find the respective bond orders of $\\mathrm{He_2,\\ He_2^+,\\ O_2,\\ O_2^+}$.",
+    "options": [
+      "0, 0.5, 2, 3",
+      "0.5, 0, 3, 2",
+      "0, 0.5, 2, 1",
+      "0, 0.5, 2, 2.5"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/127",
+    "paper": "2020-09-09-s1",
+    "number": 127,
+    "sourceId": "719650287",
+    "page": 93,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Gaseous state",
+    "stem": "One mole of an ideal gas occupies 12 L at $297^\\circ\\mathrm C$. Find its pressure.",
+    "options": [
+      "207 kPa",
+      "395 kPa",
+      "395 Pa",
+      "207 Pa"
+    ]
+  },
+  {
+    "id": "2020-09-09-s1/128",
+    "paper": "2020-09-09-s1",
+    "number": 128,
+    "sourceId": "719650288",
+    "page": 94,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Gaseous state",
+    "stem": "A 4.4 g sample of a gas occupies 2.73 L at $0^\\circ\\mathrm C$ and 0.82 atm. Identify the gas.",
+    "options": [
+      "$\\mathrm{O_2}$",
+      "CO",
+      "$\\mathrm{NO_2}$",
+      "$\\mathrm{CO_2}$"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/1",
+    "paper": "2021-08-06-s2",
+    "number": 1,
+    "sourceId": "3426041121",
+    "page": 4,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Functions and domains",
+    "stem": "A function $f:\\mathbb R\\setminus\\{0\\}\\to\\mathbb R$ obeys $2f(x)+f(1/x)=4x$. Let $S=\\{x\\in\\mathbb R:f(x)=f(-x)\\}$. How many elements does $S$ contain?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "At least three"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/2",
+    "paper": "2021-08-06-s2",
+    "number": 2,
+    "sourceId": "3426041122",
+    "page": 5,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Functions and domains",
+    "stem": "For $f:(-1,1)\\to B\\subseteq\\mathbb R$ given by $f(x)=x+x^2+x^3+\\cdots$, which choice of $B$ makes the inverse function exist?",
+    "options": [
+      "$(-\\infty,1/2)$",
+      "$(-1/2,\\infty)$",
+      "$(-1,1)$",
+      "$\\mathbb R$"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/3",
+    "paper": "2021-08-06-s2",
+    "number": 3,
+    "sourceId": "3426041123",
+    "page": 7,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Counting and divisibility",
+    "stem": "For each natural number $n$, which number divides $3(5^{2n+1})+2^{3n+1}$?",
+    "options": [
+      "559",
+      "17",
+      "19",
+      "23"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/4",
+    "paper": "2021-08-06-s2",
+    "number": 4,
+    "sourceId": "3426041124",
+    "page": 8,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Matrices and determinants",
+    "stem": "Nonsingular $3\\times3$ matrices $A,B$ satisfy $\\operatorname{adj}A=(\\det A)B$. Let $C=\\begin{pmatrix}4&4&7\\\\3&-2&5\\\\-2&3&6\\end{pmatrix}$. Evaluate $\\sum_{k=1}^{\\infty}\\operatorname{tr}\\left(\\frac1{3^k}(AB)^kC\\right)$.",
+    "options": [
+      "12",
+      "4",
+      "81",
+      "$\\infty$"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/5",
+    "paper": "2021-08-06-s2",
+    "number": 5,
+    "sourceId": "3426041125",
+    "page": 9,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Linear equations",
+    "stem": "Let $A=\\begin{pmatrix}1&-4&7\\\\0&3&-5\\\\-2&5&-9\\end{pmatrix}$ and $B=\\begin{pmatrix}a\\\\-b\\\\-c\\end{pmatrix}$. If $A$ and the augmented matrix $[A:B]$ have equal rank, which relation holds?",
+    "options": [
+      "$2a+b+c=0$",
+      "$a=\\frac{b+c}2$",
+      "$b=\\frac{a+c}2$",
+      "$c=\\frac{a+b}2$"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/6",
+    "paper": "2021-08-06-s2",
+    "number": 6,
+    "sourceId": "3426041126",
+    "page": 11,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Linear equations",
+    "stem": "In matrix notation, $\\begin{pmatrix}1\\\\-1\\\\2\\end{pmatrix}\\begin{pmatrix}1&-1&2\\end{pmatrix}\\begin{pmatrix}x\\\\y\\\\z\\end{pmatrix}=\\begin{pmatrix}5\\\\-5\\\\10\\end{pmatrix}$ has infinitely many solutions. Where do those solutions lie?",
+    "options": [
+      "A line in the XY plane",
+      "A plane not parallel to any coordinate plane",
+      "The YZ plane",
+      "The ZX plane"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/7",
+    "paper": "2021-08-06-s2",
+    "number": 7,
+    "sourceId": "3426041127",
+    "page": 13,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "Given $Z=x+iy$ and $\\sqrt{x^2-2x+8}+(x+4)i=y(2+i)$, determine $Z$.",
+    "options": [
+      "$-\\frac{28}9-\\frac{16}9i$",
+      "$-2+2i$",
+      "$\\frac23-\\frac23i$",
+      "$-\\frac25-\\frac25i$"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/8",
+    "paper": "2021-08-06-s2",
+    "number": 8,
+    "sourceId": "3426041128",
+    "page": 15,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "Let $\\omega$ be a nonreal cube root of unity and $n$ a positive integer not divisible by 3. Evaluate $\\omega^n+\\omega^{2n}$.",
+    "options": [
+      "$-1$",
+      "3",
+      "$-3$",
+      "1"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/9",
+    "paper": "2021-08-06-s2",
+    "number": 9,
+    "sourceId": "3426041129",
+    "page": 15,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Complex numbers",
+    "stem": "If a positive integer $n$ satisfies $(1+i)^n\\div(1-i)^n=-i$, what form must $n$ have?",
+    "options": [
+      "$4k-3,\\ k\\in\\mathbb N$",
+      "$4k-1,\\ k\\in\\mathbb N$",
+      "$4k-2,\\ k\\in\\mathbb N$",
+      "$4k,\\ k\\in\\mathbb N$"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/10",
+    "paper": "2021-08-06-s2",
+    "number": 10,
+    "sourceId": "3426041130",
+    "page": 17,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Quadratic equations",
+    "stem": "Let $\\alpha$ be the minimum of $x^2+bx+5$ and $\\beta$ the maximum of $-x^2+ax+5$. If $[\\alpha,\\beta]$ is the longest interval on which $x^2-10x+24\\le0$, find $a^2b^2$.",
+    "options": [
+      "25",
+      "16",
+      "4",
+      "18"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/11",
+    "paper": "2021-08-06-s2",
+    "number": 11,
+    "sourceId": "3426041131",
+    "page": 19,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Quadratic equations",
+    "stem": "The quadratic $x^2+5x-2$ attains its minimum value $M$ at $x=a$. Find $M/a$.",
+    "options": [
+      "3.3",
+      "$\\frac{33}5$",
+      "2.5",
+      "$-0.25$"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/12",
+    "paper": "2021-08-06-s2",
+    "number": 12,
+    "sourceId": "3426041132",
+    "page": 20,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Theory of equations",
+    "stem": "If $\\alpha,\\beta,\\gamma$ solve $x^3-3x^2-4x+12=0$, evaluate $(\\alpha+\\beta)^2+(\\beta+\\gamma)^2+(\\gamma+\\alpha)^2$.",
+    "options": [
+      "10",
+      "$-10$",
+      "26",
+      "$-26$"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/13",
+    "paper": "2021-08-06-s2",
+    "number": 13,
+    "sourceId": "3426041133",
+    "page": 21,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Theory of equations",
+    "stem": "Let $\\alpha<\\beta<\\gamma$ be the roots of $ax^3+bx^2+cx+d=0$, and $u<v<w$ the roots of $ak^3x^3+bk^2x^2+ckx+d=0$. If $\\beta^2=\\alpha\\gamma$, which relation holds?",
+    "options": [
+      "$v=\\frac{2vw}{u+w}$",
+      "$2v=u+w$",
+      "$v^2=uw$",
+      "$v^2=2uw$"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/14",
+    "paper": "2021-08-06-s2",
+    "number": 14,
+    "sourceId": "3426041134",
+    "page": 23,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Permutations and combinations",
+    "stem": "Seven scientists $S_1,S_2,\\ldots,S_7$ each give a lecture at a conference. How many possible orders have $S_1$ preceding $S_3$ and $S_3$ preceding $S_7$?",
+    "options": [
+      "35",
+      "840",
+      "720",
+      "210"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/15",
+    "paper": "2021-08-06-s2",
+    "number": 15,
+    "sourceId": "3426041135",
+    "page": 25,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Permutations and combinations",
+    "stem": "Fifteen girls are sitting around a circular table. In how many ways can three be selected if the selected three must not all occupy consecutive seats?",
+    "options": [
+      "450",
+      "345",
+      "390",
+      "440"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/16",
+    "paper": "2021-08-06-s2",
+    "number": 16,
+    "sourceId": "3426041136",
+    "page": 26,
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Binomial theorem",
+    "stem": "The coefficient of $x^3$ in the expansion of $x^3\\left(2\\sqrt3x^2+\\frac1{kx}\\right)^{12}$ is 880. Find $k$.",
+    "options": [
+      "$2\\sqrt2$",
+      "$4\\sqrt3$",
+      "$2\\sqrt3$",
+      "$\\sqrt3$"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/81",
+    "paper": "2021-08-06-s2",
+    "number": 81,
+    "sourceId": "3426041201",
+    "page": 127,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Fundamental forces",
+    "stem": "Which listed force is not one of nature's fundamental interactions?",
+    "options": [
+      "Weak force",
+      "Gravity",
+      "Friction",
+      "Electromagnetic force"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/82",
+    "paper": "2021-08-06-s2",
+    "number": 82,
+    "sourceId": "3426041202",
+    "page": 128,
+    "subject": "Physics",
+    "chapter": "Units and measurement",
+    "topic": "Relative errors and uncertainty",
+    "stem": "A rectangular table has measured length 1 m and breadth 50 cm, with 1% measurement error in each. Determine the area including its uncertainty.",
+    "options": [
+      "$(0.5\\pm0.1)\\,\\mathrm{m^2}$",
+      "$(0.5\\pm0.01)\\,\\mathrm{m^2}$",
+      "$(5000\\pm10)\\,\\mathrm{cm^2}$",
+      "$(5000\\pm1)\\,\\mathrm{cm^2}$"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/83",
+    "paper": "2021-08-06-s2",
+    "number": 83,
+    "sourceId": "3426041203",
+    "page": 129,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Motion under gravity",
+    "stem": "A ball falls from rest at $t=0$. A second ball is dropped from the same height at $t=1$ s. At what time $t$ does their separation become 10 m?",
+    "options": [
+      "1.25 s",
+      "1.5 s",
+      "1.75 s",
+      "2 s"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/84",
+    "paper": "2021-08-06-s2",
+    "number": 84,
+    "sourceId": "3426041204",
+    "page": 130,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Kinematics",
+    "stem": "A particle begins at the origin with velocity $10\\,\\mathrm{m/s}$ and acceleration $a(t)=6t$. How far does it travel in 2 seconds? The source paper records that full marks were awarded because of a question/answer discrepancy.",
+    "options": [
+      "18 m",
+      "14 m",
+      "22 m",
+      "26 m"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/85",
+    "paper": "2021-08-06-s2",
+    "number": 85,
+    "sourceId": "3426041205",
+    "page": 132,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Relative motion",
+    "stem": "A swimmer's speed in still water is 4 km/h. A river is 1 km wide and its current is 3 km/h. How long will the crossing take if the swimmer strokes perpendicular to the current?",
+    "options": [
+      "30 minutes",
+      "25 minutes",
+      "20 minutes",
+      "15 minutes"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/86",
+    "paper": "2021-08-06-s2",
+    "number": 86,
+    "sourceId": "3426041206",
+    "page": 134,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Projectile motion",
+    "stem": "An object is launched at $140\\,\\mathrm{m/s}$ at $60^\\circ$ above the horizontal. After what time does its velocity make an angle of $30^\\circ$ with the horizontal? Use $g=10\\,\\mathrm{m/s^2}$.",
+    "options": [
+      "$\\frac{14}{\\sqrt3}$ s",
+      "$7\\sqrt3$ s",
+      "$14\\sqrt3$ s",
+      "$\\frac7{\\sqrt3}$ s"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/87",
+    "paper": "2021-08-06-s2",
+    "number": 87,
+    "sourceId": "3426041207",
+    "page": 134,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Circular motion",
+    "stem": "Identify the false statement about uniform circular motion.",
+    "options": [
+      "Work done over a complete cycle is zero",
+      "Centripetal force points toward the circle centre",
+      "Angular velocity is constant",
+      "Tangential velocity is constant"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/88",
+    "paper": "2021-08-06-s2",
+    "number": 88,
+    "sourceId": "3426041208",
+    "page": 136,
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "topic": "Laws of motion",
+    "stem": "A person stands on a weighing machine in an elevator which accelerates, travels at constant velocity and finally decelerates to stop. The highest and lowest readings are 80 kg and 64 kg. Find the true weight as a mass-equivalent reading, using $g=10\\,\\mathrm{m/s^2}$.",
+    "options": [
+      "70 kg",
+      "85 kg",
+      "72 kg",
+      "65 kg"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/121",
+    "paper": "2021-08-06-s2",
+    "number": 121,
+    "sourceId": "3426041241",
+    "page": 188,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Atomic structure",
+    "stem": "According to Bohr's hydrogen-atom model, with principal quantum number $n$, how do electron speed, electron energy and orbit radius vary respectively?",
+    "options": [
+      "$n,\\ n^2,\\ n^2$",
+      "$1/n^2,\\ 1/n,\\ n$",
+      "$1/n,\\ 1/n,\\ n^2$",
+      "$1/n,\\ 1/n^2,\\ n^2$"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/122",
+    "paper": "2021-08-06-s2",
+    "number": 122,
+    "sourceId": "3426041242",
+    "page": 189,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Atomic structure",
+    "stem": "Find the energy in eV of the electron in the first Bohr orbit of $\\mathrm{Li^{2+}}$.",
+    "options": [
+      "$-122.4$",
+      "$-61.15$",
+      "$-30.5$",
+      "$-244.6$"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/123",
+    "paper": "2021-08-06-s2",
+    "number": 123,
+    "sourceId": "3426041243",
+    "page": 189,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Hydrolysis and acid-base behavior",
+    "stem": "How many of these oxides are amphoteric: $\\mathrm{BeO,\\ ZnO,\\ Sb_2O_3,\\ CO,\\ CaO,\\ SO_2,\\ SO_3}$?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/124",
+    "paper": "2021-08-06-s2",
+    "number": 124,
+    "sourceId": "3426041244",
+    "page": 191,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Periodicity",
+    "stem": "Among the listed noble gases, which has the highest electron gain enthalpy?",
+    "options": [
+      "He",
+      "Ne",
+      "Kr",
+      "Xe"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/125",
+    "paper": "2021-08-06-s2",
+    "number": 125,
+    "sourceId": "3426041245",
+    "page": 193,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Chemical bonding and molecular polarity",
+    "stem": "Match molecules A) HBr, B) H₂S, C) NH₃ and D) CHCl₃ with dipole moments (D): I) 1.04, II) 0, III) 0.79, IV) 0.95, V) 1.47. Choices give matches in A,B,C,D order.",
+    "options": [
+      "I, V, IV, III",
+      "III, IV, V, I",
+      "I, V, II, IV",
+      "IV, V, I, III"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/126",
+    "paper": "2021-08-06-s2",
+    "number": 126,
+    "sourceId": "3426041246",
+    "page": 195,
+    "subject": "Chemistry",
+    "chapter": "Inorganic Chemistry",
+    "topic": "Chemical bonding and hybridization",
+    "stem": "Match species A) $\\mathrm{CH_3COCH_3}$, B) $\\mathrm{CH_3CO^+}$ (positive charge shown on O), C) $\\mathrm{CH_2^+CH_3}$ with their number of lone pairs: I) 2, II) 0, III) 1, IV) 3. Choices give A,B,C order.",
+    "options": [
+      "I, I, III",
+      "I, III, II",
+      "I, IV, III",
+      "II, II, IV"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/127",
+    "paper": "2021-08-06-s2",
+    "number": 127,
+    "sourceId": "3426041247",
+    "page": 197,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Gaseous state",
+    "stem": "Which graph describes the compressibility factor $Z$ of helium versus pressure $P$ at room temperature? All sketches start at $Z=1$.",
+    "options": [
+      "Initially rises, then dips below 1 and levels off",
+      "Initially falls below 1, then rises above 1 as pressure grows",
+      "Increases approximately linearly as pressure increases",
+      "Remains horizontal at $Z=1$"
+    ]
+  },
+  {
+    "id": "2021-08-06-s2/128",
+    "paper": "2021-08-06-s2",
+    "number": 128,
+    "sourceId": "3426041248",
+    "page": 201,
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "topic": "Gaseous state",
+    "stem": "A gas has average molecular speed $3\\times10^2$ cm/s at 300 K. Find its average speed in cm/s at 1200 K.",
+    "options": [
+      "$6\\times10^2$",
+      "$4\\times10^2$",
+      "$8\\times10^2$",
+      "$1\\times10^3$"
+    ]
+  },
+  {
     "id": "2022-07-20-s2/1",
     "paper": "2022-07-20-s2",
     "number": 1,
